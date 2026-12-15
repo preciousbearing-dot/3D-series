@@ -1,6 +1,6 @@
 """Download CC0 art assets (Poly Haven, Kenney) into assets/3d/. Runs in GitHub Actions.
 Usage: python tools/fetch.py fetch/<id>.json"""
-import json, os, re, sys, io, zipfile, urllib.request
+import json, os, re, sys, io, zipfile, urllib.request, urllib.parse
 
 UA = {'User-Agent': 'last-minute-studio/1.0'}
 OUT = 'assets/3d'
@@ -30,8 +30,10 @@ def polyhaven(it):
 
 def kenney(it):
     slug = it['slug']; page = get(f'https://kenney.nl/assets/{slug}').decode('utf8', 'ignore')
-    m = re.findall(r'https://kenney\.nl/media/pages/assets/[^"\']+?\.zip', page)
-    if not m: raise SystemExit(f'no zip link on kenney page {slug}')
+    m = [urllib.parse.urljoin('https://kenney.nl/', u) for u in re.findall(r'["\']([^"\'\s]+?\.zip[^"\'\s]*)["\']', page)]
+    if not m:
+        print('  zip-ish links:', re.findall(r'[^"\'\s]*(?:download|zip)[^"\'\s]*', page)[:20])
+        raise RuntimeError(f'no zip link on kenney page {slug}')
     z = zipfile.ZipFile(io.BytesIO(get(m[0])))
     keep = it.get('keep', ['.glb', '.txt', '.png'])
     for n in z.namelist():
