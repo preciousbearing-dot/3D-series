@@ -1,0 +1,901 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py speechify-voices /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/speechify-voices.json
+saved 61 voices to /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/speechify-voices.json
+Speechify voices picked: [('hugh_32', 'Hugh'), ('dominic', 'Dominic'), ('dorian', 'Dorian')]
+$ /home/runner/work/3D-series/3D-series/studio/tts.py speechify voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes --voice hugh_32 --voice dominic --voice dorian
+ok speechify hugh_32: 54.99 s (simba-3.5)
+ok speechify dominic: 61.64 s (simba-3.5)
+ok speechify dorian: 53.46 s (simba-3.5)
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes
+ok gemini Fenrir: 54.24 s (gemini-3.8-flash-tts)
+ok gemini Charon: 52.99 s (gemini-3.8-flash-tts)
+ok gemini Enceladus: 52.75 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Charon.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and rhythmic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dreadful and heavy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and fast",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and focused",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed the script and directions perfectly. The pacing and tone were consistent with the suspenseful survival theme.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Charon.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A, throw the door open and run. B, touch the door first. C, hide under the bed. Pick one, now. Most people pick A, and that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under 100 degrees. Open ones past a thousand. Towel in the gap, get to the window, phone light on, call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel close signal. Send this to someone who sleeps with their door open."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Enceladus.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Enceladus.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dread building",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed disbelief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and adrenaline-fueled",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and focused",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator provided a flawless performance that matched the script word-for-word and captured all intended emotional beats. The audio quality is clean with no technical issues.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Enceladus.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Enceladus.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A, throw the door open and run. B, touch the door first. C, hide under the bed. Pick one now. Most people pick A, and that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under 100 degrees. Open ones past a thousand. Towel in the gap. Get to the window. Phone light on, call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel, close, signal. Send this to someone who sleeps with their door open."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Fenrir.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Fenrir.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dreadful and heavy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and fast",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and focused",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that matched the script and emotional directions exactly. The pacing was excellent for a 60-second short.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Fenrir.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/gemini-Fenrir.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A, throw the door open and run. B, touch the door first. C, hide under the bed. Pick one, now. Most people pick A, and that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under 100 degrees. Open ones past a thousand. Towel in the gap, get to the window. Phone light on, call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel close, signal. Send this to someone who sleeps with their door open."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dominic.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dominic.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and rhythmic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "building dread",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and fast",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "focused and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that strictly followed the script and emotional directions. There are no glitches or misreads present in the recording.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dominic.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dominic.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A. Throw the door open and run. B. Touch the door first. C. Hide under the bed. Pick one. Now. Most people pick A, and that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under a hundred degrees. Open ones past a thousand. Towel in the gap. Get to the window. Phone light on. Call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel. Close. Signal. Send this to someone who sleeps with their door open."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dorian.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dorian.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dread building",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed disbelief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and quick",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and focused",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy beats",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed the script perfectly with excellent emotional delivery. The pacing and tone matched the director's notes for a suspenseful survival short.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dorian.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-dorian.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A. Throw the door open and run. B. Touch the door first. C. Hide under the bed. Pick one. Now. Most people pick A. And that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under 100 degrees. Open ones passed a thousand. Towel in the gap. Get to the window. Phone light on, call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel. Close. Signal. Send this to someone who sleeps with their door open."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep04-house-fire/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-hugh_32.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-hugh_32.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and hushed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "ominous and punchy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp and intense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Most people pick A. And that door can pull a wall of heat and smoke right into your room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dreadful and heavy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "awed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "commanding and fast",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "If the door's cool, get low, and crawl out under the smoke.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and focused",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Feel. Close. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who sleeps with their door open.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "knowing and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that strictly followed the script and all emotional directions. The audio is clean with no glitches or misreadings.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-hugh_32.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep04-house-fire/takes/speechify-hugh_32.transcript.json
+{
+ "transcript": "Your smoke alarm just went off. It's 3:00 a.m. and smoke is curling under your bedroom door. A house fire can turn deadly in two minutes. Your clock starts now. It's not the flames that get you, it's the smoke. A few breaths and you can't think straight. One move. A. Throw the door open and run. B. Touch the door first. C. Hide under the bed. Pick one. Now. Most people pick A, and that door can pull a wall of heat and smoke right into your room.It's B.Back of your hand on the door. It's hot, so it stays shut. In fire tests, closed rooms stayed under a hundred degrees. Open ones past a thousand. Towel in the gap. Get to the window. Phone light on. Call 911 and wave. If the door's cool, get low and crawl out under the smoke. Feel, close, signal. Send this to someone who sleeps with their door open."
+}
+# Voice test: Episode 4: House fire, smoke in the hall (narration takes)
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Charon.wav | gemini-3.8-flash-tts | 53.0 s | 182 | 13.7 s | 95% | pass | [] | [] | The narrator followed the script and directions perfectly. The pacing and tone were consistent with the suspenseful survival theme. |
+| gemini-Enceladus.wav | gemini-3.8-flash-tts | 52.8 s | 183 | 10.0 s | 95% | pass | [] | [] | The narrator provided a flawless performance that matched the script word-for-word and captured all intended emotional beats. The audio quality is clean with no technical issues. |
+| gemini-Fenrir.wav | gemini-3.8-flash-tts | 54.2 s | 178 | 14.3 s | 95% | pass | [] | [] | The narrator delivered a perfect performance that matched the script and emotional directions exactly. The pacing was excellent for a 60-second short. |
+| speechify-dominic.wav | simba-3.5 | 61.6 s | 157 | 18.7 s | 96% | pass | [] | [] | The narrator delivered a perfect performance that strictly followed the script and emotional directions. There are no glitches or misreads present in the recording. |
+| speechify-dorian.wav | simba-3.5 | 53.5 s | 181 | 13.2 s | 95% | pass | [] | [] | The narrator followed the script perfectly with excellent emotional delivery. The pacing and tone matched the director's notes for a suspenseful survival short. |
+| speechify-hugh_32.wav | simba-3.5 | 55.0 s | 176 | 10.6 s | 96% | pass | [] | [] | The narrator delivered a perfect performance that strictly followed the script and all emotional directions. The audio is clean with no glitches or misreadings. |

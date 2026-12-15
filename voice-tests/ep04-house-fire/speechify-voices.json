@@ -1,0 +1,3009 @@
+[
+ {
+  "id": "hugh_32",
+  "type": "shared",
+  "display_name": "Hugh",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b6e7d6db-ed5a-4cfa-98f3-38bfe61653a8.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b6e7d6db-ed5a-4cfa-98f3-38bfe61653a8.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b6e7d6db-ed5a-4cfa-98f3-38bfe61653a8.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/b6e7d6db-ed5a-4cfa-98f3-38bfe61653a8.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/680d0039-be1b-44d8-a15d-abd191d0a549.webp",
+  "tags": [
+   "label:new-voice",
+   "style:dynamic",
+   "use-case:social-media",
+   "use-case:animation",
+   "use-case:narration",
+   "content-type:article-longform",
+   "use-case:movies",
+   "pitch:low",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "accent:british",
+   "use-case:conversational",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:podcast",
+   "timbre:deep",
+   "gender:male",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 4
+ },
+ {
+  "id": "dominic",
+  "type": "shared",
+  "display_name": "Dominic",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/bfec89ee-f51a-45a2-a75c-8f9f62a79eae.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/bfec89ee-f51a-45a2-a75c-8f9f62a79eae.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/bfec89ee-f51a-45a2-a75c-8f9f62a79eae.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/bfec89ee-f51a-45a2-a75c-8f9f62a79eae.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/4770570e-50cf-4f66-ab98-29db9867ce89.webp",
+  "tags": [
+   "style:resonant",
+   "use-case:voice-agent",
+   "content-type:fiction",
+   "use-case:social-media",
+   "use-case:narration",
+   "use-case:movies",
+   "pitch:low",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "pitch:mid",
+   "use-case:audiobook",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "fictiongenre:romance",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "dorian",
+  "type": "shared",
+  "display_name": "Dorian",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3bc834ec-2662-4a58-907e-1fab3582416b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3bc834ec-2662-4a58-907e-1fab3582416b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3bc834ec-2662-4a58-907e-1fab3582416b.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/3bc834ec-2662-4a58-907e-1fab3582416b.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/d1d72cbd-3ef1-4de9-b929-f718d559d3e4.webp",
+  "tags": [
+   "style:resonant",
+   "use-case:voice-agent",
+   "label:new-voice",
+   "use-case:narration",
+   "content-type:article-longform",
+   "use-case:movies",
+   "pitch:low",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:video-narration",
+   "pitch:mid",
+   "use-case:conversational",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:podcast",
+   "content-type:non-fiction",
+   "timbre:deep",
+   "gender:male",
+   "accent:american-neutral",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "alec",
+  "type": "shared",
+  "display_name": "Alec",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/252e0761-f2bd-40b2-a508-9369cf39ca51.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/252e0761-f2bd-40b2-a508-9369cf39ca51.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/252e0761-f2bd-40b2-a508-9369cf39ca51.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/252e0761-f2bd-40b2-a508-9369cf39ca51.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/7e951b0d-835c-4fd9-96c6-ef3d06697432.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:voice-agent",
+   "label:new-voice",
+   "use-case:animation",
+   "use-case:narration",
+   "use-case:movies",
+   "pitch:low",
+   "use-case:work",
+   "use-case:video-narration",
+   "timbre:relaxed",
+   "use-case:non-fiction",
+   "pitch:mid",
+   "accent:british",
+   "fictiongenre:mystery",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:podcast",
+   "content-type:news",
+   "style:classic",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "dominic_32",
+  "type": "shared",
+  "display_name": "Dominic",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48efd54c-a1ae-4584-814c-086c05d9cb2b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48efd54c-a1ae-4584-814c-086c05d9cb2b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48efd54c-a1ae-4584-814c-086c05d9cb2b.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/48efd54c-a1ae-4584-814c-086c05d9cb2b.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/1791382a-0206-4db2-9f60-a5e80e5d8e2c.webp",
+  "tags": [
+   "label:new-voice",
+   "content-type:fiction",
+   "use-case:social-media",
+   "use-case:narration",
+   "content-type:article-longform",
+   "style:heartfelt",
+   "pitch:low",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "use-case:conversational",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:podcast",
+   "content-type:non-fiction",
+   "timbre:deep",
+   "gender:male",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 4
+ },
+ {
+  "id": "wyatt_32",
+  "type": "shared",
+  "display_name": "Wyatt",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/096de5f0-2eb5-4bd4-9ac9-6e9fd233cb52.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/096de5f0-2eb5-4bd4-9ac9-6e9fd233cb52.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/096de5f0-2eb5-4bd4-9ac9-6e9fd233cb52.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/096de5f0-2eb5-4bd4-9ac9-6e9fd233cb52.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/72c43d4e-7de5-4134-ae9b-aebff5d3a08b.webp",
+  "tags": [
+   "age:middle-aged",
+   "label:new-voice",
+   "content-type:fiction",
+   "use-case:narration",
+   "content-type:article-longform",
+   "use-case:movies",
+   "pitch:low",
+   "use-case:work",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "timbre:textured",
+   "use-case:conversational",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "content-type:non-fiction",
+   "style:sophisticated",
+   "gender:male",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 2
+ },
+ {
+  "id": "john-rhys-davies",
+  "type": "shared",
+  "display_name": "John Rhys-Davies",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0ef5d4-5ddb-4505-a32d-a1c6d1f07d3b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0ef5d4-5ddb-4505-a32d-a1c6d1f07d3b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0ef5d4-5ddb-4505-a32d-a1c6d1f07d3b.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/8e0ef5d4-5ddb-4505-a32d-a1c6d1f07d3b.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/6469477b-fbf1-4c96-b0dd-4675f13a0e7b.webp",
+  "tags": [
+   "use-case:voice-agent",
+   "content-type:fiction",
+   "use-case:social-media",
+   "fictiongenre:fantasy",
+   "use-case:animation",
+   "use-case:narration",
+   "pitch:low",
+   "age:senior",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "pitch:mid",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "timbre:deep",
+   "style:timeless",
+   "use-case:gaming",
+   "label:partner",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "label:real-person",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "benjamin",
+  "type": "shared",
+  "display_name": "Benjamin",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/fc8a9f73-4620-411e-aaaa-e6a2b1db29e9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/fc8a9f73-4620-411e-aaaa-e6a2b1db29e9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/fc8a9f73-4620-411e-aaaa-e6a2b1db29e9.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/fc8a9f73-4620-411e-aaaa-e6a2b1db29e9.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/bf769005-1695-401e-b998-a2f883ff3d8c.webp",
+  "tags": [
+   "age:middle-aged",
+   "style:resonant",
+   "use-case:conversational-ai",
+   "content-type:fiction",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "pitch:low",
+   "use-case:video-narration",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:podcast",
+   "timbre:deep",
+   "use-case:gaming",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "graham",
+  "type": "shared",
+  "display_name": "Graham",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a4226d51-a18a-4cc1-9836-4d4e150300ea.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a4226d51-a18a-4cc1-9836-4d4e150300ea.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a4226d51-a18a-4cc1-9836-4d4e150300ea.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/a4226d51-a18a-4cc1-9836-4d4e150300ea.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/2daf60e7-5762-4259-8fe6-9d5fb6c74440.webp",
+  "tags": [
+   "age:middle-aged",
+   "content-type:fiction",
+   "use-case:social-media",
+   "use-case:narration",
+   "content-type:article-longform",
+   "pitch:low",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "pitch:mid",
+   "timbre:textured",
+   "use-case:audiobook",
+   "use-case:customer-service-ivr",
+   "content-type:non-fiction",
+   "style:sophisticated",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "fictiongenre:romance",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "oliver",
+  "type": "shared",
+  "display_name": "Oliver",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b89a17bf-9b32-4408-9426-d6a1851b7cae.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b89a17bf-9b32-4408-9426-d6a1851b7cae.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b89a17bf-9b32-4408-9426-d6a1851b7cae.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/b89a17bf-9b32-4408-9426-d6a1851b7cae.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/ddf8d7b8-625c-4513-9a21-9748cc1555f8.webp",
+  "tags": [
+   "age:middle-aged",
+   "style:resonant",
+   "content-type:fiction",
+   "use-case:e-learning",
+   "pitch:low",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "timbre:deep",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 8
+ },
+ {
+  "id": "hamish",
+  "type": "shared",
+  "display_name": "Hamish",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/19495175-6691-4de9-b6a3-62ad3419555a.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/19495175-6691-4de9-b6a3-62ad3419555a.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/19495175-6691-4de9-b6a3-62ad3419555a.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/19495175-6691-4de9-b6a3-62ad3419555a.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/b6650edf-e684-4bd9-8244-7755d52b7978.webp",
+  "tags": [
+   "age:middle-aged",
+   "label:new-voice",
+   "use-case:movies",
+   "pitch:low",
+   "use-case:non-fiction",
+   "pitch:mid",
+   "timbre:textured",
+   "use-case:audiobook",
+   "style:friendly",
+   "gender:male"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "rob",
+  "type": "shared",
+  "display_name": "Rob",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-rob/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-rob/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-rob/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-rob/en.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/d324a44e-c29b-4932-9240-7cd69268b52b.webp",
+  "tags": [
+   "age:middle-aged",
+   "style:resonant",
+   "use-case:e-learning",
+   "pitch:low",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "timbre:deep",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "arun",
+  "type": "shared",
+  "display_name": "Arun",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-arun/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-arun/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-arun/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-IN",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-arun/en.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/b7e0e55f-1cff-4367-8005-35fdadac3e32.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:conversational-ai",
+   "use-case:social-media",
+   "use-case:animation",
+   "use-case:e-learning",
+   "use-case:work",
+   "use-case:video-narration",
+   "accent:indian",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:gaming",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "chad",
+  "type": "shared",
+  "display_name": "Chad",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1a0f20ac-5288-4d09-b21e-e8427d15d8e3.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1a0f20ac-5288-4d09-b21e-e8427d15d8e3.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1a0f20ac-5288-4d09-b21e-e8427d15d8e3.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/1a0f20ac-5288-4d09-b21e-e8427d15d8e3.mp3",
+  "avatar_image": "",
+  "tags": [
+   "use-case:conversational-ai",
+   "use-case:animation",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:audiobook",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:gaming",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "elijah",
+  "type": "shared",
+  "display_name": "Elijah",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-NG",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c9db8612-c4f0-48e2-a7b4-8bbd0ad62587.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-NG",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c9db8612-c4f0-48e2-a7b4-8bbd0ad62587.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-NG",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c9db8612-c4f0-48e2-a7b4-8bbd0ad62587.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-NG",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/c9db8612-c4f0-48e2-a7b4-8bbd0ad62587.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/053536e4-c918-47c5-8bb5-3eea7659abad.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:conversational-ai",
+   "use-case:e-learning",
+   "use-case:work",
+   "accent:nigerian",
+   "use-case:video-narration",
+   "use-case:audiobook",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:gaming",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "george",
+  "type": "shared",
+  "display_name": "George",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/76b8f633-b5d7-4c0c-888e-e10c3adb784c.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/76b8f633-b5d7-4c0c-888e-e10c3adb784c.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/76b8f633-b5d7-4c0c-888e-e10c3adb784c.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/76b8f633-b5d7-4c0c-888e-e10c3adb784c.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/f2b3c008-8f39-4657-bfd6-84ce0b3ffae0.webp",
+  "tags": [
+   "age:middle-aged",
+   "content-type:research",
+   "use-case:e-learning",
+   "pitch:low",
+   "timbre:warm",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:audiobook-long-form",
+   "style:assured"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 5
+ },
+ {
+  "id": "jordan",
+  "type": "shared",
+  "display_name": "Jordan",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jordan/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jordan/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jordan/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jordan/en.mp3",
+  "avatar_image": "",
+  "tags": [
+   "age:middle-aged",
+   "use-case:conversational-ai",
+   "use-case:social-media",
+   "use-case:work",
+   "use-case:video-narration",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:gaming",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "phil",
+  "type": "shared",
+  "display_name": "Phil",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/2c87f447-cdc4-439e-8cc2-04b01820fff3.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/2c87f447-cdc4-439e-8cc2-04b01820fff3.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/2c87f447-cdc4-439e-8cc2-04b01820fff3.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/2c87f447-cdc4-439e-8cc2-04b01820fff3.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/fee36fcf-0e6e-4449-994f-d596f41d3faf.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:conversational-ai",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "use-case:video-narration",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:gaming",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "ken",
+  "type": "shared",
+  "display_name": "Keenan",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/634b4435-39f8-4f9c-9d2e-115eb375fd01.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/634b4435-39f8-4f9c-9d2e-115eb375fd01.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/634b4435-39f8-4f9c-9d2e-115eb375fd01.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/634b4435-39f8-4f9c-9d2e-115eb375fd01.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/57078c7c-f7e4-4034-9c55-4b64359ee485.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:video-narration",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "collin",
+  "type": "shared",
+  "display_name": "Collin",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/dc291660-d29d-44fc-9ec0-c81624085c1d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/dc291660-d29d-44fc-9ec0-c81624085c1d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/dc291660-d29d-44fc-9ec0-c81624085c1d.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/dc291660-d29d-44fc-9ec0-c81624085c1d.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/50175e91-b14d-4c7d-9f71-5a7d79e971bf.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "douglas",
+  "type": "shared",
+  "display_name": "Douglas",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9ad81527-2098-405a-ae9d-a3fe2cc72fe6.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9ad81527-2098-405a-ae9d-a3fe2cc72fe6.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9ad81527-2098-405a-ae9d-a3fe2cc72fe6.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/9ad81527-2098-405a-ae9d-a3fe2cc72fe6.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/3b289a0a-0759-4729-9140-437f84c8cbbd.webp",
+  "tags": [
+   "use-case:conversational-ai",
+   "use-case:work",
+   "age:senior",
+   "use-case:video-narration",
+   "timbre:relaxed",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:customer-service-ivr",
+   "use-case:gaming",
+   "timbre:neutral",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "fraser",
+  "type": "shared",
+  "display_name": "Fraser",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7b6928e9-5db5-49fe-bf5e-32dc4dc9fb0d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7b6928e9-5db5-49fe-bf5e-32dc4dc9fb0d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7b6928e9-5db5-49fe-bf5e-32dc4dc9fb0d.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/7b6928e9-5db5-49fe-bf5e-32dc4dc9fb0d.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/916e50ae-3083-43bb-b387-d174eb7486fa.webp",
+  "tags": [
+   "pitch:low",
+   "timbre:warm",
+   "pitch:mid",
+   "style:grounded",
+   "gender:male"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "jacob",
+  "type": "shared",
+  "display_name": "Jacob",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4ff32e65-448d-4294-8c68-86542bcb2f00.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4ff32e65-448d-4294-8c68-86542bcb2f00.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4ff32e65-448d-4294-8c68-86542bcb2f00.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/4ff32e65-448d-4294-8c68-86542bcb2f00.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/c83d3a2c-f779-44e0-be54-0ba1cd466f15.webp",
+  "tags": [
+   "use-case:conversational-ai",
+   "use-case:social-media",
+   "use-case:animation",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "use-case:gaming",
+   "timbre:neutral",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "jesse",
+  "type": "shared",
+  "display_name": "Jesse",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/6e4c9c14-f93b-4f68-861b-fd21f12796fe.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/6e4c9c14-f93b-4f68-861b-fd21f12796fe.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/6e4c9c14-f93b-4f68-861b-fd21f12796fe.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/6e4c9c14-f93b-4f68-861b-fd21f12796fe.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/2ead3c98-3f5d-496f-8e8d-034a7b520b1f.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "mark",
+  "type": "shared",
+  "display_name": "Mark",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4a4ce191-0201-4281-80ac-3868e9cd1330.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4a4ce191-0201-4281-80ac-3868e9cd1330.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4a4ce191-0201-4281-80ac-3868e9cd1330.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/4a4ce191-0201-4281-80ac-3868e9cd1330.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/49a353f2-5d73-40c1-b054-2d043db8a87d.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "nick",
+  "type": "shared",
+  "display_name": "Nick",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9f9826d2-d817-4379-ba25-13a410e6d14c.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9f9826d2-d817-4379-ba25-13a410e6d14c.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9f9826d2-d817-4379-ba25-13a410e6d14c.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/9f9826d2-d817-4379-ba25-13a410e6d14c.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/0398cc98-de53-4afa-956e-1d1ad2c1498f.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:animation",
+   "use-case:work",
+   "use-case:video-narration",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "ron",
+  "type": "shared",
+  "display_name": "Declan",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a682189f-4f1b-47d3-98ca-ef24bfbde3ab.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a682189f-4f1b-47d3-98ca-ef24bfbde3ab.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a682189f-4f1b-47d3-98ca-ef24bfbde3ab.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/a682189f-4f1b-47d3-98ca-ef24bfbde3ab.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/181c248b-044b-4850-bfb3-2d785e42bf8a.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:senior",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "todd",
+  "type": "shared",
+  "display_name": "Todd",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3ad1a246-89cd-4b10-ae16-26b9a86a860d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3ad1a246-89cd-4b10-ae16-26b9a86a860d.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3ad1a246-89cd-4b10-ae16-26b9a86a860d.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/3ad1a246-89cd-4b10-ae16-26b9a86a860d.mp3",
+  "avatar_image": "",
+  "tags": [
+   "age:middle-aged",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "chase",
+  "type": "shared",
+  "display_name": "Chase",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b1897911-44fd-44f2-abe6-337a785ec73f.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b1897911-44fd-44f2-abe6-337a785ec73f.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b1897911-44fd-44f2-abe6-337a785ec73f.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/b1897911-44fd-44f2-abe6-337a785ec73f.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/7c06c5e8-41c0-4038-ae3a-8c3dbeab0b06.webp",
+  "tags": [
+   "use-case:voice-agent",
+   "use-case:social-media",
+   "use-case:animation",
+   "age:young-adult",
+   "use-case:video-narration",
+   "pitch:mid",
+   "style:balanced",
+   "use-case:podcast",
+   "timbre:bright",
+   "use-case:customer-service-ivr",
+   "use-case:gaming",
+   "accent:american-neutral",
+   "use-case:advertisement"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "henry",
+  "type": "shared",
+  "display_name": "Henry",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/68abaa56-a8fc-4ba8-b92c-bcb9092bb380.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/68abaa56-a8fc-4ba8-b92c-bcb9092bb380.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/68abaa56-a8fc-4ba8-b92c-bcb9092bb380.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/68abaa56-a8fc-4ba8-b92c-bcb9092bb380.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/55d29755-5d8a-4577-a88c-f1204ef92fcf.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:social-media",
+   "content-type:article-longform",
+   "pitch:mid",
+   "use-case:audiobook",
+   "timbre:bright",
+   "style:inviting",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 6
+ },
+ {
+  "id": "jack",
+  "type": "shared",
+  "display_name": "Jack",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a2ac58d0-9c22-4d61-8d20-0cb93b398653.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a2ac58d0-9c22-4d61-8d20-0cb93b398653.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/a2ac58d0-9c22-4d61-8d20-0cb93b398653.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/a2ac58d0-9c22-4d61-8d20-0cb93b398653.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/37305d5e-1263-4067-aeea-c28a3f7ad73c.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "age:young-adult",
+   "use-case:podcast",
+   "timbre:deep",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "ankit",
+  "type": "shared",
+  "display_name": "Ankit",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ad05c1ee-a9d1-4317-86fc-ee940d49bfdb.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ad05c1ee-a9d1-4317-86fc-ee940d49bfdb.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ad05c1ee-a9d1-4317-86fc-ee940d49bfdb.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-IN",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/ad05c1ee-a9d1-4317-86fc-ee940d49bfdb.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/b448dbbd-2634-4a34-ac34-d488d5b57be3.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:young-adult",
+   "accent:indian",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "use-case:customer-service-ivr",
+   "timbre:neutral",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "archie",
+  "type": "shared",
+  "display_name": "Archie",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4b3a6f82-a0c6-4c02-b4d5-4ab6497e3e83.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4b3a6f82-a0c6-4c02-b4d5-4ab6497e3e83.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4b3a6f82-a0c6-4c02-b4d5-4ab6497e3e83.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/4b3a6f82-a0c6-4c02-b4d5-4ab6497e3e83.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/d347cd1b-e422-449e-b895-a478b817c77d.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:young-adult",
+   "accent:british",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "edmund_32",
+  "type": "shared",
+  "display_name": "Edmund",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/0880fad7-c5e5-4273-9530-9b199e1c9a2f.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/0880fad7-c5e5-4273-9530-9b199e1c9a2f.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/0880fad7-c5e5-4273-9530-9b199e1c9a2f.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/0880fad7-c5e5-4273-9530-9b199e1c9a2f.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/4e479b75-f6f2-4b2f-979b-ac3abce958d8.webp",
+  "tags": [
+   "use-case:voice-agent",
+   "label:new-voice",
+   "style:dynamic",
+   "content-type:research",
+   "use-case:animation",
+   "use-case:narration",
+   "content-type:article-longform",
+   "use-case:e-learning",
+   "use-case:news",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:video-narration",
+   "use-case:non-fiction",
+   "accent:british",
+   "use-case:conversational",
+   "timbre:bright",
+   "use-case:gaming",
+   "pitch:high",
+   "use-case:advertisement",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false,
+  "staff_pick_rank": 3
+ },
+ {
+  "id": "james",
+  "type": "shared",
+  "display_name": "James",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/235cbad6-866e-43e0-b9c2-fc260dc8de27.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/235cbad6-866e-43e0-b9c2-fc260dc8de27.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/235cbad6-866e-43e0-b9c2-fc260dc8de27.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/235cbad6-866e-43e0-b9c2-fc260dc8de27.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/f1aa5c54-6d5d-49cc-95da-dbf53f9a71ea.webp",
+  "tags": [
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "age:young-adult",
+   "use-case:audiobook",
+   "use-case:customer-service-ivr",
+   "timbre:neutral",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "joe",
+  "type": "shared",
+  "display_name": "Joe",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c2915351-ff68-4c92-a84e-5128e8550c73.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c2915351-ff68-4c92-a84e-5128e8550c73.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c2915351-ff68-4c92-a84e-5128e8550c73.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/c2915351-ff68-4c92-a84e-5128e8550c73.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/caa157ec-c08b-427a-9ead-d132c7df8f2a.webp",
+  "tags": [
+   "use-case:e-learning",
+   "age:young-adult",
+   "use-case:audiobook",
+   "use-case:meditation",
+   "style:neutral",
+   "use-case:podcast",
+   "use-case:audiobook-long-form"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "mason",
+  "type": "shared",
+  "display_name": "Mason",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d8255422-3aa4-4a2e-86e6-daa7dccad336.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d8255422-3aa4-4a2e-86e6-daa7dccad336.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d8255422-3aa4-4a2e-86e6-daa7dccad336.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/d8255422-3aa4-4a2e-86e6-daa7dccad336.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/39c5950f-e3a7-4972-ac53-afb276a029b6.webp",
+  "tags": [
+   "age:middle-aged",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "use-case:work",
+   "use-case:audiobook",
+   "use-case:podcast",
+   "use-case:customer-service-ivr",
+   "timbre:neutral",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "alfonso",
+  "type": "shared",
+  "display_name": "Alfonso",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-alfonso/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-alfonso/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-alfonso/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-alfonso/en.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "alton",
+  "type": "shared",
+  "display_name": "Alton",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7aca349c-3332-43da-9adb-1bb29d7eaabc.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7aca349c-3332-43da-9adb-1bb29d7eaabc.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/7aca349c-3332-43da-9adb-1bb29d7eaabc.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/7aca349c-3332-43da-9adb-1bb29d7eaabc.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "amon",
+  "type": "shared",
+  "display_name": "Amon",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-amon/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-amon/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-amon/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-amon/en.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "anthony",
+  "type": "shared",
+  "display_name": "Anthony",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/77f8736e-774f-42ad-85ef-295aee6bd1dd.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/77f8736e-774f-42ad-85ef-295aee6bd1dd.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/77f8736e-774f-42ad-85ef-295aee6bd1dd.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/77f8736e-774f-42ad-85ef-295aee6bd1dd.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "byronagent",
+  "type": "shared",
+  "display_name": "Byron",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9c5286d9-a66a-4d76-bb2a-607c487f3757.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9c5286d9-a66a-4d76-bb2a-607c487f3757.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/9c5286d9-a66a-4d76-bb2a-607c487f3757.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/9c5286d9-a66a-4d76-bb2a-607c487f3757.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/b5dba2fe-ad17-45bb-9746-0bbd34481fe6.webp",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "carter",
+  "type": "shared",
+  "display_name": "Carter",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/44fdb42c-6e93-40e4-8afa-62a9d6f49441.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/44fdb42c-6e93-40e4-8afa-62a9d6f49441.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/44fdb42c-6e93-40e4-8afa-62a9d6f49441.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/44fdb42c-6e93-40e4-8afa-62a9d6f49441.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/fc3f99ac-8c8f-4d00-962d-81cee9d8b8b6.webp",
+  "tags": [
+   "use-case:voice-agent"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "cleon",
+  "type": "shared",
+  "display_name": "Cleon",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0fc0c7-99b7-4635-bed3-50975e5878f4.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0fc0c7-99b7-4635-bed3-50975e5878f4.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/8e0fc0c7-99b7-4635-bed3-50975e5878f4.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/8e0fc0c7-99b7-4635-bed3-50975e5878f4.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/d37b9f6c-c82d-4e62-aefb-9c8a1568a71f.webp",
+  "tags": [
+   "use-case:voice-agent"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "donald",
+  "type": "shared",
+  "display_name": "Donald",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/650ff38b-3e94-4fd0-b4a1-326afe279c71.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/650ff38b-3e94-4fd0-b4a1-326afe279c71.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/650ff38b-3e94-4fd0-b4a1-326afe279c71.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/650ff38b-3e94-4fd0-b4a1-326afe279c71.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "earnest",
+  "type": "shared",
+  "display_name": "Earnest",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1b024646-6d09-4f54-b211-5ccce64d26cf.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1b024646-6d09-4f54-b211-5ccce64d26cf.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/1b024646-6d09-4f54-b211-5ccce64d26cf.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/1b024646-6d09-4f54-b211-5ccce64d26cf.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "edmund",
+  "type": "shared",
+  "display_name": "Edmund",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b94b4945-acd8-4285-bdaf-517a122ad300.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b94b4945-acd8-4285-bdaf-517a122ad300.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b94b4945-acd8-4285-bdaf-517a122ad300.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/b94b4945-acd8-4285-bdaf-517a122ad300.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "garry",
+  "type": "shared",
+  "display_name": "Garry",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b15407dd-dbc2-4960-968a-d69d23b4aebb.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b15407dd-dbc2-4960-968a-d69d23b4aebb.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/b15407dd-dbc2-4960-968a-d69d23b4aebb.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/b15407dd-dbc2-4960-968a-d69d23b4aebb.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "gary",
+  "type": "shared",
+  "display_name": "Gary",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-gary/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-gary/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-gary/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-gary/en.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "jaime",
+  "type": "shared",
+  "display_name": "Jaime",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jaime/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jaime/en.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jaime/en.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/cvl-jaime/en.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "leonard",
+  "type": "shared",
+  "display_name": "Leonard",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4234d89b-e5bd-4f69-9754-d754a08c9ca9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4234d89b-e5bd-4f69-9754-d754a08c9ca9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4234d89b-e5bd-4f69-9754-d754a08c9ca9.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "lorne",
+  "type": "shared",
+  "display_name": "Lorne",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d921aed3-c984-4b04-b729-02fe5cdb56dd.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d921aed3-c984-4b04-b729-02fe5cdb56dd.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/d921aed3-c984-4b04-b729-02fe5cdb56dd.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/d921aed3-c984-4b04-b729-02fe5cdb56dd.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/4244f222-bfd8-447b-8957-0adf940f43ba.webp",
+  "tags": [
+   "style:resonant",
+   "use-case:voice-agent"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "lowell",
+  "type": "shared",
+  "display_name": "Lowell",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4f6130de-412e-420e-95a4-2f4e4cbb68f1.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4f6130de-412e-420e-95a4-2f4e4cbb68f1.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/4f6130de-412e-420e-95a4-2f4e4cbb68f1.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/4f6130de-412e-420e-95a4-2f4e4cbb68f1.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "lyle",
+  "type": "shared",
+  "display_name": "Lyle",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ea13fa9f-f594-4bad-a1d7-002431eab575.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ea13fa9f-f594-4bad-a1d7-002431eab575.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ea13fa9f-f594-4bad-a1d7-002431eab575.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/ea13fa9f-f594-4bad-a1d7-002431eab575.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "marco",
+  "type": "shared",
+  "display_name": "Marco",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3aec96fb-a5e7-4759-a52f-97ee8ec0f0e0.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3aec96fb-a5e7-4759-a52f-97ee8ec0f0e0.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/3aec96fb-a5e7-4759-a52f-97ee8ec0f0e0.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/3aec96fb-a5e7-4759-a52f-97ee8ec0f0e0.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "marcus",
+  "type": "shared",
+  "display_name": "Marcus",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/93812531-6033-4e37-b75d-a5e9acf83113.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/93812531-6033-4e37-b75d-a5e9acf83113.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/93812531-6033-4e37-b75d-a5e9acf83113.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/93812531-6033-4e37-b75d-a5e9acf83113.mp3",
+  "avatar_image": "",
+  "tags": [
+   "use-case:e-learning",
+   "age:young-adult",
+   "timbre:relaxed",
+   "accent:american-neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "michael",
+  "type": "shared",
+  "display_name": "Michael",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ed961cbc-cf0d-4e7b-b40d-5d4bcc204c94.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ed961cbc-cf0d-4e7b-b40d-5d4bcc204c94.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/ed961cbc-cf0d-4e7b-b40d-5d4bcc204c94.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/ed961cbc-cf0d-4e7b-b40d-5d4bcc204c94.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/d77c0c9b-066c-4e33-81e9-127f02145226.webp",
+  "tags": [
+   "age:middle-aged",
+   "content-type:research",
+   "style:professional",
+   "use-case:social-media",
+   "use-case:e-learning",
+   "pitch:mid",
+   "timbre:neutral",
+   "use-case:advertisement",
+   "use-case:audiobook-long-form",
+   "use-case:marketing-content"
+  ],
+  "can_manage": false
+ },
+ {
+  "id": "richard",
+  "type": "shared",
+  "display_name": "Richard",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48660a94-b085-47da-9373-6ea10ae2446e.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48660a94-b085-47da-9373-6ea10ae2446e.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/48660a94-b085-47da-9373-6ea10ae2446e.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/48660a94-b085-47da-9373-6ea10ae2446e.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "rohit",
+  "type": "shared",
+  "display_name": "Rohit",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c39ea729-1a2c-4db1-b899-ef5ae8083730.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c39ea729-1a2c-4db1-b899-ef5ae8083730.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-IN",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/c39ea729-1a2c-4db1-b899-ef5ae8083730.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-IN",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/c39ea729-1a2c-4db1-b899-ef5ae8083730.mp3",
+  "avatar_image": "https://vms.cdn.speechify.com/avatars/6b9b6ee8-5b7b-42a8-aa97-b229010b13d9.webp",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "steve",
+  "type": "shared",
+  "display_name": "Steve",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/95034af9-7a5f-4314-ba9e-5e1133525df9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/95034af9-7a5f-4314-ba9e-5e1133525df9.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-GB",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/95034af9-7a5f-4314-ba9e-5e1133525df9.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-GB",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/95034af9-7a5f-4314-ba9e-5e1133525df9.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ },
+ {
+  "id": "woodrow",
+  "type": "shared",
+  "display_name": "Woodrow",
+  "models": [
+   {
+    "name": "simba-3.0",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/e71bc480-771f-4e48-8ad0-cdb4f3dc3e7b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.2",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/e71bc480-771f-4e48-8ad0-cdb4f3dc3e7b.mp3"
+     }
+    ]
+   },
+   {
+    "name": "simba-3.5",
+    "languages": [
+     {
+      "locale": "en-US",
+      "preview_audio": "https://vms.cdn.speechify.com/previews/e71bc480-771f-4e48-8ad0-cdb4f3dc3e7b.mp3"
+     }
+    ]
+   }
+  ],
+  "gender": "male",
+  "locale": "en-US",
+  "preview_audio": "https://vms.cdn.speechify.com/previews/e71bc480-771f-4e48-8ad0-cdb4f3dc3e7b.mp3",
+  "avatar_image": "",
+  "tags": [],
+  "can_manage": false
+ }
+]

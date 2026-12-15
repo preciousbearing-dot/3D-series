@@ -1,0 +1,1217 @@
+{
+ "engine": "speechify",
+ "model": "simba-3.5",
+ "voice": "hugh_32",
+ "duration": 54.99,
+ "billable_characters": 815,
+ "speech_marks": {
+  "type": "sentence",
+  "start": 0,
+  "end": 815,
+  "start_time": 0,
+  "end_time": 54993,
+  "value": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.A house fire can turn deadly in two minutes. Your clock starts now.It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.Pick one. Now.Most people pick A. And that door can pull a wall of heat and smoke right into your room.It's B. Back of your hand on the door. It's hot. So it stays shut.In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.If the door's cool, get low, and crawl out under the smoke.Feel. Close. Signal.Send this to someone who sleeps with their door open.",
+  "chunks": [
+   {
+    "type": "word",
+    "start": 0,
+    "end": 4,
+    "start_time": 0,
+    "end_time": 216,
+    "value": "Your"
+   },
+   {
+    "type": "word",
+    "start": 5,
+    "end": 10,
+    "start_time": 216,
+    "end_time": 515,
+    "value": "smoke"
+   },
+   {
+    "type": "word",
+    "start": 11,
+    "end": 16,
+    "start_time": 515,
+    "end_time": 771,
+    "value": "alarm"
+   },
+   {
+    "type": "word",
+    "start": 17,
+    "end": 21,
+    "start_time": 771,
+    "end_time": 984,
+    "value": "just"
+   },
+   {
+    "type": "word",
+    "start": 22,
+    "end": 26,
+    "start_time": 984,
+    "end_time": 1155,
+    "value": "went"
+   },
+   {
+    "type": "word",
+    "start": 27,
+    "end": 31,
+    "start_time": 1155,
+    "end_time": 1880,
+    "value": "off."
+   },
+   {
+    "type": "word",
+    "start": 32,
+    "end": 36,
+    "start_time": 1880,
+    "end_time": 2136,
+    "value": "It's"
+   },
+   {
+    "type": "word",
+    "start": 37,
+    "end": 42,
+    "start_time": 2136,
+    "end_time": 2307,
+    "value": "three"
+   },
+   {
+    "type": "word",
+    "start": 43,
+    "end": 48,
+    "start_time": 2307,
+    "end_time": 2819,
+    "value": "A.M.,"
+   },
+   {
+    "type": "word",
+    "start": 49,
+    "end": 52,
+    "start_time": 2819,
+    "end_time": 3032,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 53,
+    "end": 58,
+    "start_time": 3032,
+    "end_time": 3288,
+    "value": "smoke"
+   },
+   {
+    "type": "word",
+    "start": 59,
+    "end": 61,
+    "start_time": 3288,
+    "end_time": 3501,
+    "value": "is"
+   },
+   {
+    "type": "word",
+    "start": 62,
+    "end": 69,
+    "start_time": 3501,
+    "end_time": 3843,
+    "value": "curling"
+   },
+   {
+    "type": "word",
+    "start": 70,
+    "end": 75,
+    "start_time": 3843,
+    "end_time": 4013,
+    "value": "under"
+   },
+   {
+    "type": "word",
+    "start": 76,
+    "end": 80,
+    "start_time": 4013,
+    "end_time": 4184,
+    "value": "your"
+   },
+   {
+    "type": "word",
+    "start": 81,
+    "end": 88,
+    "start_time": 4184,
+    "end_time": 4568,
+    "value": "bedroom"
+   },
+   {
+    "type": "word",
+    "start": 89,
+    "end": 95,
+    "start_time": 4568,
+    "end_time": 5336,
+    "value": "door.A"
+   },
+   {
+    "type": "word",
+    "start": 96,
+    "end": 101,
+    "start_time": 5336,
+    "end_time": 5635,
+    "value": "house"
+   },
+   {
+    "type": "word",
+    "start": 102,
+    "end": 106,
+    "start_time": 5635,
+    "end_time": 5933,
+    "value": "fire"
+   },
+   {
+    "type": "word",
+    "start": 107,
+    "end": 110,
+    "start_time": 5933,
+    "end_time": 6104,
+    "value": "can"
+   },
+   {
+    "type": "word",
+    "start": 111,
+    "end": 115,
+    "start_time": 6104,
+    "end_time": 6360,
+    "value": "turn"
+   },
+   {
+    "type": "word",
+    "start": 116,
+    "end": 122,
+    "start_time": 6360,
+    "end_time": 6659,
+    "value": "deadly"
+   },
+   {
+    "type": "word",
+    "start": 123,
+    "end": 125,
+    "start_time": 6659,
+    "end_time": 6915,
+    "value": "in"
+   },
+   {
+    "type": "word",
+    "start": 126,
+    "end": 129,
+    "start_time": 6915,
+    "end_time": 7085,
+    "value": "two"
+   },
+   {
+    "type": "word",
+    "start": 130,
+    "end": 138,
+    "start_time": 7085,
+    "end_time": 7853,
+    "value": "minutes."
+   },
+   {
+    "type": "word",
+    "start": 139,
+    "end": 143,
+    "start_time": 7853,
+    "end_time": 8109,
+    "value": "Your"
+   },
+   {
+    "type": "word",
+    "start": 144,
+    "end": 149,
+    "start_time": 8109,
+    "end_time": 8451,
+    "value": "clock"
+   },
+   {
+    "type": "word",
+    "start": 150,
+    "end": 156,
+    "start_time": 8451,
+    "end_time": 8749,
+    "value": "starts"
+   },
+   {
+    "type": "word",
+    "start": 157,
+    "end": 165,
+    "start_time": 8749,
+    "end_time": 9603,
+    "value": "now.It's"
+   },
+   {
+    "type": "word",
+    "start": 166,
+    "end": 169,
+    "start_time": 9603,
+    "end_time": 9731,
+    "value": "not"
+   },
+   {
+    "type": "word",
+    "start": 170,
+    "end": 173,
+    "start_time": 9731,
+    "end_time": 9901,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 174,
+    "end": 180,
+    "start_time": 9901,
+    "end_time": 10200,
+    "value": "flames"
+   },
+   {
+    "type": "word",
+    "start": 181,
+    "end": 185,
+    "start_time": 10200,
+    "end_time": 10371,
+    "value": "that"
+   },
+   {
+    "type": "word",
+    "start": 186,
+    "end": 189,
+    "start_time": 10371,
+    "end_time": 10499,
+    "value": "get"
+   },
+   {
+    "type": "word",
+    "start": 190,
+    "end": 194,
+    "start_time": 10499,
+    "end_time": 11011,
+    "value": "you."
+   },
+   {
+    "type": "word",
+    "start": 195,
+    "end": 199,
+    "start_time": 11011,
+    "end_time": 11224,
+    "value": "It's"
+   },
+   {
+    "type": "word",
+    "start": 200,
+    "end": 203,
+    "start_time": 11224,
+    "end_time": 11352,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 204,
+    "end": 210,
+    "start_time": 11352,
+    "end_time": 11992,
+    "value": "smoke."
+   },
+   {
+    "type": "word",
+    "start": 211,
+    "end": 212,
+    "start_time": 11992,
+    "end_time": 12120,
+    "value": "A"
+   },
+   {
+    "type": "word",
+    "start": 213,
+    "end": 216,
+    "start_time": 12120,
+    "end_time": 12333,
+    "value": "few"
+   },
+   {
+    "type": "word",
+    "start": 217,
+    "end": 225,
+    "start_time": 12333,
+    "end_time": 12931,
+    "value": "breaths,"
+   },
+   {
+    "type": "word",
+    "start": 226,
+    "end": 229,
+    "start_time": 12931,
+    "end_time": 13059,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 230,
+    "end": 233,
+    "start_time": 13059,
+    "end_time": 13229,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 234,
+    "end": 239,
+    "start_time": 13229,
+    "end_time": 13485,
+    "value": "can't"
+   },
+   {
+    "type": "word",
+    "start": 240,
+    "end": 245,
+    "start_time": 13485,
+    "end_time": 13741,
+    "value": "think"
+   },
+   {
+    "type": "word",
+    "start": 246,
+    "end": 258,
+    "start_time": 13741,
+    "end_time": 14765,
+    "value": "straight.One"
+   },
+   {
+    "type": "word",
+    "start": 259,
+    "end": 264,
+    "start_time": 14765,
+    "end_time": 15405,
+    "value": "move."
+   },
+   {
+    "type": "word",
+    "start": 265,
+    "end": 267,
+    "start_time": 15405,
+    "end_time": 16216,
+    "value": "A:"
+   },
+   {
+    "type": "word",
+    "start": 268,
+    "end": 273,
+    "start_time": 16216,
+    "end_time": 16387,
+    "value": "throw"
+   },
+   {
+    "type": "word",
+    "start": 274,
+    "end": 277,
+    "start_time": 16387,
+    "end_time": 16472,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 278,
+    "end": 282,
+    "start_time": 16472,
+    "end_time": 16856,
+    "value": "door"
+   },
+   {
+    "type": "word",
+    "start": 283,
+    "end": 287,
+    "start_time": 16856,
+    "end_time": 17069,
+    "value": "open"
+   },
+   {
+    "type": "word",
+    "start": 288,
+    "end": 291,
+    "start_time": 17069,
+    "end_time": 17283,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 292,
+    "end": 296,
+    "start_time": 17283,
+    "end_time": 18520,
+    "value": "run."
+   },
+   {
+    "type": "word",
+    "start": 297,
+    "end": 299,
+    "start_time": 18520,
+    "end_time": 19245,
+    "value": "B:"
+   },
+   {
+    "type": "word",
+    "start": 300,
+    "end": 305,
+    "start_time": 19245,
+    "end_time": 19459,
+    "value": "touch"
+   },
+   {
+    "type": "word",
+    "start": 306,
+    "end": 309,
+    "start_time": 19459,
+    "end_time": 19587,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 310,
+    "end": 314,
+    "start_time": 19587,
+    "end_time": 19843,
+    "value": "door"
+   },
+   {
+    "type": "word",
+    "start": 315,
+    "end": 321,
+    "start_time": 19843,
+    "end_time": 20568,
+    "value": "first."
+   },
+   {
+    "type": "word",
+    "start": 322,
+    "end": 324,
+    "start_time": 20568,
+    "end_time": 21080,
+    "value": "C:"
+   },
+   {
+    "type": "word",
+    "start": 325,
+    "end": 329,
+    "start_time": 21080,
+    "end_time": 21293,
+    "value": "hide"
+   },
+   {
+    "type": "word",
+    "start": 330,
+    "end": 335,
+    "start_time": 21293,
+    "end_time": 21464,
+    "value": "under"
+   },
+   {
+    "type": "word",
+    "start": 336,
+    "end": 339,
+    "start_time": 21464,
+    "end_time": 21592,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 340,
+    "end": 348,
+    "start_time": 21592,
+    "end_time": 22275,
+    "value": "bed.Pick"
+   },
+   {
+    "type": "word",
+    "start": 349,
+    "end": 353,
+    "start_time": 22275,
+    "end_time": 23085,
+    "value": "one."
+   },
+   {
+    "type": "word",
+    "start": 354,
+    "end": 362,
+    "start_time": 23085,
+    "end_time": 23939,
+    "value": "Now.Most"
+   },
+   {
+    "type": "word",
+    "start": 363,
+    "end": 369,
+    "start_time": 23939,
+    "end_time": 24195,
+    "value": "people"
+   },
+   {
+    "type": "word",
+    "start": 370,
+    "end": 374,
+    "start_time": 24195,
+    "end_time": 24451,
+    "value": "pick"
+   },
+   {
+    "type": "word",
+    "start": 375,
+    "end": 377,
+    "start_time": 24451,
+    "end_time": 24877,
+    "value": "A."
+   },
+   {
+    "type": "word",
+    "start": 379,
+    "end": 382,
+    "start_time": 25177,
+    "end_time": 25298,
+    "value": "And"
+   },
+   {
+    "type": "word",
+    "start": 383,
+    "end": 387,
+    "start_time": 25298,
+    "end_time": 25554,
+    "value": "that"
+   },
+   {
+    "type": "word",
+    "start": 388,
+    "end": 392,
+    "start_time": 25554,
+    "end_time": 25852,
+    "value": "door"
+   },
+   {
+    "type": "word",
+    "start": 393,
+    "end": 396,
+    "start_time": 25852,
+    "end_time": 26023,
+    "value": "can"
+   },
+   {
+    "type": "word",
+    "start": 397,
+    "end": 401,
+    "start_time": 26023,
+    "end_time": 26151,
+    "value": "pull"
+   },
+   {
+    "type": "word",
+    "start": 402,
+    "end": 403,
+    "start_time": 26151,
+    "end_time": 26322,
+    "value": "a"
+   },
+   {
+    "type": "word",
+    "start": 404,
+    "end": 408,
+    "start_time": 26322,
+    "end_time": 26492,
+    "value": "wall"
+   },
+   {
+    "type": "word",
+    "start": 409,
+    "end": 411,
+    "start_time": 26492,
+    "end_time": 26706,
+    "value": "of"
+   },
+   {
+    "type": "word",
+    "start": 412,
+    "end": 416,
+    "start_time": 26706,
+    "end_time": 26962,
+    "value": "heat"
+   },
+   {
+    "type": "word",
+    "start": 417,
+    "end": 420,
+    "start_time": 26962,
+    "end_time": 27218,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 421,
+    "end": 426,
+    "start_time": 27218,
+    "end_time": 27602,
+    "value": "smoke"
+   },
+   {
+    "type": "word",
+    "start": 427,
+    "end": 432,
+    "start_time": 27602,
+    "end_time": 27815,
+    "value": "right"
+   },
+   {
+    "type": "word",
+    "start": 433,
+    "end": 437,
+    "start_time": 27815,
+    "end_time": 28071,
+    "value": "into"
+   },
+   {
+    "type": "word",
+    "start": 438,
+    "end": 442,
+    "start_time": 28071,
+    "end_time": 28242,
+    "value": "your"
+   },
+   {
+    "type": "word",
+    "start": 443,
+    "end": 452,
+    "start_time": 28242,
+    "end_time": 29308,
+    "value": "room.It's"
+   },
+   {
+    "type": "word",
+    "start": 453,
+    "end": 455,
+    "start_time": 29308,
+    "end_time": 30034,
+    "value": "B."
+   },
+   {
+    "type": "word",
+    "start": 456,
+    "end": 460,
+    "start_time": 30034,
+    "end_time": 30162,
+    "value": "Back"
+   },
+   {
+    "type": "word",
+    "start": 461,
+    "end": 463,
+    "start_time": 30162,
+    "end_time": 30290,
+    "value": "of"
+   },
+   {
+    "type": "word",
+    "start": 464,
+    "end": 468,
+    "start_time": 30290,
+    "end_time": 30503,
+    "value": "your"
+   },
+   {
+    "type": "word",
+    "start": 469,
+    "end": 473,
+    "start_time": 30503,
+    "end_time": 30716,
+    "value": "hand"
+   },
+   {
+    "type": "word",
+    "start": 474,
+    "end": 476,
+    "start_time": 30716,
+    "end_time": 30844,
+    "value": "on"
+   },
+   {
+    "type": "word",
+    "start": 477,
+    "end": 480,
+    "start_time": 30844,
+    "end_time": 30972,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 481,
+    "end": 486,
+    "start_time": 30972,
+    "end_time": 31527,
+    "value": "door."
+   },
+   {
+    "type": "word",
+    "start": 487,
+    "end": 491,
+    "start_time": 31527,
+    "end_time": 31783,
+    "value": "It's"
+   },
+   {
+    "type": "word",
+    "start": 492,
+    "end": 496,
+    "start_time": 31783,
+    "end_time": 32466,
+    "value": "hot."
+   },
+   {
+    "type": "word",
+    "start": 497,
+    "end": 499,
+    "start_time": 32466,
+    "end_time": 32551,
+    "value": "So"
+   },
+   {
+    "type": "word",
+    "start": 500,
+    "end": 502,
+    "start_time": 32551,
+    "end_time": 32807,
+    "value": "it"
+   },
+   {
+    "type": "word",
+    "start": 503,
+    "end": 508,
+    "start_time": 32807,
+    "end_time": 33148,
+    "value": "stays"
+   },
+   {
+    "type": "word",
+    "start": 509,
+    "end": 516,
+    "start_time": 33148,
+    "end_time": 34130,
+    "value": "shut.In"
+   },
+   {
+    "type": "word",
+    "start": 517,
+    "end": 521,
+    "start_time": 34130,
+    "end_time": 34471,
+    "value": "fire"
+   },
+   {
+    "type": "word",
+    "start": 522,
+    "end": 528,
+    "start_time": 34471,
+    "end_time": 35239,
+    "value": "tests,"
+   },
+   {
+    "type": "word",
+    "start": 529,
+    "end": 535,
+    "start_time": 35239,
+    "end_time": 35538,
+    "value": "closed"
+   },
+   {
+    "type": "word",
+    "start": 536,
+    "end": 541,
+    "start_time": 35538,
+    "end_time": 36092,
+    "value": "rooms"
+   },
+   {
+    "type": "word",
+    "start": 542,
+    "end": 548,
+    "start_time": 36092,
+    "end_time": 36348,
+    "value": "stayed"
+   },
+   {
+    "type": "word",
+    "start": 549,
+    "end": 554,
+    "start_time": 36348,
+    "end_time": 36562,
+    "value": "under"
+   },
+   {
+    "type": "word",
+    "start": 555,
+    "end": 556,
+    "start_time": 36562,
+    "end_time": 36732,
+    "value": "a"
+   },
+   {
+    "type": "word",
+    "start": 557,
+    "end": 564,
+    "start_time": 36732,
+    "end_time": 37116,
+    "value": "hundred"
+   },
+   {
+    "type": "word",
+    "start": 565,
+    "end": 573,
+    "start_time": 37116,
+    "end_time": 37927,
+    "value": "degrees."
+   },
+   {
+    "type": "word",
+    "start": 574,
+    "end": 578,
+    "start_time": 37927,
+    "end_time": 38226,
+    "value": "Open"
+   },
+   {
+    "type": "word",
+    "start": 579,
+    "end": 583,
+    "start_time": 38226,
+    "end_time": 38610,
+    "value": "ones"
+   },
+   {
+    "type": "word",
+    "start": 584,
+    "end": 590,
+    "start_time": 38610,
+    "end_time": 38866,
+    "value": "passed"
+   },
+   {
+    "type": "word",
+    "start": 591,
+    "end": 592,
+    "start_time": 38866,
+    "end_time": 39079,
+    "value": "a"
+   },
+   {
+    "type": "word",
+    "start": 593,
+    "end": 607,
+    "start_time": 39079,
+    "end_time": 40316,
+    "value": "thousand.Towel"
+   },
+   {
+    "type": "word",
+    "start": 608,
+    "end": 610,
+    "start_time": 40316,
+    "end_time": 40444,
+    "value": "in"
+   },
+   {
+    "type": "word",
+    "start": 611,
+    "end": 614,
+    "start_time": 40444,
+    "end_time": 40572,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 615,
+    "end": 619,
+    "start_time": 40572,
+    "end_time": 41255,
+    "value": "gap."
+   },
+   {
+    "type": "word",
+    "start": 620,
+    "end": 623,
+    "start_time": 41255,
+    "end_time": 41468,
+    "value": "Get"
+   },
+   {
+    "type": "word",
+    "start": 624,
+    "end": 626,
+    "start_time": 41468,
+    "end_time": 41554,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 627,
+    "end": 630,
+    "start_time": 41554,
+    "end_time": 41682,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 631,
+    "end": 638,
+    "start_time": 41682,
+    "end_time": 42535,
+    "value": "window."
+   },
+   {
+    "type": "word",
+    "start": 639,
+    "end": 644,
+    "start_time": 42535,
+    "end_time": 42876,
+    "value": "Phone"
+   },
+   {
+    "type": "word",
+    "start": 645,
+    "end": 650,
+    "start_time": 42876,
+    "end_time": 43090,
+    "value": "light"
+   },
+   {
+    "type": "word",
+    "start": 651,
+    "end": 654,
+    "start_time": 43090,
+    "end_time": 43687,
+    "value": "on,"
+   },
+   {
+    "type": "word",
+    "start": 655,
+    "end": 659,
+    "start_time": 43687,
+    "end_time": 43943,
+    "value": "call"
+   },
+   {
+    "type": "word",
+    "start": 660,
+    "end": 664,
+    "start_time": 43943,
+    "end_time": 44242,
+    "value": "nine"
+   },
+   {
+    "type": "word",
+    "start": 665,
+    "end": 668,
+    "start_time": 44242,
+    "end_time": 44455,
+    "value": "one"
+   },
+   {
+    "type": "word",
+    "start": 669,
+    "end": 673,
+    "start_time": 44455,
+    "end_time": 44924,
+    "value": "one,"
+   },
+   {
+    "type": "word",
+    "start": 674,
+    "end": 677,
+    "start_time": 44924,
+    "end_time": 45266,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 678,
+    "end": 685,
+    "start_time": 45266,
+    "end_time": 46162,
+    "value": "wave.If"
+   },
+   {
+    "type": "word",
+    "start": 686,
+    "end": 689,
+    "start_time": 46162,
+    "end_time": 46332,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 690,
+    "end": 696,
+    "start_time": 46332,
+    "end_time": 46716,
+    "value": "door's"
+   },
+   {
+    "type": "word",
+    "start": 697,
+    "end": 702,
+    "start_time": 46716,
+    "end_time": 47228,
+    "value": "cool,"
+   },
+   {
+    "type": "word",
+    "start": 703,
+    "end": 706,
+    "start_time": 47228,
+    "end_time": 47570,
+    "value": "get"
+   },
+   {
+    "type": "word",
+    "start": 707,
+    "end": 711,
+    "start_time": 47570,
+    "end_time": 48039,
+    "value": "low,"
+   },
+   {
+    "type": "word",
+    "start": 712,
+    "end": 715,
+    "start_time": 48039,
+    "end_time": 48338,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 716,
+    "end": 721,
+    "start_time": 48338,
+    "end_time": 48594,
+    "value": "crawl"
+   },
+   {
+    "type": "word",
+    "start": 722,
+    "end": 725,
+    "start_time": 48594,
+    "end_time": 48764,
+    "value": "out"
+   },
+   {
+    "type": "word",
+    "start": 726,
+    "end": 731,
+    "start_time": 48764,
+    "end_time": 48978,
+    "value": "under"
+   },
+   {
+    "type": "word",
+    "start": 732,
+    "end": 735,
+    "start_time": 48978,
+    "end_time": 49106,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 736,
+    "end": 747,
+    "start_time": 49106,
+    "end_time": 50727,
+    "value": "smoke.Feel."
+   },
+   {
+    "type": "word",
+    "start": 748,
+    "end": 754,
+    "start_time": 50727,
+    "end_time": 51623,
+    "value": "Close."
+   },
+   {
+    "type": "word",
+    "start": 755,
+    "end": 766,
+    "start_time": 51623,
+    "end_time": 52647,
+    "value": "Signal.Send"
+   },
+   {
+    "type": "word",
+    "start": 767,
+    "end": 771,
+    "start_time": 52647,
+    "end_time": 52818,
+    "value": "this"
+   },
+   {
+    "type": "word",
+    "start": 772,
+    "end": 774,
+    "start_time": 52818,
+    "end_time": 53074,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 775,
+    "end": 782,
+    "start_time": 53074,
+    "end_time": 53202,
+    "value": "someone"
+   },
+   {
+    "type": "word",
+    "start": 783,
+    "end": 786,
+    "start_time": 53202,
+    "end_time": 53458,
+    "value": "who"
+   },
+   {
+    "type": "word",
+    "start": 787,
+    "end": 793,
+    "start_time": 53458,
+    "end_time": 53842,
+    "value": "sleeps"
+   },
+   {
+    "type": "word",
+    "start": 794,
+    "end": 798,
+    "start_time": 53842,
+    "end_time": 53970,
+    "value": "with"
+   },
+   {
+    "type": "word",
+    "start": 799,
+    "end": 804,
+    "start_time": 53970,
+    "end_time": 54140,
+    "value": "their"
+   },
+   {
+    "type": "word",
+    "start": 805,
+    "end": 809,
+    "start_time": 54140,
+    "end_time": 54567,
+    "value": "door"
+   },
+   {
+    "type": "word",
+    "start": 810,
+    "end": 815,
+    "start_time": 54567,
+    "end_time": 54993,
+    "value": "open."
+   }
+  ]
+ }
+}
