@@ -144,4 +144,7 @@ elif shot == 'swim':            # out the window and swim. Head up, away from th
     foam(hp, .4, 1.4, 'foamH'); foam((14.4, 3.6), 1.6, 2.6)
     bl.light('AREA', (hp[0] + 1.5, hp[1] + 2, 2.0), 30, (.7, .82, 1.0), size=2, target=(hp[0], hp[1], .4))
     bl.camera(cam, tgt, lens=30)
-bl.render(out)
+if out.endswith('.npz'):
+    import export; export.export(out)
+else:
+    bl.render(out)

@@ -11,7 +11,12 @@ uniform int nL; uniform vec4 lPos[16]; uniform vec4 lCol[16]; uniform vec4 lSpot
 uniform vec3 fogCol; uniform float fogDens; uniform float waterY; uniform int camUnder; uniform vec3 uwCol; uniform float uwDens;
 uniform float time; uniform vec3 skyHi; uniform vec3 skyLo; uniform vec3 skyGlow; uniform float glowK; uniform float sunGlow;
 uniform float envK;
-vec3 skyEnv(vec3 d){ float y=clamp(d.y,-1.,1.);
+uniform sampler2D envT; uniform sampler2D envB; uniform sampler2D envI; uniform int useHdr; uniform float hdrRot; uniform float hdrK; uniform float hdrBg; uniform float hdrGround;
+vec2 eqUV(vec3 d){ d=normalize(d); return vec2(fract(atan(d.z,d.x)/6.2831853+.5+hdrRot), 1.-acos(clamp(d.y,-1.,1.))/3.14159265); }
+float gDim(vec3 d){ return mix(hdrGround,1.,smoothstep(-.12,.04,normalize(d).y)); }
+vec3 hdrS(vec3 d){ return textureLod(envT, eqUV(d), 0.).rgb*gDim(d); }
+vec3 hdrR(vec3 d, float r){ vec2 u=eqUV(d); return mix(textureLod(envT,u,0.).rgb, textureLod(envB,u,0.).rgb, clamp(r*2.2,0.,1.))*gDim(d); }
+vec3 skyEnv(vec3 d){ if(useHdr==1) return hdrS(d)*hdrK; float y=clamp(d.y,-1.,1.);
   vec3 c=mix(skyLo,skyHi,pow(max(y,0.),.45)); c+=skyGlow*exp(-max(y,0.)*9.)*glowK;
   c+=skyGlow*pow(max(dot(d,normalize(-sunDir)),0.),6.)*sunGlow; return c; }
 vec3 applyFog(vec3 col, vec3 p){ float d=length(p-camPos);
@@ -25,7 +30,7 @@ vec3 lights(vec3 p, vec3 n, vec3 v, vec3 base, float rough, float wrap, float sh
   vec3 l=normalize(-sunDir); vec3 h=normalize(l+v);
   float nd=max((dot(n,l)+wrap)/(1.+wrap),0.);
   vec3 c=base*sunCol*nd*shadow + sunCol*specK*pow(max(dot(n,h),0.),shin)*shadow*nd;
-  float hem=dot(n,vec3(0,1,0))*.5+.5; c+=base*mix(groundAmb,skyAmb,hem);
+  if(useHdr==1) c+=base*textureLod(envI,eqUV(n),0.).rgb*hdrK*gDim(n); else { float hem=dot(n,vec3(0,1,0))*.5+.5; c+=base*mix(groundAmb,skyAmb,hem); }
   for(int i=0;i<16;i++){ if(i>=nL) break;
     vec3 L=lPos[i].xyz-p; float d=length(L); L/=d; float rad=lPos[i].w;
     float att=1./(1.+d*d/(rad*rad)); att*=clamp(1.-pow(d/(rad*4.),4.),0.,1.);
@@ -33,7 +38,8 @@ vec3 lights(vec3 p, vec3 n, vec3 v, vec3 base, float rough, float wrap, float sh
     float ndl=max((dot(n,L)+wrap)/(1.+wrap),0.); vec3 hh=normalize(L+v);
     c+=(base*ndl + specK*pow(max(dot(n,hh),0.),shin)*ndl)*lCol[i].rgb*att; }
   float ndv=clamp(dot(n,v),0.,1.); float F=.04+.96*pow(1.-ndv,5.);
-  c+=min(skyEnv(reflect(-v,n)),vec3(envK>.99?100.:.7))*F*(1.-rough)*(envK>.99?1.:(1.-rough))*1.6*envK;
+  if(useHdr==1) c+=hdrR(reflect(-v,n),rough)*hdrK*F*(1.-rough*.6)*envK*1.3;
+  else c+=min(skyEnv(reflect(-v,n)),vec3(envK>.99?100.:.7))*F*(1.-rough)*(envK>.99?1.:(1.-rough))*1.6*envK;
   return c; }
 """
 
@@ -66,9 +72,11 @@ float shadowF(){ vec3 s=lp.xyz/lp.w*.5+.5; if(s.x<0.||s.x>1.||s.y<0.||s.y>1.||s.
   float sum=0.; vec2 tx=1./vec2(textureSize(shadowMap,0));
   for(int x=-1;x<=1;x++) for(int y=-1;y<=1;y++) sum+=texture(shadowMap, vec3(s.xy+vec2(x,y)*tx*1.5, s.z-.0015));
   return sum/9.; }
-void main(){ vec3 n=normalize(wn); if(!gl_FrontFacing) n=-n; vec3 v=normalize(camPos-wp);
+uniform int clipOn; uniform float clipY;
+void main(){ if(clipOn==1 && wp.y<clipY) discard; vec3 n=normalize(wn); if(!gl_FrontFacing) n=-n; vec3 v=normalize(camPos-wp);
   vec3 b=base*ic.rgb; float a=alpha*ic.a; vec3 e=emis;
-  if(useTex==1){ vec4 t=texture(tex,uv); if(atest>0.){ if(t.a<atest) discard; t.a=1.; } b*=t.rgb; a*=t.a; e*=t.rgb; }
+  if(pat==12){ vec3 an=abs(n); vec2 q=(an.y>an.x&&an.y>an.z)? wp.xz : (an.x>an.z? wp.zy : wp.xy); b*=texture(tex,q*patP.x).rgb*patP.y; }
+  else if(useTex==1){ vec4 t=texture(tex,uv); if(atest>0.){ if(t.a<atest) discard; t.a=1.; } b*=t.rgb; a*=t.a; e*=t.rgb; }
   float r=rough;
   if(pat>0){ vec3 op=(patInv*vec4(wp,1.)).xyz; vec3 on=mat3(patInv)*n; vec2 q=planar(op,on); float S=patP.x, K=patP.y;
     if(pat==1){ // carpet
@@ -83,6 +91,13 @@ void main(){ vec3 n=normalize(wn); if(!gl_FrontFacing) n=-n; vec3 v=normalize(ca
     else if(pat==11){ // roof shingles: rows along local x, staggered tabs along z
       float y=op.x*S; float id=floor(y); float f=fract(y); float tz=fract(op.z*S*1.4+.5*mod(id,2.));
       b*=(.7+.3*smoothstep(0.,.2,f))*(1.-.35*step(.95,tz))*(.85+.3*h21(vec2(id,floor(op.z*S*1.4+.5*mod(id,2.))))); }
+    else if(pat==13){ // city facade: lit windows on a world grid (x+z along the facade, y up)
+      vec3 an=abs(n); if(an.y>.7){ b=pat2; } else {
+      vec2 q2=vec2((an.x>an.z? wp.z: wp.x)/patP.z, wp.y/patP.w); vec2 cell=floor(q2); vec2 f=fract(q2);
+      float seed=h21(floor(patInv[3].xz*.37)); float hh=h21(cell+seed*91.7);
+      float lit=step(hh, K); float win=step(.14,f.x)*step(f.x,.86)*step(.22,f.y)*step(f.y,.84);
+      float fk=farK(q2,vec2(1.)); float val=mix(win*lit*(.55+.9*h21(cell*1.31+seed)), K*.55*.7, fk);
+      vec3 lc=mix(vec3(1.,.72,.42), vec3(.78,.86,1.), step(.6,h21(cell*.7+seed*3.))); e+=lc*val*S; b=mix(b,b*.4,win*(1.-fk)); r=.3; } }
     else if(pat==4){ // ceiling tiles
       float l=gridLine(q,vec2(patP.z),.025); float hole=mix(step(.72,h21(floor(q*90.))),.28,farK(q,vec2(1./90.)))*.25; b=mix(b*(1.-hole*K),pat2,l); }
     else if(pat==5){ // glass curtain wall facade
@@ -136,6 +151,10 @@ void main(){ vec3 p=in_pos; p.y=waterY+H(p.xz); wp=p; vec4 vv=V*vec4(p,1.); vdep
 WATER_FS = """#version 330
 """ + COMMON + """
 uniform vec4 rip[6]; uniform float amp; uniform vec3 deep; uniform float wAlpha;
+uniform sampler2D reflT; uniform int useRefl; uniform vec2 res; uniform vec2 rDist; uniform float sparkle; uniform float micro; uniform float streak; uniform float reflK;
+float wh(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }
+float wn(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f); return mix(mix(wh(i),wh(i+vec2(1,0)),f.x),mix(wh(i+vec2(0,1)),wh(i+vec2(1,1)),f.x),f.y); }
+float wf(vec2 p){ float s=0.,a=.5; for(int i=0;i<5;i++){ s+=a*wn(p); p=p*2.07+vec2(5.3,1.7); a*=.5; } return s; }
 in vec3 wp; in float vdepth; layout(location=0) out vec4 o; layout(location=1) out vec4 od;
 float Hf(vec2 p){ float h=0.;
   h+=sin(dot(p,vec2(.35,.12))*1.+time*1.1)*.10; h+=sin(dot(p,vec2(-.2,.41))*1.3+time*1.4)*.07;
@@ -149,11 +168,20 @@ uniform mat4 holeInv; uniform int holeOn;
 void main(){ if(holeOn==1){ vec3 hp=(holeInv*vec4(wp,1.)).xyz; if(abs(hp.x)<.84 && hp.z>-1.58 && hp.z<.92) discard; }
   vec2 e=vec2(.03,0.); float h0=Hf(wp.xz);
   vec3 n=normalize(vec3(h0-Hf(wp.xz+e.xy), e.x, h0-Hf(wp.xz+e.yx)));
+  if(micro>0.){ vec2 q=wp.xz*vec2(2.2,.9)+vec2(time*.3,time*.1); float m0=wf(q); float ee=.05;
+    vec2 g=vec2(wf(q+vec2(ee,0.))-m0, wf(q+vec2(0.,ee))-m0)/ee; float fadeD=1./(1.+vdepth*(camUnder==1?.25:.04));
+    n=normalize(n+vec3(-g.x*2.2,0.,-g.y*.9)*micro*fadeD); }
   vec3 v=normalize(camPos-wp);
+  if(camUnder==1 && useHdr==1){ vec3 nn=-n; vec3 rd=refract(-v,nn,1.333); vec3 c;
+     if(dot(rd,rd)<1e-4) c=uwCol*1.5; else { float T=1.-pow(1.-clamp(dot(-rd,nn),0.,1.),5.); vec2 u2=eqUV(rd); c=mix(textureLod(envT,u2,0.).rgb,textureLod(envB,u2,0.).rgb,.55)*gDim(rd)*hdrBg*.9*T+uwCol*.6; }
+     c=applyFog(c,wp); o=vec4(c,1.); od=vec4(vdepth,0,0,1.); return; }
   if(camUnder==1){ n=-n; float ndv=clamp(dot(n,v),0.,1.); vec3 c=mix(uwCol*2.2, vec3(.25,.45,.5), pow(ndv,2.)*.8);
      c=applyFog(c,wp); o=vec4(c,.92); od=vec4(vdepth,0,0,1.); return; }
   float ndv=clamp(dot(n,v),0.,1.); float F=.02+.98*pow(1.-ndv,5.);
   vec3 refl=skyEnv(reflect(-v,n));
+  if(useRefl==1){ vec2 su=gl_FragCoord.xy/res+vec2(n.x*rDist.x, n.z*rDist.y)/max(vdepth*.08,1.);
+    vec3 acc=vec3(0.); float wt=0.; for(int k=-3;k<=3;k++){ float w=1.-abs(float(k))/4.; acc+=texture(reflT,clamp(su+vec2(0.,float(k)*streak/res.y),.001,.999)).rgb*w; wt+=w; }
+    refl=acc/wt*reflK; }
   vec3 c=mix(deep, refl, F);
   vec3 l=normalize(-sunDir); vec3 h=normalize(l+v); c+=sunCol*pow(max(dot(n,h),0.),900.)*6.;
   for(int i=0;i<16;i++){ if(i>=nL) break; vec3 L=lPos[i].xyz-wp; float d=length(L); L/=d;
@@ -178,7 +206,8 @@ float fbm(vec2 p){ float s=0.,a=.5; for(int i=0;i<5;i++){ s+=a*vn(p); p=p*2.03+v
 layout(location=0) out vec4 o; layout(location=1) out vec4 od;
 float hash(vec3 p){ p=fract(p*.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
 void main(){ vec4 a=invVP*vec4(q,1.,1.); vec4 b=invVP*vec4(q,-1.,1.); vec3 d=normalize(a.xyz/a.w-b.xyz/b.w);
-  if(camUnder==1){ o=vec4(uwCol*.6,1); od=vec4(1e4,0,0,1); return; }
+  if(camUnder==1){ o=vec4(uwCol,1); od=vec4(1e4,0,0,1); return; }
+  if(useHdr==1){ o=vec4(min(hdrS(d)*hdrBg,vec3(3.)),1.); od=vec4(1e4,0,0,1); return; }
   vec3 c=skyEnv(d);
   float md=dot(d,normalize(moonDir)); c+=vec3(1.,.96,.85)*smoothstep(.9994,.9997,md)*3.; c+=vec3(.5,.55,.7)*pow(max(md,0.),300.)*.5+vec3(.2,.25,.35)*pow(max(md,0.),12.)*.12;
   if(sunDisc>0.){ float sd=dot(d,normalize(-sunDir)); c+=sunCol*(smoothstep(.99955,.9998,sd)*sunDisc+pow(max(sd,0.),400.)*sunDisc*.08); }
@@ -255,13 +284,20 @@ uniform sampler2D sharp; uniform sampler2D blur; uniform sampler2D bloom1; unifo
 uniform float focus; uniform float aper; uniform float maxR; uniform float expo; uniform float bloomK; uniform vec3 lift; uniform vec3 gain; uniform float sat;
 uniform float vig; uniform float grain; uniform float seed; uniform float ca; uniform float fade; uniform float contrast; uniform sampler2D aoT; uniform float aoK; uniform sampler2D grT; uniform float grK; in vec2 uv; out vec4 o;
 vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
+uniform int tone; uniform float punch;
+vec3 agxC(vec3 x){ vec3 x2=x*x; vec3 x4=x2*x2; return 15.5*x4*x2-40.14*x4*x+31.96*x4-6.868*x2*x+.4298*x2+.1191*x-.00232; }
+vec3 agx(vec3 v){ const mat3 m=mat3(.842479062253094,.0423282422610123,.0423756549057051,.0784335999999992,.878468636469772,.0784336,.0792237451477643,.0791661274605434,.879142973793104);
+  const mat3 mi=mat3(1.19687900512017,-.0528968517574562,-.0529716355144438,-.0980208811401368,1.15190312990417,-.0980434501171241,-.0990297440797205,-.0989611768448433,1.15107367264116);
+  v=m*max(v,1e-10); v=clamp(log2(v),-12.47393,4.026069); v=(v+12.47393)/16.499999; v=agxC(v);
+  float l=dot(v,vec3(.2126,.7152,.0722)); v=pow(max(v,0.),vec3(1.+.35*punch)); v=l+(1.+.4*punch)*(v-l);
+  v=mi*v; return clamp(v,0.,1.); }
 float hash(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233))+seed)*43758.5453); }
 void main(){ vec2 d=uv-.5; float z=texture(dep,uv).r; float c0=clamp(aper*abs(z-focus)/max(z,.05),0.,maxR);
   vec3 s; if(ca>0.){ s.r=texture(sharp,uv+d*ca).r; s.g=texture(sharp,uv).g; s.b=texture(sharp,uv-d*ca).b; } else s=texture(sharp,uv).rgb;
   vec4 bl=texture(blur,uv); float m=smoothstep(.6,2.2,max(c0,bl.a*.9)); vec3 c=mix(s,bl.rgb,m); if(aoK>0.) c*=mix(1.,texture(aoT,uv).r,aoK); if(grK>0.) c+=texture(grT,uv).rgb*grK;
   c+=(texture(bloom1,uv).rgb*.5+texture(bloom2,uv).rgb*.35+texture(bloom3,uv).rgb*.45)*bloomK;
-  c*=expo; c=aces(c);
-  c=pow(c,vec3(1./1.05)); c=(c-.5)*contrast+.5;
+  c*=expo; if(tone==1){ c=agx(c); } else { c=aces(c); c=pow(c,vec3(1./1.05)); }
+  c=(c-.5)*contrast+.5;
   float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,sat); c=c*gain+lift*(1.-c);
   c*=1.-vig*pow(length(d*vec2(1.,.82))*1.35,2.4);
   c+=(hash(uv*1000.)-.5)*grain; c*=fade;
@@ -335,7 +371,19 @@ class Renderer:
         self.white = ctx.texture((1, 1), 4, np.array([255, 255, 255, 255], 'u1').tobytes())
         self.one_inst = ctx.buffer(np.array([0, 0, 0, 1, 1, 1, 1, 1], 'f4').tobytes())
         self.cache = {}; self.texcache = {}
-        self.water = None
+        self.water = None; self.hdr = {}
+        self.rf_c = ctx.texture((W, H), 4, dtype='f2'); self.rf_c.repeat_x = self.rf_c.repeat_y = False
+        self.rf_z = ctx.depth_renderbuffer((W, H)); self.rf_f = ctx.framebuffer([self.rf_c], self.rf_z)
+
+    def hdri(self, path):
+        if path not in self.hdr:
+            z = np.load(path); out = []
+            for k in ('sharp', 'blur', 'irr'):
+                a = np.ascontiguousarray(z[k][::-1].astype('f2')); h, w = a.shape[:2]
+                a4 = np.concatenate([a, np.ones((h, w, 1), 'f2')], 2)
+                t = self.ctx.texture((w, h), 4, a4.tobytes(), dtype='f2'); t.repeat_x = True; t.repeat_y = False; out.append(t)
+            self.hdr[path] = out
+        return self.hdr[path]
 
     # ---------- resources
     def mesh(self, key, builder):
@@ -403,11 +451,47 @@ class Renderer:
                       skyHi=tuple(env.get('skyHi', (.010, .022, .055))), skyLo=tuple(env.get('skyLo', (.07, .085, .13))),
                       skyGlow=tuple(env.get('skyGlow', (.30, .16, .07))), glowK=env.get('glowK', .55), sunGlow=env.get('sunGlow', 0.0),
                       envK=env.get('envK', 1.0), dustK=env.get('dust', 0.0), dustCol=tuple(env.get('dustCol', (.52, .5, .47))))
+        hd = env.get('hdri')
+        common.update(useHdr=int(bool(hd)), hdrRot=env.get('hdriRot', 0.0), hdrK=env.get('hdriK', 1.0), hdrBg=env.get('hdriBg', 1.0), hdrGround=env.get('hdriGround', 1.0))
+        if hd:
+            for unit, t in zip((8, 9, 10), self.hdri(hd)): t.use(unit)
         for p in (self.prog, self.wprog, self.skyprog):
+            for nm, unit in (('envT', 8), ('envB', 9), ('envI', 10)):
+                if nm in p: p[nm].value = unit
             for k, v in common.items():
                 if k in p: p[k].value = v
             for nm, arr in (('lPos', lp), ('lCol', lc), ('lSpot', ls)):
                 if nm in p: p[nm].write(arr.tobytes())
+        w = scene.get('water'); pr = self.prog; pr['clipOn'].value = 0
+        if w and w.get('reflect'):
+            wy = env.get('waterY', 0.0); Mr = np.diag([1.0, -1.0, 1.0, 1.0]); Mr[1, 3] = 2 * wy; VPr = VP @ Mr
+            self.rf_f.use(); ctx.viewport = (0, 0, self.W, self.H); self.rf_f.clear(0, 0, 0, 1, depth=1.0)
+            ceye = np.asarray(cam['eye'], float).copy(); ceye[1] = 2 * wy - ceye[1]
+            for p in (pr, self.skyprog):
+                if 'camPos' in p: p['camPos'].value = tuple(ceye)
+            ctx.disable(moderngl.DEPTH_TEST); self.skyprog['invVP'].write(gl(np.linalg.inv(VPr)))
+            self.skyprog['moonDir'].value = tuple(norm(np.asarray(env.get('moonDir', -sun), float))); self.skyprog['stars'].value = env.get('stars', 1.0)
+            self.skyprog['sunDisc'].value = env.get('sunDisc', 0.0); self.skyprog['clouds'].value = env.get('clouds', 0.0)
+            self.skyprog['cloudCol'].value = tuple(env.get('cloudCol', (.9, .6, .45))); self.skyprog['horizFog'].value = env.get('horizFog', .7)
+            self.qvao[self.skyprog].render(); ctx.enable(moderngl.DEPTH_TEST)
+            pr['VP'].write(gl(VPr)); pr['V'].write(gl(V @ Mr)); pr['LVP'].write(gl(LVP)); self.smap.use(1); pr['shadowMap'].value = 1; pr['tex'].value = 0
+            pr['clipOn'].value = 1; pr['clipY'].value = wy - .02
+            for it in items:
+                if it[2].alpha < .999 or getattr(it[2], 'noRefl', False): continue
+                key, M, mat = it[0], it[1], it[2]; inst = self._inst(it); insts.append(inst); vao, n = self._vao(pr, key, inst)
+                pr['M'].write(gl(M)); pr['base'].value = tuple(mat.base); pr['rough'].value = mat.rough; pr['emis'].value = tuple(mat.emis)
+                pr['alpha'].value = mat.alpha; pr['wrap'].value = mat.wrap; pr['unlit'].value = int(mat.unlit); pr['atest'].value = float(getattr(mat, 'atest', 0.0))
+                pat = getattr(mat, 'pat', 0); pr['pat'].value = int(pat)
+                if pat:
+                    Rm = M[:3, :3] / np.linalg.norm(M[:3, :3], axis=0); Pi = np.eye(4); Pi[:3, :3] = Rm.T; Pi[:3, 3] = -Rm.T @ M[:3, 3]
+                    pr['patInv'].write(gl(Pi)); pr['patP'].value = tuple(float(x) for x in mat.patP); pr['pat2'].value = tuple(mat.pat2)
+                if mat.tex is not None: mat.tex.use(0); pr['useTex'].value = 1
+                else: self.white.use(0); pr['useTex'].value = 0
+                vao.render(instances=inst.size // 32); vao.release()
+            pr['clipOn'].value = 0
+            for p in (pr, self.skyprog):
+                if 'camPos' in p: p['camPos'].value = tuple(cam['eye'])
+            self.msfbo.use(); ctx.viewport = (0, 0, self.W, self.H)
         # sky
         ctx.disable(moderngl.DEPTH_TEST)
         self.skyprog['invVP'].write(gl(np.linalg.inv(VP)))
@@ -441,7 +525,6 @@ class Renderer:
             vao.render(instances=inst.size // 32); vao.release()
         for it in opaque: draw(it)
         # water
-        w = scene.get('water')
         ctx.enable(moderngl.BLEND); ctx.blend_func = moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA
         if w:
             if self.water is None:
@@ -451,6 +534,8 @@ class Renderer:
             for i, r in enumerate(w.get('ripples', [])[:6]): rip[i] = r
             wp['rip'].write(rip.tobytes()); wp['amp'].value = w.get('amp', 1.0)
             wp['deep'].value = tuple(w.get('deep', (.004, .02, .03))); wp['wAlpha'].value = w.get('alpha', .82)
+            wp['useRefl'].value = int(bool(w.get('reflect'))); self.rf_c.use(11); wp['reflT'].value = 11; wp['res'].value = (float(self.W), float(self.H))
+            wp['rDist'].value = tuple(w.get('rDist', (.06, .25))); wp['micro'].value = w.get('micro', 0.0); wp['streak'].value = w.get('streak', 0.0); wp['reflK'].value = w.get('reflK', 1.0)
             if 'hole' in w and w['hole'] is not None:
                 wp['holeInv'].write(gl(np.linalg.inv(w['hole']))); wp['holeOn'].value = 1
             else: wp['holeOn'].value = 0
@@ -533,6 +618,7 @@ class Renderer:
             f[k].value = post.get(k, dv)
         f['lift'].value = tuple(post.get('lift', (0, 0, 0))); f['gain'].value = tuple(post.get('gain', (1, 1, 1)))
         f['seed'].value = scene['time'] * 13.7 % 100
+        f['tone'].value = int(post.get('tone', 'aces') == 'agx'); f['punch'].value = post.get('punch', 1.0)
         self.qvao[self.final].render()
         img = np.frombuffer(self.outf.read(components=3), 'u1').reshape(self.H, self.W, 3)[::-1]
         return img

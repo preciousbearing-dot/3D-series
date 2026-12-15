@@ -71,3 +71,15 @@
   Fill lights: visible_glossy/transmission off, or they show as white squares in the glass.
 - Cost: 432x768 @40 spp about 40-70 s; 720x1280 @96 spp a few minutes per still on 4 cores. Full episodes need Actions chunks.
 - Next: Precious's verdict on the round-2 stills; then animate (camera moves, swim cycle, splash) and rebuild the episode pipeline on Blender.
+
+## 2026-12-15 evening: Blender look in our own engine
+- Precious loved the Blender look but it is far too slow (2-5 min/frame on the sandbox CPU). He wants the look without Blender;
+  explainer arrows must be drawn 2D overlays, not 3D objects.
+- Engine (engine3d/gl.py, all opt-in, old episodes render identically): HDRI sky + image lighting (env hdri=npz from
+  tools/hdri_prep.py, hdriRot/hdriK/hdriBg/hdriGround), planar water reflections (water reflect=True, rDist, micro ripples,
+  streak, reflK), underwater view refracts the HDRI, AgX tone map (post tone='agx', punch), pat 12 triplanar texture, pat 13 city windows.
+- Blender (bpy) is used only to BUILD shapes: blender/ep01_stills.py <shot> out.npz exports via blender/export.py;
+  engine3d/bscene.py loads it. Episode 1 test: episodes/ep01/rt_still.py floating|underwater -> ~0.5-0.7 s per 720x1280 frame.
+- Comparisons: /mnt/project-files/visual-upgrade-test/round3-own-engine/.
+- Next: his verdict; then interior light (seat back reads black), denser windows, animation (pose per frame needs fast export or
+  engine-side rig), 2D arrow overlays in ui.
