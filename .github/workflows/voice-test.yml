@@ -1,0 +1,38 @@
+name: voice-test
+# Voices a test script on Gemini and Speechify, has Gemini listen to each take, commits takes + report.
+# Triggered by pushing voice-tests/<id>/script.json (or run by hand). Skips tests that already have report.md.
+on:
+  push:
+    branches: [main]
+    paths: ['voice-tests/*/script.json']
+  workflow_dispatch:
+concurrency:
+  group: voice-test
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run pending voice tests
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SPEECHIFY: ${{ secrets.SPEECHIFY }}
+        run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          for f in voice-tests/*/script.json; do
+            d=$(dirname "$f")
+            [ -f "$d/report.md" ] && continue
+            echo "== $d"; python3 studio/voice_test.py "$f" 2>&1 | tee "$d/log.txt" || true
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add voice-tests
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice test results"; git pull --rebase origin main; git push origin HEAD:main

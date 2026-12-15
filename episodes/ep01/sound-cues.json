@@ -1,0 +1,247 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind rush rising",
+  "cause": "car falling toward the water"
+ },
+ {
+  "t": 2.0,
+  "sound": "big splash",
+  "cause": "car hits the river"
+ },
+ {
+  "t": 2.6,
+  "sound": "water lapping",
+  "cause": "car floating, water around it"
+ },
+ {
+  "t": 38.15,
+  "sound": "water lapping",
+  "cause": "car floating, water around it"
+ },
+ {
+  "t": 7.15,
+  "sound": "call tone",
+  "cause": "phone screen shows 911 calling"
+ },
+ {
+  "t": 7.45,
+  "sound": "call tone",
+  "cause": "phone screen shows 911 calling"
+ },
+ {
+  "t": 8.35,
+  "sound": "call tone",
+  "cause": "phone screen shows 911 calling"
+ },
+ {
+  "t": 8.05,
+  "sound": "call tone",
+  "cause": "phone screen shows 911 calling"
+ },
+ {
+  "t": 8.32,
+  "sound": "stamp thud",
+  "cause": "red X lands on the phone"
+ },
+ {
+  "t": 8.65,
+  "sound": "soft pop",
+  "cause": "NO ONE ARRIVES pill appears"
+ },
+ {
+  "t": 12.46,
+  "sound": "card pop",
+  "cause": "choice card for \"door\" appears"
+ },
+ {
+  "t": 13.29,
+  "sound": "card pop",
+  "cause": "choice card for \"windshield\" appears"
+ },
+ {
+  "t": 14.35,
+  "sound": "card pop",
+  "cause": "choice card for \"wait\" appears"
+ },
+ {
+  "t": 15.96,
+  "sound": "pop",
+  "cause": "PICK ONE pill appears"
+ },
+ {
+  "t": 16.0,
+  "sound": "clock tick",
+  "cause": "countdown clock frozen, seconds pulse"
+ },
+ {
+  "t": 16.45,
+  "sound": "heartbeat",
+  "cause": "freeze on the choice, driver still"
+ },
+ {
+  "t": 17.0,
+  "sound": "clock tick",
+  "cause": "countdown clock frozen, seconds pulse"
+ },
+ {
+  "t": 17.45,
+  "sound": "heartbeat",
+  "cause": "freeze on the choice, driver still"
+ },
+ {
+  "t": 18.0,
+  "sound": "clock tick",
+  "cause": "countdown clock frozen, seconds pulse"
+ },
+ {
+  "t": 18.45,
+  "sound": "heartbeat",
+  "cause": "freeze on the choice, driver still"
+ },
+ {
+  "t": 19.29,
+  "sound": "door clunk",
+  "cause": "driver door swings open"
+ },
+ {
+  "t": 19.59,
+  "sound": "water gush",
+  "cause": "water pours through the open door"
+ },
+ {
+  "t": 20.3,
+  "sound": "sinking gurgle",
+  "cause": "car tips and sinks fast"
+ },
+ {
+  "t": 21.16,
+  "sound": "pop",
+  "cause": "SINKS FASTER pill"
+ },
+ {
+  "t": 23.38,
+  "sound": "pressure groan",
+  "cause": "pressure arrows push on the door"
+ },
+ {
+  "t": 24.68,
+  "sound": "pop",
+  "cause": "1 TONNE pill"
+ },
+ {
+  "t": 29.64,
+  "sound": "glass crack",
+  "cause": "crack spreads across the windshield"
+ },
+ {
+  "t": 30.66,
+  "sound": "stamp thud",
+  "cause": "red X over the windshield"
+ },
+ {
+  "t": 31.85,
+  "sound": "underwater rumble",
+  "cause": "camera underwater beside the car"
+ },
+ {
+  "t": 31.95,
+  "sound": "bubbles",
+  "cause": "bubbles rise from the car"
+ },
+ {
+  "t": 33.88,
+  "sound": "pop",
+  "cause": "UP TO 2 MIN pill"
+ },
+ {
+  "t": 34.9,
+  "sound": "light flicker buzz",
+  "cause": "headlights flicker"
+ },
+ {
+  "t": 35.15,
+  "sound": "power off thunk",
+  "cause": "headlights go dark"
+ },
+ {
+  "t": 36.72,
+  "sound": "strike",
+  "cause": "red line crosses card A"
+ },
+ {
+  "t": 37.08,
+  "sound": "strike",
+  "cause": "red line crosses card B"
+ },
+ {
+  "t": 37.37,
+  "sound": "strike",
+  "cause": "red line crosses card C"
+ },
+ {
+  "t": 39.1,
+  "sound": "glow shimmer",
+  "cause": "driver window lights up"
+ },
+ {
+  "t": 44.18,
+  "sound": "belt click",
+  "cause": "seatbelt released"
+ },
+ {
+  "t": 44.25,
+  "sound": "belt retract",
+  "cause": "belt slides back"
+ },
+ {
+  "t": 45.02,
+  "sound": "window motor",
+  "cause": "window glass lowering"
+ },
+ {
+  "t": 48.7,
+  "sound": "power-down",
+  "cause": "dash lights cut out, window stops"
+ },
+ {
+  "t": 50.23,
+  "sound": "glass shatter",
+  "cause": "breaker hits the side window"
+ },
+ {
+  "t": 52.52,
+  "sound": "water slosh",
+  "cause": "driver climbs out through the window"
+ },
+ {
+  "t": 53.22,
+  "sound": "small splash",
+  "cause": "driver drops into the water"
+ },
+ {
+  "t": 52.93,
+  "sound": "success chime",
+  "cause": "clock turns green: YOU MADE IT OUT"
+ },
+ {
+  "t": 53.92,
+  "sound": "swim stroke",
+  "cause": "swimmer arms moving"
+ },
+ {
+  "t": 53.77,
+  "sound": "recap hit",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 51.06,
+  "sound": "recap hit",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 38.75,
+  "sound": "recap hit",
+  "cause": "recap word lands"
+ }
+]

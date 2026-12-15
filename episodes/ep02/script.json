@@ -1,0 +1,16 @@
+{"title": "Earthquake, forty floors up", "voice": "am_fenrir", "speed": 1.14,
+ "lines": [
+  {"id": "L1", "text": "You're forty floors up... and the whole building just moved.", "gap": 0.3},
+  {"id": "L2", "text": "Your gut screams: run! And that's exactly how people get hurt.", "gap": 0.3},
+  {"id": "L3", "text": "You've got seconds. The stairs? The doorway? Or under your desk?", "gap": 0.25},
+  {"id": "L4", "text": "Pick one. Right now!", "gap": 0.7},
+  {"id": "L5", "text": "The stairs? You can't even stand in this. The floor throws you around, and glass is raining down.", "gap": 0.35},
+  {"id": "L6", "text": "The doorway? Total myth. It's no stronger than any other wall, and it won't stop what's falling.", "gap": 0.35},
+  {"id": "L7", "text": "So, the desk! Good call. But most people get it wrong.", "gap": 0.3},
+  {"id": "L8", "text": "Drop to your knees before the shaking drops you. Crawl under. Cover your head and neck.", "gap": 0.3},
+  {"id": "L9", "text": "Now grab the leg, and hold on! The desk is going to slide... and wherever it goes, you go with it.", "gap": 0.35},
+  {"id": "L10", "text": "Lights out? Alarms? Sprinklers? All normal. Stay put until the shaking stops.", "gap": 0.4},
+  {"id": "L11", "text": "Then take the stairs. Never the elevator. And watch your step, there's glass everywhere.", "gap": 0.4},
+  {"id": "L12", "text": "Drop. Cover. Hold on.", "gap": 0.35},
+  {"id": "L13", "text": "Send this to someone who works up high.", "gap": 0.6}
+ ]}

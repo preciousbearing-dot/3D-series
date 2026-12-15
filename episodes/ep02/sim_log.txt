@@ -1,0 +1,63 @@
+sim 68.5 s
+desk0 max move 0.59 final 0.26
+desk1 max move 0.37 final 0.04
+desk2 max move 0.53 final 0.34
+desk3 max move 0.25 final 0.23
+desk4 max move 0.35 final 0.23
+desk5 max move 0.56 final 0.4
+desk6 max move 0.23 final 0.21
+desk7 max move 0.47 final 0.32
+chair0 max move 0.75 final 0.32
+chair1 max move 0.6 final 0.15
+chair2 max move 0.67 final 0.22
+chair3 max move 0.76 final 0.33
+chair4 max move 0.61 final 0.15
+chair5 max move 0.67 final 0.22
+chair6 max move 0.75 final 0.32
+chair7 max move 0.61 final 0.15
+mon0 final y 0.96 moved 0.23 minY 0.96
+mug0 final y 0.79 moved 0.14 minY 0.79
+kbd0 final y 0.752 moved 0.25 minY 0.752
+books0 final y 0.785 moved 0.23 minY 0.785
+plant0 final y 0.87 moved 0.23 minY 0.87
+mon1 final y 0.07 moved 1.11 minY 0.065
+mug1 final y 0.79 moved 0.11 minY 0.79
+kbd1 final y 0.752 moved 0.2 minY 0.752
+books1 final y 0.045 moved 0.74 minY 0.045
+mon2 final y 0.96 moved 0.33 minY 0.96
+mug2 final y 0.79 moved 0.22 minY 0.788
+kbd2 final y 0.752 moved 0.33 minY 0.752
+books2 final y 0.045 moved 1.01 minY 0.045
+plant2 final y 0.87 moved 0.26 minY 0.87
+mon3 final y 0.96 moved 0.23 minY 0.96
+mug3 final y 0.782 moved 0.25 minY 0.781
+kbd3 final y 0.752 moved 0.27 minY 0.752
+books3 final y 0.045 moved 1.31 minY 0.044
+mon4 final y 0.37 moved 0.77 minY 0.37
+mug4 final y 0.782 moved 0.28 minY 0.78
+kbd4 final y 0.012 moved 0.9 minY 0.012
+books4 final y 0.045 moved 1.12 minY 0.045
+plant4 final y 0.07 moved 0.95 minY 0.069
+mon5 final y 0.22 moved 1.56 minY 0.22
+mug5 final y 0.782 moved 0.1 minY 0.771
+kbd5 final y 0.752 moved 0.19 minY 0.752
+books5 final y 0.045 moved 1.16 minY 0.045
+mon6 final y 0.96 moved 0.27 minY 0.96
+mug6 final y 0.042 moved 2.21 minY 0.039
+kbd6 final y 0.67 moved 0.16 minY 0.67
+books6 final y 0.045 moved 1.66 minY 0.045
+plant6 final y 0.87 moved 0.44 minY 0.864
+mon7 final y 0.96 moved 0.25 minY 0.96
+mug7 final y 0.79 moved 0.1 minY 0.79
+kbd7 final y 0.752 moved 0.27 minY 0.752
+books7 final y 0.785 moved 0.25 minY 0.785
+tile0 final y 0.008 moved 2.92 minY -0.012
+tile1 final y 0.008 moved 2.96 minY -0.004
+tile2 final y 0.008 moved 2.86 minY 0.006
+tile3 final y 0.008 moved 2.93 minY 0.006
+tile4 final y 0.008 moved 2.88 minY 0.008
+tile5 final y 0.008 moved 2.96 minY 0.002
+tile6 final y 0.008 moved 3.14 minY 0.003
+tile7 final y 0.008 moved 2.85 minY 0.004
+tile8 final y 0.008 moved 3.96 minY 0.008
+tile9 final y 0.008 moved 2.87 minY 0.002

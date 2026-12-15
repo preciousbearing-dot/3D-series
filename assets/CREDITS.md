@@ -1,0 +1,70 @@
+# Asset credits
+
+Copied from animation-studio's shared library: only the files this series uses.
+Music is CC BY 4.0: the credit must go in every video description. Sound effects are Freesound CC0.
+- assets/sfx/zoom-whoosh-494795.mp3: "Jacket/Cloth Rustle 5" by brandondelehoy, Freesound #494795, CC0
+- assets/sfx/running-footsteps-fast-459965.mp3: "Footsteps while running on wood" by florianreichelt, Freesound #459965, CC0
+- assets/sfx/body-fall-thud-504626.mp3: "BODY FALL - V HVY - DIRT" by leonelmail, Freesound #504626, CC0
+- assets/sfx/body-fall-thud-346695.mp3: "Body fall_01.wav" by deleted_user_2104797, Freesound #346695, CC0
+- assets/sfx/body-fall-thud-346692.mp3: "Body fall_04.wav" by deleted_user_2104797, Freesound #346692, CC0
+- assets/sfx/office-room-tone-192529.mp3: "Room tone with computer noise" by stomachache, Freesound #192529, CC0
+- assets/sfx/office-room-tone-570015.mp3: "Ambience Empty Office Hallway (Stereo)" by Sheyvan, Freesound #570015, CC0
+- assets/music/interloper.mp3: "Interloper" Kevin MacLeod (incompetech.com), CC BY 4.0
+- assets/music/lightless-dawn.mp3: "Lightless Dawn" Kevin MacLeod (incompetech.com), CC BY 4.0
+- assets/music/unseen-horrors.mp3: "Unseen Horrors" Kevin MacLeod (incompetech.com), CC BY 4.0
+- assets/sfx/deep-sub-rumble-321812.mp3: "Cinematic Deep Bass Rumble" by mmasonghi, Freesound #321812, CC0
+- assets/sfx/glass-window-shatter-221528.mp3: "Glass Break" by unfa, Freesound #221528, CC0
+- assets/sfx/glass-window-shatter-448004.mp3: "break-window.mp3" by Kneeling, Freesound #448004, CC0
+- assets/sfx/office-chair-rolling-761904.mp3: "office chair short roll to skid - 1" by FOSSarts, Freesound #761904, CC0
+- assets/sfx/fire-alarm-building-405592.mp3: "Siren ( Carpeted Hallway Direct ).wav" by JohnLaVine333, Freesound #405592, CC0
+- assets/sfx/sirens-distant-city-93110.mp3: "city_street_distant_siren.wav" by Tgruber, Freesound #93110, CC0
+- assets/sfx/high-rise-wind-window-718317.mp3: "20240102 - Storm Henk windows open" by LG, Freesound #718317, CC0
+- assets/sfx/footsteps-stairs-running-233258.mp3: "Escaping downstairs" by xavimuse, Freesound #233258, CC0
+- assets/sfx/heartbeat-164648.mp3: "Heartbeat_1.WAV" by deleted_user_2104797, Freesound #164648, CC0
+- assets/sfx/cinematic-impact-boom-749465.mp3: "Sound Design Elements Impact SFX PS 001" by AudioPapkin, Freesound #749465, CC0
+- assets/sfx/glass-break-566446.mp3: "break03.wav" by Johnny97, Freesound #566446, CC0
+- assets/sfx/glass-shards-444134.mp3: "Glass Shatter 1" by lurpsis, Freesound #444134, CC0
+- assets/sfx/glass-shards-407431.mp3: "bottle break.wav" by DeezSoundzTho, Freesound #407431, CC0
+- assets/sfx/ceramic-break-148036.mp3: "tiles smashing.mp3" by ToaTom, Freesound #148036, CC0
+- assets/sfx/mug-break-583310.mp3: "Tile Breaking" by Fission9, Freesound #583310, CC0
+- assets/sfx/mug-break-338018.mp3: "Mug Breaking.wav" by m_delaparra, Freesound #338018, CC0
+- assets/sfx/plastic-crash-321294.mp3: "plastic_boxes_fall_01.wav" by goldendiaphragm, Freesound #321294, CC0
+- assets/sfx/crumble-521955.mp3: "Stone Crumble" by Kastenfrosch, Freesound #521955, CC0
+- assets/sfx/furniture-scrape-832998.mp3: "Chair Scrape" by bangcorrupt, Freesound #832998, CC0
+- assets/sfx/furniture-scrape-871017.mp3: "dragging chair on concrete floor, wide room 05" by funkysandwich, Freesound #871017, CC0
+- assets/sfx/furniture-scrape-485145.mp3: "Wooden Chair Dragged Across Floor 3_3" by Joao_Janz, Freesound #485145, CC0
+- assets/sfx/dishes-rattle-329557.mp3: "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav" by LudwigMueller, Freesound #329557, CC0
+- assets/sfx/drawer-323421.mp3: "Glass Slide 9" by WasabiWielder, Freesound #323421, CC0
+- assets/sfx/power-down-636578.mp3: "Cutting Power" by swag1773, Freesound #636578, CC0
+- assets/sfx/breaker-switch-404049.mp3: "Breaker-1.wav" by Deathscyp, Freesound #404049, CC0
+- assets/sfx/sprinkler-62403.mp3: "Sprinkler.wav" by bsumusictech, Freesound #62403, CC0
+- assets/sfx/water-spray-683102.mp3: "water drop" by florianreichelt, Freesound #683102, CC0
+- assets/sfx/rain-indoor-216134.mp3: "INT Rainy ambience (rain heard from inside a room)" by Sayuri_Odin, Freesound #216134, CC0
+- assets/sfx/tile-drop-554367.mp3: "Foley_Impact_Smash_Tiles_Stereo.wav" by Nox_Sound, Freesound #554367, CC0
+- assets/sfx/earthquake-51114.mp3: "Sounds For Earthquakes - Shaking Closets 3.wav" by RutgerMuller, Freesound #51114, CC0
+- assets/sfx/earthquake-680510.mp3: "earthquake 2023.wav" by audiodaprati, Freesound #680510, CC0
+- assets/sfx/tremor-119782.mp3: "cinematic_deep_tremor.wav" by swiftoid, Freesound #119782, CC0
+- assets/sfx/building-creak-238288.mp3: "Quiet Creak" by LoafDV, Freesound #238288, CC0
+- assets/sfx/building-creak-710043.mp3: "Creaking-Structure" by kletton97, Freesound #710043, CC0
+- assets/sfx/impact-wood-349273.mp3: "Clatter wood_11.wav" by deleted_user_2104797, Freesound #349273, CC0
+- assets/sfx/flashlight-click-410359.mp3: "Torch Click 1" by BenjaminNelan, Freesound #410359, CC0
+- assets/sfx/breath-heavy-554906.mp3: "Male_Breath_Scared_Frozen_Loop_Stereo.wav" by Nox_Sound, Freesound #554906, CC0
+- assets/sfx/crickets-night-587911.mp3: "Country night.wav" by Primitv094, Freesound #587911, CC0
+- assets/sfx/night-forest-ambience-662095.mp3: "amb_forest_night.wav" by Dokuta_Gerovv, Freesound #662095, CC0
+- assets/sfx/wind-trees-leaves-378725.mp3: "Leaves Rustling in Wind - Zoom H6.wav" by lunchmoney, Freesound #378725, CC0
+- assets/sfx/tawny-owl-450214.mp3: "Tawny Owl in Molkom, Sweden." by Marcuspepsi, Freesound #450214, CC0
+- assets/sfx/twig-snap-164472.mp3: "Crack of branch 3.wav" by deleted_user_2104797, Freesound #164472, CC0
+- assets/sfx/branch-snap-452570.mp3: "branch breaking forest twig snap crunch.wav" by kyles, Freesound #452570, CC0
+- assets/sfx/branch-snap-354103.mp3: "few small branches snapping, close up, high frequency,H6.wav" by Bini_trns, Freesound #354103, CC0
+- assets/sfx/footsteps-leaves-744710.mp3: "Forest_footsteps_6x" by Letterborne, Freesound #744710, CC0
+- assets/sfx/leaves-pile-106130.mp3: "leafpilehit.wav" by j1987, Freesound #106130, CC0
+- assets/sfx/leaves-pile-106131.mp3: "leafrustle.wav" by j1987, Freesound #106131, CC0
+- assets/sfx/animal-running-forest-825209.mp3: "Dog Zoomies Runby in Forest" by qubodup, Freesound #825209, CC0
+- assets/sfx/stream-588179.mp3: "Mountain River 001.wav" by Auxide_Audio, Freesound #588179, CC0
+- assets/sfx/waterfall-178734.mp3: "Rushing River Water.aif" by jc144940, Freesound #178734, CC0
+- assets/sfx/waterfall-348826.mp3: "Waterfall - Reflected from Cave Wall" by Yoyodaman234, Freesound #348826, CC0
+- assets/sfx/whistle-blow-538422.mp3: "Referee whistle sound.wav" by Rosa-Orenes256, Freesound #538422, CC0
+- assets/sfx/smartphone-click-335241.mp3: "Smartphone Button Click.wav" by megmcduffee, Freesound #335241, CC0
+- assets/sfx/message-sent-760370.mp3: "Message Sent" by Froey_, Freesound #760370, CC0
+- assets/sfx/rock-fall-488660.mp3: "Tumbling Rocks" by Fission9, Freesound #488660, CC0
+- assets/sfx/cloth-rustle-789038.mp3: "Fabric_Foley_1" by Mediasaur, Freesound #789038, CC0

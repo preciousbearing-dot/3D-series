@@ -1,0 +1,46 @@
+{"title": "Lost in the forest at night", "voice": {"am_fenrir": 1.0}, "speed": 1.1,
+ "lines": [
+  {"id": "L1", "style": "hush", "segs": [
+     {"t": "It's pitch black...", "speed": 0.98, "pitch": 0.96, "after": 0.32},
+     {"t": "your phone's at nine percent...", "speed": 1.02, "pitch": 0.96, "after": 0.22}]},
+  {"id": "L2", "style": "punch", "segs": [{"t": "and something just moved in the trees.", "speed": 1.18, "pitch": 1.02}], "gap": 0.45},
+  {"id": "L3", "segs": [
+     {"t": "You've got three choices.", "speed": 1.12, "after": 0.12},
+     {"t": "Keep walking.", "speed": 1.12, "after": 0.08},
+     {"t": "Follow the stream downhill.", "speed": 1.12, "after": 0.08},
+     {"t": "Or stop, right where you are.", "speed": 1.05}], "gap": 0.25},
+  {"id": "L4", "style": "punch", "segs": [{"t": "Pick one.", "speed": 1.15, "after": 0.12}, {"t": "Now!", "speed": 1.1}], "gap": 0.7},
+  {"id": "L5", "segs": [
+     {"t": "Keep walking? In the dark, you can't see roots, holes, or drops.", "speed": 1.16, "after": 0.1},
+     {"t": "One bad step, and now you're lost and hurt.", "speed": 1.12}], "gap": 0.35},
+  {"id": "L6", "segs": [
+     {"t": "The stream? Water finds the steepest way down.", "speed": 1.15, "after": 0.08},
+     {"t": "Cliffs. Waterfalls.", "speed": 1.05, "pitch": 0.97, "after": 0.1},
+     {"t": "And you won't see the edge.", "speed": 1.08, "pitch": 0.96}], "gap": 0.4},
+  {"id": "L7", "style": "warm", "segs": [
+     {"t": "Stopping feels wrong.", "speed": 1.02, "after": 0.12},
+     {"t": "But it's what gets people found.", "speed": 1.1}], "gap": 0.25},
+  {"id": "L8", "segs": [{"t": "Rescuers search from where you were last seen, and every step you take makes that search bigger.", "speed": 1.16}], "gap": 0.35},
+  {"id": "L9", "style": "hush", "segs": [
+     {"t": "So kill the light.", "speed": 1.0, "pitch": 0.96, "after": 0.14},
+     {"t": "Your eyes need about twenty minutes to adjust to the dark,", "speed": 1.1, "after": 0.08},
+     {"t": "and your battery needs every drop.", "speed": 1.08}], "gap": 0.35},
+  {"id": "L10", "segs": [
+     {"t": "Send your location.", "speed": 1.08, "after": 0.08},
+     {"t": "A text can get through where a call can't.", "speed": 1.12}], "gap": 0.35},
+  {"id": "L11", "segs": [
+     {"t": "Get off the cold ground. Sit on your bag. Pile up leaves.", "speed": 1.14, "after": 0.06},
+     {"t": "The ground pulls heat out of you, fast.", "speed": 1.1}], "gap": 0.5},
+  {"id": "L12", "style": "hush", "segs": [
+     {"t": "That sound?", "speed": 0.98, "pitch": 0.95, "after": 0.3},
+     {"t": "It's almost always something more scared of you...", "speed": 1.06, "after": 0.12},
+     {"t": "than you are of it.", "speed": 1.0, "pitch": 1.0}], "gap": 0.45},
+  {"id": "L13", "style": "punch", "segs": [
+     {"t": "Hear people searching?", "speed": 1.12, "after": 0.1},
+     {"t": "Three loud blasts on a whistle. Three means help.", "speed": 1.1}], "gap": 0.5},
+  {"id": "L14", "style": "punch", "segs": [
+     {"t": "Stop.", "speed": 1.0, "pitch": 0.97, "after": 0.22},
+     {"t": "Stay.", "speed": 1.0, "pitch": 0.97, "after": 0.22},
+     {"t": "Signal.", "speed": 1.0, "pitch": 0.97}], "gap": 0.4},
+  {"id": "L15", "segs": [{"t": "Send this to someone who hikes.", "speed": 1.1}], "gap": 0.6}
+ ]}

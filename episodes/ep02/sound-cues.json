@@ -1,0 +1,394 @@
+[
+ {
+  "t": 0.0,
+  "dur": 6.9,
+  "id": 192529,
+  "name": "Room tone with computer noise",
+  "gain": -15,
+  "cause": "office room tone, computers on (S1-S2)"
+ },
+ {
+  "t": 10.95,
+  "dur": 23.7,
+  "id": 192529,
+  "name": "Room tone with computer noise",
+  "gain": -21,
+  "cause": "office room tone under the quake (S4-S8)"
+ },
+ {
+  "t": 15.0,
+  "dur": 19.6,
+  "id": 718317,
+  "name": "20240102 - Storm Henk windows open",
+  "gain": -18,
+  "cause": "wind through the broken windows behind him (S4 on)"
+ },
+ {
+  "t": 39.25,
+  "dur": 4.5,
+  "id": 570015,
+  "name": "Ambience Empty Office Hallway (Stereo)",
+  "gain": -15,
+  "cause": "empty lift lobby and stairwell air (S10)"
+ },
+ {
+  "t": 43.75,
+  "dur": 4.15,
+  "id": 570015,
+  "name": "Ambience Empty Office Hallway (Stereo)",
+  "gain": -17,
+  "cause": "quiet office after the quake (S11-S12)"
+ },
+ {
+  "t": 45.2,
+  "dur": 2.7,
+  "id": 93110,
+  "name": "city_street_distant_siren.wav",
+  "gain": -17,
+  "cause": "city sirens outside the dusk window (S12)"
+ },
+ {
+  "t": 1.9,
+  "dur": 31.73,
+  "id": 680510,
+  "name": "earthquake 2023.wav",
+  "gain": -14,
+  "cause": "building shaking: rumble bed, strength follows the shake"
+ },
+ {
+  "t": 1.9,
+  "dur": 32.24,
+  "id": 51114,
+  "name": "Sounds For Earthquakes - Shaking Closets 3.wav",
+  "gain": -18,
+  "cause": "closets, fittings and furniture rattling while it shakes"
+ },
+ {
+  "t": 1.9,
+  "dur": 28.24,
+  "id": 321812,
+  "name": "Cinematic Deep Bass Rumble",
+  "gain": -17,
+  "cause": "deep sub rumble under the shaking"
+ },
+ {
+  "t": 1.88,
+  "dur": 5.08,
+  "id": 749465,
+  "name": "Sound Design Elements Impact SFX PS 001",
+  "gain": -9,
+  "cause": "first jolt: whole room lurches (S1)"
+ },
+ {
+  "t": 2.0,
+  "dur": 4.7,
+  "id": 329557,
+  "name": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav",
+  "gain": -19,
+  "cause": "mug and desk items rattle on his desk (S1-S2)"
+ },
+ {
+  "t": 3.0,
+  "dur": 3.7,
+  "id": 710043,
+  "name": "Creaking-Structure",
+  "gain": -20,
+  "cause": "building structure groans as the window frame sways"
+ },
+ {
+  "t": 4.09,
+  "dur": 2.96,
+  "id": 761904,
+  "name": "office chair short roll to skid - 1",
+  "gain": -16,
+  "cause": "his chair rolls back as he stands (S2)"
+ },
+ {
+  "t": 4.39,
+  "dur": 1.6,
+  "id": 459965,
+  "name": "Footsteps while running on wood",
+  "gain": -18,
+  "cause": "his running footsteps (S2)"
+ },
+ {
+  "t": 5.95,
+  "dur": 1.57,
+  "id": 346695,
+  "name": "Body fall_01.wav",
+  "gain": -11,
+  "cause": "he is thrown to the floor (S2)"
+ },
+ {
+  "t": 6.75,
+  "dur": 4.2,
+  "id": 119782,
+  "name": "cinematic_deep_tremor.wav",
+  "gain": -16,
+  "cause": "slow-motion: frozen stumble, rumble slowed"
+ },
+ {
+  "t": 6.9,
+  "dur": 4.0,
+  "id": 164648,
+  "name": "Heartbeat_1.WAV",
+  "gain": -19,
+  "cause": "his heartbeat while he is frozen mid-fall (S3)"
+ },
+ {
+  "t": 10.95,
+  "dur": 2.3,
+  "id": 459965,
+  "name": "Footsteps while running on wood",
+  "gain": -16,
+  "cause": "running footsteps toward the exit (S4)"
+ },
+ {
+  "t": 13.33,
+  "dur": 1.63,
+  "id": 504626,
+  "name": "BODY FALL - V HVY - DIRT",
+  "gain": -10,
+  "cause": "floor throws him down (S4)"
+ },
+ {
+  "t": 14.74,
+  "dur": 4.06,
+  "id": 448004,
+  "name": "break-window.mp3",
+  "gain": -11,
+  "cause": "window pane bursts behind him"
+ },
+ {
+  "t": 14.96,
+  "dur": 1.91,
+  "id": 221528,
+  "name": "Glass Break",
+  "gain": -13,
+  "cause": "second pane bursts"
+ },
+ {
+  "t": 15.46,
+  "dur": 1.85,
+  "id": 444134,
+  "name": "Glass Shatter 1",
+  "gain": -13,
+  "cause": "third pane bursts"
+ },
+ {
+  "t": 15.21,
+  "dur": 1.54,
+  "id": 566446,
+  "name": "break03.wav",
+  "gain": -15,
+  "cause": "glass shards land on the floor"
+ },
+ {
+  "t": 15.81,
+  "dur": 0.56,
+  "id": 407431,
+  "name": "bottle break.wav",
+  "gain": -16,
+  "cause": "more shards landing"
+ },
+ {
+  "t": 20.1,
+  "dur": 1.2,
+  "id": 148036,
+  "name": "tiles smashing.mp3",
+  "gain": -11,
+  "cause": "ceiling tile 3 smashes on the floor near the doorway"
+ },
+ {
+  "t": 21.3,
+  "dur": 0.74,
+  "id": 583310,
+  "name": "Tile Breaking",
+  "gain": -11,
+  "cause": "ceiling tile 4 smashes on the floor near the doorway"
+ },
+ {
+  "t": 16.5,
+  "dur": 2.5,
+  "id": 238288,
+  "name": "Quiet Creak",
+  "gain": -18,
+  "cause": "door frame creaks as it twists (S5)"
+ },
+ {
+  "t": 19.1,
+  "dur": 1.4,
+  "id": 521955,
+  "name": "Stone Crumble",
+  "gain": -16,
+  "cause": "plaster dust crumbles down on him (flinch)"
+ },
+ {
+  "t": 23.0,
+  "dur": 1.64,
+  "id": 871017,
+  "name": "dragging chair on concrete floor, wide room 05",
+  "gain": -13,
+  "cause": "the desk slides away from him (S6)"
+ },
+ {
+  "t": 22.0,
+  "dur": 2.4,
+  "id": 554906,
+  "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+  "gain": -22,
+  "cause": "his scared breathing under the desk"
+ },
+ {
+  "t": 24.59,
+  "dur": 1.37,
+  "id": 346692,
+  "name": "Body fall_04.wav",
+  "gain": -14,
+  "cause": "he drops to his knees (S7)"
+ },
+ {
+  "t": 26.87,
+  "dur": 1.0,
+  "id": 494795,
+  "name": "Jacket/Cloth Rustle 5",
+  "gain": -18,
+  "cause": "clothes rustle as he crawls under"
+ },
+ {
+  "t": 29.22,
+  "dur": 0.6,
+  "id": 349273,
+  "name": "Clatter wood_11.wav",
+  "gain": -15,
+  "cause": "his hand grabs the desk leg (S8)"
+ },
+ {
+  "t": 29.31,
+  "dur": 1.8,
+  "id": 338018,
+  "name": "Mug Breaking.wav",
+  "gain": -13,
+  "cause": "mug falls and breaks (S8)"
+ },
+ {
+  "t": 31.32,
+  "dur": 1.6,
+  "id": 832998,
+  "name": "Chair Scrape",
+  "gain": -10,
+  "cause": "desk slides half a metre, he goes with it (S8)"
+ },
+ {
+  "t": 31.38,
+  "dur": 1.2,
+  "id": 485145,
+  "name": "Wooden Chair Dragged Across Floor 3_3",
+  "gain": -16,
+  "cause": "desk legs scrape the floor"
+ },
+ {
+  "t": 34.68,
+  "dur": 3.92,
+  "id": 636578,
+  "name": "Cutting Power",
+  "gain": -12,
+  "cause": "lights cut out (S9)"
+ },
+ {
+  "t": 34.73,
+  "dur": 0.4,
+  "id": 404049,
+  "name": "Breaker-1.wav",
+  "gain": -14,
+  "cause": "breaker trips as the lights die"
+ },
+ {
+  "t": 35.31,
+  "dur": 4.54,
+  "id": 405592,
+  "name": "Siren ( Carpeted Hallway Direct ).wav",
+  "gain": -20,
+  "cause": "fire alarm with the strobe (S9-S10)"
+ },
+ {
+  "t": 39.25,
+  "dur": 4.5,
+  "id": 405592,
+  "name": "Siren ( Carpeted Hallway Direct ).wav",
+  "gain": -30,
+  "cause": "alarm heard from the lobby and stairs (S10)"
+ },
+ {
+  "t": 35.97,
+  "dur": 3.68,
+  "id": 62403,
+  "name": "Sprinkler.wav",
+  "gain": -17,
+  "cause": "sprinkler heads open, water spray (S9)"
+ },
+ {
+  "t": 36.47,
+  "dur": 3.18,
+  "id": 216134,
+  "name": "INT Rainy ambience (rain heard from inside a room)",
+  "gain": -22,
+  "cause": "water hitting desks and the floor"
+ },
+ {
+  "t": 39.3,
+  "dur": 2.3,
+  "id": 459965,
+  "name": "Footsteps while running on wood",
+  "gain": -24,
+  "cause": "his steps across the lobby"
+ },
+ {
+  "t": 41.75,
+  "dur": 0.42,
+  "id": 410359,
+  "name": "Torch Click 1",
+  "gain": -16,
+  "cause": "torch clicks on in the dark stairwell (S10b)"
+ },
+ {
+  "t": 41.85,
+  "dur": 1.9,
+  "id": 233258,
+  "name": "Escaping downstairs",
+  "gain": -16,
+  "cause": "footsteps going down the stairs"
+ },
+ {
+  "t": 42.5,
+  "dur": 1.0,
+  "id": 323421,
+  "name": "Glass Slide 9",
+  "gain": -18,
+  "cause": "glass crunches on the steps"
+ },
+ {
+  "t": 43.75,
+  "dur": 1.4,
+  "id": 683102,
+  "name": "water drop",
+  "gain": -24,
+  "cause": "water drips from the desk edge (S11)"
+ },
+ {
+  "t": 1.9,
+  "dur": 38.35,
+  "id": "interloper.mp3",
+  "name": "interloper.mp3",
+  "gain": -6,
+  "cause": "tense score under the quake"
+ },
+ {
+  "t": 39.25,
+  "dur": 8.65,
+  "id": "lightless-dawn.mp3",
+  "name": "lightless-dawn.mp3",
+  "gain": -7,
+  "cause": "calm score after the shaking stops"
+ }
+]

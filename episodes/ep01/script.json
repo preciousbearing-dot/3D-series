@@ -1,0 +1,16 @@
+{"title":"Your car just went off a bridge","voice":"af_heart","speed":1.08,
+ "lines":[
+ {"id":"L1","text":"Your car just went off a bridge.","gap":0.25},
+ {"id":"L2","text":"You've got about sixty seconds before it sinks. And your first move... is the one that kills you.","gap":0.3},
+ {"id":"L3","text":"You grab your phone. Don't. No rescue reaches you in a minute.","gap":0.3},
+ {"id":"L4","text":"So what's it gonna be? Open the door. Smash the windshield. Or wait for the car to fill up.","gap":0.2},
+ {"id":"L5","text":"Pick one. Right now.","gap":1.6},
+ {"id":"L6","text":"The door? Open it, and the river pours in and you sink faster. Wait, and the water pins it shut with the weight of a small car.","gap":0.3},
+ {"id":"L7","text":"The windshield? It's laminated. Glass glued to plastic. You can crack it, but you won't get through it.","gap":0.3},
+ {"id":"L8","text":"And waiting? The car can take up to two minutes to fill. In the dark. Underwater.","gap":0.45},
+ {"id":"L9","text":"All three are traps.","gap":0.45},
+ {"id":"L10","text":"Your way out is the window right next to you. And it only works now, while the water is still below it.","gap":0.3},
+ {"id":"L11","text":"Seatbelt off. Window down. Electric windows often keep working for a short time. No power? Hit the side glass with a window breaker. Then out, and swim.","gap":0.5},
+ {"id":"L12","text":"Seatbelt. Window. Out.","gap":0.4},
+ {"id":"L13","text":"Now send this to the person who drives you home.","gap":0.6}
+]}

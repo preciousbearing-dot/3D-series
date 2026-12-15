@@ -1,0 +1,49 @@
+# 3D engine + first viral video (14 Dec)
+- Done: code-only 3D engine (moderngl/EGL, CPU), niche "The Last Minute" (60-s survival, second person),
+  ep01 "Your car just went off a bridge" rendered, 59.6 s, 1080x1920, 25.8 MB, in /mnt/project-files/engine3d-survival/.
+- Voice is Kokoro (free) because no Gemini key was reachable in this session. ep01/gemini/ has the one-request spec.
+- QA passed on the final file: 1,788 frames, safe area 0 fails, no overlay on captions, 21/22 pause onsets within
+  0.12 s of caption starts (the one miss fixed), -15 LUFS, peak -1.5 dB, voice about 14 dB over sound and music.
+- Not checked: audio by ear, motion feel. Facts from NPR 2024 and IFLScience car-submersion pieces.
+- Render: about 21 min for 60 s on 4 CPU cores (2 halves in parallel).
+- Next if asked: Gemini voice swap, then re-align (Whisper on Actions), audio.py, render.py.
+
+## 2026-12-14 ep02 progress (earthquake)
+- Code lives in /root/e3d/ep02 (shots.py, ui.py, audio.py, render.py, qa.py); container disk, not durable. Copy the code folder to /mnt/project-files/engine3d-survival/ep02-code at delivery.
+- Framing passes done; lobby redone (over-shoulder follow), S4b reverse is a side view, S7 from -x side, S8a pulled back, S10b high follow down the stairs.
+- Overlays: shaking counter (story clock, slow in S3), A/B/C cards, MYTH stamp, tick, checklist, recap, share line; no end card.
+- Mix: 49 cues, 42 Freesound CC0 sounds + Interloper and Lightless Dawn (Kevin MacLeod CC BY 4.0). Voice ~20 dB over the rest while speaking; -15 LUFS.
+- Render: two halves in parallel, ~2.4 s/frame each.
+- Voice: Kokoro am_fenrir (Gemini key not in this environment).
+
+## 2026-12-14 11:10 ep02 delivered
+- Final: /mnt/project-files/engine3d-survival/the-last-minute-ep02-earthquake-40-floors-up.mp4 (47.9 s, 1080x1920, 1437 frames, -15 LUFS). Video and audio streams match the checked file (container bytes differ after upload; streams md5 identical).
+- QA passed: 0 safe-area fails, no overlay over captions, caption onsets within 0.035 s of the voice, contact sheets from the final file read fine.
+- Not verified: how it sounds (I can't hear) and how the camera shake feels.
+- Extras in engine3d-survival/ep02/: CREDITS.md (music credit must go in the description), sound-cues.json, contact sheets, code/.
+- Next if he asks: Gemini voice redo needs the key in this environment's settings.
+
+## 2026-12-14 20:25 ep03 progress (lost in the forest at night)
+- Asked 19:23 (relayed): best sounds (animals, crickets), most real atmosphere, best character, see how far voice direction goes.
+- Code in /root/e3d/ep03 (forest.py, hiker.py, shots.py, ui3.py, audio3.py, render.py, qa.py, voice.py); copy to engine3d-survival/ep03/code at delivery.
+- Freesound job sfx-forest-01 pushed to animation-studio (98 CC0 sounds added, library 357).
+- Mix: 60 cues, voice ~21 dB over the bed, -15 LUFS; music Unseen Horrors + Lightless Dawn (CC BY). CREDITS drafted at /root/e3d/ep03/deliver/CREDITS.md.
+- Render running in 2 halves (slow: ~13 s/frame A, ~6.6 s/frame B). Next: concat, mux, qa.py, sheets, deliver, report.
+- Voice direction: per-line speed and pauses, pitch by resampling, hush lines with breath layer, punch saturation. Kokoro has no true whisper or emotion control.
+
+## 2026-12-14 21:45 ep03 delivered
+- Final: engine3d-survival/the-last-minute-ep03-lost-in-the-forest-at-night.mp4 (56.25 s, 1080x1920, 28.1 MB, -15.1 LUFS, peak -1.2). Streams md5 match the checked file.
+- QA: 0 safe-area fails, no overlay on captions, caption onsets median 0.015 s, max 0.10 s. Search circle re-rendered (26.3-29.45 s) so it stays inside the frame; seams checked.
+- Extras: ep03/CREDITS.md (2 Kevin MacLeod CC BY credits for the description), sound-cues.json, sheets/, code/.
+- Not verified: sound by ear, motion feel.
+
+## 2026-12-14 22:10 ep03 ElevenLabs redo (he said "Redo with ElevenLabs")
+- Generated 1 take: eleven_v4, voice David - Deep, Cinematic, Documentary (rSLmFOTRq9g87aTxSUr6), 1,207 credits of 10,000 (free plan). 64.8 s (old Kokoro 55.8 s). Script with tags: /root/e3d/ep03/el_script.txt. ElevenLabs flow Pg3YG0KDpONbvd1Udsoi, node AbofL5lu5vy4p48fYOpM, generation iMt648mlhzL523kh6BP6.
+- BLOCKED: elevenlabsusercontent.com is refused by this environment's network (403), so I can't download the mp3. Asked him to attach the mp3 in the chat (lands in uploads/hearth) or allow that host. Do NOT generate again (spends credits).
+- Plan once the file is here: Scribe word times on the flow (generation id above), trim long pauses, warp the video timeline word-by-word (new word onset -> old word onset) so captions stay exact, remap audio cues, rerender, QA, save as ...-v2.mp4, add ElevenLabs line to CREDITS.md.
+
+## 2026-12-15 moved to 3D-series + voice engine test
+- Repo preciousbearing-dot/3D-series (public) is now the workspace. Copied from animation-studio branch series-3d (f316660) plus the 63 sounds and 3 music tracks the episodes use. Paths made relative (work/, models/kokoro/); gl.py picks EGL on Linux, the system GL on Windows/macOS. Checked: all 3 episodes render frames 300-302 and ep02/ep03 sound mixes rebuild from the new layout.
+- studio/ brought from animation-studio (branch claude/project-thread-7ej6vy): qa.py (Gemini listens/watches), lib.py, align.py; adapted to one narrator. New: tts.py (Gemini 3.8 Flash TTS with per-line style, Speechify Simba 3.5 with SSML rate/pitch/pauses: Simba 3.x has no emotion control), voice_test.py, Actions workflow voice-test.yml (secrets GEMINI_API_KEY, SPEECHIFY).
+- Voice test vt01 (rip current script, 11 directed lines). Gemini voices Algenib, Charon, Orus; Speechify top 3 male voices by description.
+- Next: Precious listens and picks the engine/voice; then a new episode from NICHE.md. Old series-3d branch in animation-studio to be deleted only after he confirms.

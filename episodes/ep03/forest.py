@@ -1,0 +1,264 @@
+"""Ep03 world: night forest on a heightfield, procedural trees (bark + alpha leaf cards that cast moon
+shadows), ferns, rocks, logs, a stream that ends at a cliff, an owl and a deer."""
+import os, sys
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+WORK = os.environ.get('E3D_WORK', os.path.join(ROOT, 'work'))
+KOKORO = os.environ.get('KOKORO_DIR', os.path.join(ROOT, 'models', 'kokoro'))
+import numpy as np, sys
+sys.path.insert(0, ROOT)
+from engine3d import geo
+from engine3d.gl import Mat
+from engine3d.mathx import T, S, Rx, Ry, Rz, chain, norm
+import tex as TX
+# ---------------------------------------------------------------- terrain
+def _h2(x, z, s):
+    return np.sin(x * 1.7 * s + 1.3) * np.sin(z * 1.3 * s + .7) + .5 * np.sin(x * 3.1 * s + z * 2.3 * s + 2.1) + .25 * np.sin(x * 6.7 * s - z * 5.9 * s)
+STREAM_X = -9.0; CLIFF_Z = -14.0
+def height(x, z):
+    x = np.asarray(x, float); z = np.asarray(z, float)
+    h = .22 * _h2(x, z, .18) + .08 * _h2(x + 3, z - 5, .6) + .02 * _h2(x, z, 2.3)
+    h = h + .015 * (x + 9)                                   # slopes gently down toward the stream
+    d = np.abs(x - STREAM_X - .6 * np.sin(z * .25))
+    ch = np.clip(1 - (d - 1.0) / 1.4, 0, 1); ch = ch * ch * (3 - 2 * ch)
+    h = h * (1 - ch) + (-.62 + .04 * _h2(x, z, 2)) * ch       # channel
+    cl = np.clip((CLIFF_Z - z) / .9, 0, 1) * np.clip(1 - (np.abs(x - STREAM_X) - 9) / 3, 0, 1)
+    h = h * (1 - cl) - 8.5 * cl ** 1.5 + .4 * cl * _h2(x * 2, z * 2, 1.2)
+    # hero hollow: flatten around the sitting tree
+    hb = np.exp(-((x) ** 2 + (z + .4) ** 2) / 3.0); h = h * (1 - hb) + .0 * hb
+    return h
+def terrain_mesh(x0, x1, z0, z1, n):
+    xs = np.linspace(x0, x1, n + 1); zs = np.linspace(z0, z1, n + 1); X, Z = np.meshgrid(xs, zs); Y = height(X, Z)
+    P = np.stack([X, Y, Z], -1).reshape(-1, 3); e = .05
+    nx = height(X - e, Z) - height(X + e, Z); nz = height(X, Z - e) - height(X, Z + e)
+    N = np.stack([nx, np.full_like(nx, 2 * e), nz], -1).reshape(-1, 3); N /= np.linalg.norm(N, axis=1, keepdims=True)
+    UV = np.stack([X, Z], -1).reshape(-1, 2) * .25
+    return geo._pack(P, N, UV, geo.grid_faces(n, n))
+# ---------------------------------------------------------------- stream + waterfall
+WATER_Y = -.53
+def stream_x(z): return STREAM_X + .6 * np.sin(np.asarray(z, float) * .25)
+def stream_mesh():
+    zs = np.linspace(30, CLIFF_Z + .02, 160); us = np.linspace(-1, 1, 9)
+    Z, U = np.meshgrid(zs, us, indexing='ij'); X = stream_x(Z) + U * 1.12
+    Y = np.full_like(X, WATER_Y) + .012 * np.sin(Z * 3.1 + U * 2) 
+    P = np.stack([X, Y, Z], -1).reshape(-1, 3); N = np.tile([0, 1, 0], (len(P), 1)).astype(float)
+    UV = np.stack([U, Z * .3], -1).reshape(-1, 2)
+    return geo._pack(P, N, UV, geo.grid_faces(8, 159))
+def fall_mesh():
+    vs = np.linspace(0, 1, 40); us = np.linspace(-1, 1, 9); V, U = np.meshgrid(vs, us, indexing='ij')
+    z0 = CLIFF_Z + .02; zz = z0 - 1.6 * V ** 1.6 - .25 * V; yy = WATER_Y - 8.3 * V ** 1.15
+    X = stream_x(z0) + U * (1.0 + .5 * V)
+    P = np.stack([X, yy, zz], -1).reshape(-1, 3); N = np.tile([0, .3, 1], (len(P), 1)).astype(float); N /= np.linalg.norm(N[0])
+    UV = np.stack([U, V * 4], -1).reshape(-1, 2)
+    return geo._pack(P, N, UV, geo.grid_faces(8, 39))
+def pool_mesh():
+    m = geo.plane(9, 7, 8, 8); m[:, 0] += stream_x(CLIFF_Z); m[:, 1] += -8.45; m[:, 2] += CLIFF_Z - 4.5; return m
+# ---------------------------------------------------------------- materials
+M = dict(
+    ground=Mat((.2, .145, .095), .9, wrap=.25, pat=7, patP=(1.0, .7, 1, 1), pat2=(.08, .1, .05)),
+    bank=Mat((.16, .13, .10), .8, wrap=.2, pat=7, patP=(1.6, .4, 1, 1), pat2=(.07, .09, .05)),
+    bark=Mat((.17, .125, .085), .9, wrap=.2, pat=8, patP=(1.4, .5, 3.0, 1), pat2=(.07, .10, .045)),
+    barkD=Mat((.15, .13, .115), .9, wrap=.2, pat=8, patP=(1.6, .2, 3.2, 1), pat2=(.1, .1, .09)),
+    rock=Mat((.15, .15, .145), .8, wrap=.2, pat=9, patP=(2.0, .8, 1, 1), pat2=(.12, .2, .07)),
+    stick=Mat((.14, .1, .07), .9, wrap=.3),
+    water=Mat((.012, .02, .03), .05, wrap=.1, shadow=False),
+    fall=Mat((.25, .3, .36), .3, wrap=.6, emis=(.05, .07, .1), alpha=.55, shadow=False),
+)
+def register(R):
+    lt = [R.texture('leafA', TX.to_lin(TX.leaves(1))), R.texture('leafB', TX.to_lin(TX.leaves(7, hue=1))), R.texture('fern', TX.to_lin(TX.fern()))]
+    M['leafA'] = Mat((1, 1, 1), .7, wrap=.7, tex=lt[0], atest=.5); M['leafB'] = Mat((1, 1, 1), .7, wrap=.7, tex=lt[1], atest=.5)
+    M['fern'] = Mat((1, 1, 1), .65, wrap=.75, tex=lt[2], atest=.5)
+    R.mesh('terrain', lambda: terrain_mesh(-34, 34, -40, 34, 240))
+    R.mesh('rock', rock_mesh); R.mesh('fernM', fern_mesh); R.mesh('bushM', bush_mesh); R.mesh('log', log_mesh)
+    R.mesh('torus', lambda: geo.torus(1, .25, 40, 12)); R.mesh('stickM', lambda: geo.cylinder(1, 1, 6)); R.mesh('waterfallLip', lambda: geo.plane(1, 1, 4, 4))
+    R.mesh('stream', stream_mesh); R.mesh('fallM', fall_mesh); R.mesh('pool', pool_mesh)
+    for i, spec in enumerate(TREES):
+        R.mesh('trunk%d' % i, lambda s=spec: tree_mesh(s)[0]); R.mesh('leaves%d' % i, lambda s=spec: tree_mesh(s)[1])
+# ---------------------------------------------------------------- trees
+TREES = [dict(seed=s, h=h, r=r, crown=c, dead=d) for s, h, r, c, d in
+         [(1, 15, .34, 1.0, 0), (2, 13, .27, .9, 0), (3, 17, .42, 1.1, 0), (4, 11, .2, .8, 0), (5, 14, .3, 1.0, 0), (6, 10, .24, .0, 1), (7, 16, .38, 1.0, 0),
+          (8, 4.2, .07, 1.0, 0), (9, 5.5, .09, 1.1, 0)]]
+UNDER_T = (7, 8)
+_tree_cache = {}
+def _tube(path, rad, n=14):
+    """swept tube along polyline with per-point radius, uv: u around, v along length."""
+    P = []; N = []; UV = []; L = 0
+    for i, p in enumerate(path):
+        d = path[min(i + 1, len(path) - 1)] - path[max(i - 1, 0)]; d = norm(d)
+        a = norm(np.cross(d, (0, 0, 1) if abs(d[2]) < .9 else (1, 0, 0))); b = np.cross(d, a)
+        if i: L += np.linalg.norm(path[i] - path[i - 1])
+        for k in range(n + 1):
+            t = k / n * 2 * np.pi; nn = a * np.cos(t) + b * np.sin(t)
+            wob = 1 + .06 * np.sin(t * 5 + i * .7) + .04 * np.sin(t * 9 + i * 1.3)
+            P.append(p + nn * rad[i] * wob); N.append(nn); UV.append((k / n, L))
+    P, N, UV = map(np.array, (P, N, UV))
+    tr = geo.grid_faces(n, len(path) - 1)[:, [0, 2, 1]]
+    return geo._pack(P, N, UV, tr)
+def tree_mesh(sp):
+    key = sp['seed']
+    if key in _tree_cache: return _tree_cache[key]
+    rng = np.random.default_rng(sp['seed'] * 13 + 5); H, R0 = sp['h'], sp['r']
+    ys = np.linspace(-.3, H, 26); lean = rng.normal(0, .025, 2)
+    path = np.stack([lean[0] * ys + .15 * np.sin(ys * .4 + rng.uniform(0, 6)), ys, lean[1] * ys + .15 * np.sin(ys * .33 + rng.uniform(0, 6))], -1)
+    rad = R0 * (1 - .75 * (ys / H)) + R0 * .9 * np.exp(-np.maximum(ys, 0) / .35)   # root flare
+    parts = [_tube(path, rad, 16)]
+    # root buttresses
+    for k in range(5):
+        a = k / 5 * 6.283 + rng.uniform(-.3, .3); d = np.array([np.cos(a), 0, np.sin(a)])
+        rp = np.array([d * R0 * .5 + np.array([0, .45, 0]), d * (R0 + .25) + np.array([0, .12, 0]), d * (R0 + .6) + np.array([0, -.02, 0]), d * (R0 + .95) + np.array([0, -.15, 0])])
+        parts.append(_tube(rp, np.array([R0 * .5, R0 * .38, R0 * .2, .03]), 8))
+    leaf_q = []
+    nb = 9 if not sp['dead'] else 6
+    for b in range(nb):
+        y0 = H * rng.uniform(.42, .92) if not sp['dead'] else H * rng.uniform(.4, .95)
+        if H < 7: y0 = H * rng.uniform(.3, .85)
+        i0 = int(np.searchsorted(ys, y0)); base = path[min(i0, len(path) - 1)]
+        a = rng.uniform(0, 6.283); up = rng.uniform(.35, .8); L = rng.uniform(2.2, 4.2) * (1.1 - y0 / H * .5) * (.45 if H < 7 else 1)
+        dr = norm(np.array([np.cos(a), up, np.sin(a)])); m = 7
+        bp = np.array([base + dr * L * t + np.array([0, -.25 * np.sin(np.pi * t) * L * .2, 0]) for t in np.linspace(0, 1, m)])
+        br = np.linspace(R0 * .42 * (1 - y0 / H * .6), .025, m)
+        parts.append(_tube(bp, br, 8))
+        # twigs
+        for tw in range(3):
+            t = rng.uniform(.4, .9); p0 = bp[int(t * (m - 1))]; d2 = norm(dr + rng.normal(0, .6, 3)); l2 = L * .35
+            parts.append(_tube(np.array([p0, p0 + d2 * l2 * .5, p0 + d2 * l2]), np.array([.035, .02, .008]), 5))
+            if not sp['dead']: leaf_q.append((p0 + d2 * l2 * .7, 1.3))
+        if not sp['dead']: leaf_q.append((bp[-1], 1.8)); leaf_q.append((bp[m // 2] + np.array([0, .3, 0]), 1.4))
+    if not sp['dead']: leaf_q.append((path[-1], 2.2))
+    trunk = geo.merge(*parts)
+    lv = []
+    quad = geo.quad_xy(1, 1)
+    for c, rad_c in leaf_q:
+        nq = int(rad_c * 30 * sp['crown'])
+        for _ in range(nq):
+            p = c + rng.normal(0, 1, 3) * np.array([rad_c, rad_c * .55, rad_c]) * .55
+            s = rng.uniform(.7, 1.25)
+            Mq = chain(T(*p), Ry(rng.uniform(0, 6.283)), Rx(rng.uniform(-1.3, 1.3)), Rz(rng.uniform(0, 6.283)), S(s))
+            q = geo.transform(quad, Mq); nrm = norm(p - c + np.array([0, .4, 0])); q[:, 3:6] = q[:, 3:6] * .3 + nrm * .7   # rounder crown shading
+            q[:, 3:6] /= np.linalg.norm(q[:, 3:6], axis=1, keepdims=True); lv.append(q)
+    leaves = geo.merge(*lv) if lv else geo.transform(quad, S(.001))
+    _tree_cache[key] = (trunk, leaves); return trunk, leaves
+# ---------------------------------------------------------------- small things
+def rock_mesh():
+    s = geo.sphere(1, 22, 14); p = s[:, :3]; rng = np.random.default_rng(3)
+    k = np.array([rng.normal(0, 1, 3) for _ in range(6)])
+    f = 1 + sum(.12 * np.sin(p @ kk * 2.5 + i) for i, kk in enumerate(k)); p *= f[:, None]; p[:, 1] = np.where(p[:, 1] < -.2, -.2 + (p[:, 1] + .2) * .2, p[:, 1])
+    s[:, :3] = p; return s
+def fern_mesh():
+    rng = np.random.default_rng(9); out = []; q = geo.plane(1, 1, 8, 1)  # along x 0..1 after shift
+    for i in range(9):
+        m = q.copy(); x = m[:, 0] + .5; w = m[:, 2]
+        L = rng.uniform(.55, .85); arch = rng.uniform(.25, .45)
+        m[:, 0] = x * L; m[:, 2] = w * .32; m[:, 1] = np.sin(x * np.pi * .65) * arch * L - x * x * .15
+        m[:, 3:6] = (0, 1, 0); m[:, 6] = x; m[:, 7] = m[:, 7]
+        out.append(geo.transform(m, chain(Ry(i / 9 * 6.283 + rng.uniform(-.2, .2)), Rz(rng.uniform(.0, .25)))))
+    return geo.merge(*out)
+def bush_mesh():
+    rng = np.random.default_rng(4); quad = geo.quad_xy(1, 1); lv = []
+    for _ in range(120):
+        p = rng.normal(0, 1, 3) * np.array([.55, .35, .55]); p[1] = abs(p[1]) + .15
+        q = geo.transform(quad, chain(T(*p), Ry(rng.uniform(0, 6.3)), Rx(rng.uniform(-1, 1)), S(rng.uniform(.35, .55))))
+        n = norm(p - np.array([0, -.2, 0])); q[:, 3:6] = q[:, 3:6] * .3 + n * .7; q[:, 3:6] /= np.linalg.norm(q[:, 3:6], axis=1, keepdims=True); lv.append(q)
+    return geo.merge(*lv)
+def log_mesh():
+    path = np.array([[x, .03 * np.sin(x * 2), .05 * np.sin(x * 1.3)] for x in np.linspace(-2, 2, 12)])
+    return _tube(path, np.full(12, .22) * (1 - .1 * np.linspace(0, 1, 12)), 12)
+# ---------------------------------------------------------------- layout
+CLEAR = [(-3.5, 7.5, -7.6, -2.6), (-.5, 3.5, 4.0, 8.5), (-7.5, -1.5, .6, 4.2)]   # x0,x1,z0,z1 kept free of undergrowth for camera moves
+def _clear(x, z): return any(a <= x <= b and c <= z <= d for a, b, c, d in CLEAR)
+HERO_TREE = (0.0, -1.05)          # trunk the hero sits against (tree type 3)
+def _scatter(seed=21):
+    rng = np.random.default_rng(seed); pts = []
+    while len(pts) < 120:
+        x, z = rng.uniform(-32, 32), rng.uniform(-38, 32)
+        if abs(x - STREAM_X) < 2.6 or (z < CLIFF_Z + 1.2 and abs(x - STREAM_X) < 11): continue
+        if (x ** 2 + (z - 1.5) ** 2) < 2.6 ** 2: continue                 # hero clearing (open toward +z)
+        if all((x - a) ** 2 + (z - b) ** 2 > 3.6 ** 2 for a, b, _ in pts): pts.append((x, z, int(rng.integers(0, 7))))
+    pts = [(x, z, k if k not in (2, 5) else 0) for x, z, k in pts]
+    for i in range(260):   # understory saplings fill the mid-ground
+        x, z = rng.uniform(-30, 30), rng.uniform(-36, 30)
+        if _clear(x, z): continue
+        if abs(x - STREAM_X) < 2.2 or (z < CLIFF_Z + 1.2 and abs(x - STREAM_X) < 11) or (x ** 2 + (z - 2) ** 2) < 3.2 ** 2: continue
+        if all((x - a) ** 2 + (z - b) ** 2 > 1.0 for a, b, _ in pts): pts.append((x, z, UNDER_T[i % 2]))
+    pts.append((HERO_TREE[0], HERO_TREE[1], 2))
+    pts.append((1.6, 6.5, 5))   # dead tree, owl branch, in the gap toward the moon
+    return pts
+TREE_POS = _scatter()
+def _under(seed=5):
+    rng = np.random.default_rng(seed); ferns = []; bushes = []; rocks = []; sticks = []; logs = []
+    for i in range(520):
+        x, z = rng.uniform(-28, 28), rng.uniform(-34, 28)
+        if abs(x - STREAM_X) < 1.5 or z < CLIFF_Z + .5 and abs(x - STREAM_X) < 11: continue
+        if x * x + (z - .6) ** 2 < 1.3 ** 2 or _clear(x, z): continue
+        r = rng.random()
+        if r < .55: ferns.append((x, z, rng.uniform(.7, 1.4)))
+        elif r < .75: bushes.append((x, z, rng.uniform(.7, 1.5)))
+        elif r < .87: rocks.append((x, z, rng.uniform(.12, .55)))
+        else: sticks.append((x, z, rng.uniform(0, 6.3), rng.uniform(.4, 1.2)))
+    logs = [(2.6, 3.2, .4), (-4.5, 6.0, 1.9), (5.5, -2.0, 2.6), (-2.2, 11.0, .9)]
+    # stream-side rocks and ferns along the bank
+    for z in np.linspace(-13, 18, 26):
+        for sgn in (1, -1):
+            xb = STREAM_X + .6 * np.sin(z * .25) + sgn * rng.uniform(1.0, 1.6)
+            rocks.append((xb, z + rng.uniform(-.5, .5), rng.uniform(.15, .45)))
+            if rng.random() < .6: ferns.append((xb + sgn * rng.uniform(.4, 1.2), z, rng.uniform(.6, 1.1)))
+    return ferns, bushes, rocks, sticks, logs
+FERNS, BUSHES, ROCKS, STICKS, LOGS = _under()
+def inst(lst, ysh=0.0):
+    a = np.zeros((len(lst), 8), 'f4')
+    for i, (x, z, s) in enumerate(lst): a[i, :4] = (x, height(x, z) + ysh * s, z, s); a[i, 4:] = (1, 1, 1, 1)
+    return a
+_STATIC = None
+def static_items(near=None, rad=60., water=True, noleaf=None):
+    """near=(x,z): drop things farther than rad (speed)."""
+    def ok(x, z): return near is None or (x - near[0]) ** 2 + (z - near[1]) ** 2 < rad * rad
+    it = [('terrain', np.eye(4), M['ground'])]
+    if water: it += [('stream', np.eye(4), M['water']), ('fallM', np.eye(4), M['fall']), ('pool', np.eye(4), M['water'])]
+    for x, z, k in TREE_POS:
+        if not ok(x, z): continue
+        y = height(x, z); Mt = chain(T(x, y, z), Ry((x * 7.1 + z * 3.3) % 6.283))
+        it.append(('trunk%d' % k, Mt, M['barkD'] if TREES[k]['dead'] else M['bark']))
+        if k in UNDER_T and near is not None and (x - near[0]) ** 2 + (z - near[1]) ** 2 > 28 ** 2: continue
+        if noleaf is not None and (x - noleaf[0]) ** 2 + (z - noleaf[1]) ** 2 < noleaf[2] ** 2: continue
+        if not TREES[k]['dead']: it.append(('leaves%d' % k, Mt, M['leafA'] if k % 2 else M['leafB']))
+    f = [p for p in FERNS if ok(p[0], p[1])]; b = [p for p in BUSHES if ok(p[0], p[1])]; r = [p for p in ROCKS if ok(p[0], p[1])]
+    it.append(('fernM', np.eye(4), M['fern'], inst(f)))
+    it.append(('bushM', np.eye(4), M['leafA'], inst(b, -.05)))
+    it.append(('rock', np.eye(4), M['rock'], inst(r, .1)))
+    for x, z, a, L in STICKS:
+        if ok(x, z): it.append(('stickM', chain(T(x, height(x, z) + .02, z), Ry(a), Rz(1.5708), S(.025, L, .025)), M['stick']))
+    for x, z, a in LOGS:
+        if ok(x, z): it.append(('log', chain(T(x, height(x, z) + .14, z), Ry(a)), M['bark']))
+    return it
+# ---------------------------------------------------------------- creatures
+def owl_items(P, look=0.0, blink=0.0, mats=None):
+    mb = Mat((.30, .24, .18), .9, wrap=.4); mf = Mat((.55, .48, .38), .9, wrap=.4); me = Mat((1, .75, .2), .2, emis=(1.6, 1.0, .25), shadow=False)
+    it = [('sph', P @ chain(T(0, .14, 0), S(.11, .16, .1)), mb), ('sph', P @ chain(T(0, .13, .04), S(.085, .12, .07)), mf)]
+    H = P @ chain(T(0, .31, 0), Ry(look))
+    it += [('sph', H @ S(.09, .08, .085), mb), ('sph', H @ chain(T(0, -.005, .05), S(.072, .06, .04)), mf)]
+    for sx in (1, -1):
+        it.append(('cone', H @ chain(T(sx * .05, .06, 0), Rz(-sx * .35), S(.022, .07, .022)), mb))
+        it.append(('sph', H @ chain(T(sx * .03, .005, .085), S(.017, .017 * (1 - blink) + .001, .01)), me))
+        it.append(('sph', P @ chain(T(sx * .03, -.03, .03), S(.012, .03, .012)), Mat((.2, .17, .1), .6)))
+    it.append(('cone', H @ chain(T(0, -.02, .085), Rx(1.9), S(.012, .03, .012)), Mat((.25, .22, .15), .5)))
+    return it
+def deer_items(P, ph=0.0, moving=0.0, head_up=1.0, eyes=1.0):
+    """P: root at hips height 0 (ground), +z forward. ph: walk cycle phase."""
+    c = Mat((.36, .25, .16), .85, wrap=.45); cb = Mat((.62, .54, .44), .85, wrap=.45); dk = Mat((.06, .05, .045), .6)
+    ey = Mat((.9, .95, .75), .2, emis=(2.8 * eyes, 3.2 * eyes, 2.0 * eyes), shadow=False)
+    it = [('sph', P @ chain(T(0, .95, 0), S(.2, .22, .55)), c), ('sph', P @ chain(T(0, .9, -.03), S(.16, .16, .45)), cb),
+          ('sph', P @ chain(T(0, 1.04, -.5), S(.09, .07, .08)), cb)]   # body, belly, tail
+    nk = P @ chain(T(0, 1.12, .42), Rx(-.75 * head_up - .2 * (1 - head_up)))
+    it.append(('cyl', nk @ S(.085, .45, .1), c))
+    Hh = nk @ chain(T(0, .47, 0), Rx(1.1 + .6 * (1 - head_up)))
+    it += [('sph', Hh @ chain(T(0, 0, .06), S(.075, .085, .15)), c), ('sph', Hh @ chain(T(0, -.02, .19), S(.045, .045, .05)), dk)]
+    for sx in (1, -1):
+        it.append(('sph', Hh @ chain(T(sx * .085, .07, -.02), Rz(-sx * .6), S(.03, .085, .018)), c))
+        it.append(('sph', Hh @ chain(T(sx * .052, .03, .1), S(.016)), ey))
+    for i, (lx, lz, off) in enumerate(((.12, .38, 0), (-.12, .38, .5), (.12, -.38, .5), (-.12, -.38, 0))):
+        sw = np.sin(2 * np.pi * (ph + off)) * .45 * moving; lift = max(0, np.cos(2 * np.pi * (ph + off))) * .12 * moving
+        top = P @ np.array([lx, .88, lz, 1]); kn = top[:3] + (P[:3, :3] @ np.array([0, -.45, np.sin(sw) * .45]))
+        ft = kn + P[:3, :3] @ np.array([0, -.43 + lift, np.sin(sw) * .2 + (.05 if lz < 0 else 0)])
+        from models import seg_cap
+        it += seg_cap(top[:3], kn, .045, c, r2=.032) + seg_cap(kn, ft, .028, c, r2=.02)
+        it.append(('sph', chain(T(*ft), S(.028, .035, .04)), dk))
+    return it

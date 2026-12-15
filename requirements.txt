@@ -1,0 +1,7 @@
+moderngl
+pillow
+numpy
+scipy
+soundfile
+kokoro-onnx
+sherpa-onnx

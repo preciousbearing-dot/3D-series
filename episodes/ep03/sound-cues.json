@@ -1,0 +1,482 @@
+[
+ {
+  "t": 0.0,
+  "dur": 56.25,
+  "id": 662095,
+  "name": "amb_forest_night.wav",
+  "gain": -13,
+  "cause": "night forest air: crickets and insects all around him (whole film)"
+ },
+ {
+  "t": 0.0,
+  "dur": 33.02,
+  "id": 587911,
+  "name": "Country night.wav",
+  "gain": -21,
+  "cause": "second cricket layer, wider and further away"
+ },
+ {
+  "t": 0.0,
+  "dur": 33.11,
+  "id": 378725,
+  "name": "Leaves Rustling in Wind - Zoom H6.wav",
+  "gain": -20,
+  "cause": "wind moving the leaves overhead; louder when the camera rises into the canopy (S6b, S12)"
+ },
+ {
+  "t": 16.85,
+  "dur": 2.3,
+  "id": 588179,
+  "name": "Mountain River 001.wav",
+  "gain": -15,
+  "cause": "the stream beside him as he walks the bank (S5)"
+ },
+ {
+  "t": 16.85,
+  "dur": 4.75,
+  "id": 348826,
+  "name": "Waterfall - Reflected from Cave Wall",
+  "gain": -13,
+  "cause": "waterfall ahead, growing as he nears the cliff; full on the cliff shot (S5b)"
+ },
+ {
+  "t": 19.0,
+  "dur": 2.6,
+  "id": 178734,
+  "name": "Rushing River Water.aif",
+  "gain": -19,
+  "cause": "white water at the foot of the falls (S5b)"
+ },
+ {
+  "t": 3.82,
+  "dur": 0.63,
+  "id": 164472,
+  "name": "Crack of branch 3.wav",
+  "gain": -12,
+  "cause": "branch cracks where the eyeshine appears in the trees (S2)"
+ },
+ {
+  "t": 4.17,
+  "dur": 1.0,
+  "id": 354103,
+  "name": "few small branches snapping, close up, high frequency,H6.wav",
+  "gain": -24,
+  "cause": "small twigs settle after the crack (S2)"
+ },
+ {
+  "t": 11.17,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -16.2,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 11.64,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -15.0,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 12.12,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -13.8,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 12.6,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -16.2,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 13.07,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -15.0,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 13.55,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -13.8,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 14.03,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -16.2,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 14.5,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -15.0,
+  "cause": "his boots on dry leaves (S4 walk)"
+ },
+ {
+  "t": 14.94,
+  "dur": 0.52,
+  "id": 452570,
+  "name": "branch breaking forest twig snap crunch.wav",
+  "gain": -13,
+  "cause": "his boot catches the root and snaps a twig (S4b)"
+ },
+ {
+  "t": 15.34,
+  "dur": 1.37,
+  "id": 346692,
+  "name": "Body fall_04.wav",
+  "gain": -12,
+  "cause": "he hits the forest floor (S4c)"
+ },
+ {
+  "t": 15.36,
+  "dur": 1.17,
+  "id": 106130,
+  "name": "leafpilehit.wav",
+  "gain": -13,
+  "cause": "leaves scatter as he lands (S4c)"
+ },
+ {
+  "t": 15.76,
+  "dur": 0.9,
+  "id": 106131,
+  "name": "leafrustle.wav",
+  "gain": -22,
+  "cause": "leaves settle around him on the ground"
+ },
+ {
+  "t": 17.08,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -18.2,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 17.58,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -17.0,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 18.08,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -15.8,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 18.58,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -18.2,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 19.08,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -17.0,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 19.58,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -15.8,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 20.08,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -18.2,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 20.58,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -17.0,
+  "cause": "his steps along the stream bank (S5)"
+ },
+ {
+  "t": 20.75,
+  "dur": 1.8,
+  "id": 488660,
+  "name": "Tumbling Rocks",
+  "gain": -21,
+  "cause": "pebbles break off the edge and drop into the falls (S5b)"
+ },
+ {
+  "t": 21.75,
+  "dur": 0.48,
+  "id": 789038,
+  "name": "Fabric_Foley_1",
+  "gain": -14,
+  "cause": "jacket rustles as he lowers himself (S6)"
+ },
+ {
+  "t": 22.55,
+  "dur": 1.57,
+  "id": 346695,
+  "name": "Body fall_01.wav",
+  "gain": -19,
+  "cause": "his back and pack settle against the trunk (S6)"
+ },
+ {
+  "t": 22.6,
+  "dur": 0.8,
+  "id": 106131,
+  "name": "leafrustle.wav",
+  "gain": -22,
+  "cause": "leaves under him as he sits"
+ },
+ {
+  "t": 30.1,
+  "dur": 0.25,
+  "id": 335241,
+  "name": "Smartphone Button Click.wav",
+  "gain": -13,
+  "cause": "he taps the torch button, light dies (S7)"
+ },
+ {
+  "t": 32.95,
+  "dur": 1.25,
+  "id": 450214,
+  "name": "Tawny Owl in Molkom, Sweden.",
+  "gain": -11,
+  "cause": "the owl on the dead branch hoots (S7b)"
+ },
+ {
+  "t": 34.4,
+  "dur": 0.75,
+  "id": 450214,
+  "name": "Tawny Owl in Molkom, Sweden.",
+  "gain": -16,
+  "cause": "the owl hoots again (S7b)"
+ },
+ {
+  "t": 35.78,
+  "dur": 0.25,
+  "id": 335241,
+  "name": "Smartphone Button Click.wav",
+  "gain": -14,
+  "cause": "his thumb taps Send on the screen (S8)"
+ },
+ {
+  "t": 36.45,
+  "dur": 0.6,
+  "id": 760370,
+  "name": "Message Sent",
+  "gain": -17,
+  "cause": "message sent sound as the screen turns green (S8)"
+ },
+ {
+  "t": 38.3,
+  "dur": 0.9,
+  "id": 106131,
+  "name": "leafrustle.wav",
+  "gain": -14,
+  "cause": "he sweeps an armful of leaves onto the pile (S9)"
+ },
+ {
+  "t": 38.8,
+  "dur": 0.9,
+  "id": 106130,
+  "name": "leafpilehit.wav",
+  "gain": -15,
+  "cause": "he sweeps an armful of leaves onto the pile (S9)"
+ },
+ {
+  "t": 39.3,
+  "dur": 0.9,
+  "id": 106131,
+  "name": "leafrustle.wav",
+  "gain": -14,
+  "cause": "he sweeps an armful of leaves onto the pile (S9)"
+ },
+ {
+  "t": 39.75,
+  "dur": 0.9,
+  "id": 106130,
+  "name": "leafpilehit.wav",
+  "gain": -15,
+  "cause": "he sweeps an armful of leaves onto the pile (S9)"
+ },
+ {
+  "t": 39.72,
+  "dur": 0.48,
+  "id": 789038,
+  "name": "Fabric_Foley_1",
+  "gain": -15,
+  "cause": "he sits down on the bag (S9)"
+ },
+ {
+  "t": 40.07,
+  "dur": 1.17,
+  "id": 106130,
+  "name": "leafpilehit.wav",
+  "gain": -18,
+  "cause": "the leaf pile crunches under the bag"
+ },
+ {
+  "t": 39.0,
+  "dur": 1.2,
+  "id": 554906,
+  "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+  "gain": -27,
+  "cause": "his slow cold exhale, the visible breath cloud (S9)"
+ },
+ {
+  "t": 41.6,
+  "dur": 1.2,
+  "id": 554906,
+  "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+  "gain": -27,
+  "cause": "his slow cold exhale, the visible breath cloud (S9)"
+ },
+ {
+  "t": 42.89,
+  "dur": 1.1,
+  "id": 354103,
+  "name": "few small branches snapping, close up, high frequency,H6.wav",
+  "gain": -15,
+  "cause": "twigs snap off in the dark where the eyes appear (S10)"
+ },
+ {
+  "t": 43.34,
+  "dur": 0.7,
+  "id": 554906,
+  "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+  "gain": -22,
+  "cause": "his sharp breath as he turns to the sound (S10)"
+ },
+ {
+  "t": 44.73,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -25.2,
+  "cause": "deer steps out onto the leaves (S10)"
+ },
+ {
+  "t": 45.28,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -24.0,
+  "cause": "deer steps out onto the leaves (S10)"
+ },
+ {
+  "t": 45.83,
+  "dur": 0.42,
+  "id": 744710,
+  "name": "Forest_footsteps_6x",
+  "gain": -22.8,
+  "cause": "deer steps out onto the leaves (S10)"
+ },
+ {
+  "t": 46.55,
+  "dur": 0.52,
+  "id": 452570,
+  "name": "branch breaking forest twig snap crunch.wav",
+  "gain": -14,
+  "cause": "deer bolts, snapping a twig (S10)"
+ },
+ {
+  "t": 46.6,
+  "dur": 1.3,
+  "id": 825209,
+  "name": "Dog Zoomies Runby in Forest",
+  "gain": -16,
+  "cause": "deer bounds away through the leaves, fading (S10)"
+ },
+ {
+  "t": 48.77,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -13,
+  "cause": "he blows the whistle, one blast (S11)"
+ },
+ {
+  "t": 48.98,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -30,
+  "cause": "the blast echoes back off the trees"
+ },
+ {
+  "t": 49.35,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -13,
+  "cause": "he blows the whistle, one blast (S11)"
+ },
+ {
+  "t": 49.56,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -30,
+  "cause": "the blast echoes back off the trees"
+ },
+ {
+  "t": 49.93,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -13,
+  "cause": "he blows the whistle, one blast (S11)"
+ },
+ {
+  "t": 50.14,
+  "dur": 0.26,
+  "id": 538422,
+  "name": "Referee whistle sound.wav",
+  "gain": -30,
+  "cause": "the blast echoes back off the trees"
+ },
+ {
+  "t": 0.0,
+  "dur": 48.0,
+  "id": "unseen-horrors.mp3",
+  "name": "unseen-horrors.mp3",
+  "gain": -10,
+  "cause": "low uneasy drone while he is lost"
+ },
+ {
+  "t": 47.2,
+  "dur": 9.05,
+  "id": "lightless-dawn.mp3",
+  "name": "lightless-dawn.mp3",
+  "gain": -9,
+  "cause": "warmer score once rescuers are near"
+ }
+]
