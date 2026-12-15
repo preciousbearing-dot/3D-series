@@ -47,3 +47,13 @@
 - studio/ brought from animation-studio (branch claude/project-thread-7ej6vy): qa.py (Gemini listens/watches), lib.py, align.py; adapted to one narrator. New: tts.py (Gemini 3.8 Flash TTS with per-line style, Speechify Simba 3.5 with SSML rate/pitch/pauses: Simba 3.x has no emotion control), voice_test.py, Actions workflow voice-test.yml (secrets GEMINI_API_KEY, SPEECHIFY).
 - Voice test vt01 (rip current script, 11 directed lines). Gemini voices Algenib, Charon, Orus; Speechify top 3 male voices by description.
 - Next: Precious listens and picks the engine/voice; then a new episode from NICHE.md. Old series-3d branch in animation-studio to be deleted only after he confirms.
+
+## 2026-12-15 ep04 house fire (smoke in the hall)
+- Picked by Precious from 3 ideas. Script: 12 lines, ~161 words, facts from Ready.gov, USFA, UL FSRI (closed room under 100°F vs open over 1000°F). Voice: Gemini 3.8 Flash TTS, Charon (widest pitch range of 3 takes), aligned with sherpa (160/161 words), 3.0 s silent gap after "Pick one. Now." for the 3-2-1 countdown.
+- Code: episodes/ep04 (house.py set, char.py wraps ep02 person in pyjamas, fx4.py smoke/fire, shots.py 12 shots keyed to word times, ui4.py overlay with 2:00 story clock frozen during the 3-2-1, audio4.py 50 cues).
+- Engine: gl.py got pat 10 (lap siding, world-y boards) and pat 11 (roof shingles).
+- Lessons: point lights leak through walls (place them locally); check cameras with probe.py (prints items the eye is inside) because a camera inside the wardrobe or lampshade renders flat colour; wt() matches case-insensitively so "Get"/"get", "door" counts need care.
+- Freesound job sfx-fire-01 worked once the key was added (117 CC0 sounds; some are wrong by name, e.g. "fire alarm chirp" is a police siren; picked by name and loudness envelope since I can't hear).
+- New Actions workflow render.yml: push render/<id>.json -> 16 parallel chunk jobs -> concat, mix, mux crf 22 -> commits the video to videos/ and cues/boxes to results/render-<id>/.
+- Full-res frames cost ~2-7 s each on 4 CPU cores (~1.5 h in the sandbox; ~15 min on Actions in parallel).
+- Posting pack: episodes/ep04/POST.md; credits: episodes/ep04/CREDITS.md.
