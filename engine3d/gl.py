@@ -77,6 +77,12 @@ void main(){ vec3 n=normalize(wn); if(!gl_FrontFacing) n=-n; vec3 v=normalize(ca
       float g=fbm(vec2(q.x*S*.6,q.y*S*9.))*5.; float ring=fract(g); b=mix(b,pat2,smoothstep(.1,.9,ring)*K); b*=.92+.16*vn(q*S*30.); r=rough*(.85+.3*ring); }
     else if(pat==3){ // concrete / plaster
       float f=fbm(q*S); float st=fbm(q*S*.25+5.); b*=1.-K*(f-.45)-K*.6*smoothstep(.55,.8,st); b*=.97+.06*vn(q*S*80.); }
+    else if(pat==10){ // lap siding: horizontal boards in world y, so separate wall pieces line up
+      float y=wp.y*S; float f=fract(y); float id=floor(y);
+      b*=(.72+.28*smoothstep(0.,.14,f))*(.93+.1*h21(vec2(id,3.)))*(1.-K*(fbm(q*2.)-.5)); }
+    else if(pat==11){ // roof shingles: rows along local x, staggered tabs along z
+      float y=op.x*S; float id=floor(y); float f=fract(y); float tz=fract(op.z*S*1.4+.5*mod(id,2.));
+      b*=(.7+.3*smoothstep(0.,.2,f))*(1.-.35*step(.95,tz))*(.85+.3*h21(vec2(id,floor(op.z*S*1.4+.5*mod(id,2.))))); }
     else if(pat==4){ // ceiling tiles
       float l=gridLine(q,vec2(patP.z),.025); float hole=mix(step(.72,h21(floor(q*90.))),.28,farK(q,vec2(1./90.)))*.25; b=mix(b*(1.-hole*K),pat2,l); }
     else if(pat==5){ // glass curtain wall facade

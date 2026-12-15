@@ -1,0 +1,97 @@
+name: render
+# Full episode render, split into 16 parallel chunks (free minutes on this public repo).
+# Trigger: push render/<id>.json  {"episode": "ep04", "audio": "audio4.py", "out": "videos/<file>.mp4", "chunks": 16}
+# A job whose results/render-<id>/done exists is skipped. Output: the muxed video committed to "out", plus cues and safe-area boxes.
+on:
+  push:
+    branches: [main]
+    paths: ['render/*.json']
+  workflow_dispatch:
+concurrency:
+  group: render
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.p.outputs.id }}
+      episode: ${{ steps.p.outputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          for f in render/*.json; do
+            id=$(basename "$f" .json); [ -f "results/render-$id/done" ] && continue
+            echo "id=$id" >> $GITHUB_OUTPUT
+            echo "episode=$(python3 -c "import json;print(json.load(open('$f'))['episode'])")" >> $GITHUB_OUTPUT
+            echo "pending: $id"; break
+          done
+  chunk:
+    needs: plan
+    if: needs.plan.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Setup
+        run: |
+          sudo apt-get update -q >/dev/null && sudo apt-get install -y -q libegl1 libegl-mesa0 libgbm1 libgl1-mesa-dri ffmpeg >/dev/null
+          pip install -q moderngl pillow numpy scipy soundfile
+      - name: Render chunk
+        run: |
+          mkdir -p work
+          python episodes/${{ needs.plan.outputs.episode }}/render.py work/part${{ matrix.i }}.mp4 --chunk ${{ matrix.i }} 16
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part${{ matrix.i }}
+          path: work/part${{ matrix.i }}.mp4*
+          retention-days: 3
+  assemble:
+    needs: [plan, chunk]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Setup
+        run: |
+          sudo apt-get update -q >/dev/null && sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q moderngl pillow numpy scipy soundfile
+      - uses: actions/download-artifact@v4
+        with:
+          path: work/parts
+          merge-multiple: true
+      - name: Concat, mix, mux
+        run: |
+          id=${{ needs.plan.outputs.id }}; ep=${{ needs.plan.outputs.episode }}
+          spec=render/$id.json; out=$(python3 -c "import json;print(json.load(open('$spec'))['out'])")
+          aud=$(python3 -c "import json;print(json.load(open('$spec'))['audio'])")
+          mkdir -p results/render-$id "$(dirname "$out")"
+          for i in $(seq 0 15); do echo "file 'parts/part$i.mp4'" ; done > work/list.txt
+          ffmpeg -y -loglevel error -f concat -safe 0 -i work/list.txt -c copy work/video.mp4
+          python episodes/$ep/$aud | tee results/render-$id/audio.log
+          mixdir=$(ls -d work/out*/ | head -1)
+          ffmpeg -y -loglevel error -i work/video.mp4 -i ${mixdir}mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 22 -pix_fmt yuv420p \
+                 -c:a aac -b:a 192k -movflags +faststart -shortest "$out"
+          cp ${mixdir}cues.json results/render-$id/
+          python3 -c "
+          import json,glob
+          b=[]
+          for f in sorted(glob.glob('work/parts/part*.mp4.boxes.json')): b+=json.load(open(f))
+          json.dump(b,open('results/render-$id/boxes.json','w'))"
+          ls -la "$out"; ffprobe -v error -show_entries format=duration,size -of compact "$out" | tee results/render-$id/done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results videos
+          git commit -m "Render ${{ needs.plan.outputs.id }}"; git pull --rebase origin main; git push origin HEAD:main
