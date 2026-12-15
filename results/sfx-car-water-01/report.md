@@ -1,0 +1,60 @@
+# sfx-car-water-01: PASSED
+
+107 new sounds, library now 287
+
+- "car crash into water splash": 0 CC0 hits, taking 0
+- "big splash water": 13 CC0 hits, taking 4
+- "body splash water": 17 CC0 hits, taking 3
+- "object falling into water": 0 CC0 hits, taking 0
+- "swimming": 94 CC0 hits, taking 4
+- "swimming strokes surface": 0 CC0 hits, taking 0
+- "swimmer breathing water": 0 CC0 hits, taking 0
+- "gasp surfacing water": 1 CC0 hits, taking 1
+- "water pouring in": 0 CC0 hits, taking 0
+- "water rushing flooding": 5 CC0 hits, taking 3
+- "water gushing leak": 0 CC0 hits, taking 0
+- "underwater ambience": 33 CC0 hits, taking 4
+- "underwater bubbles": 50 CC0 hits, taking 4
+- "submerge underwater transition": 0 CC0 hits, taking 0
+- "muffled underwater": 10 CC0 hits, taking 3
+- "river night ambience": 7 CC0 hits, taking 3
+- "water lapping": 67 CC0 hits, taking 3
+- "city night distant traffic": 4 CC0 hits, taking 3
+- "car door open": 160 CC0 hits, taking 3
+- "car door handle": 11 CC0 hits, taking 3
+- "car door creak": 21 CC0 hits, taking 3
+- "seatbelt unbuckle": 1 CC0 hits, taking 1
+- "seat belt release": 0 CC0 hits, taking 0
+- "power window": 6 CC0 hits, taking 3
+- "car window electric motor": 2 CC0 hits, taking 2
+- "car tire screech": 18 CC0 hits, taking 3
+- "guardrail crash metal": 0 CC0 hits, taking 0
+- "car impact metal crunch": 2 CC0 hits, taking 2
+- "car engine idle stop": 2 CC0 hits, taking 2
+- "car horn": 142 CC0 hits, taking 3
+- "glass crack": 48 CC0 hits, taking 3
+- "windshield crack": 3 CC0 hits, taking 3
+- "tempered glass shatter": 0 CC0 hits, taking 0
+- "car window break": 0 CC0 hits, taking 0
+- "glass hammer hit": 7 CC0 hits, taking 3
+- "metal creak stress": 10 CC0 hits, taking 3
+- "car creaking underwater": 0 CC0 hits, taking 0
+- "metal groan": 34 CC0 hits, taking 3
+- "phone unlock": 13 CC0 hits, taking 3
+- "phone dial tone": 51 CC0 hits, taking 3
+- "phone tap screen": 5 CC0 hits, taking 3
+- "heartbeat": 262 CC0 hits, taking 3
+- "breathing panic": 1 CC0 hits, taking 1
+- "gasp": 310 CC0 hits, taking 3
+- "soft click ui": 25 CC0 hits, taking 3
+- "subtle tick": 16 CC0 hits, taking 3
+- "paper flip card": 5 CC0 hits, taking 3
+- "whoosh soft": 81 CC0 hits, taking 3
+- "swish swoosh": 453 CC0 hits, taking 3
+- "tape whoosh": 2 CC0 hits, taking 2
+- "light switch click": 254 CC0 hits, taking 3
+- "camera shutter soft": 0 CC0 hits, taking 0
+- "clock ticking": 237 CC0 hits, taking 3
+- "low impact boom": 113 CC0 hits, taking 3
+- "sub drop": 554 CC0 hits, taking 3
+- "riser tension": 154 CC0 hits, taking 3

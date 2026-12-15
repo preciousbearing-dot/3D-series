@@ -185,3 +185,110 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/wall-clock-ticking-212181.mp3: "Loopable Ticking Clock" by OwlStorm, Freesound #212181, CC0
 - assets/sfx/wall-clock-ticking-534094.mp3: "clock-tick-01.flac" by pbimal, Freesound #534094, CC0
 - assets/sfx/wall-clock-ticking-339069.mp3: "Wall clock [loop]" by cabled_mess, Freesound #339069, CC0
+- assets/sfx/big-splash-water-442773.mp3: "Big Water Splash" by qubodup, Freesound #442773, CC0
+- assets/sfx/big-splash-water-469608.mp3: "Watersplash" by Sheyvan, Freesound #469608, CC0
+- assets/sfx/big-splash-water-316744.mp3: "Big Splash.wav" by Bird_man, Freesound #316744, CC0
+- assets/sfx/big-splash-water-676380.mp3: "Văng Nước - Lớn Tiếng - Đơn Kênh" by SieuAmThanh, Freesound #676380, CC0
+- assets/sfx/body-splash-water-67882.mp3: "dive_mixdown.wav" by gyzhor, Freesound #67882, CC0
+- assets/sfx/body-splash-water-637823.mp3: "splash body dive into water pool.flac" by kyles, Freesound #637823, CC0
+- assets/sfx/body-splash-water-482953.mp3: "splash_1.wav" by genel, Freesound #482953, CC0
+- assets/sfx/swimming-585744.mp3: "Foley_Natural_Water_Jump_Mono.wav" by Nox_Sound, Freesound #585744, CC0
+- assets/sfx/swimming-530150.mp3: "POOL SPLASH 2" by tbsounddesigns, Freesound #530150, CC0
+- assets/sfx/swimming-445353.mp3: "Vibrations 02" by LilMati, Freesound #445353, CC0
+- assets/sfx/swimming-445244.mp3: "Vibrations 01" by LilMati, Freesound #445244, CC0
+- assets/sfx/gasp-surfacing-water-169931.mp3: "Gasp Inhale" by u3190, Freesound #169931, CC0
+- assets/sfx/water-rushing-flooding-530167.mp3: "Underwater Beneath Waterfall or Rain (Loopable).wav" by Osiruswaltz, Freesound #530167, CC0
+- assets/sfx/water-rushing-flooding-661211.mp3: "THE ABERFAN NIGHTMARE.wav" by beautifuldaymonster1968, Freesound #661211, CC0
+- assets/sfx/water-rushing-flooding-530168.mp3: "Rapidly Flowing Water (loopable).wav" by Osiruswaltz, Freesound #530168, CC0
+- assets/sfx/underwater-ambience-504641.mp3: "Underwater Ambience" by Fission9, Freesound #504641, CC0
+- assets/sfx/underwater-ambience-567347.mp3: "Underwater ambience.wav" by Merrick079, Freesound #567347, CC0
+- assets/sfx/underwater-ambience-673463.mp3: "Whale Sound made out of door creaking" by McDrok_the_RhythmDoc, Freesound #673463, CC0
+- assets/sfx/underwater-ambience-482116.mp3: "Ambiance_Underwater_Stereo.wav" by Nox_Sound, Freesound #482116, CC0
+- assets/sfx/underwater-bubbles-539823.mp3: "Bubbles 001.wav" by ristooooo1, Freesound #539823, CC0
+- assets/sfx/underwater-bubbles-539819.mp3: "Bubbles 004.wav" by ristooooo1, Freesound #539819, CC0
+- assets/sfx/underwater-bubbles-539822.mp3: "Bubbles 002.wav" by ristooooo1, Freesound #539822, CC0
+- assets/sfx/underwater-bubbles-539820.mp3: "Bubbles 003.wav" by ristooooo1, Freesound #539820, CC0
+- assets/sfx/muffled-underwater-448460.mp3: "Underwater White Noise.wav" by psiboy123, Freesound #448460, CC0
+- assets/sfx/muffled-underwater-159402.mp3: "OverheadExplosion.wav" by noirenex, Freesound #159402, CC0
+- assets/sfx/muffled-underwater-575314.mp3: "underwater roar.wav" by taure, Freesound #575314, CC0
+- assets/sfx/river-night-ambience-734642.mp3: "Night crickets" by Vrymaa, Freesound #734642, CC0
+- assets/sfx/river-night-ambience-212146.mp3: "120307_ManhattanWide01.wav" by blaukreuz, Freesound #212146, CC0
+- assets/sfx/river-night-ambience-212145.mp3: "120307_ManhattanWide02.wav" by blaukreuz, Freesound #212145, CC0
+- assets/sfx/water-lapping-212143.mp3: "SPLASH (by blaukreuz)" by qubodup, Freesound #212143, CC0
+- assets/sfx/water-lapping-528067.mp3: "Water lapping on lake Pukaki,South Island,New Zealand.mp3" by laughatlantic, Freesound #528067, CC0
+- assets/sfx/water-lapping-376796.mp3: "Gentle Waves - Quiet Beach 2" by amholma, Freesound #376796, CC0
+- assets/sfx/city-night-distant-traffic-761486.mp3: "Background room tone with muffled music and bass" by Artem_Zaitsev, Freesound #761486, CC0
+- assets/sfx/city-night-distant-traffic-513527.mp3: "TRUCK_BACKING_UP_04_14_2020_010.wav" by G_M_D_THREE, Freesound #513527, CC0
+- assets/sfx/city-night-distant-traffic-513530.mp3: "TRUCK_RAMP_04_14_2020_011.wav" by G_M_D_THREE, Freesound #513530, CC0
+- assets/sfx/car-door-open-242815.mp3: "car door opening and closing 002.WAV" by noellewis700, Freesound #242815, CC0
+- assets/sfx/car-door-open-629322.mp3: "car door open from inside with bell.wav" by greatsoundstube, Freesound #629322, CC0
+- assets/sfx/car-door-open-123020.mp3: "cardooropen_2.wav" by j1987, Freesound #123020, CC0
+- assets/sfx/car-door-handle-50697.mp3: "Car Door Handle.wav" by RutgerMuller, Freesound #50697, CC0
+- assets/sfx/car-door-handle-50698.mp3: "Car Door Porter Closing Muffled.wav" by RutgerMuller, Freesound #50698, CC0
+- assets/sfx/car-door-handle-322922.mp3: "Opening car hatchback door inside garage (2003 Subaru Forester)" by jedspear, Freesound #322922, CC0
+- assets/sfx/car-door-creak-86230.mp3: "Car_Door-Shut_Creak_PlymouthAcclaim_Bulky.aif" by nmscher, Freesound #86230, CC0
+- assets/sfx/car-door-creak-508279.mp3: "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav" by dilsun, Freesound #508279, CC0
+- assets/sfx/car-door-creak-214872.mp3: "The Big Squeak (2) The Door/open" by Fantozzi, Freesound #214872, CC0
+- assets/sfx/seatbelt-unbuckle-384406.mp3: "Seat belt unbuckle & buckling" by Caitlin_100, Freesound #384406, CC0
+- assets/sfx/power-window-369057.mp3: "car_window_open.wav" by AndrewAlexander, Freesound #369057, CC0
+- assets/sfx/power-window-127909.mp3: "-Hero_of_the_Winds-_Power Scale.wav" by -Hero_of_the_Winds-, Freesound #127909, CC0
+- assets/sfx/power-window-369060.mp3: "car_window_close.wav" by AndrewAlexander, Freesound #369060, CC0
+- assets/sfx/car-window-electric-motor-50899.mp3: "Car Keys Electrical Window Opening Switches.wav" by RutgerMuller, Freesound #50899, CC0
+- assets/sfx/car-window-electric-motor-818301.mp3: "Car Windows Down, Up" by microman502, Freesound #818301, CC0
+- assets/sfx/car-tire-screech-104026.mp3: "Tires Squeaking.aif" by RutgerMuller, Freesound #104026, CC0
+- assets/sfx/car-tire-screech-76804.mp3: "AE0090 Volvo 740 GLE handbrake turn 01.flac" by audible-edge, Freesound #76804, CC0
+- assets/sfx/car-tire-screech-71741.mp3: "Nissan Maxima handbrake turn (04-25-2009).wav" by audible-edge, Freesound #71741, CC0
+- assets/sfx/car-impact-metal-crunch-726486.mp3: "Impact on metal" by JoMungus, Freesound #726486, CC0
+- assets/sfx/car-impact-metal-crunch-874341.mp3: "Making Fun of Gen AI Coding Sound Effects" by qubodup, Freesound #874341, CC0
+- assets/sfx/car-engine-idle-stop-369054.mp3: "car_idle_ext_loop.wav" by AndrewAlexander, Freesound #369054, CC0
+- assets/sfx/car-engine-idle-stop-839043.mp3: "car_idle_engineoff_windy" by Jupo_22, Freesound #839043, CC0
+- assets/sfx/car-horn-457425.mp3: "boedie_alfa_romeo_MiTo_honking_car_horn.wav" by boedie, Freesound #457425, CC0
+- assets/sfx/car-horn-569613.mp3: "Car Horn_Irritated driver stuck in traffic.wav" by wanaki, Freesound #569613, CC0
+- assets/sfx/car-horn-436587.mp3: "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav" by Julien_Matthey, Freesound #436587, CC0
+- assets/sfx/glass-crack-212698.mp3: "Breaking a glass bottle" by dasebr, Freesound #212698, CC0
+- assets/sfx/glass-crack-418194.mp3: "Hard Glass Impact" by deleted_user_3656686, Freesound #418194, CC0
+- assets/sfx/glass-crack-329744.mp3: "Ice break" by humanoide9000, Freesound #329744, CC0
+- assets/sfx/windshield-crack-523230.mp3: "Hard Swing 1" by magnuswaker, Freesound #523230, CC0
+- assets/sfx/windshield-crack-806423.mp3: "Car windshield crack" by Sanderboah, Freesound #806423, CC0
+- assets/sfx/windshield-crack-652438.mp3: "Body Cracking On Wind Sheild-.mp3" by 1Josh173, Freesound #652438, CC0
+- assets/sfx/glass-hammer-hit-784151.mp3: "Glass break hammer" by loganzsound, Freesound #784151, CC0
+- assets/sfx/glass-hammer-hit-862565.mp3: "Phonk Car Crash Impact 1" by CAT-FOX_ALEX, Freesound #862565, CC0
+- assets/sfx/glass-hammer-hit-540450.mp3: "Breaking Glass 1" by Za-Games, Freesound #540450, CC0
+- assets/sfx/metal-creak-stress-172407.mp3: "Creaking Metal - With Metallic Reverb" by EagleStealthTeam, Freesound #172407, CC0
+- assets/sfx/metal-creak-stress-508281.mp3: "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav" by dilsun, Freesound #508281, CC0
+- assets/sfx/metal-groan-556714.mp3: "Bending Metal" by NachtmahrTV, Freesound #556714, CC0
+- assets/sfx/metal-groan-496836.mp3: "Metallic Groan" by hinchinbrook, Freesound #496836, CC0
+- assets/sfx/metal-groan-483163.mp3: "Gate Creak.mp3" by recklessgoomba, Freesound #483163, CC0
+- assets/sfx/phone-unlock-125384.mp3: "Iphone.wav" by thegoose09, Freesound #125384, CC0
+- assets/sfx/phone-dial-tone-432313.mp3: "dialing numbers.wav" by 1tmsounds, Freesound #432313, CC0
+- assets/sfx/phone-dial-tone-475550.mp3: "Ring Back Tone" by NuclearTape, Freesound #475550, CC0
+- assets/sfx/phone-tap-screen-583554.mp3: "Notification Sound" by thehorriblejoke, Freesound #583554, CC0
+- assets/sfx/phone-tap-screen-332713.mp3: "Tap.flac" by vacuumfan7072, Freesound #332713, CC0
+- assets/sfx/breathing-panic-844097.mp3: "heavy_breathing_female" by perspektywa_tn, Freesound #844097, CC0
+- assets/sfx/gasp-447460.mp3: "yawning sound by a man" by florianreichelt, Freesound #447460, CC0
+- assets/sfx/gasp-541993.mp3: "GASP_UI_Pop_1.wav" by Rob_Marion, Freesound #541993, CC0
+- assets/sfx/gasp-542042.mp3: "GASP_UI_Alert_2.wav" by Rob_Marion, Freesound #542042, CC0
+- assets/sfx/soft-click-ui-531510.mp3: "Correct Blips" by CogFireStudios, Freesound #531510, CC0
+- assets/sfx/soft-click-ui-531512.mp3: "Positive Blip Effect" by CogFireStudios, Freesound #531512, CC0
+- assets/sfx/soft-click-ui-528561.mp3: "Soft UI Button Click" by Jummit, Freesound #528561, CC0
+- assets/sfx/subtle-tick-171697.mp3: "Menu Selection Click" by NenadSimic, Freesound #171697, CC0
+- assets/sfx/subtle-tick-268108.mp3: "Button Tick" by NenadSimic, Freesound #268108, CC0
+- assets/sfx/subtle-tick-721514.mp3: "Points_Tick2" by BaggoNotes, Freesound #721514, CC0
+- assets/sfx/paper-flip-card-511699.mp3: "document folder open-close #2.wav" by Timbre, Freesound #511699, CC0
+- assets/sfx/paper-flip-card-651514.mp3: "paper" by 1bob, Freesound #651514, CC0
+- assets/sfx/paper-flip-card-511639.mp3: "document folder open-close.flac" by Timbre, Freesound #511639, CC0
+- assets/sfx/whoosh-soft-701104.mp3: "Whoosh stereo light (transition)" by xkeril, Freesound #701104, CC0
+- assets/sfx/whoosh-soft-521044.mp3: "Whoosh_Simple_ER_SFX_1.wav" by Alex_hears_things, Freesound #521044, CC0
+- assets/sfx/swish-swoosh-422495.mp3: "Swinging staff whoosh (low) 03.wav" by Nightflame, Freesound #422495, CC0
+- assets/sfx/swish-swoosh-321489.mp3: "Water Swish" by dslrguide, Freesound #321489, CC0
+- assets/sfx/swish-swoosh-393811.mp3: "Swish Single 4" by deleted_user_6479820, Freesound #393811, CC0
+- assets/sfx/tape-whoosh-221083.mp3: "Alexthegr81_Punchy Snare_Evolution_2.wav" by alexthegr81, Freesound #221083, CC0
+- assets/sfx/tape-whoosh-463756.mp3: "V40 001.wav" by hz37, Freesound #463756, CC0
+- assets/sfx/light-switch-click-238290.mp3: "Light Switch" by LoafDV, Freesound #238290, CC0
+- assets/sfx/light-switch-click-326465.mp3: "Switch OWI.wav" by miekyj, Freesound #326465, CC0
+- assets/sfx/light-switch-click-557509.mp3: "Foley_Object_Flashlight_Small_SingleButton_Mono.wav" by Nox_Sound, Freesound #557509, CC0
+- assets/sfx/clock-ticking-759503.mp3: "Tick Tock Echoing with Quarter Ticks" by GammaGool, Freesound #759503, CC0
+- assets/sfx/clock-ticking-132340.mp3: "Old alarm clock (ticking and ringing)" by PlayPauseAndRewind, Freesound #132340, CC0
+- assets/sfx/low-impact-boom-149966.mp3: "Muffled Distant Explosion" by NenadSimic, Freesound #149966, CC0
+- assets/sfx/low-impact-boom-348243.mp3: "PUNCH-BOXING-02.wav" by newagesoup, Freesound #348243, CC0
+- assets/sfx/low-impact-boom-397596.mp3: "Heavy Impacts" by Nightflame, Freesound #397596, CC0
