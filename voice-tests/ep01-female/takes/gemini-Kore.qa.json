@@ -1,0 +1,165 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your car just went off a bridge.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "gripping and controlled",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 2,
+   "heard": "You've got about sixty seconds before it sinks. And your first move... is the one that kills you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense with a low drop",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 3,
+   "heard": "You grab your phone. Don't. No rescue reaches you in a minute.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sharp command",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 4,
+   "heard": "So what's it gonna be? Open the door. Smash the windshield. Or wait for the car to fill up.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and even",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent whisper",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 6,
+   "heard": "The door? Open it, and the river pours in and you sink faster. Wait, and the water pins it shut with the weight of a small car.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "analytical and tense",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 7,
+   "heard": "The windshield? It's laminated. Glass glued to plastic. You can crack it, but you won't get through it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "crisp and matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 8,
+   "heard": "And waiting? The car can take up to two minutes to fill. In the dark. Underwater.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 9,
+   "heard": "All three are traps.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 10,
+   "heard": "Your way out is the window right next to you. And it only works now, while the water is still below it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive urgency",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 11,
+   "heard": "Seatbelt off. Window down. Electric windows often keep working for a short time. No power? Hit the side glass with a window breaker. Then out, and swim.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "precise and commanding",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 12,
+   "heard": "Seatbelt. Window. Out.",
+   "words_match": true,
+   "emotion_heard": "firm and rhythmic",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  },
+  {
+   "n": 13,
+   "heard": "Now send this to the person who drives you home.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet and personal",
+   "emotion_matches_direction": true,
+   "accent_ok": false,
+   "glitch": "",
+   "note": "Narrator is female; director notes specify male."
+  }
+ ],
+ "overall": {
+  "verdict": "fail",
+  "summary": "The narrator delivers a word-perfect performance that captures every emotional beat and direction with high precision. However, the narrator is female, which contradicts the director's note specifying a male narrator.",
+  "lines_to_retake": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ }
+}
