@@ -38,10 +38,10 @@ def bubbles(n, box_lo, box_hi, rmin=.01, rmax=.05, seed=2):
         bl.prim('ico', f'bub{i}', loc=p, scale=(r, r, r * .8), m=m, subdivisions=2)
 
 def splash(center, n=70, seed=4, up=.9, rad=.8):
-    R = random.Random(seed); m = bl.mat('drop', (.9, .95, 1), .08, trans=.5, ior=1.333)
+    R = random.Random(seed); m = bl.mat('drop', (.95, .97, 1), .05, trans=.15, ior=1.333)
     for i in range(n):
         a = R.uniform(0, 2 * math.pi); d = R.uniform(.2, rad); z = R.uniform(.02, up) * (1 - d / rad * .6)
-        r = R.uniform(.006, .018); p = (center[0] + math.cos(a) * d, center[1] + math.sin(a) * d, center[2] + z)
+        r = R.uniform(.003, .009); p = (center[0] + math.cos(a) * d, center[1] + math.sin(a) * d, center[2] + z)
         o = bl.prim('ico', f'drop{i}', loc=p, scale=(r, r, r * R.uniform(1, 2.2)), m=m, subdivisions=2)
 
 def arrow(name, tail, head, r=.06, m=None):
@@ -75,20 +75,20 @@ elif shot == 'floating':        # it floats... for now
 elif shot == 'phone':           # inside: water at the seats, he reaches for his phone (trap #1)
     cpos = (15.0, 4.0)
     root_mw = T((cpos[0], cpos[1], -.42), yaw=math.radians(28), pitch=math.radians(5))
-    cam = root_mw @ V((.6, -.5, 1.12)); tgt = root_mw @ V((-.3, .38, .98))
+    cam = root_mw @ V((.55, -.36, 1.16)); tgt = root_mw @ V((-.3, .4, 1.0))
     river.scene(S, W, H, ripple=cpos, hdr_rot=river.hdr_aim(cam, tgt))
     root, M = car.build('Car', root_mw)
     pose = hero.P(hero.SEATED, look=(-.3, -.5), head=(math.radians(-15), math.radians(-14), 0), brow=.7, mouth=.2, lids=1.1,
-                  handR=(.05, .42, .42), elbowR=(.2, .2, .2), curlR=.5)
+                  handR=(.08, .3, .58), elbowR=(.24, .18, .26), curlR=.5)
     h = driver(root, pose)
     hl_ = bl.prim('cube', 'headliner', scale=(.75, .64, .012), m=bl.mat('headliner', (.42, .4, .38), .9, sheen=.3)); hl_.matrix_world = root_mw @ Matrix.Translation((-.18, 0, 1.37)) @ Matrix.Diagonal((.75, .64, .012, 1))
-    phone_mw = root.matrix_world @ SEAT @ T((.05, .46, .44), pitch=0, roll=math.radians(-60))
+    phone_mw = root.matrix_world @ SEAT @ T((.06, .33, .64), yaw=math.pi, roll=math.radians(-12))
     ph = bl.prim('cube', 'phone', scale=(.035, .004, .07), m=bl.mat('phoneB', (.02, .02, .025), .3)); ph.matrix_world = phone_mw @ Matrix.Diagonal((.035, .004, .07, 1))
     sc_ = bl.prim('cube', 'screen', scale=(.032, .001, .066), m=bl.mat('screen', (.1, .2, .3), .2, emit=(.55, .75, 1.0), emit_k=6))
     sc_.matrix_world = phone_mw @ Matrix.Translation((0, .0045, 0)) @ Matrix.Diagonal((.032, .001, .066, 1))
     hide(bl.light('AREA', phone_mw @ V((0, .05, 0)), 3, (.6, .78, 1.0), size=.12, target=root.matrix_world @ SEAT @ V((0, .1, .74))))
     hide(bl.light('AREA', root_mw @ V((.1, -.3, 1.35)), 8, (1, .8, .6), size=.4, target=root_mw @ V((-.3, .38, 1.1))))
-    bl.camera(cam, tgt, lens=22, fstop=2.8)
+    bl.camera(cam, tgt, lens=26, fstop=2.4)
 
 elif shot == 'door':            # trap #2: the door. Water pressure pins it shut
     cpos = (15.0, 4.0)
@@ -98,8 +98,8 @@ elif shot == 'door':            # trap #2: the door. Water pressure pins it shut
     root, M = car.build('Car', root_mw)
     driver(root, hero.P(hero.SEATED, look=(.8, 0), head=(math.radians(60), 0, 0), handL=(-.05, .55, .5), elbowL=(-.25, .3, .3), curlL=.2, **SCARED))
     cam_light(root, 10)
-    red = bl.mat('pressure', (.9, .12, .08), .35, emit=(1, .15, .08), emit_k=3.0)
-    for i, (x, z) in enumerate([(.6, .62), (.05, .66), (-.5, .62), (.35, .32), (-.25, .32)]):
+    red = bl.mat('pressure', (.85, .04, .03), .3, coat=.6, emit=(1, .08, .04), emit_k=.35)
+    for i, (x, z) in enumerate([(.6, .9), (.05, .92), (-.5, .9), (.35, .55), (-.25, .55)]):
         p = root_mw @ V((x, 1.6, z)); q = root_mw @ V((x, .97, z)); arrow(f'pa{i}', p, q, .07, red)
     bl.camera(cam, tgt, lens=30)
 
@@ -125,23 +125,23 @@ elif shot == 'underwater':      # below: headlights cut the murk, the cabin floo
     root, M = car.build('Car', root_mw)
     driver(root, hero.P(hero.SEATED, look=(.4, .6), head=(math.radians(20), math.radians(15), 0), mouth=0, brow=.8, lids=1.15))
     for s in (-1, 1):
-        bl.light('SPOT', root_mw @ V((2.1, s * .5, .68)), 6000, (1, .93, .8), size=.05, target=root_mw @ V((8, s * 1.0, .2)), spot=34, name=f'hb{s}')
+        bl.light('SPOT', root_mw @ V((2.3, s * .5, .66)), 6000, (1, .93, .8), size=.05, target=root_mw @ V((8, s * 1.0, .2)), spot=34, name=f'hb{s}')
     cam_light(root, 6)
-    bubbles(160, (13.2, 2.4, -3.0), (17.0, 5.6, -.2))
+    bubbles(220, (13.6, 3.0, -3.2), (16.4, 5.2, -.3))
     bl.camera(cam, tgt, lens=22)
 
 elif shot == 'swim':            # out the window and swim. Head up, away from the car
-    hp = (17.2, 7.2); cam = (19.9, 8.6, .55); tgt = (17.1, 7.5, .3)
+    hp = (17.2, 7.2); cam = (18.55, 8.45, .8); tgt = (17.2, 7.15, .05)
     river.scene(S, W, H, ripple=hp, hdr_rot=river.hdr_aim(cam, tgt))
     root, M = car.build('Car', T((14.4, 3.6, -1.15), yaw=math.radians(28), pitch=math.radians(14)))
-    heading = math.radians(100)
-    swim = Matrix.Translation((hp[0], hp[1], -.1)) @ Matrix.Rotation(heading - math.pi / 2, 4, 'Z') @ Matrix.Rotation(-math.radians(78), 4, 'X')
-    pose = hero.P(hero.STAND, head=(0, math.radians(62), 0), look=(0, .3), brow=.6, mouth=.25, lids=1.1,
-                  handR=(.2, -.2, .95), elbowR=(.3, -.3, .62), curlR=.1, handL=(-.24, .22, -.12), elbowL=(-.3, .14, .22), curlL=.2,
+    heading = math.atan2(cam[1] - hp[1], cam[0] - hp[0]) + math.radians(22)
+    swim = Matrix.Translation((hp[0], hp[1], -.2)) @ Matrix.Rotation(heading - math.pi / 2, 4, 'Z') @ Matrix.Rotation(-math.radians(78), 4, 'X')
+    pose = hero.P(hero.STAND, head=(0, math.radians(88), 0), look=(.3, .2), brow=.6, mouth=.25, lids=1.1,
+                  handR=(.2, -.2, .95), elbowR=(.3, -.3, .62), curlR=.1, handL=(-.22, .42, .72), elbowL=(-.28, .25, .45), curlL=.2,
                   footR=(.1, -.12, -.85), kneeR=(.1, -.02, -.45), footL=(-.1, .14, -.82), kneeL=(-.1, .1, -.44))
     hero.build('Hero', swim @ Matrix.Scale(.88, 4), pose)
-    splash(swim @ V((.2, .1, 1.0)), 22, up=.35, rad=.3); splash(swim @ V((0, 0, -.8)), 14, seed=9, up=.25, rad=.35)
+    splash(swim @ V((.2, -.1, 1.0)), 14, up=.3, rad=.25)
     foam(hp, .4, 1.4, 'foamH'); foam((14.4, 3.6), 1.6, 2.6)
     bl.light('AREA', (hp[0] + 1.5, hp[1] + 2, 2.0), 30, (.7, .82, 1.0), size=2, target=(hp[0], hp[1], .4))
-    bl.camera(cam, tgt, lens=32)
+    bl.camera(cam, tgt, lens=30)
 bl.render(out)
