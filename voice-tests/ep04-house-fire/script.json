@@ -1,0 +1,74 @@
+{
+ "id": "ep04-house-fire",
+ "title": "Episode 4: House fire, smoke in the hall (narration takes)",
+ "qa_context": "a 60-second second-person survival YouTube Short about a night-time house fire, narrated by one gripping, suspenseful male voice",
+ "persona": "Male narrator telling a true-feeling thriller to 'you'. Alive, gripping, emotionally invested, a little cinematic. Never calm, never flat, never a newsreader.",
+ "style_base": "gripping suspense narrator for a viral YouTube Short, alive and emotionally invested, never calm or flat; tight pace about 165 words per minute; pauses brief",
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Fenrir",
+   "Charon",
+   "Enceladus"
+  ]
+ },
+ "facts": [
+  "A home fire can become life-threatening in two minutes (Ready.gov, Home Fires).",
+  "Smoke kills more people in home fires than flames; carbon monoxide can disorient you (US Fire Administration, The Dangers of Smoke).",
+  "Feel the doorknob and door before opening; if hot, leave it closed and use your second way out (Ready.gov). Back of the hand is standard fire-department guidance (e.g. Tempe Fire Medical Rescue).",
+  "In UL FSRI tests, closed-door rooms stayed under 100 F while open-door rooms passed 1000 F (UL FSRI, Close Before You Doze).",
+  "If trapped: close the door, cover cracks with cloth, signal at the window with a light-colored cloth or flashlight, call 911 (Ready.gov).",
+  "Get low and crawl under the smoke to your exit (Ready.gov)."
+ ],
+ "lines": [
+  {
+   "text": "Your smoke alarm just went off. It's three A.M., and smoke is curling under your bedroom door.",
+   "style": "urgent, hushed, heart pounding, like you just jolted awake in the dark"
+  },
+  {
+   "text": "A house fire can turn deadly in two minutes. Your clock starts now.",
+   "style": "ominous and punchy, hitting 'two minutes' and 'now' hard"
+  },
+  {
+   "text": "It's not the flames that get you. It's the smoke. A few breaths, and you can't think straight.",
+   "style": "dark, rising suspense, leaning in, a little faster"
+  },
+  {
+   "text": "One move. A: throw the door open and run. B: touch the door first. C: hide under the bed.",
+   "style": "tense game-show suspense, crisp beat between each option, alive"
+  },
+  {
+   "text": "Pick one. Now.",
+   "style": "sharp, intense dare, quick"
+  },
+  {
+   "text": "Most people pick A. <short pause> And that door can pull a wall of heat and smoke right into your room.",
+   "style": "dread building to a gut punch on 'wall of heat'"
+  },
+  {
+   "text": "It's B. Back of your hand on the door. It's hot. So it stays shut.",
+   "style": "decisive and urgent, each short sentence a hammer blow"
+  },
+  {
+   "text": "In fire tests, closed rooms stayed under a hundred degrees. Open ones passed a thousand.",
+   "style": "awed disbelief, a chilling reveal, building on 'a thousand'"
+  },
+  {
+   "text": "Towel in the gap. Get to the window. Phone light on, call nine one one, and wave.",
+   "style": "commanding, quick-fire, adrenaline, a coach shouting you through it"
+  },
+  {
+   "text": "If the door's cool, get low, and crawl out under the smoke.",
+   "style": "fast, focused, intense"
+  },
+  {
+   "text": "Feel. Close. Signal.",
+   "style": "three hard punchy beats, confident"
+  },
+  {
+   "text": "Send this to someone who sleeps with their door open.",
+   "style": "knowing, a little smile, still energetic"
+  }
+ ]
+}
