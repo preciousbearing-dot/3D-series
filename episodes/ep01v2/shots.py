@@ -105,16 +105,30 @@ def splash_particles(t, t0, origin, n=320, seed=1, power=1.0, mat=None, size=1.0
     return [('sphLo', np.eye(4), mat or M['splash'], inst)] if len(inst) else []
 
 def bubbles(t, P, n=60, seed=4, src=((0, 1.2, 0),), spread=(.8, .3, 1.6), rate=1.0):
+    """air escaping the car: many tiny bubbles and a few large wobbling ones. Rise speed grows with size,
+    large bubbles flatten and wobble, streams leave from the given leak points at irregular moments."""
     rng = np.random.default_rng(seed)
-    ph = rng.uniform(0, 3, n); s0 = np.array([src[i % len(src)] for i in range(n)], float)
-    off = rng.uniform(-1, 1, (n, 3)) * spread
-    u = (t * rate + ph) % 3.0
-    pts = np.array([W(P, s0[i] + off[i]) for i in range(n)])
-    pts[:, 1] += u * 1.6; pts[:, 0] += np.sin(u * 4 + ph) * .08
-    sz = rng.uniform(.02, .07, n) * (1 + u * .3)
-    inst = np.c_[pts, sz, np.ones((n, 4))].astype('f4')
-    inst = inst[pts[:, 1] < -.05]
-    return [('sphLo', np.eye(4), M['bubble'], inst)] if len(inst) else []
+    m = int(n * 1.6)
+    size = np.exp(rng.normal(np.log(.018), .55, m)).clip(.005, .09)
+    speed = (.5 + 7.5 * np.sqrt(size)) * rate
+    life = 4.5 / speed + .5
+    ph = rng.uniform(0, 1, m) * life
+    s0 = np.array([src[i % len(src)] for i in range(m)], float) + rng.normal(0, 1, (m, 3)) * np.array(spread) * .35
+    u = (t + ph) % life
+    base = np.array([W(P, s0[i]) for i in range(m)])
+    pts = base.copy(); pts[:, 1] += u * speed
+    wob = rng.uniform(2, 6, m); amp = .02 + .6 * size
+    pts[:, 0] += np.sin(u * wob + ph) * amp; pts[:, 2] += np.cos(u * wob * .8 + ph) * amp
+    keep = pts[:, 1] < -.03
+    small = keep & (size < .035); big = keep & (size >= .035)
+    out = []
+    if small.any():
+        inst = np.c_[pts[small], size[small] * (1 + .15 * np.sin(u[small] * 9)), np.ones((small.sum(), 4))].astype('f4')
+        out.append(('sphLo', np.eye(4), M['bubble'], inst))
+    for i in np.where(big)[0]:   # flattened, wobbling caps
+        sq = .62 + .12 * np.sin(u[i] * 14 + ph[i])
+        out.append(('sph', chain(T(*pts[i]), Ry(u[i] * 3), Rz(.25 * np.sin(u[i] * 7)), S(size[i] * 1.15, size[i] * sq, size[i])), M['bubble']))
+    return out
 
 def light_cone(P, local, d=7, r=1.6, alpha=.12):
     tip = W(P, local); fwd = P[:3, 2] * .97 - P[:3, 1] * .25; fwd = norm(fwd)
@@ -145,7 +159,10 @@ def door_panel(P, ang, glow=0.0):
     """driver door drawn as its own slab so it can swing (hinge at front edge z=.93)."""
     H = P @ chain(T(.915, 0, .93), Ry(-ang))
     out = [('rbox', H @ chain(T(0, .66, -.53), S(.05, .64, 1.04)), M['car'] if glow <= 0 else M['car'].but(emis=(glow * 2.5, glow * 1.6, .1)))]
-    if ang > .01:
+    if ang > .01:   # outer handle and inner trim travel with the door
+        out.append(('rbox', H @ chain(T(.03, .86, -.83), S(.03, .035, .2)), M['chrome']))
+        out.append(('box', H @ chain(T(-.12, .72, -.53), S(.02, .52, .98)), M['trim']))
+        out.append(('rbox', H @ chain(T(-.145, .82, -.83), S(.05, .04, .4)), M['trim']))
         out.append(('quad', H @ chain(T(.0, 1.235, -.55), Ry(np.pi / 2), S(1.0, .46, 1)), M['glass'], None, .3))
     return out
 
@@ -326,7 +343,7 @@ def s7_wait(t):
     items = md.car_items(P, lights_on=flick) + person_at(P, pose(eyes='shut' if t > 35 else 'wide', brow=.6, mouth=.3, head=(.3, .3)))
     if flick > .05:
         items += [light_cone(P, (x, .66, 2.2), d=8, r=1.8, alpha=.10 * flick) for x in (.6, -.6)]
-    items += bubbles(t, P, n=90, src=((0, 1.4, .4), (.8, 1.0, .1), (-.8, 1.0, .1)))
+    items += bubbles(t, P, n=110, src=((0, 1.45, .4), (.82, 1.0, .1), (-.82, 1.0, .1), (0, 1.3, -1.3), (.8, .7, .9)), spread=(.4, .2, .8))
     # god rays from the surface
     for i, x in enumerate((-3, -.5, 2.5, 5)):
         items.append(('cyl', chain(T(x, -9, -2 + i * 1.5), Rz(.15), Rx(.1), S(.9, 9, .9)), M['ray'].but(alpha=.05), None, -8))
@@ -361,7 +378,8 @@ def s10_escape(t):
     tout = wt('Then')
     belt = 1 - smooth(seg(t, tb + .35, tb + .7))
     drop = .55 * ease_io(seg(t, td + .2, tnp))
-    shatter = t > thit
+    tsh = wt('breaker') + .1          # crazed glass gives way
+    shatter = t > tsh
     dash = 1.0 if t < tnp else (0.0 if t > tnp + .35 else float(np.sin(t * 70) > 0))
     hpos = (.15, .45, .56)
     if t < tb + .7: hpos = mix3(hpos, (-.18, .1, .02), smooth(seg(t, tb - .1, tb + .3)) * (1 - smooth(seg(t, tb + .5, tb + .9))))
@@ -375,17 +393,18 @@ def s10_escape(t):
         c = cam(W(P, (-1.85, 1.22, .45)), W(P, (.5, .92, -.05)), fov=50, ap=.15)
         c['eye'] = c['eye'] + (W(P, (-1.4, 1.2, .25)) - c['eye']) * ease_io(seg(t, 43.7, 52.1))
         c['focus'] = float(np.linalg.norm(W(P, (.45, 1.0, -.1)) - c['eye']))
-        items = md.car_items(P, cabin_water=cabin_level(t), window_drop=(1.5 if shatter else drop), interior=True, glass_hi=True, cut_left=True)
+        brk = t > tnp + .25            # 'No power?': cut outside to the side window for the strike
+        sg = False if shatter else (side_crack_mat(ease_out(seg(t, thit - .03, thit + .25)) * .55 + .45 * seg(t, thit + .25, tsh)) if t > thit - .03 else None)
+        if brk:
+            c = cam(W(P, (2.5, 1.45, 1.25)), W(P, (.75, 1.18, .32)), fov=38, ap=.18)
+            c['eye'] = c['eye'] + (W(P, (2.1, 1.38, 1.0)) - c['eye']) * ease_io(seg(t, tnp + .25, tout))
+            c = shake(c, t, .03 * (thit - .02 < t < thit + .25) + .04 * (tsh < t < tsh + .3))
+        items = md.car_items(P, cabin_water=cabin_level(t), window_drop=drop, interior=True, glass_hi=True, cut_left=not brk, side_glass=sg)
         items += md.belt_items(P, (.36, 1.1, .1), None, (.68, .66, .0), belt) if belt > 0 else md.belt_items(P, 0, 0, 0, 0)
         items += person_at(P, p)
-        if t > tnp + .3 and not (t > thit + .05):
+        if t > tnp + .3 and not (t > tsh + .3):
             items += md.window_breaker(md.driver_root(P) @ T(*hpos) @ Rx(-.6))
-        if shatter:
-            u = t - thit; rng = np.random.default_rng(11); n = 120
-            o = W(P, (.85, 1.2, .3)); v = rng.normal(0, 1, (n, 3)) * [.5, .6, .7] + P[:3, 0] * 1.2
-            pts = o + rng.uniform(-.2, .2, (n, 3)) * [0, 1, 2.2] + v * u; pts[:, 1] -= 4.9 * u * u
-            inst = np.c_[pts, rng.uniform(.008, .022, n), np.ones((n, 4))].astype('f4'); inst = inst[pts[:, 1] > -.1]
-            if len(inst): items.append(('box', np.eye(4), M['shard'], inst))
+        items += glass_shards(t, P, tsh)
         if dash < 1: items = [it if it[2] is not M['dashGlow'] else (it[0], it[1], M['dashGlow'].but(emis=tuple(np.array(M['dashGlow'].emis) * dash))) for it in items]
         L = cabin_light(P, .5 + .5 * dash) + key_light(P, (1.9, 1.7, 1.0), (.85, .7, .55), 3.2) + head_lights(P, dash)
         sc = base_scene(t, c, items, L, hole=P)
@@ -395,20 +414,31 @@ def s10_escape(t):
     return escape_ext(t, P)
 
 def swimmer(t, start, heading=np.radians(80), t0=0.0):
-    u = t - t0
-    pos = np.array(start, float) + np.array([np.sin(heading), 0, np.cos(heading)]) * .7 * u
-    pos[1] = -.08 + .03 * np.sin(t * 5)
-    R = chain(T(*pos), Ry(heading), Rx(np.radians(80)), S(.88))
-    s = t * 5.0
-    p = dict(lean=0, eyes='open', head=(0, -.45), brow=.25,
-             handR=(.25 * np.cos(s), .62 + .25 * np.sin(s), .25 * np.sin(s)), handL=(-.25 * np.cos(s + np.pi), .62 + .25 * np.sin(s + np.pi), .25 * np.sin(s + np.pi)),
-             elbowR=(.6, .3, .2), elbowL=(-.6, .3, .2),
-             footR=(.14, -.75, .12 * np.sin(s * 1.6)), footL=(-.14, -.75, -.12 * np.sin(s * 1.6)), kneeR=(.2, -.3, -.4), kneeL=(-.2, -.3, -.4), toe=(0, -1, 0))
+    """front crawl: arms pull under the body and recover over the water, body rolls with each stroke,
+    head turns to breathe every second stroke, legs flutter. Speed surges a little with each pull."""
+    u = max(0.0, t - t0)
+    a = 2 * np.pi * .55 * u                      # stroke phase (right arm)
+    dist = .62 * u + .05 * np.sin(2 * a)          # surge
+    fwd = np.array([np.sin(heading), 0, np.cos(heading)])
+    pos = np.array(start, float) + fwd * dist
+    pos[1] = -.03 + .025 * np.sin(2 * a + .6)
+    roll = .32 * np.sin(a)
+    ease_in_ = smooth(seg(u, 0, .5))              # settle from the dive into the stroke
+    R = chain(T(*pos), Ry(heading), Rx(np.radians(80)), Ry(roll * ease_in_), S(.8))
+    def arm(ph, side):
+        return (side * .17, .36 + .4 * np.cos(ph), .1 + .26 * np.sin(ph))
+    hr = arm(a, 1); hl = arm(a + np.pi, -1)
+    breathe = max(0.0, np.sin(a / 2)) ** 3        # every second right-arm stroke
+    k = 2 * np.pi * 2.4 * u
+    p = dict(lean=0, eyes='open', head=(.9 * breathe, -1.35 + .3 * breathe), brow=.25, mouth=.35 * breathe,
+             handR=hr, handL=hl, elbowR=(.5, .3, -.3), elbowL=(-.5, .3, -.3), curlR=.25, curlL=.25,
+             footR=(.12, -.72, .12 + .08 * np.sin(k)), footL=(-.12, -.72, .12 - .08 * np.sin(k)),
+             kneeR=(.16, -.3, -.3), kneeL=(-.16, -.3, -.3), toe=(0, -1, .15))
     return md.person(R, p), pos
 
 def escape_ext(t, P):
     tout = wt('Then')
-    k = [(tout, (.42, .64, -.2), 0.0, 0.0), (tout + .3, (.62, .78, -.08), 1.2, .8), (tout + .65, (1.2, .86, .0), 1.5, 1.25), (tout + 1.05, (2.1, .35, .05), 1.57, 1.5)]
+    k = [(tout, (.42, .58, -.12), 0.0, 0.0), (tout + .3, (.62, .78, -.08), 1.2, .8), (tout + .65, (1.2, .86, .0), 1.5, 1.25), (tout + 1.05, (2.1, .35, .05), 1.57, 1.5)]
     items = md.car_items(P, cabin_water=cabin_level(t), window_drop=1.5)
     c = cam((4.8, 1.1, 3.6), W(P, (1.2, .8, 0)), fov=40, ap=.18)
     c = lerpcam(c, cam((5.6, 1.4, 4.4), W(P, (1.8, .5, 0)), fov=40, ap=.15), ease_io(seg(t, tout, 53.8)))
@@ -417,7 +447,7 @@ def escape_ext(t, P):
             if k[i][0] <= t <= k[i + 1][0]:
                 u = smooth((t - k[i][0]) / (k[i + 1][0] - k[i][0]))
                 pos = mix3(k[i][1], k[i + 1][1], u); yaw = lerp(k[i][2], k[i + 1][2], u); lean = lerp(k[i][3], k[i + 1][3], u)
-        R = P @ chain(T(*pos), Ry(yaw), Rx(lean), S(.88))
+        R = P @ chain(T(*pos), Ry(yaw), Rx(lean), S(.8))
         pz = dict(SEAT); pz.update(lean=0, handR=(.2, .55, .75), handL=(-.2, .55, .75), elbowR=(.5, .4, 0), elbowL=(-.5, .4, 0),
                                    footR=(.14, -.3, -.55), footL=(-.14, -.3, -.6), kneeR=(.18, -.4, .1), kneeL=(-.18, -.4, .1), eyes='wide', brow=.4, toe=(0, -.3, 1))
         items += md.person(R, pz)
@@ -427,7 +457,7 @@ def escape_ext(t, P):
         items += sp
     items += splash_particles(t, k[-1][0] - .05, W(P, (2.1, .0, 0)) * [1, 0, 1], n=160, power=.35, seed=5, size=.45)
     L = head_lights(P) + cabin_light(P, .2) + key_light(P, (2.8, 2.2, 1.8), (.8, .65, .5), 4)
-    sc = base_scene(t, c, items, L, hole=P, wkw=dict(ripples=[(W(P, (2.1, 0, 0))[0], W(P, (2.1, 0, 0))[2], k[-1][0], .6)]))
+    sc = base_scene(t, c, items, L, hole=P, wkw=dict(ripples=[(W(P, (2.1, 0, 0))[0], W(P, (2.1, 0, 0))[2], k[-1][0], .22)]))
     return sc, dict(shot='S10x', P=P)
 
 def s11_recap(t):
@@ -440,8 +470,8 @@ def s11_recap(t):
     sp, pos = swimmer(t, start, t0=t0)
     # close on the swimmer, the sinking car behind him; slow rise at the very end
     car = W(P, (0, .8, 0)); fwd = np.array([np.sin(np.radians(80)), 0, np.cos(np.radians(80))])
-    mid = pos * .88 + car * .12 + np.array([0, .32, 0])
-    c = cam(pos + fwd * (2.2 + .9 * u) + np.array([0, .55 + .9 * ease_io(u), .55 + .4 * u]), mid, fov=44, ap=.12)
+    mid = pos * .88 + car * .12 + np.array([0, .38, 0])
+    c = cam(pos + fwd * (2.2 + .5 * u) + np.array([0, .55 + .25 * ease_io(u), .55 + .2 * u]), mid, fov=44, ap=.12)
     items = md.car_items(P, window_drop=1.5, lights_on=1 - .7 * u) + sp + bubbles(t, P, n=30, src=((0, 1.3, 0),), rate=1.4)
     L = head_lights(P, 1 - .7 * u) + [dict(pos=(pos[0] + .5, 1.2, pos[2] + .5), col=(.5, .45, .35), radius=3)]
     sc = base_scene(t, c, items, L, wkw=dict(ripples=[(0, 0, 54.0, .5), (pos[0], pos[2], t - .8, .25)]))
@@ -463,8 +493,30 @@ def build(t):
 # textures need a renderer; set by the caller
 TEX = {}
 _crack_cache = {}
+_side_cache = {}
+def side_crack_mat(prog):
+    i = int(round(np.clip(prog, 0, 1) * 10))
+    return M['glass'].but(tex=_side_cache[i], base=(1, 1, 1), alpha=.95, emis=(.08, .1, .12)) if i > 0 else None
+
+def glass_shards(t, P, t0, n=70, seed=11):
+    """tempered glass bursting into small irregular flat pieces that tumble and fall into the water."""
+    u = t - t0
+    if u < 0 or u > 1.6: return []
+    rng = np.random.default_rng(seed); out = []
+    for i in range(n):
+        o = W(P, (.86, rng.uniform(1.04, 1.44), rng.uniform(-.05, .85)))
+        v = P[:3, 0] * rng.uniform(.6, 2.2) + np.array([rng.normal(0, .5), rng.uniform(-.2, 1.2), rng.normal(0, .5)])
+        p = o + v * u + np.array([0, -4.9 * u * u, 0])
+        if p[1] < -.02: continue
+        sz = rng.uniform(.012, .04); ax = rng.normal(0, 1, 3); ang = rng.uniform(6, 16) * u + rng.uniform(0, 6)
+        R_ = chain(Rx(ax[0] * ang), Ry(ax[1] * ang), Rz(ax[2] * ang))
+        out.append(('box', chain(T(*p), R_, S(sz, .003, sz * rng.uniform(.5, 1.0))), M['shard']))
+    return out
+
 def init_textures(R):
     import tex
+    for i in range(1, 11):
+        _side_cache[i] = R.texture(f'scrack{i}', tex.side_crack_tex(i / 10))
     TEX['phone'] = R.texture('phone', tex.phone_screen())
     for i in range(13):
         _crack_cache[i] = R.texture(f'crack{i}', tex.crack_tex(i / 12))

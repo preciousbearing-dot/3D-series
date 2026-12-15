@@ -14,16 +14,16 @@ M = dict(
     seat=Mat((.06, .06, .07), .8), dash=Mat((.05, .05, .06), .7), dashGlow=Mat((.1, .4, .6), .4, emis=(.2, .8, 1.3)),
     concrete=Mat((.30, .30, .31), .9, wrap=.2), asphalt=Mat((.08, .08, .085), .95), rail=Mat((.55, .56, .58), .35),
     lamp=Mat((1, .7, .35), .3, emis=(18, 9, 3.2), shadow=False), pole=Mat((.12, .12, .13), .5),
-    bank=Mat((.02, .022, .022), 1.0), facade=Mat((.035, .04, .05), .3, pat=13, patP=(1.5, .28, 2.4, 3.4), pat2=(.015, .015, .02)), tree=Mat((.015, .03, .022), 1.0),
+    bank=Mat((.02, .022, .022), 1.0), facade=Mat((.035, .04, .05), .3, pat=13, patP=(1.3, .3, 1.5, 3.1), pat2=(.015, .015, .02)), tree=Mat((.015, .03, .022), 1.0),
     skin=Mat((.42, .25, .16), .55, wrap=.45), hair=Mat((.03, .025, .025), .7), hoodie=Mat((.95, .38, .06), .75, wrap=.4),
     jeans=Mat((.16, .28, .52), .8, wrap=.3), shoe=Mat((.9, .9, .88), .6), eyeW=Mat((.95, .95, .95), .3), eyeB=Mat((.01, .01, .01), .2),
     belt=Mat((.3, .3, .33), .55), trim=Mat((.16, .14, .13), .75), carpet=Mat((.035, .035, .04), .95), metalDk=Mat((.25, .26, .28), .35),
     cabinSurf=Mat((.25, .4, .42), .02, emis=(.02, .05, .055), alpha=.35, shadow=False),
     cabinWater=Mat((.03, .09, .1), .04, emis=(.006, .02, .022), alpha=.5, shadow=False), buckle=Mat((.7, .72, .75), .2),
     phone=Mat((.02, .02, .025), .3), arrow=Mat((1, .45, .08), .4, emis=(4, 1.3, .15), shadow=False),
-    tool=Mat((.95, .3, .05), .4), splash=Mat((.6, .74, .8), .04, emis=(.015, .022, .026), alpha=.5, shadow=False), bubble=Mat((.55, .8, .85), .05, emis=(.04, .08, .09), alpha=.45, shadow=False),
+    tool=Mat((.95, .3, .05), .4), splash=Mat((.6, .74, .8), .04, emis=(.015, .022, .026), alpha=.5, shadow=False), bubble=Mat((.7, .88, .92), .03, emis=(.03, .06, .07), alpha=.32, shadow=False),
     ray=Mat((.3, .6, .6), 1, emis=(.16, .34, .32), alpha=.1, unlit=True, shadow=False),
-    shard=Mat((.6, .75, .8), .03, emis=(.05, .07, .08), alpha=.75, shadow=False),
+    shard=Mat((.55, .7, .78), .02, emis=(.06, .08, .09), alpha=.6, shadow=False),
     city=Mat((1, .75, .4), 1, emis=(3.2, 2.0, .9), unlit=True, shadow=False),
     cityB=Mat((.6, .8, 1), 1, emis=(2.5, 3.2, 4.5), unlit=True, shadow=False),
 )
@@ -46,6 +46,7 @@ def register(R):
     R.mesh('sph', lambda: geo.sphere(1, 28, 18))
     R.mesh('sphLo', lambda: geo.sphere(1, 10, 7))
     R.mesh('cyl', lambda: geo.cylinder(1, 1, 28))
+    R.mesh('cylT', lambda: geo.cylinder(1, 1, 28, r2=.8))    # tapered limb segment (top radius 80%)
     R.mesh('cone', lambda: geo.cylinder(1, 1, 16, r2=0.001))
     R.mesh('cap', lambda: geo.capsule(1, 1, 18, 12))
     R.mesh('tor', lambda: geo.torus(1, .12, 40, 10))
@@ -148,7 +149,7 @@ def bridge_items(broken=True):
 # ---------- car
 CAR = dict(sill=1.02, waterline=.82)
 
-def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0, headlight_under=False, belt=1.0, door_open=0.0, cut_left=False, door_cut=False, glass_hi=False, cabin_water=None):
+def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0, headlight_under=False, belt=1.0, door_open=0.0, cut_left=False, door_cut=False, glass_hi=False, cabin_water=None, side_glass=None):
     """P = car root matrix (local: forward +z, up +y, wheels touch y=0). Driver sits at +x."""
     it = []
     # lower tub: solid nose and tail, hollow cabin (floor at y .36) so the seated driver's legs fit
@@ -160,7 +161,7 @@ def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0,
     for sx in (1, -1):
         if (sx < 0 and cut_left): continue
         if sx > 0 and door_cut:
-            it.append(box(.86, .66, -1.24, .12, .72, .76, M['car'], P)); continue
+            it.append(box(.86, .66, -.87, .12, .72, 1.5, M['car'], P)); continue   # rear door stays shut; only the front door opens
         it.append(box(sx * .86, .66, -.33, .12, .72, 2.58, M['car'], P))      # door walls, sill to beltline
     it.append(box(0, .375, -.33, 1.6, .02, 2.5, M['carpet'], P, 'box'))       # cabin carpet
     # bumpers / dark lower trim
@@ -183,10 +184,10 @@ def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0,
         it.append(seg_box((x, .98, -1.62), (x * .95, roofY - .02, -1.0), .07, .2, M['car'], P))  # C
         it.append(box(x * .995, .99, -.3, .06, .05, 2.6, M['carDark'], P))  # beltline trim
         # door seams + handles
-        it.append(box(x * 1.002 + sx * .006, .66, .93, .012, .62, .012, M['carDark'], P, 'box'))
+        if not (door_cut and x > 0): it.append(box(x * 1.002 + sx * .006, .66, .93, .012, .62, .012, M['carDark'], P, 'box'))
         it.append(box(x * 1.002 + sx * .006, .66, -.14, .012, .62, .012, M['carDark'], P, 'box'))
         it.append(box(x * 1.002 + sx * .006, .66, -1.2, .012, .55, .012, M['carDark'], P, 'box'))
-        it.append(box(x + sx * .14, .86, .1, .03, .035, .2, M['chrome'], P))
+        if not (door_cut and x > 0): it.append(box(x + sx * .14, .86, .1, .03, .035, .2, M['chrome'], P))
         it.append(box(x + sx * .14, .86, -.95, .03, .035, .2, M['chrome'], P))
         # mirrors
         it.append(box(x + sx * .18, 1.08, .88, .14, .1, .1, M['car'], P))
@@ -204,19 +205,20 @@ def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0,
         if door_cut and x > 0:
             it.append(('quad', P @ chain(T(x * .985, 1.235, -.65), Ry(np.pi / 2), S(.95, .46, 1)), g, None, .3)); continue
         drop = window_drop if x > 0 else 0.0
-        # front side window (slides down into the door)
-        gg = g
+        # front side window (slides down into the door); side_glass = cracked material, or False once shattered
+        gg = side_glass if (x > 0 and side_glass is not None and side_glass is not False) else g
+        if x > 0 and side_glass is False: drop = 1.5
         it.append(('quad', P @ chain(T(x * .985, 1.235 - drop * .46, .38), Ry(np.pi / 2 * np.sign(x)), S(1.0, .46, 1)), gg, None, .3))
         it.append(('quad', P @ chain(T(x * .985, 1.235, -.65), Ry(np.pi / 2 * np.sign(x)), S(.95, .46, 1)), g, None, .3))
     if interior:
-        it += interior_items(P, belt, cut_left)
+        it += interior_items(P, belt, cut_left, door_cut)
     if cabin_water is not None and cabin_water > .38:
         h = min(cabin_water, 1.48) - .36
         it.append(box(0, .36 + h / 2, -.33, 1.58, h, 2.5, M['cabinWater'], P, 'box'))
         it.append(box(0, .36 + h - .004, -.33, 1.57, .008, 2.49, M['cabinSurf'], P, 'box'))   # bright surface sheet
     return it
 
-def interior_items(P, belt=1.0, cut_left=False):
+def interior_items(P, belt=1.0, cut_left=False, door_cut=False):
     it = []
     for x in (.42, -.42):
         if x < 0 and cut_left: continue                                       # cutaway: passenger seat removed
@@ -245,6 +247,8 @@ def interior_items(P, belt=1.0, cut_left=False):
     # door inner trim with armrest and handle
     for sx in (1, -1):
         if sx < 0 and cut_left: continue
+        if sx > 0 and door_cut:   # front door is open: its trim swings with it (door_panel); rear trim stays
+            it.append(box(sx * .795, .72, -.85, .02, .52, 1.36, M['trim'], P, 'box')); continue
         it.append(box(sx * .795, .72, -.33, .02, .52, 2.4, M['trim'], P, 'box'))
         it.append(box(sx * .77, .82, .1, .05, .04, .5, M['trim'], P))
         it.append(box(sx * .785, .92, .32, .02, .03, .1, M['chrome'], P, 'box'))

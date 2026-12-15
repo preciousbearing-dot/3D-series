@@ -11,7 +11,7 @@ HM = dict(
     skin=Mat((.27, .095, .04), .5, wrap=.45), skinDk=Mat((.2, .07, .03), .55, wrap=.4),
     eyeW=Mat((.86, .84, .8), .15, wrap=.3), iris=Mat((.2, .07, .018), .12), pupil=Mat((.006, .004, .004), .08),
     hl=Mat((1, 1, 1), .2, emis=(1.6, 1.6, 1.6), shadow=False), lid=Mat((.035, .012, .006), .6),
-    brow=Mat((.03, .012, .007), .85), hair=Mat((.022, .009, .006), .62), blush=Mat((.62, .18, .15), .6, wrap=.4),
+    brow=Mat((.03, .012, .007), .85), hair=Mat((.022, .009, .006), .92), blush=Mat((.62, .18, .15), .6, wrap=.4),
     mouth=Mat((.05, .006, .006), .6), lip=Mat((.15, .04, .025), .5),
     tee=Mat((.82, .78, .64), .9, wrap=.4), cardi=Mat((.66, .34, .02), .85, wrap=.4), cardiDk=Mat((.42, .19, .01), .8, wrap=.35),
     button=Mat((.13, .05, .015), .35), jeans=Mat((.035, .075, .18), .85, wrap=.35), shoe=Mat((.84, .82, .74), .6, wrap=.3),
@@ -96,6 +96,18 @@ def hand(wr, d, inward, curl, it):
     te = tb + d * .035 + s * .02 + n * .02 * (1 + curl)
     it += seg_cap(tb, te, .012, HM['skin'])
 
+def taper(a, b, r1, mat, k=.78):
+    """organic limb segment: radius r1 at a narrowing to k*r1 at b, rounded joints."""
+    a, b = np.asarray(a, float), np.asarray(b, float); d = b - a; L = np.linalg.norm(d)
+    if L < 1e-6: return []
+    R = np.eye(4); R[:3, :3] = _yalign(d / L)
+    return [('cylT', chain(T(*a), R, S(r1, L, r1)), mat), ('sph', chain(T(*a), S(r1)), mat), ('sph', chain(T(*b), S(r1 * .8)), mat)]
+
+def soft_reach(a, t, reach):
+    """keep a limb slightly bent: never ask for more than 93% of its full length."""
+    d = t - a; n = np.linalg.norm(d)
+    return a + d * min(1.0, .93 * reach / max(n, 1e-6))
+
 def person(P, pose):
     it = []
     lean, turn = pose.get('lean', 0.0), pose.get('turn', 0.0)
@@ -115,11 +127,13 @@ def person(P, pose):
         sh = np.array([side * .2, .45, 0])
         tgt = pose.get('hand' + key, (side * .3, .05, .15)); hint = pose.get('elbow' + key, (side * .5, .1, -.2))
         Wsh = (B @ np.r_[sh, 1])[:3]; Wt = (P @ np.r_[tgt, 1])[:3]; Wh = (P @ np.r_[hint, 1])[:3]
+        Wt = soft_reach(Wsh, Wt, .58 * sc)
         el, wr = ik(Wsh, Wt, .3 * sc, .28 * sc, Wh)
-        it.append(('sph', chain(T(*Wsh), S(.065 * sc)), HM['cardi']))
-        it += seg_cap(Wsh, el, .056 * sc, HM['cardi']) + seg_cap(el, wr - (wr - el) / np.linalg.norm(wr - el) * .02 * sc, .05 * sc, HM['cardi'])
+        it.append(('sph', chain(T(*Wsh), S(.058 * sc)), HM['cardi']))
         cd = (wr - el) / np.linalg.norm(wr - el)
-        it.append(('cyl', chain(T(*(wr - cd * .045 * sc)), np.r_[np.c_[_yalign(cd), np.zeros(3)], [[0, 0, 0, 1]]], S(.054 * sc, .03 * sc, .054 * sc)), HM['cardiDk']))
+        it += taper(Wsh, el, .052 * sc, HM['cardi'], .82) + taper(el, wr - cd * .03 * sc, .043 * sc, HM['cardi'], .8)
+        it.append(('cylT', chain(T(*(wr - cd * .055 * sc)), np.r_[np.c_[_yalign(cd), np.zeros(3)], [[0, 0, 0, 1]]], S(.037 * sc, .03 * sc, .037 * sc)), HM['cardiDk']))
+        it.append(('cyl', chain(T(*(wr - cd * .03 * sc)), np.r_[np.c_[_yalign(cd), np.zeros(3)], [[0, 0, 0, 1]]], S(.026 * sc, .035 * sc, .026 * sc)), HM['skin']))   # wrist
         body_c = (B @ np.r_[0, .2, 0, 1])[:3]
         inward = body_c - wr
         hand(wr, wr - el, inward, pose.get('curl' + key, .55), it)
@@ -127,8 +141,9 @@ def person(P, pose):
         hip = np.array([side * .09, -.02, 0])
         ft = pose.get('foot' + key, (side * .14, -.45, .45)); kn = pose.get('knee' + key, (side * .18, .1, .8))
         Whp = (P @ np.r_[hip, 1])[:3]; Wf = (P @ np.r_[ft, 1])[:3]; Wk = (P @ np.r_[kn, 1])[:3]
+        Wf = soft_reach(Whp, Wf, .8 * sc)
         k, a = ik(Whp, Wf, .4 * sc, .4 * sc, Wk)
-        it += seg_cap(Whp, k, .075 * sc, HM['jeans']) + seg_cap(k, a, .066 * sc, HM['jeans'])
+        it += taper(Whp, k, .074 * sc, HM['jeans'], .8) + taper(k, a, .06 * sc, HM['jeans'], .78)
         fdir = norm((P[:3, :3] @ np.array(pose.get('toe', (0, 0, 1)), float)))
         F = frame_of(fdir); F[:3, 3] = a + np.array([0, -.035, 0]) * sc + fdir * .06 * sc
         it.append(('sph', F @ S(.066 * sc, .055 * sc, .13 * sc), HM['shoe']))

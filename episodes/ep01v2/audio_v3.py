@@ -105,7 +105,10 @@ put(sfx, tb + .3, clip('seatbelt-unbuckle-384406.mp3', 1.0), -9, .1, 'belt relea
 put(sfx, td + .2, clip('power-window-369057.mp3', span(td + .2, tnp), fade_out=.05), -16, .4, 'window motor (power-window-369057)', 'window glass lowering')
 put(sfx, tnp, clip('sub-drop-361592.mp3', 1.2), -18, 0, 'power cut (sub-drop-361592)', 'dash lights die, window stops')
 put(sfx, thit - .03, clip('glass-hammer-hit-784151.mp3'), -8, .4, 'breaker strike (glass-hammer-hit-784151)', 'breaker hits the side glass')
-put(sfx, thit, clip('glass-window-shatter-221528.mp3'), -5, .4, 'side window shatters (glass-window-shatter-221528)', 'tempered side glass bursts')
+put(sfx, thit + .01, clip('glass-crack-418194.mp3'), -9, .4, 'glass cracks (glass-crack-418194)', 'crack lines spread from the strike point')
+tsh = wt('breaker') + .1
+put(sfx, tsh - .03, clip('glass-hammer-hit-862565.mp3', 1.0), -10, .4, 'second strike (glass-hammer-hit-862565)', 'crazed glass gives way')
+put(sfx, tsh, clip('glass-window-shatter-221528.mp3'), -5, .4, 'side window shatters (glass-window-shatter-221528)', 'glass bursts into shards')
 put(sfx, tr + .2, clip('water-rushing-flooding-530168.mp3', 1.0, from_onset=False, fade_in=.1), -17, .3, 'water slosh (water-rushing-flooding-530168)', 'driver climbs out through the window')
 put(sfx, tdrop - .05, clip('body-splash-water-482953.mp3'), -7, .3, 'body splash (body-splash-water-482953)', 'driver drops into the river')
 put(sfx, tdrop + .7, clip('gasp-surfacing-water-169931.mp3', 1.5), -14, .2, 'surfacing gasp (gasp-surfacing-water-169931)', 'driver surfaces')

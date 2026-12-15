@@ -46,3 +46,23 @@ def phone_screen(state='calling', size=(300, 630)):
         d.text((W / 2, 235), 'Calling…', font=f2, fill=(200, 230, 210, 255), anchor='mm')
         d.ellipse([W / 2 - 50, H - 170, W / 2 + 50, H - 70], fill=(230, 50, 50, 255))
     return np.array(img)
+
+def side_crack_tex(prog, size=640, c=(.82, .62), seed=5):
+    """tempered side glass: radial cracks from the strike point, then a fine crazed web over the whole pane (prog 0..1)."""
+    rng = np.random.default_rng(seed)
+    img = Image.new('RGBA', (size, int(size * .46)), (0, 0, 0, 0)); d = ImageDraw.Draw(img); W, H = img.size
+    cx, cy = c[0] * W, c[1] * H
+    for k in range(22):   # radial cracks
+        a = k / 22 * 2 * np.pi + rng.uniform(-.12, .12); L = rng.uniform(.6, 1.3) * W * min(1, prog * 1.6)
+        pts = [(cx, cy)]; x, y = cx, cy
+        for s in range(10):
+            a += rng.uniform(-.18, .18); x += np.cos(a) * L / 10; y += np.sin(a) * L / 10 * .9; pts.append((x, y))
+        d.line(pts, fill=(235, 245, 255, 235), width=2)
+    if prog > .45:        # crazing: small irregular cells everywhere
+        k2 = (prog - .45) / .55
+        for i in range(int(900 * k2)):
+            x, y = rng.uniform(0, W), rng.uniform(0, H); a = rng.uniform(0, np.pi); l = rng.uniform(6, 18)
+            d.line([(x, y), (x + np.cos(a) * l, y + np.sin(a) * l)], fill=(225, 238, 250, 190), width=1)
+    d.ellipse([cx - 9, cy - 7, cx + 9, cy + 7], fill=(245, 250, 255, 230))
+    base = Image.new('RGBA', img.size, (110, 150, 175, 90))
+    return np.array(Image.alpha_composite(base, img))

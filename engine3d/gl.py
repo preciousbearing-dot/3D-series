@@ -95,9 +95,14 @@ void main(){ if(clipOn==1 && wp.y<clipY) discard; vec3 n=normalize(wn); if(!gl_F
       vec3 an=abs(n); if(an.y>.7){ b=pat2; } else {
       vec2 q2=vec2((an.x>an.z? wp.z: wp.x)/patP.z, wp.y/patP.w); vec2 cell=floor(q2); vec2 f=fract(q2);
       float seed=h21(floor(patInv[3].xz*.37)); float hh=h21(cell+seed*91.7);
-      float lit=step(hh, K); float win=step(.14,f.x)*step(f.x,.86)*step(.22,f.y)*step(f.y,.84);
-      float fk=farK(q2,vec2(1.)); float val=mix(win*lit*(.55+.9*h21(cell*1.31+seed)), K*.55*.7, fk);
-      vec3 lc=mix(vec3(1.,.72,.42), vec3(.78,.86,1.), step(.6,h21(cell*.7+seed*3.))); e+=lc*val*S; b=mix(b,b*.4,win*(1.-fk)); r=.3; } }
+      // occupancy is clustered per floor (whole rows of offices on/off) with a few single windows, like real towers
+      float floorOn=step(h21(vec2(cell.y, seed*17.3)), K*1.6); float lit=max(step(hh, K*.35), floorOn*step(hh,.82));
+      float win=step(.12,f.x)*step(f.x,.88)*step(.18,f.y)*step(f.y,.8);
+      float fk=farK(q2,vec2(1.)); float warm=step(.35,h21(vec2(cell.y*1.7,seed)));
+      float val=mix(win*lit*(.6+.5*h21(cell*1.31+seed)), K*.55*.7, fk);
+      vec3 lc=mix(vec3(.78,.86,1.), vec3(1.,.74,.46), warm);
+      e+=lc*val*S + win*(1.-lit)*(1.-fk)*vec3(.010,.016,.026)*S;   // dark glass still reads as a window
+      b=mix(b,b*.35,win*(1.-fk)); r=mix(.45,.12,win); } }
     else if(pat==4){ // ceiling tiles
       float l=gridLine(q,vec2(patP.z),.025); float hole=mix(step(.72,h21(floor(q*90.))),.28,farK(q,vec2(1./90.)))*.25; b=mix(b*(1.-hole*K),pat2,l); }
     else if(pat==5){ // glass curtain wall facade
