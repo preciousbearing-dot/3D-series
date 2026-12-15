@@ -1,0 +1,402 @@
+[
+ {
+  "t": 0.0,
+  "dur": 54.21,
+  "id": 656629,
+  "name": "Room tone, house, night.",
+  "gain": -24,
+  "cause": "quiet house at night (room tone) under the bedroom shots"
+ },
+ {
+  "t": 0.0,
+  "dur": 16.04,
+  "id": 369848,
+  "name": "Smoke detector alarm, close perspective.wav",
+  "gain": -8,
+  "cause": "the smoke alarm on the ceiling: loud on the cover (S1), under every room shot, muffled outside"
+ },
+ {
+  "t": 0.0,
+  "dur": 11.6,
+  "id": 676385,
+  "name": "Fire Crackling",
+  "gain": 3,
+  "cause": "fire behind the door and walls, muffled; grows as the smoke thickens"
+ },
+ {
+  "t": 0.0,
+  "dur": 9.63,
+  "id": 558983,
+  "name": "Fire crackling",
+  "gain": 3,
+  "cause": "open fire: the house from outside (S4a/S10c/S12), the stairwell (S5a), the open door (S7), the open test room (S9)"
+ },
+ {
+  "t": 0.0,
+  "dur": 7.57,
+  "id": 852107,
+  "name": "Fireplace",
+  "gain": -4,
+  "cause": "second open-fire layer for width"
+ },
+ {
+  "t": 1.61,
+  "dur": 2.79,
+  "id": 475005,
+  "name": "Synth Bass Drop Impact",
+  "gain": -12,
+  "cause": "sub hit as you jolt awake (cut to S2)"
+ },
+ {
+  "t": 1.63,
+  "dur": 1.4,
+  "id": 320141,
+  "name": "Blanket Movement 3",
+  "gain": -13,
+  "cause": "the duvet thrown back as you sit up (S2)"
+ },
+ {
+  "t": 3.24,
+  "dur": 2.42,
+  "id": 590169,
+  "name": "Creaking in Room 6.wav",
+  "gain": -22,
+  "cause": "the house creaks as smoke curls under the door (S3)"
+ },
+ {
+  "t": 4.49,
+  "dur": 4.46,
+  "id": 648614,
+  "name": "Cinematic Woosh SFX-009.wav",
+  "gain": -14,
+  "cause": "whoosh into the exterior of the burning house (S4a)"
+ },
+ {
+  "t": 7.39,
+  "dur": 0.45,
+  "id": 864782,
+  "name": "Walking In Socks",
+  "gain": -17,
+  "cause": "bare feet on the floor as you get up and step toward the door (S4b)"
+ },
+ {
+  "t": 7.91,
+  "dur": 0.45,
+  "id": 864782,
+  "name": "Walking In Socks",
+  "gain": -18,
+  "cause": "bare feet on the floor as you get up and step toward the door (S4b)"
+ },
+ {
+  "t": 8.36,
+  "dur": 1.73,
+  "id": 755054,
+  "name": "Sound Design Elements Impact SFX PS 017",
+  "gain": -11,
+  "cause": "hit on \"your clock starts now\": the 2:00 timer appears"
+ },
+ {
+  "t": 8.54,
+  "dur": 3.0,
+  "id": 242721,
+  "name": "burning air",
+  "gain": -12,
+  "cause": "fire roar as we cut into the hall and see the stairs burning (S5a)"
+ },
+ {
+  "t": 11.86,
+  "dur": 0.7,
+  "id": 484026,
+  "name": "Person Coughing 1_1",
+  "gain": -10,
+  "cause": "you cough, smoke puffs from your mouth (S5b)"
+ },
+ {
+  "t": 12.68,
+  "dur": 0.7,
+  "id": 484026,
+  "name": "Person Coughing 1_1",
+  "gain": -10,
+  "cause": "you cough, smoke puffs from your mouth (S5b)"
+ },
+ {
+  "t": 11.61,
+  "dur": 2.0,
+  "id": 508390,
+  "name": "HeavyBreathing.m4a",
+  "gain": -18,
+  "cause": "your shallow, scared breathing in the smoke (S5b)"
+ },
+ {
+  "t": 13.57,
+  "dur": 13.23,
+  "id": 332819,
+  "name": "heartbeat-80bpm-limited.wav",
+  "gain": 0,
+  "cause": "your heartbeat while you choose; loudest in the 3-2-1 freeze (S6)"
+ },
+ {
+  "t": 14.81,
+  "dur": 0.25,
+  "id": 444683,
+  "name": "Smart Phone Click",
+  "gain": -21,
+  "cause": "card A pops on screen (S6)"
+ },
+ {
+  "t": 17.09,
+  "dur": 0.25,
+  "id": 444683,
+  "name": "Smart Phone Click",
+  "gain": -21,
+  "cause": "card B pops on screen (S6)"
+ },
+ {
+  "t": 19.21,
+  "dur": 0.25,
+  "id": 444683,
+  "name": "Smart Phone Click",
+  "gain": -21,
+  "cause": "card C pops on screen (S6)"
+ },
+ {
+  "t": 22.75,
+  "dur": 0.48,
+  "id": 534094,
+  "name": "clock-tick-01.flac",
+  "gain": -9,
+  "cause": "countdown tick: the big 3 appears (freeze)"
+ },
+ {
+  "t": 23.75,
+  "dur": 0.48,
+  "id": 534094,
+  "name": "clock-tick-01.flac",
+  "gain": -9,
+  "cause": "countdown tick: the big 2 appears (freeze)"
+ },
+ {
+  "t": 24.75,
+  "dur": 0.48,
+  "id": 534094,
+  "name": "clock-tick-01.flac",
+  "gain": -9,
+  "cause": "countdown tick: the big 1 appears (freeze)"
+ },
+ {
+  "t": 22.85,
+  "dur": 2.85,
+  "id": 822419,
+  "name": "Riser Hit sfx 119",
+  "gain": -17,
+  "cause": "tension riser under the 3-2-1, peaks as it ends"
+ },
+ {
+  "t": 25.68,
+  "dur": 3.0,
+  "id": 754422,
+  "name": "DSGNImpt_Deep Cinematic Impact 3_ZAZZ",
+  "gain": -10,
+  "cause": "impact as the freeze breaks into the answer (S7)"
+ },
+ {
+  "t": 27.31,
+  "dur": 1.03,
+  "id": 86130,
+  "name": "door knob_1-2.aif",
+  "gain": -12,
+  "cause": "your hand turns the door handle (S7)"
+ },
+ {
+  "t": 27.68,
+  "dur": 1.4,
+  "id": 273466,
+  "name": "Big door creak.wav",
+  "gain": -15,
+  "cause": "the door swings open (S7)"
+ },
+ {
+  "t": 28.38,
+  "dur": 3.77,
+  "id": 186932,
+  "name": "fire_explosion.wav",
+  "gain": -6,
+  "cause": "the wall of heat and smoke blasts in (S7)"
+ },
+ {
+  "t": 28.48,
+  "dur": 3.61,
+  "id": 757897,
+  "name": "Riser Hit sfx 108",
+  "gain": -9,
+  "cause": "boom under the blast"
+ },
+ {
+  "t": 28.58,
+  "dur": 3.0,
+  "id": 242721,
+  "name": "burning air",
+  "gain": -10,
+  "cause": "fire roars through the open doorway (S7)"
+ },
+ {
+  "t": 32.69,
+  "dur": 0.6,
+  "id": 389999,
+  "name": "thump- cloth",
+  "gain": -16,
+  "cause": "the back of your hand meets the door (S8)"
+ },
+ {
+  "t": 34.92,
+  "dur": 1.4,
+  "id": 232841,
+  "name": "Spark sounds",
+  "gain": -20,
+  "cause": "heat ticking and sparks on the hot door as you flinch (S8)"
+ },
+ {
+  "t": 34.97,
+  "dur": 1.73,
+  "id": 755054,
+  "name": "Sound Design Elements Impact SFX PS 017",
+  "gain": -16,
+  "cause": "hit on \"It's hot.\" with the HOT tag"
+ },
+ {
+  "t": 36.38,
+  "dur": 4.46,
+  "id": 648614,
+  "name": "Cinematic Woosh SFX-009.wav",
+  "gain": -14,
+  "cause": "whoosh up to the fire-test rooms seen from above (S9)"
+ },
+ {
+  "t": 40.72,
+  "dur": 2.0,
+  "id": 242721,
+  "name": "burning air",
+  "gain": -15,
+  "cause": "roar of the open room burning (S9, left room)"
+ },
+ {
+  "t": 42.9,
+  "dur": 1.19,
+  "id": 667271,
+  "name": "Cloth Grab",
+  "gain": -12,
+  "cause": "you grab the towel (S10a)"
+ },
+ {
+  "t": 43.35,
+  "dur": 0.8,
+  "id": 481863,
+  "name": "R18-35-Drag Body Across Floor.wav",
+  "gain": -16,
+  "cause": "the towel is pushed along the floor into the gap (S10a)"
+ },
+ {
+  "t": 44.14,
+  "dur": 0.3,
+  "id": 864782,
+  "name": "Walking In Socks",
+  "gain": -18,
+  "cause": "quick bare steps to the window (S10b)"
+ },
+ {
+  "t": 44.42,
+  "dur": 0.3,
+  "id": 864782,
+  "name": "Walking In Socks",
+  "gain": -18,
+  "cause": "quick bare steps to the window (S10b)"
+ },
+ {
+  "t": 44.7,
+  "dur": 0.3,
+  "id": 864782,
+  "name": "Walking In Socks",
+  "gain": -18,
+  "cause": "quick bare steps to the window (S10b)"
+ },
+ {
+  "t": 45.21,
+  "dur": 0.29,
+  "id": 704392,
+  "name": "Click.wav",
+  "gain": -12,
+  "cause": "phone flashlight clicks on (S10c)"
+ },
+ {
+  "t": 46.03,
+  "dur": 1.2,
+  "id": 178817,
+  "name": "DTMF_dial.mp3",
+  "gain": -22,
+  "cause": "you dial 9-1-1 (S10c)"
+ },
+ {
+  "t": 47.02,
+  "dur": 9.87,
+  "id": 469363,
+  "name": "Distant Ambulance Siren",
+  "gain": 0,
+  "cause": "distant sirens coming after the call (S10c onward)"
+ },
+ {
+  "t": 47.96,
+  "dur": 3.0,
+  "id": 481863,
+  "name": "R18-35-Drag Body Across Floor.wav",
+  "gain": -20,
+  "cause": "your knees and hands dragging on the floor as you crawl (S11)"
+ },
+ {
+  "t": 51.02,
+  "dur": 5.87,
+  "id": 315758,
+  "name": "Fire Truck Siren",
+  "gain": -13,
+  "cause": "the fire truck arrives, lights flashing (S12)"
+ },
+ {
+  "t": 51.39,
+  "dur": 1.73,
+  "id": 755054,
+  "name": "Sound Design Elements Impact SFX PS 017",
+  "gain": -13,
+  "cause": "hit on \"FEEL\" in the recap (S12)"
+ },
+ {
+  "t": 52.07,
+  "dur": 1.73,
+  "id": 755054,
+  "name": "Sound Design Elements Impact SFX PS 017",
+  "gain": -13,
+  "cause": "hit on \"CLOSE\" in the recap (S12)"
+ },
+ {
+  "t": 52.95,
+  "dur": 1.73,
+  "id": 755054,
+  "name": "Sound Design Elements Impact SFX PS 017",
+  "gain": -13,
+  "cause": "hit on \"SIGNAL\" in the recap (S12)"
+ },
+ {
+  "t": 0.0,
+  "dur": 43.35,
+  "id": "interloper.mp3",
+  "name": "interloper.mp3",
+  "gain": -4,
+  "cause": "driving tension score through the danger"
+ },
+ {
+  "t": 42.65,
+  "dur": 14.24,
+  "id": "lightless-dawn.mp3",
+  "name": "lightless-dawn.mp3",
+  "gain": -5,
+  "cause": "the score turns hopeful once you act and call for help"
+ }
+]
