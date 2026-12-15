@@ -97,3 +97,10 @@
 - Time warp: shots authored on original word times; words_new.json (voice_build.py) maps output time -> animation time (shots.anim_time); render.py uses it; audio_v3.py maps cues back (nt()).
 - Voice: voice-tests/ep01-female (Gacrux 143 Hz, Kore 161, Sulafat 189) and ep01-male (Algieba; Alnilam failed: Gemini TTS free tier = 10 requests/day). voice.wav currently Gacrux (recommended). Awaiting his voice pick, then: voice_build.py <Voice>, audio_v3.py, push render/<id>.json with audio audio_v3.py.
 - Freesound pack: audio/sfx-car-water-01.json (107 CC0 sounds). QA prompt in voice_test still assumes male in one place (Kore "fail" was that bug).
+
+## Dec 15 late: Episode 1 v3 rendered (Algieba)
+- Round 2 fixes landed (driver door only, tapered arms/legs, glass cracks + shards, front-crawl swim, spikes removed, facades, bubbles).
+- Precious picked the male Gemini voice Algieba. voice_build.py now finds the take in ep01-female or ep01-male. Voice 64.26 s, 186/187 words aligned.
+- Rendered on Actions: videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4 (64.26 s, -15.0 LUFS).
+- render.yml now keeps the 16 raw parts as release parts-<id>. Partial re-render: new render/<id>.json with "reuse": "ep01-v3", "only": [chunk numbers] (each chunk ~4 s of output; "only": [] = audio remix only).
+- Not posted. Next: Precious's review notes, then partial fixes; Alnilam take still unrecorded (quota).

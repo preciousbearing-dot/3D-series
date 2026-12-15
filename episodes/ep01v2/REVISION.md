@@ -46,3 +46,6 @@ Timecodes below are in that video. The revised video is longer (about 67 s) beca
 - Freesound files are the free preview quality (MP3); fine for Shorts.
 - Water drops are spheres, not a fluid simulation; there is no real swim physics.
 - The cabin cutaway removes the passenger side of the car. It is a deliberate cinema cheat, like a cutaway diagram.
+
+## v3 (Dec 15 late)
+Narrator Algieba (Gemini, male). Round-2 visual fixes in. 64.26 s, -15.0 LUFS integrated. Final QA: contact sheet every 2 s checked for captions, countdown, framing; audio checked by measures only (Claude cannot hear it).
