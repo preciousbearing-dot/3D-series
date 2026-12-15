@@ -1,0 +1,30 @@
+name: fetch
+# Downloads CC0 art (Poly Haven HDRIs/textures, Kenney kits) into assets/3d/. Push fetch/<id>.json.
+on:
+  push:
+    branches: [main]
+    paths: ['fetch/*.json']
+  workflow_dispatch:
+concurrency:
+  group: fetch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run pending fetch jobs
+        run: |
+          for f in fetch/*.json; do
+            id=$(basename "$f" .json)
+            [ -f "results/fetch-$id/result.json" ] && continue
+            python3 tools/fetch.py "$f" || true
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Fetched CC0 assets"; git pull --rebase origin main; git push origin HEAD:main
