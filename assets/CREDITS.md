@@ -68,3 +68,120 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/message-sent-760370.mp3: "Message Sent" by Froey_, Freesound #760370, CC0
 - assets/sfx/rock-fall-488660.mp3: "Tumbling Rocks" by Fission9, Freesound #488660, CC0
 - assets/sfx/cloth-rustle-789038.mp3: "Fabric_Foley_1" by Mediasaur, Freesound #789038, CC0
+- assets/sfx/smoke-alarm-369848.mp3: "Smoke detector alarm, close perspective.wav" by SpliceSound, Freesound #369848, CC0
+- assets/sfx/smoke-alarm-170944.mp3: "smoke_alarm_piep_piep" by Jan18101997, Freesound #170944, CC0
+- assets/sfx/smoke-alarm-530094.mp3: "smoke detector fire alarm sound effect" by Garuda1982, Freesound #530094, CC0
+- assets/sfx/smoke-alarm-369847.mp3: "Smoke detector alarm, distant neighboring room perspective.wav" by SpliceSound, Freesound #369847, CC0
+- assets/sfx/smoke-detector-beeping-856778.mp3: "First Alert Smoke Detector Test Beep 02" by loganzsound, Freesound #856778, CC0
+- assets/sfx/smoke-detector-beeping-856777.mp3: "First Alert Smoke Detector Test Beep 01" by loganzsound, Freesound #856777, CC0
+- assets/sfx/smoke-detector-beeping-856776.mp3: "First Alert Smoke Detector 1m Away" by loganzsound, Freesound #856776, CC0
+- assets/sfx/fire-alarm-chirp-428175.mp3: "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav" by iut_Paris8, Freesound #428175, CC0
+- assets/sfx/fire-crackling-523249.mp3: "Crackling" by Sheyvan, Freesound #523249, CC0
+- assets/sfx/fire-crackling-676385.mp3: "Fire Crackling" by StevenMyat_, Freesound #676385, CC0
+- assets/sfx/fire-crackling-417736.mp3: "crackling bacon.m4a" by TheAcidRomance, Freesound #417736, CC0
+- assets/sfx/fire-crackling-718202.mp3: "Fireplace woodstove with the lid open" by HullMusic, Freesound #718202, CC0
+- assets/sfx/house-fire-burning-630599.mp3: "Fireplace in a forest house" by OK_Selekta, Freesound #630599, CC0
+- assets/sfx/house-fire-burning-571589.mp3: "Match Striking" by GemstoneProductions99, Freesound #571589, CC0
+- assets/sfx/house-fire-burning-520912.mp3: "Fuego crujiendo.m4a" by jmarcosfer, Freesound #520912, CC0
+- assets/sfx/fire-roar-186374.mp3: "Bonfire Being Lit" by samararaine, Freesound #186374, CC0
+- assets/sfx/fire-roar-145729.mp3: "Dragon Roar" by frasbr, Freesound #145729, CC0
+- assets/sfx/fire-roar-532156.mp3: "dragon breathe ire" by soundmast123, Freesound #532156, CC0
+- assets/sfx/fire-whoosh-242721.mp3: "burning air" by sergeeo, Freesound #242721, CC0
+- assets/sfx/fire-whoosh-181577.mp3: "Whoosh.wav" by kingsrow, Freesound #181577, CC0
+- assets/sfx/fire-whoosh-534702.mp3: "Lighting a Fire" by plasterbrain, Freesound #534702, CC0
+- assets/sfx/flashover-367454.mp3: "Flashover discharge 280KV.wav" by jensfelger, Freesound #367454, CC0
+- assets/sfx/fire-burst-ignite-186932.mp3: "fire_explosion.wav" by ReadeOnly, Freesound #186932, CC0
+- assets/sfx/wood-crackle-burning-232841.mp3: "Spark sounds" by xavimuse, Freesound #232841, CC0
+- assets/sfx/wood-crackle-burning-558983.mp3: "Fire crackling" by cyberthilop, Freesound #558983, CC0
+- assets/sfx/wood-crackle-burning-852107.mp3: "Fireplace" by myLoop, Freesound #852107, CC0
+- assets/sfx/window-glass-crack-206156.mp3: "IceCrackonPour44.wav" by ahill86, Freesound #206156, CC0
+- assets/sfx/wood-creak-house-502507.mp3: "Creaking Wood 4 Steps" by Rudmer_Rotteveel, Freesound #502507, CC0
+- assets/sfx/wood-creak-house-502511.mp3: "Wood Creak Single V3" by Rudmer_Rotteveel, Freesound #502511, CC0
+- assets/sfx/wood-creak-house-502505.mp3: "Wood Creak Single V1" by Rudmer_Rotteveel, Freesound #502505, CC0
+- assets/sfx/house-settling-creak-590169.mp3: "Creaking in Room 6.wav" by Greg_Surr, Freesound #590169, CC0
+- assets/sfx/house-settling-creak-590161.mp3: "Creaking in Room 11.wav" by Greg_Surr, Freesound #590161, CC0
+- assets/sfx/house-settling-creak-590160.mp3: "Creaking in Room 12.wav" by Greg_Surr, Freesound #590160, CC0
+- assets/sfx/door-handle-335748.mp3: "door_handle.wav" by j1987, Freesound #335748, CC0
+- assets/sfx/door-handle-330828.mp3: "Door Handle Click .wav" by MarcusGraham325, Freesound #330828, CC0
+- assets/sfx/door-handle-393797.mp3: "DOOR CREAKS CLOSES RATTLES 4.wav" by HowardV, Freesound #393797, CC0
+- assets/sfx/door-knob-turn-153558.mp3: "Light Hollow Wooden Door Open Close.wav" by SpliceSound, Freesound #153558, CC0
+- assets/sfx/door-knob-turn-86130.mp3: "door knob_1-2.aif" by acrober, Freesound #86130, CC0
+- assets/sfx/door-knob-turn-702170.mp3: "Door Knob Wiggling" by Foxfire-, Freesound #702170, CC0
+- assets/sfx/door-close-bedroom-360949.mp3: "Drawer" by marcusgar, Freesound #360949, CC0
+- assets/sfx/door-close-bedroom-273466.mp3: "Big door creak.wav" by jemburyturner, Freesound #273466, CC0
+- assets/sfx/door-close-bedroom-518738.mp3: "Door Slammed" by LilMati, Freesound #518738, CC0
+- assets/sfx/door-slam-268757.mp3: "oven door slam" by thebraindrinker, Freesound #268757, CC0
+- assets/sfx/door-slam-537737.mp3: "Closet Door Close 01.wav" by steeltowngaming, Freesound #537737, CC0
+- assets/sfx/door-slam-465807.mp3: "big stone door suddenly slamming shut" by PaceHeart, Freesound #465807, CC0
+- assets/sfx/knock-wood-door-soft-556709.mp3: "Knock on Door" by NachtmahrTV, Freesound #556709, CC0
+- assets/sfx/knock-wood-door-soft-351144.mp3: "Triple Knock on Door" by Tombombadil1988, Freesound #351144, CC0
+- assets/sfx/knock-wood-door-soft-635282.mp3: "soft knocks on door" by DrFahrts, Freesound #635282, CC0
+- assets/sfx/towel-cloth-667271.mp3: "Cloth Grab" by alegemaate, Freesound #667271, CC0
+- assets/sfx/towel-cloth-478194.mp3: "CLOTH_Plastic_Jacket_2.wav" by JonnyRuss01, Freesound #478194, CC0
+- assets/sfx/towel-cloth-389999.mp3: "thump- cloth" by morganveilleux, Freesound #389999, CC0
+- assets/sfx/fabric-drag-floor-481863.mp3: "R18-35-Drag Body Across Floor.wav" by craigsmith, Freesound #481863, CC0
+- assets/sfx/bed-sheets-rustle-444405.mp3: "Sheets Rustling.wav" by MootMcnoodles, Freesound #444405, CC0
+- assets/sfx/bed-sheets-rustle-389417.mp3: "Comforter Cloth Pass.wav" by RossBell, Freesound #389417, CC0
+- assets/sfx/bed-sheets-rustle-644490.mp3: "Rustling bed sheets" by Froey_, Freesound #644490, CC0
+- assets/sfx/blanket-rustle-320144.mp3: "Blanket Movement 6" by OwlStorm, Freesound #320144, CC0
+- assets/sfx/blanket-rustle-320141.mp3: "Blanket Movement 3" by OwlStorm, Freesound #320141, CC0
+- assets/sfx/blanket-rustle-320137.mp3: "Blanket Movement 1" by OwlStorm, Freesound #320137, CC0
+- assets/sfx/window-open-slide-51047.mp3: "Window Opening Squeaks Slide.wav" by RutgerMuller, Freesound #51047, CC0
+- assets/sfx/window-open-slide-50890.mp3: "car electrical window 1 button opens.wav" by RutgerMuller, Freesound #50890, CC0
+- assets/sfx/window-open-slide-50893.mp3: "car electrical window 4 button opens or closes .wav" by RutgerMuller, Freesound #50893, CC0
+- assets/sfx/window-latch-448393.mp3: "Satisfying Plastic Handle Unlock" by LordForklift, Freesound #448393, CC0
+- assets/sfx/window-latch-669069.mp3: "window click and slide open and close.wav" by vestibule-door, Freesound #669069, CC0
+- assets/sfx/window-latch-455806.mp3: "metal latch window or door lock catcher flip back and forth1.flac" by kyles, Freesound #455806, CC0
+- assets/sfx/night-outside-wind-777709.mp3: "Synced applause edited 1" by Sadiquecat, Freesound #777709, CC0
+- assets/sfx/night-outside-wind-587000.mp3: "Heavy rain outside window" by FrostCP, Freesound #587000, CC0
+- assets/sfx/night-outside-wind-427369.mp3: "birds swarm in bush.wav" by Douglas711, Freesound #427369, CC0
+- assets/sfx/phone-unlock-544371.mp3: "iPhone unlock and lock" by Firecat_the_potato_YT, Freesound #544371, CC0
+- assets/sfx/phone-unlock-347240.mp3: "unlock smarphone.wav" by BraveFrog, Freesound #347240, CC0
+- assets/sfx/phone-unlock-440919.mp3: "Opening The Front Door" by karinalarasart, Freesound #440919, CC0
+- assets/sfx/phone-flashlight-click-704392.mp3: "Click.wav" by jgxxx, Freesound #704392, CC0
+- assets/sfx/phone-dial-178817.mp3: "DTMF_dial.mp3" by Felfa, Freesound #178817, CC0
+- assets/sfx/phone-dial-556499.mp3: "Rotary Phone Ring loopable" by cookies+policy, Freesound #556499, CC0
+- assets/sfx/phone-dial-178820.mp3: "busy signal_us.mp3" by Felfa, Freesound #178820, CC0
+- assets/sfx/phone-ringing-call-60901.mp3: "phone.wav" by Nabito, Freesound #60901, CC0
+- assets/sfx/phone-ringing-call-50699.mp3: "Cell Phone Interference Noise 1.wav" by RutgerMuller, Freesound #50699, CC0
+- assets/sfx/phone-ringing-call-164690.mp3: "Phone_ring.wav" by deleted_user_2104797, Freesound #164690, CC0
+- assets/sfx/phone-tap-640365.mp3: "iPhone text type keypress keyboard" by jordanielmills, Freesound #640365, CC0
+- assets/sfx/phone-tap-469297.mp3: "PhoneTaps.wav" by djf54, Freesound #469297, CC0
+- assets/sfx/phone-tap-444683.mp3: "Smart Phone Click" by AO-SoundPawz, Freesound #444683, CC0
+- assets/sfx/cough-smoke-368380.mp3: "Cigarette girl" by mvVoiceActing, Freesound #368380, CC0
+- assets/sfx/cough-smoke-459607.mp3: "cough.m4a" by CoolBoy00, Freesound #459607, CC0
+- assets/sfx/cough-smoke-484026.mp3: "Person Coughing 1_1" by Joao_Janz, Freesound #484026, CC0
+- assets/sfx/cough-561013.mp3: "Polite coughing" by TurboFool, Freesound #561013, CC0
+- assets/sfx/cough-566006.mp3: "cough.mp3" by MilliiStewart15, Freesound #566006, CC0
+- assets/sfx/cough-360460.mp3: "Coughing.mp3" by Topschool, Freesound #360460, CC0
+- assets/sfx/heavy-breathing-scared-508390.mp3: "HeavyBreathing.m4a" by haydenswift_1030, Freesound #508390, CC0
+- assets/sfx/heartbeat-332819.mp3: "heartbeat-80bpm-limited.wav" by loudernoises, Freesound #332819, CC0
+- assets/sfx/heartbeat-493132.mp3: "Simple heartbeat" by Bpianoholic, Freesound #493132, CC0
+- assets/sfx/heartbeat-232481.mp3: "RWHeart.wav" by bluejello13, Freesound #232481, CC0
+- assets/sfx/fire-truck-siren-658724.mp3: "Sirens.wav" by tlabrant1, Freesound #658724, CC0
+- assets/sfx/fire-truck-siren-315758.mp3: "Fire Truck Siren" by contramundum, Freesound #315758, CC0
+- assets/sfx/fire-truck-siren-465700.mp3: "German fire engine" by Breviceps, Freesound #465700, CC0
+- assets/sfx/siren-distant-208714.mp3: "ship horn.wav" by monotraum, Freesound #208714, CC0
+- assets/sfx/siren-distant-320789.mp3: "horn 01" by Kostrava, Freesound #320789, CC0
+- assets/sfx/siren-distant-469363.mp3: "Distant Ambulance Siren" by brunoboselli, Freesound #469363, CC0
+- assets/sfx/body-thud-floor-447922.mp3: "Thud / Falling on wooden floor / Snapping, breaking neck" by Breviceps, Freesound #447922, CC0
+- assets/sfx/footsteps-wooden-floor-bare-119871.mp3: "footsteps_wood.aif" by kbnevel, Freesound #119871, CC0
+- assets/sfx/footsteps-wooden-floor-bare-864782.mp3: "Walking In Socks" by IENBA, Freesound #864782, CC0
+- assets/sfx/cinematic-impact-754422.mp3: "DSGNImpt_Deep Cinematic Impact 3_ZAZZ" by zazz.sound.design, Freesound #754422, CC0
+- assets/sfx/cinematic-impact-511876.mp3: "Riser Hit sfx 024.wav" by AudioPapkin, Freesound #511876, CC0
+- assets/sfx/cinematic-impact-755054.mp3: "Sound Design Elements Impact SFX PS 017" by AudioPapkin, Freesound #755054, CC0
+- assets/sfx/cinematic-boom-757897.mp3: "Riser Hit sfx 108" by AudioPapkin, Freesound #757897, CC0
+- assets/sfx/whoosh-transition-683185.mp3: "Power Up" by NearTheAtmoshphere, Freesound #683185, CC0
+- assets/sfx/whoosh-transition-475893.mp3: "ESE - WHOOSH - EPIC - Sword Smith.wav" by EpicSoundEffects, Freesound #475893, CC0
+- assets/sfx/riser-tension-648614.mp3: "Cinematic Woosh SFX-009.wav" by AudioPapkin, Freesound #648614, CC0
+- assets/sfx/riser-tension-822419.mp3: "Riser Hit sfx 119" by AudioPapkin, Freesound #822419, CC0
+- assets/sfx/sub-drop-361592.mp3: "Explosion drop.mp3" by Dasgoat, Freesound #361592, CC0
+- assets/sfx/sub-drop-475005.mp3: "Synth Bass Drop Impact" by AlexLane, Freesound #475005, CC0
+- assets/sfx/sub-drop-674303.mp3: "Drop That Sub SFX" by TheEndOfACycle, Freesound #674303, CC0
+- assets/sfx/room-tone-night-house-656629.mp3: "Room tone, house, night." by Lublb, Freesound #656629, CC0
+- assets/sfx/clock-tick-398275.mp3: "Clock Tick" by FlashTrauma, Freesound #398275, CC0
+- assets/sfx/clock-tick-321582.mp3: "clock ticking" by seth-m, Freesound #321582, CC0
+- assets/sfx/clock-tick-125320.mp3: "Clock Wind.wav" by adeluc4, Freesound #125320, CC0
+- assets/sfx/wall-clock-ticking-212181.mp3: "Loopable Ticking Clock" by OwlStorm, Freesound #212181, CC0
+- assets/sfx/wall-clock-ticking-534094.mp3: "clock-tick-01.flac" by pbimal, Freesound #534094, CC0
+- assets/sfx/wall-clock-ticking-339069.mp3: "Wall clock [loop]" by cabled_mess, Freesound #339069, CC0

@@ -1,0 +1,56 @@
+# sfx-fire-01: PASSED
+
+117 new sounds, library now 180
+
+- "smoke alarm": 20 CC0 hits, taking 4
+- "smoke detector beeping": 5 CC0 hits, taking 3
+- "fire alarm chirp": 1 CC0 hits, taking 1
+- "fire crackling": 211 CC0 hits, taking 4
+- "house fire burning": 3 CC0 hits, taking 3
+- "fire roar": 11 CC0 hits, taking 3
+- "fire whoosh": 39 CC0 hits, taking 4
+- "flashover": 1 CC0 hits, taking 1
+- "fire burst ignite": 1 CC0 hits, taking 1
+- "wood crackle burning": 5 CC0 hits, taking 3
+- "glass crack heat": 0 CC0 hits, taking 0
+- "window glass crack": 1 CC0 hits, taking 1
+- "wood creak house": 48 CC0 hits, taking 3
+- "house settling creak": 23 CC0 hits, taking 3
+- "door handle": 264 CC0 hits, taking 3
+- "door knob turn": 14 CC0 hits, taking 3
+- "door close bedroom": 29 CC0 hits, taking 3
+- "door slam": 575 CC0 hits, taking 3
+- "hand on door": 0 CC0 hits, taking 0
+- "knock wood door soft": 107 CC0 hits, taking 3
+- "towel cloth": 7 CC0 hits, taking 3
+- "fabric drag floor": 1 CC0 hits, taking 1
+- "bed sheets rustle": 6 CC0 hits, taking 3
+- "blanket rustle": 150 CC0 hits, taking 3
+- "window open slide": 22 CC0 hits, taking 3
+- "window latch": 3 CC0 hits, taking 3
+- "window unlock": 1 CC0 hits, taking 1
+- "night outside wind": 12 CC0 hits, taking 3
+- "phone unlock": 12 CC0 hits, taking 3
+- "phone flashlight click": 1 CC0 hits, taking 1
+- "phone dial": 99 CC0 hits, taking 3
+- "phone ringing call": 40 CC0 hits, taking 3
+- "phone tap": 56 CC0 hits, taking 3
+- "cough smoke": 3 CC0 hits, taking 3
+- "cough": 357 CC0 hits, taking 3
+- "heavy breathing scared": 2 CC0 hits, taking 2
+- "panting fear": 0 CC0 hits, taking 0
+- "heartbeat": 262 CC0 hits, taking 3
+- "fire truck siren": 34 CC0 hits, taking 3
+- "siren distant": 30 CC0 hits, taking 3
+- "crawling carpet": 0 CC0 hits, taking 0
+- "knees floor": 0 CC0 hits, taking 0
+- "body thud floor": 8 CC0 hits, taking 3
+- "footsteps wooden floor bare": 2 CC0 hits, taking 2
+- "cinematic impact": 729 CC0 hits, taking 3
+- "cinematic boom": 450 CC0 hits, taking 3
+- "whoosh transition": 488 CC0 hits, taking 3
+- "riser tension": 154 CC0 hits, taking 3
+- "sub drop": 510 CC0 hits, taking 3
+- "room tone night house": 1 CC0 hits, taking 1
+- "clock tick": 139 CC0 hits, taking 3
+- "wall clock ticking": 17 CC0 hits, taking 3
