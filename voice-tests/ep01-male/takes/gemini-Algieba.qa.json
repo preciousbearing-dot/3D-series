@@ -1,0 +1,152 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "Your car just went off a bridge.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "low, controlled, and gripping",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "You've got about sixty seconds before it sinks. And your first move... is the one that kills you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "measured with a lower drop on the final phrase",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "You grab your phone. Don't. No rescue reaches you in a minute.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and cold",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "So what's it gonna be? Open the door. Smash the windshield. Or wait for the car to fill up.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and even",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent whisper",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The door? Open it, and the river pours in and you sink faster. Wait, and the water pins it shut with the weight of a small car.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "analytical and tense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "The windshield? It's laminated. Glass glued to plastic. You can crack it, but you won't get through it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "And waiting? The car can take up to two minutes to fill. In the dark. Underwater.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and heavy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "All three are traps.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Your way out is the window right next to you. And it only works now, while the water is still below it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive urgency",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Seatbelt off. Window down. Electric windows often keep working for a short time. No power? Hit the side glass with a window breaker. Then out, and swim.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "fast and commanding",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Seatbelt. Window. Out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Now send this to the person who drives you home.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet and personal",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script and direction cues perfectly. The pacing and emotional shifts effectively build tension for the survival scenario.",
+  "lines_to_retake": []
+ }
+}
