@@ -47,8 +47,11 @@ def save_audio(raw, mime, path):
 
 
 def duration(path):
-    with wave.open(path) as w:
-        return round(w.getnframes() / w.getframerate(), 2)
+    """From ffprobe: some engines write a streaming WAV header whose frame count is wrong."""
+    import subprocess
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    return round(float(r.stdout.strip()), 2)
 
 
 # ---------- Gemini ----------
@@ -107,7 +110,10 @@ def ssml(spec):
     out = []
     for l in spec["lines"]:
         t = escape(TAG.sub("\0", l["text"])).replace("\0", '<break time="300ms"/>')
-        out.append(f'<prosody rate="{l.get("rate", "100%")}" pitch="{l.get("pitch", "0%")}">{t}</prosody>')
+        # Speechify percentages are changes, not levels: "-10%" is 0.9x speed ("90%" would be 1.9x).
+        # No pitch change: Precious's rule is no pitch processing on the narrator.
+        rate = int(str(l.get("rate", "100%")).rstrip("%")) - 100
+        out.append(f'<prosody rate="{rate:+d}%">{t}</prosody>')
         if l.get("pause_after"):
             out.append(f'<break time="{l["pause_after"]}ms"/>')
     return "<speak>" + "".join(out) + "</speak>"
@@ -131,14 +137,23 @@ def speechify_call(path, body=None):
     raise RuntimeError("Speechify failed: " + str(last))
 
 
-def speechify_voices():
-    v = speechify_call("/v1/voices")
-    v = v.get("voices", v) if isinstance(v, dict) else v
-    words = ("deep", "cinematic", "narrat", "dramatic", "documentary", "storytell", "trailer", "intense", "bass", "warm", "calm", "authorit")
+def speechify_voices(model="simba-3.5"):
+    """All shared English male voices for the model, best cinematic-narrator fit first (by their tags)."""
+    allv, cur = [], None
+    while True:
+        q = f"/v1/voices?gender=male&locale=en&model={model}&limit=200" + (f"&cursor={cur}" if cur else "")
+        r = speechify_call(q)
+        allv += r.get("voices", []) if isinstance(r, dict) else r
+        if not (isinstance(r, dict) and r.get("has_more") and r.get("next_cursor")):
+            break
+        cur = r["next_cursor"]
+    good = {"pitch:low": 3, "use-case:movies": 2, "use-case:video-narration": 2, "use-case:narration": 1,
+            "fictiongenre:thriller": 2, "fictiongenre:mystery": 1, "fictiongenre:horror": 1, "use-case:audiobook": 1,
+            "accent:american": 1, "style:dramatic": 2, "timbre:deep": 2}
     def score(x):
-        blob = json.dumps(x).lower()
-        return sum(w in blob for w in words) + (2 if '"male"' in blob else 0) + (1 if "en-us" in blob or "en-gb" in blob else 0)
-    return sorted(v, key=score, reverse=True)
+        tags = set(x.get("tags") or [])
+        return sum(w for t, w in good.items() if t in tags) + (1 if x.get("staff_pick_rank") else 0) - (3 if "pitch:high" in tags else 0)
+    return sorted(allv, key=score, reverse=True)
 
 
 def speechify_take(spec, voice, out):
@@ -157,7 +172,7 @@ def main():
     ap.add_argument("--voice", action="append")
     a = ap.parse_args()
     if a.engine == "speechify-voices":
-        json.dump(speechify_voices(), open(a.spec, "w"), indent=1); print("saved", a.spec); return
+        v = speechify_voices(); json.dump(v, open(a.spec, "w"), indent=1); print("saved", len(v), "voices to", a.spec); return
     spec = json.load(open(a.spec)); os.makedirs(a.outdir, exist_ok=True)
     voices = a.voice or spec.get(a.engine, {}).get("voices") or []
     if not voices:

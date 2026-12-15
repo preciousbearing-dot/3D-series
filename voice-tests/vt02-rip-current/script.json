@@ -1,0 +1,105 @@
+{
+ "id": "vt02-rip-current",
+ "title": "Caught in a rip current, round 2 (Speechify speed fixed, Gemini pace tightened)",
+ "qa_context": "a 60-second second-person survival Short narrated by one intense, intimate male voice (cinematic, like a thriller trailer told to 'you')",
+ "persona": "One male narrator, late 30s. Low, close to the mic, calm authority with real tension under it. He talks to 'you' like he is in the water beside you. Never theatrical, never a radio announcer. Short sentences land hard; questions hang.",
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algenib",
+   "Charon",
+   "Orus"
+  ]
+ },
+ "speechify": {
+  "model": "simba-3.5",
+  "voices": [],
+  "voice_rule": "2 or 3 adult male en-US/en-GB voices with the deepest, most cinematic descriptions from GET /v1/voices"
+ },
+ "facts": [
+  "Rip currents can move faster than an Olympic swimmer (US Lifesaving Association / NOAA).",
+  "A rip pulls you out, not under (NOAA).",
+  "Do not swim straight against it; float or tread to conserve energy, signal for help, then swim parallel to shore to escape (NOAA 'Break the Grip of the Rip')."
+ ],
+ "lines": [
+  {
+   "text": "You're forty meters out. And the beach is moving away from you.",
+   "style": "hushed, close to the mic, a chill of disbelief",
+   "rate": "90%",
+   "pitch": "-6%",
+   "pause_after": 500
+  },
+  {
+   "text": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "style": "tension building, slightly faster, breath getting shorter",
+   "rate": "100%",
+   "pitch": "-4%",
+   "pause_after": 400
+  },
+  {
+   "text": "So you swim for the shore. Hard. Arms burning. <breath> And you're not getting any closer.",
+   "style": "urgent and strained, punchy on 'Hard', then sinking dread on the last clause",
+   "rate": "108%",
+   "pitch": "-3%",
+   "pause_after": 500
+  },
+  {
+   "text": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "style": "cold, matter-of-fact, every word deliberate, like a documentary fact dropped in the middle of a nightmare",
+   "rate": "95%",
+   "pitch": "-8%",
+   "pause_after": 500
+  },
+  {
+   "text": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "style": "steady, measured game-show suspense, a clear beat between each option",
+   "rate": "92%",
+   "pitch": "-5%",
+   "pause_after": 300
+  },
+  {
+   "text": "Pick one. Comment A, B, or C.",
+   "style": "quiet challenge, almost a dare, direct to the listener",
+   "rate": "95%",
+   "pitch": "-6%",
+   "pause_after": 500
+  },
+  {
+   "text": "Most people pick A. <short pause> And that's exactly how most rip current drownings happen.",
+   "style": "whispered and ominous",
+   "rate": "85%",
+   "pitch": "-10%",
+   "pause_after": 500
+  },
+  {
+   "text": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "style": "calm authority, reassuring, firm on each short command",
+   "rate": "95%",
+   "pitch": "-5%",
+   "pause_after": 400
+  },
+  {
+   "text": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "style": "rising hope and momentum, warmer",
+   "rate": "102%",
+   "pitch": "-3%",
+   "pause_after": 500
+  },
+  {
+   "text": "Float. Sideways. Shore.",
+   "style": "three hard, punchy beats, a confident recap",
+   "rate": "90%",
+   "pitch": "-6%",
+   "pause_after": 500
+  },
+  {
+   "text": "Send this to the friend who always swims too far out.",
+   "style": "warm, a small knowing smile in the voice, relaxed",
+   "rate": "100%",
+   "pitch": "-3%",
+   "pause_after": 0
+  }
+ ],
+ "style_base": "low, intimate male narrator close to the mic; keep a tight YouTube Shorts pace, about 160 words per minute, pauses brief"
+}
