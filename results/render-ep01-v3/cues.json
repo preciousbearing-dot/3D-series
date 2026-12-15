@@ -1,0 +1,292 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind rush (whoosh-soft-701104)",
+  "cause": "car falling toward the river"
+ },
+ {
+  "t": 1.77,
+  "sound": "big splash (big-splash-water-442773)",
+  "cause": "car hits the river"
+ },
+ {
+  "t": 1.77,
+  "sound": "splash layer (big-splash-water-676380)",
+  "cause": "spray sheets up around the car"
+ },
+ {
+  "t": 1.8,
+  "sound": "low impact (low-impact-boom-348243)",
+  "cause": "the car slams into the water"
+ },
+ {
+  "t": 1.9,
+  "sound": "body crunch (car-impact-metal-crunch-726486)",
+  "cause": "the car body takes the hit"
+ },
+ {
+  "t": 2.23,
+  "sound": "river at night (river-night-ambience-212145)",
+  "cause": "car floating on the river"
+ },
+ {
+  "t": 2.23,
+  "sound": "water lapping (water-lapping-376796)",
+  "cause": "water slapping the car body"
+ },
+ {
+  "t": 2.23,
+  "sound": "distant city (city-night-distant-traffic-513527)",
+  "cause": "city skyline across the river"
+ },
+ {
+  "t": 41.38,
+  "sound": "river at night (river-night-ambience-212145)",
+  "cause": "car floating on the river"
+ },
+ {
+  "t": 41.38,
+  "sound": "water lapping (water-lapping-376796)",
+  "cause": "water slapping the car body"
+ },
+ {
+  "t": 41.38,
+  "sound": "distant city (city-night-distant-traffic-513527)",
+  "cause": "city skyline across the river"
+ },
+ {
+  "t": 7.79,
+  "sound": "screen tap (phone-tap-screen-583554)",
+  "cause": "driver taps the phone"
+ },
+ {
+  "t": 7.98,
+  "sound": "ring tone (phone-dial-tone-432313)",
+  "cause": "phone screen shows 911 calling"
+ },
+ {
+  "t": 9.01,
+  "sound": "sub drop (sub-drop-361592)",
+  "cause": "red X lands on the phone"
+ },
+ {
+  "t": 13.16,
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"door\" slides in"
+ },
+ {
+  "t": 14.57,
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"windshield\" slides in"
+ },
+ {
+  "t": 15.59,
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"wait\" slides in"
+ },
+ {
+  "t": 17.49,
+  "sound": "soft click (soft-click-ui-528561)",
+  "cause": "PICK ONE label appears"
+ },
+ {
+  "t": 19.57,
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 3"
+ },
+ {
+  "t": 20.59,
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 2"
+ },
+ {
+  "t": 21.61,
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 1"
+ },
+ {
+  "t": 19.57,
+  "sound": "heartbeat (heartbeat-493132)",
+  "cause": "everything freezes on the choice"
+ },
+ {
+  "t": 24.29,
+  "sound": "door handle (car-door-handle-50697)",
+  "cause": "driver pulls the handle"
+ },
+ {
+  "t": 24.55,
+  "sound": "door opens (car-door-open-123020)",
+  "cause": "driver door swings open"
+ },
+ {
+  "t": 24.76,
+  "sound": "water rushing in (water-rushing-flooding-530167)",
+  "cause": "river pours through the open door"
+ },
+ {
+  "t": 25.6,
+  "sound": "gurgle (underwater-bubbles-539823)",
+  "cause": "car tips and sinks fast"
+ },
+ {
+  "t": 26.52,
+  "sound": "soft click",
+  "cause": "YOU SINK FASTER label"
+ },
+ {
+  "t": 28.02,
+  "sound": "muffled dip (muffled-underwater-159402)",
+  "cause": "camera drops under the waterline"
+ },
+ {
+  "t": 28.02,
+  "sound": "underwater bed (underwater-ambience-482116)",
+  "cause": "camera under water beside the door"
+ },
+ {
+  "t": 28.62,
+  "sound": "metal groan (metal-groan-556714)",
+  "cause": "pressure arrows press the door shut"
+ },
+ {
+  "t": 34.65,
+  "sound": "fist hit (glass-hammer-hit-540450)",
+  "cause": "driver strikes the windshield"
+ },
+ {
+  "t": 34.7,
+  "sound": "windshield crack (windshield-crack-652438)",
+  "cause": "cracks spread but the glass holds"
+ },
+ {
+  "t": 35.42,
+  "sound": "soft click",
+  "cause": "WON'T BREAK THROUGH label"
+ },
+ {
+  "t": 36.42,
+  "sound": "plunge (muffled-underwater-159402)",
+  "cause": "cut to under water, car sinking"
+ },
+ {
+  "t": 36.51,
+  "sound": "underwater bed (underwater-ambience-504641)",
+  "cause": "deep under water"
+ },
+ {
+  "t": 36.6,
+  "sound": "bubbles (underwater-bubbles-539820)",
+  "cause": "bubbles stream from the car"
+ },
+ {
+  "t": 40.11,
+  "sound": "power dies (sub-drop-674303)",
+  "cause": "headlights go dark"
+ },
+ {
+  "t": 41.47,
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card A"
+ },
+ {
+  "t": 42.24,
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card B"
+ },
+ {
+  "t": 42.7,
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card C"
+ },
+ {
+  "t": 42.7,
+  "sound": "low hit",
+  "cause": "ALL 3 ARE TRAPS lands"
+ },
+ {
+  "t": 42.82,
+  "sound": "soft riser (riser-tension-648614)",
+  "cause": "camera finds the side window"
+ },
+ {
+  "t": 49.64,
+  "sound": "belt release (seatbelt-unbuckle-384406)",
+  "cause": "seatbelt unbuckled"
+ },
+ {
+  "t": 50.5,
+  "sound": "window motor (power-window-369057)",
+  "cause": "window glass lowering"
+ },
+ {
+  "t": 53.63,
+  "sound": "power cut (sub-drop-361592)",
+  "cause": "dash lights die, window stops"
+ },
+ {
+  "t": 54.76,
+  "sound": "breaker strike (glass-hammer-hit-784151)",
+  "cause": "breaker hits the side glass"
+ },
+ {
+  "t": 54.83,
+  "sound": "glass cracks (glass-crack-418194)",
+  "cause": "crack lines spread from the strike point"
+ },
+ {
+  "t": 55.75,
+  "sound": "second strike (glass-hammer-hit-862565)",
+  "cause": "crazed glass gives way"
+ },
+ {
+  "t": 55.78,
+  "sound": "side window shatters (glass-window-shatter-221528)",
+  "cause": "glass bursts into shards"
+ },
+ {
+  "t": 56.53,
+  "sound": "water slosh (water-rushing-flooding-530168)",
+  "cause": "driver climbs out through the window"
+ },
+ {
+  "t": 57.58,
+  "sound": "body splash (body-splash-water-482953)",
+  "cause": "driver drops into the river"
+ },
+ {
+  "t": 58.51,
+  "sound": "surfacing gasp (gasp-surfacing-water-169931)",
+  "cause": "driver surfaces"
+ },
+ {
+  "t": 59.96,
+  "sound": "swimming (swimming-530150)",
+  "cause": "driver swims away from the car"
+ },
+ {
+  "t": 60.37,
+  "sound": "car sinking (underwater-bubbles-539822)",
+  "cause": "car goes under behind the swimmer"
+ },
+ {
+  "t": 60.87,
+  "sound": "metal creak (metal-creak-stress-508281)",
+  "cause": "car body groans as it sinks"
+ },
+ {
+  "t": 58.14,
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 55.31,
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 44.14,
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ }
+]
