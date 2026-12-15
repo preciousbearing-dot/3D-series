@@ -70,6 +70,15 @@ def outlined(text, size, fill=WHT, stroke=INK, sw=7):
     ImageDraw.Draw(im).text((2 - l, 2 - tp), text, font=f, fill=fill, stroke_width=int(sw * S), stroke_fill=stroke)
     return im
 
+def chip(text, size, col=YEL):
+    """restrained label: dark glass, accent-coloured text and hairline border."""
+    return pill(text, size, fg=col, bg=(8, 10, 16, 205), pad=(24, 11), border=col + (200,))
+
+FACT_Y = 0.262   # one slot under the header for the single supporting fact
+def fact(L, t, text, t0, col=YEL, t1=None, name='fact', y=FACT_Y):
+    if t < t0 or (t1 is not None and t > t1): return
+    L.sprite(chip(text, 40, col), Wd / 2, y * Ht, pop(t, t0), name=name)
+
 # ------------------------------------------------------------------ clock
 def clock_value(t):
     return 60 - (min(t, shots.CLOCK_STOP) - shots.SPLASH)
@@ -89,9 +98,6 @@ def draw_clock(L, t, info):
     if done:
         tag = pill('YOU MADE IT OUT', 40, fg=INK, bg=GRN + (255,), pad=(24, 10))
         L.sprite(tag, Wd / 2, 0.205 * Ht, pop(t, shots.CLOCK_STOP + .1), name='made')
-    elif t > shots.SPLASH + .3 and t < 7.0:
-        tag = pill('BEFORE THE CAR SINKS', 30, fg=WHT, bg=(8, 10, 16, 170), pad=(20, 8))
-        L.sprite(tag, Wd / 2, 0.198 * Ht, pop(t, shots.SPLASH + .3), alpha=1 - seg(t, 6.5, 7.0), name='clocktag')
 
 # ------------------------------------------------------------------ captions
 def chunks():
@@ -177,7 +183,11 @@ def draw_cards(L, t, info):
             if frz > 0: sc *= 1 + .03 * np.sin(t * 7 + i)
             L.sprite(card(i, hl=(frz <= 0 and t < apps[i] + 1.0 and i == hl_i) or frz > 0), Wd / 2 + (i - 1) * 318 * S, y, sc, name=f'card{i}')
         if t > wt('Pick') - .05:
-            L.sprite(pill('PICK ONE. COMMENT A, B OR C', 40, fg=INK, bg=YEL + (255,), pad=(26, 14)), Wd / 2, 0.45 * Ht, pop(t, wt('Pick') - .05), name='comment')
+            L.sprite(pill('PICK ONE. COMMENT A, B OR C', 40, fg=INK, bg=YEL + (255,), pad=(26, 14)), Wd / 2, 0.43 * Ht, pop(t, wt('Pick') - .05), name='comment')
+        c0, c1 = shots.FREEZE
+        if c0 <= t < c1:   # 3-2-1 before the answer
+            u = (t - c0) / (c1 - c0); n = 3 - min(2, int(u * 3)); fu = (u * 3) % 1.0
+            L.sprite(outlined(str(n), 260, fill=WHT, sw=12), Wd / 2, 0.54 * Ht, 1.15 - .15 * ease_out(min(1, fu * 4)), alpha=1 - smooth(seg(fu, .8, 1.0)) * (n == 1), name='count')
     elif sh == 'S8':
         y = 0.33 * Ht
         ts = [wt('All'), wt('three') + .1, wt('traps')]
@@ -187,13 +197,13 @@ def draw_cards(L, t, info):
             L.sprite(pill('ALL 3 ARE TRAPS', 50, fg=WHT, bg=RED + (240,), pad=(28, 14)), Wd / 2, 0.45 * Ht, pop(t, wt('traps')), name='traps')
 
 def header(L, t, text, t0, col=YEL):
-    L.sprite(pill(text, 40, fg=INK, bg=col + (255,), pad=(24, 12)), Wd / 2, 0.215 * Ht, pop(t, t0), name='header')
+    L.sprite(pill(text, 40, fg=INK, bg=col + (255,), pad=(24, 12)), Wd / 2, 0.205 * Ht, pop(t, t0), name='header')
 
 # ------------------------------------------------------------------ labels anchored to the 3D scene
 def tag_at(L, c, p, text, t, t0, dy=-90, col=YEL, size=40, fg=INK, name='tag'):
     q = project(c, p)
     if q is None or t < t0: return
-    sp = pill(text, size, fg=fg, bg=col + (255,), pad=(22, 11)); cy = q[1] + dy * S; hh = sp.size[1] / 2
+    sp = chip(text, size, col); cy = q[1] + dy * S; hh = sp.size[1] / 2
     if cy + hh > .655 * Ht and cy - hh < .745 * Ht: cy = .655 * Ht - hh   # keep off the caption line
     L.sprite(sp, q[0], cy, pop(t, t0), name=name)
 
@@ -216,7 +226,7 @@ def layers_inset(L, t, t0):
         y0 = int((86 + i * 66) * S); hh = int((40 if i != 1 else 26) * S)
         d.rounded_rectangle([int(36 * S), y0, w - int(36 * S), y0 + hh], radius=int(8 * S), fill=cl)
         d.text((w / 2, y0 + hh / 2), txt, font=F(24 if i != 1 else 20), fill=INK, anchor='mm')
-    L.sprite(im, Wd / 2, 0.43 * Ht, k, name='layers')
+    L.sprite(im, Wd / 2, 0.325 * Ht, k, name='layers')
 
 def checklist(L, t):
     steps = [('SEATBELT OFF', wt('Seatbelt'), wt('off') + .1), ('WINDOW DOWN', wt('Window', 2), wt('down') + .1),
@@ -294,24 +304,22 @@ def compose(img, t, sc, info):
         outline(L, c, info['win_poly'], info['win_k'] * 1.4, col=GRN, w=10)
     if sh == 'S3':
         q = project(c, info['phone'])
-        tag_at(L, c, info['phone'], 'CALLING 911…', t, 7.95, dy=-110, col=(60, 200, 120))
-        if q is not None and t < 9.15: big_x(L, q[0], q[1], t, wt("Don't"), t1=8.9)   # gone before the phone drops
-        if t > wt('No'): L.sprite(pill('NO ONE ARRIVES IN 60 s', 40, fg=WHT, bg=RED + (235,), pad=(22, 11)), Wd / 2, 0.45 * Ht, pop(t, wt('No')), name='norescue')
+        fact(L, t, 'CALLING 911…', 7.95, col=GRN, t1=wt('No') - .05, y=.205)
+        if q is not None and t < 9.15: big_x(L, q[0], q[1], t, wt("Don't"), size=150, t1=8.9)
+        fact(L, t, 'NO RESCUE IN 60 SECONDS', wt('No'), col=RED, name='norescue', y=.205)
     elif sh == 'S5a':
         header(L, t, 'A  ·  OPEN THE DOOR', 18.62)
-        if t > wt('sink'): L.sprite(pill('SINKS FASTER', 44, fg=WHT, bg=RED + (240,), pad=(24, 12)), Wd / 2, 0.45 * Ht, pop(t, wt('sink')), name='sinks')
+        fact(L, t, 'YOU SINK FASTER', wt('sink'), col=RED, name='sinks')
     elif sh == 'S5b':
         header(L, t, 'A  ·  OPEN THE DOOR', 22.45 - 1)
-        tag_at(L, c, info['arrows'], 'WATER PRESSURE', t, wt('pins'), dy=-120, col=(255, 140, 40))
-        if t > wt('weight'): L.sprite(pill('≈ 1 TONNE ON THE DOOR', 44, fg=INK, bg=YEL + (255,), pad=(24, 12)), Wd / 2, 0.47 * Ht, pop(t, wt('weight')), name='tonne')
+        fact(L, t, 'WATER PRESSURE HOLDS IT SHUT', wt('pins'), col=(255, 140, 40), name='pressure')
     elif sh == 'S6':
         header(L, t, 'B  ·  SMASH THE WINDSHIELD', 26.17)
         if wt('laminated') < t < wt('crack') - .1: layers_inset(L, t, wt('laminated'))
-        if t > wt("won't"):
-            q = project(c, info['ws']); big_x(L, q[0], q[1], t, wt("won't"), 260)
+        fact(L, t, "CRACKS, BUT WON'T BREAK THROUGH", wt("won't"), col=RED, name='wsno')
     elif sh == 'S7':
         header(L, t, 'C  ·  WAIT IT OUT', 31.87)
-        if t > wt('two'): L.sprite(pill('UP TO 2 MIN TO FILL', 46, fg=WHT, bg=RED + (240,), pad=(24, 12)), Wd / 2, 0.45 * Ht, pop(t, wt('two')), name='twomin')
+        fact(L, t, 'UP TO 2 MINUTES TO FILL', wt('two'), col=RED, name='twomin')
     elif sh == 'S9':
         tag_at(L, c, info['win'], 'YOUR WAY OUT', t, wt('window', 1), dy=-150)
         if t > wt('water', 2) - .2:
@@ -324,10 +332,9 @@ def compose(img, t, sc, info):
         checklist(L, t)
         if sh == 'S10' and wt('glass', 2) - .15 < t < wt('breaker') + .6:
             tag_at(L, c, info['tool'], 'WINDOW BREAKER', t, wt('glass', 2) - .15, dy=-170, col=(255, 140, 40))
-        if sh == 'S10' and wt('Electric') < t < wt('No', 2):
-            L.sprite(pill('POWER WINDOWS OFTEN STILL WORK', 34, fg=WHT, bg=(12, 14, 22, 220), pad=(20, 10)), Wd / 2, 0.47 * Ht, pop(t, wt('Electric')), name='power')
-        if sh == 'S10' and wt('No', 2) < t < wt('Hit') + .6:
-            L.sprite(pill('NO POWER?', 50, fg=WHT, bg=RED + (240,), pad=(24, 12)), Wd / 2, 0.47 * Ht, pop(t, wt('No', 2)), name='nopower')
+        if sh == 'S10' and wt('Hit') < t:
+            note = pill('Escape tools only break tempered glass. Check your side windows.', 26, fg=WHT, bg=(8, 10, 16, 190), pad=(18, 8))
+            L.sprite(note, Wd / 2, 0.625 * Ht, 1.0, alpha=seg(t, wt('Hit'), wt('Hit') + .3), name='glassnote')
     elif sh == 'S11':
         recap(L, t)
     draw_captions(L, t)

@@ -18,7 +18,7 @@ ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '
                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
 t0 = time.time()
 for f in range(a, b):
-    t = f / FPS
+    t = shots.anim_time(f / FPS)
     sc, info = shots.build(t); img = R.render(sc)
     im = U.compose(Image.fromarray(img), t, sc, info).convert('RGB')
     ff.stdin.write(im.tobytes())

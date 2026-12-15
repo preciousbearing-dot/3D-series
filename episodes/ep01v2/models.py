@@ -17,7 +17,9 @@ M = dict(
     bank=Mat((.02, .022, .022), 1.0), facade=Mat((.035, .04, .05), .3, pat=13, patP=(1.5, .28, 2.4, 3.4), pat2=(.015, .015, .02)), tree=Mat((.015, .03, .022), 1.0),
     skin=Mat((.42, .25, .16), .55, wrap=.45), hair=Mat((.03, .025, .025), .7), hoodie=Mat((.95, .38, .06), .75, wrap=.4),
     jeans=Mat((.16, .28, .52), .8, wrap=.3), shoe=Mat((.9, .9, .88), .6), eyeW=Mat((.95, .95, .95), .3), eyeB=Mat((.01, .01, .01), .2),
-    belt=Mat((.55, .56, .6), .5), buckle=Mat((.7, .72, .75), .2),
+    belt=Mat((.3, .3, .33), .55), trim=Mat((.16, .14, .13), .75), carpet=Mat((.035, .035, .04), .95), metalDk=Mat((.25, .26, .28), .35),
+    cabinSurf=Mat((.25, .4, .42), .02, emis=(.02, .05, .055), alpha=.35, shadow=False),
+    cabinWater=Mat((.03, .09, .1), .04, emis=(.006, .02, .022), alpha=.5, shadow=False), buckle=Mat((.7, .72, .75), .2),
     phone=Mat((.02, .02, .025), .3), arrow=Mat((1, .45, .08), .4, emis=(4, 1.3, .15), shadow=False),
     tool=Mat((.95, .3, .05), .4), splash=Mat((.6, .74, .8), .04, emis=(.015, .022, .026), alpha=.5, shadow=False), bubble=Mat((.55, .8, .85), .05, emis=(.04, .08, .09), alpha=.45, shadow=False),
     ray=Mat((.3, .6, .6), 1, emis=(.16, .34, .32), alpha=.1, unlit=True, shadow=False),
@@ -111,7 +113,6 @@ def world(t, lamps=True, bridge=True, broken=True):
     for i in range(70):
         x = rng.uniform(-120, 120); z = rng.uniform(26, 40)
         trees.append((x, .3, z, rng.uniform(2.5, 5.5), 1, 1, 1, 1))
-    it.append(('cone', S(.45, 1, .45), M['tree'], np.array(trees, 'f4')))
     if bridge:
         it += bridge_items(broken)
         if lamps:
@@ -147,18 +148,21 @@ def bridge_items(broken=True):
 # ---------- car
 CAR = dict(sill=1.02, waterline=.82)
 
-def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0, headlight_under=False, belt=1.0, door_open=0.0, cut_left=False, door_cut=False, glass_hi=False):
+def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0, headlight_under=False, belt=1.0, door_open=0.0, cut_left=False, door_cut=False, glass_hi=False, cabin_water=None):
     """P = car root matrix (local: forward +z, up +y, wheels touch y=0). Driver sits at +x."""
     it = []
-    it.append(box(0, .5, 0, 1.8, .36, 4.3, M['car'], P))                      # lower tub
+    # lower tub: solid nose and tail, hollow cabin (floor at y .36) so the seated driver's legs fit
+    it.append(box(0, .5, 1.555, 1.8, .36, 1.19, M['car'], P))
+    it.append(box(0, .5, -1.885, 1.8, .36, .53, M['car'], P))
+    it.append(box(0, .34, -.33, 1.8, .05, 2.58, M['car'], P, 'box'))
     it.append(('rbox', P @ chain(T(0, .76, 1.56), Rx(np.radians(4)), S(1.78, .3, 1.24)), M['car']))  # hood
     it.append(box(0, .79, -1.9, 1.76, .26, .62, M['car'], P))                 # trunk
     for sx in (1, -1):
         if (sx < 0 and cut_left): continue
         if sx > 0 and door_cut:
-            it.append(box(.86, .84, -1.24, .12, .36, .76, M['car'], P)); continue
-        it.append(box(sx * .86, .84, -.33, .12, .36, 2.58, M['car'], P))      # door walls up to the beltline
-    it.append(box(0, .69, -.33, 1.6, .04, 2.5, M['seat'], P, 'box'))          # floor
+            it.append(box(.86, .66, -1.24, .12, .72, .76, M['car'], P)); continue
+        it.append(box(sx * .86, .66, -.33, .12, .72, 2.58, M['car'], P))      # door walls, sill to beltline
+    it.append(box(0, .375, -.33, 1.6, .02, 2.5, M['carpet'], P, 'box'))       # cabin carpet
     # bumpers / dark lower trim
     it.append(box(0, .38, 2.12, 1.72, .2, .2, M['carDark'], P))
     it.append(box(0, .38, -2.12, 1.72, .2, .2, M['carDark'], P))
@@ -205,28 +209,57 @@ def car_items(P, window_drop=0.0, wind_crack=None, interior=True, lights_on=1.0,
         it.append(('quad', P @ chain(T(x * .985, 1.235 - drop * .46, .38), Ry(np.pi / 2 * np.sign(x)), S(1.0, .46, 1)), gg, None, .3))
         it.append(('quad', P @ chain(T(x * .985, 1.235, -.65), Ry(np.pi / 2 * np.sign(x)), S(.95, .46, 1)), g, None, .3))
     if interior:
-        it += interior_items(P, belt)
+        it += interior_items(P, belt, cut_left)
+    if cabin_water is not None and cabin_water > .38:
+        h = min(cabin_water, 1.48) - .36
+        it.append(box(0, .36 + h / 2, -.33, 1.58, h, 2.5, M['cabinWater'], P, 'box'))
+        it.append(box(0, .36 + h - .004, -.33, 1.57, .008, 2.49, M['cabinSurf'], P, 'box'))   # bright surface sheet
     return it
 
-def interior_items(P, belt=1.0):
+def interior_items(P, belt=1.0, cut_left=False):
     it = []
     for x in (.42, -.42):
-        it.append(box(x, .6, -.25, .52, .16, .55, M['seat'], P))
-        it.append(box(x, .98, -.56, .5, .7, .14, M['seat'], P))
-        it.append(box(x, 1.38, -.55, .26, .14, .1, M['seat'], P))
-        it.append(box(0, .55, -1.3, 1.5, .25, .55, M['seat'], P))
-    it.append(box(0, .94, .78, 1.56, .22, .44, M['dash'], P))
-    it.append(box(.42, 1.0, .64, .3, .06, .02, M['dashGlow'], P, 'box'))
-    it.append(box(-.05, .98, .66, .22, .12, .02, M['dashGlow'].but(emis=(.6, .9, 1.3)), P, 'box'))
+        if x < 0 and cut_left: continue                                       # cutaway: passenger seat removed
+        it.append(box(x, .48, -.25, .52, .16, .55, M['seat'], P))             # cushion
+        it.append(box(x, .405, -.25, .4, .06, .42, M['carDark'], P, 'box'))     # seat base to the floor
+        it.append(box(x, .93, -.56, .5, .8, .14, M['seat'], P))               # back
+        it.append(box(x, 1.38, -.55, .26, .14, .1, M['seat'], P))             # headrest
+        it.append(box(x, 1.29, -.55, .03, .06, .02, M['chrome'], P, 'box'))
+    it.append(box(0, .52, -1.3, 1.5, .32, .55, M['seat'], P))                 # rear bench
+    it.append(box(0, .92, -1.52, 1.5, .62, .14, M['seat'], P))
+    it.append(box(0, .94, .78, 1.56, .22, .44, M['dash'], P))                 # dashboard
+    it.append(box(0, .78, .86, 1.5, .2, .3, M['dash'], P))                    # lower dash over the footwell
+    it.append(box(.42, 1.0, .64, .3, .06, .02, M['dashGlow'], P, 'box'))       # instrument cluster
+    it.append(box(-.05, .98, .66, .22, .12, .02, M['dashGlow'].but(emis=(.6, .9, 1.3)), P, 'box'))  # centre screen
+    for x in (-.55, -.2, .2, .62):
+        it.append(box(x, 1.02, .57, .12, .04, .02, M['carDark'], P, 'box'))  # air vents
+    it.append(box(-.42, .86, .58, .4, .1, .02, M['trim'], P, 'box'))          # glovebox
+    # centre console, gear lever, handbrake
+    it.append(box(0, .5, .3, .24, .26, .9, M['trim'], P))
+    it += seg_cap((0, .64, .42), (0, .8, .46), .012, M['chrome'], P)
+    it.append(('sph', P @ chain(T(0, .82, .46), S(.035)), M['carDark']))
+    it.append(seg_box((.0, .64, -.02), (0, .7, .16), .04, .03, M['carDark'], P))
+    # pedals
+    for x, w in ((.5, .07), (.36, .11)):
+        it.append(('box', P @ chain(T(x, .48, .86), Rx(np.radians(-25)), S(w, .1, .02)), M['metalDk']))
+    # door inner trim with armrest and handle
+    for sx in (1, -1):
+        if sx < 0 and cut_left: continue
+        it.append(box(sx * .795, .72, -.33, .02, .52, 2.4, M['trim'], P, 'box'))
+        it.append(box(sx * .77, .82, .1, .05, .04, .5, M['trim'], P))
+        it.append(box(sx * .785, .92, .32, .02, .03, .1, M['chrome'], P, 'box'))
+    # rear-view mirror and sun visors
+    it.append(box(0, 1.38, .42, .24, .07, .03, M['carDark'], P))
     # steering wheel (driver at +x)
     it.append(('tor', P @ chain(T(.42, 1.06, .36), Rx(np.radians(62)), S(.18)), M['dash']))
     it.append(seg_box((.42, 1.06, .36), (.42, .96, .62), .05, .05, M['dash'], P))
+    it.append(('cyl', P @ chain(T(.42, 1.06, .36), Rx(np.radians(62 - 90)), S(.05, .02, .05)), M['chrome']))
     return it
 
 def belt_items(P, chest_a, chest_b, lap, belt=1.0):
     """belt=1 buckled, 0 retracted to the pillar."""
     it = []
-    anchor = np.array([.72, 1.28, -.22]); buck = np.array([.12, .7, -.25])
+    anchor = np.array([.72, 1.28, -.18]); buck = np.array([.16, .62, -.1])
     if belt > 0:
         a = anchor
         c = buck * belt + anchor * (1 - belt)
@@ -304,8 +337,8 @@ def person(P, pose):
     it.append(('rbox', B @ chain(T(0, -.02, 0), S(.36, .2, .26)), M['jeans']))
     return it
 
-SEATED = dict(lean=-.1, handR=(.15, .45, .56), handL=(-.15, .45, .56), elbowR=(.45, .1, .2), elbowL=(-.45, .1, .2),
-              footR=(.14, -.3, .78), footL=(-.14, -.3, .78), kneeR=(.16, .4, .5), kneeL=(-.16, .4, .5))
+SEATED = dict(lean=-.1, handR=(.13, .52, .5), handL=(-.13, .52, .5), elbowR=(.35, -.2, .25), elbowL=(-.35, -.2, .25),
+              footR=(.15, -.21, .6), footL=(-.15, -.21, .6), kneeR=(.17, .5, .6), kneeL=(-.17, .5, .6))
 
 def phone_items(Mph, screen_tex, glow=1.0):
     it = [('rbox', Mph @ S(.075, .15, .012), M['phone'])]
@@ -317,6 +350,6 @@ def window_breaker(Mt):
     it = [('rbox', Mt @ S(.08, .26, .08), M['tool'].but(emis=(.5, .12, .0))), ('cone', Mt @ chain(T(0, .13, 0), S(.035, .07, .035)), M['chrome'])]
     return it
 
-DRIVER = (.42, .64, -.2)
+DRIVER = (.42, .58, -.12)
 def driver_root(P):
-    return P @ chain(T(*DRIVER), S(.88))
+    return P @ chain(T(*DRIVER), S(.8))

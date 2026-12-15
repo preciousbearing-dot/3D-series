@@ -1,0 +1,78 @@
+{
+ "id": "ep01-male",
+ "title": "Episode 1 remake: mature male narrator takes (Gemini)",
+ "qa_context": "a 60-second second-person survival YouTube Short: your car just went off a bridge into a river at night, narrated by one mature male voice",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Serious, immersive, intelligent, composed under pressure, slightly intense, naturally expressive. Not cheerful, not robotic, not theatrical, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, controlled emotional intensity, crisp articulation, cinematic suspense, composed under pressure; never cheerful, never theatrical; brisk pace about 185 words per minute, pauses short",
+ "engines": [
+  "gemini"
+ ],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algieba",
+   "Alnilam"
+  ]
+ },
+ "facts": [
+  "Giesbrecht (University of Manitoba): a car floats roughly 30-120 s; act in the first minute: Seatbelts, Windows, Out.",
+  "Opening the door lets water in fast; once water is against it, pressure makes it very hard to open.",
+  "Windshields are laminated and escape tools cannot break them; AAA 2019 found tools also fail on laminated side windows.",
+  "Power windows often keep working for a short time after the car enters water."
+ ],
+ "lines": [
+  {
+   "text": "Your car just went off a bridge.",
+   "style": "immediate danger: low, controlled, gripping, as if it is happening to the listener right now; let 'off a bridge' land"
+  },
+  {
+   "text": "You've got about sixty seconds before it sinks. And your first move... is the one that kills you.",
+   "style": "tension tightening; measured, then lean in and drop slightly lower on 'is the one that kills you', a short loaded pause before it"
+  },
+  {
+   "text": "You grab your phone. Don't. No rescue reaches you in a minute.",
+   "style": "quick and firm; 'Don't.' is a sharp, quiet command; the last sentence is cold fact"
+  },
+  {
+   "text": "So what's it gonna be? Open the door. Smash the windshield. Or wait for the car to fill up.",
+   "style": "psychological tension: put the three choices to the listener evenly and deliberately, each one a small beat, slightly faster at the end"
+  },
+  {
+   "text": "Pick one. Right now.",
+   "style": "short and urgent, nearly a whisper of pressure: 'Pick one.' then a beat, 'Right now.'"
+  },
+  {
+   "text": "The door? Open it, and the river pours in and you sink faster. Wait, and the water pins it shut with the weight of a small car.",
+   "style": "analytical but tense, debunking the choice; slightly faster, weight on 'sink faster' and 'weight of a small car'"
+  },
+  {
+   "text": "The windshield? It's laminated. Glass glued to plastic. You can crack it, but you won't get through it.",
+   "style": "crisp, matter-of-fact debunk; a small beat before 'but you won't get through it'"
+  },
+  {
+   "text": "And waiting? The car can take up to two minutes to fill. In the dark. Underwater.",
+   "style": "darker and slower, chilling; 'In the dark. Underwater.' quiet and heavy"
+  },
+  {
+   "text": "All three are traps.",
+   "style": "the reveal: calm, low, certain, a beat before it, slow and deliberate"
+  },
+  {
+   "text": "Your way out is the window right next to you. And it only works now, while the water is still below it.",
+   "style": "decisive, warmer urgency, the way out; clear and quick; 'only works now' with emphasis"
+  },
+  {
+   "text": "Seatbelt off. Window down. Electric windows often keep working for a short time. No power? Hit the side glass with a window breaker. Then out, and swim.",
+   "style": "decisive survival instructions, fast, precise and commanding, like a calm expert in an emergency; clear articulation of every step"
+  },
+  {
+   "text": "Seatbelt. Window. Out.",
+   "style": "recap, three firm separate beats, slower, memorable"
+  },
+  {
+   "text": "Now send this to the person who drives you home.",
+   "style": "memorable payoff: lower and quieter, personal, a little warmth, land the last words"
+  }
+ ]
+}

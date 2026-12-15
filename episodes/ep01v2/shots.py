@@ -14,6 +14,22 @@ md.person = hero_rt.person   # studio-style hero, same pose interface
 WORDS = json.load(open(os.path.join(ROOT, 'episodes/ep01/words.json')))
 SPLASH = 2.0
 CLOCK_STOP = 52.93
+FREEZE = (17.3, 18.6)   # 3-2-1 countdown window (animation time)
+
+# ---- time warp: the animation is authored on the original take's word times ("animation time").
+# A new narration (words_new.json, same script) is mapped onto it word by word, so every action stays on its word.
+_NEW = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'words_new.json')
+END_ANIM = 59.6
+if os.path.exists(_NEW):
+    _nw = json.load(open(_NEW))
+    _old = [w['s'] for w in WORDS['words']]; _new = [w['s'] for w in _nw['words']]
+    assert len(_old) == len(_new), (len(_old), len(_new))
+    WARP_N = np.array([0.0] + _new + [_nw['dur']]); WARP_O = np.array([0.0] + _old + [END_ANIM])
+    END_OUT = _nw['dur']
+else:
+    WARP_N = WARP_O = np.array([0.0, END_ANIM]); END_OUT = END_ANIM
+def anim_time(t_out):
+    return float(np.interp(t_out, WARP_N, WARP_O))
 
 def wt(word, n=1):
     """start time of the n-th occurrence of a word (case-insensitive, punctuation stripped)."""
@@ -69,6 +85,10 @@ def car_main(t):
     if t < SPLASH: return air_P(t)
     if t < SPLASH + 4: return settle_P(t)
     return float_P(t)
+
+def cabin_level(t):
+    """water inside the cabin (car-local y): a slow leak from the splash on, still well below the side-window sill (1.02)."""
+    return .37 + .27 * smooth(seg(t, SPLASH + .5, 53.0))
 
 # ---------------- particles
 def splash_particles(t, t0, origin, n=320, seed=1, power=1.0, mat=None, size=1.0):
@@ -189,7 +209,7 @@ def s2_float(t):
     c = lerpcam(a, b, u)
     c = shake(c, t, .025 + .05 * seg(t, 6.3, 6.9))
     eyes = 'wide' if t > 4.4 else 'open'
-    items = md.car_items(P) + person_at(P, pose(eyes=eyes, brow=.35 + .2 * seg(t, 4.5, 5), head=(.35 * smooth(seg(t, 3.5, 4.4)), 0), look=(1, 0), mouth=.4 * seg(t, 5, 5.4)))
+    items = md.car_items(P, cabin_water=cabin_level(t)) + person_at(P, pose(eyes=eyes, brow=.35 + .2 * seg(t, 4.5, 5), head=(.35 * smooth(seg(t, 3.5, 4.4)), 0), look=(1, 0), mouth=.4 * seg(t, 5, 5.4)))
     L = head_lights(P) + cabin_light(P) + key_light(P, (1.6, 1.6, 1.2), (.7, .55, .4), 3.5)
     sc = base_scene(t, c, items, L, wkw=dict(ripples=ripples_for(t)), hole=P)
     return sc, dict(shot='S2', P=P)
@@ -202,15 +222,16 @@ def phone_matrix(P, t):
 
 def s3_phone(t):
     P = float_P(t)
-    c = cam(W(P, (-2.5, 1.5, .55)), W(P, (.35, 1.15, -.05)), fov=34, ap=.3)
-    c['eye'] = c['eye'] + (W(P, (-1.9, 1.42, .45)) - c['eye']) * ease_io(seg(t, 7.0, 10.7))  # slow push
-    c['focus'] = float(np.linalg.norm(W(P, (.3, 1.2, .12)) - c['eye']))
+    # cutaway from the passenger side: the whole seated driver, footwell, pedals and the first water on the floor
+    c = cam(W(P, (-1.9, 1.2, .75)), W(P, (.42, .9, -.02)), fov=50, ap=.15)
+    c['eye'] = c['eye'] + (W(P, (-1.45, 1.22, .55)) - c['eye']) * ease_io(seg(t, 7.0, 10.7))  # slow push
+    c['focus'] = float(np.linalg.norm(W(P, (.42, 1.0, 0)) - c['eye']))
     Mph = phone_matrix(P, t)
     hand = np.linalg.inv(md.driver_root(P)) @ Mph[:, 3]
-    p = pose(handR=tuple(hand[:3] + np.array([0, -.06, -.02])), elbowR=(.4, .0, -.1), head=(-.1, .25), eyes='wide', brow=.4)
+    p = pose(handR=tuple(hand[:3] + np.array([0, -.06, -.02])), elbowR=(.3, -.25, -.05), head=(-.1, .3), eyes='wide', brow=.55, mouth=.35, lean=-.02)
     if t > wt("Don't"):
         p['handR'] = tuple(hand[:3] + np.array([0, -.06, -.02]) - np.array([0, .25, .1]) * smooth(seg(t, 8.5, 9.1)))
-    items = md.car_items(P, cut_left=True) + person_at(P, p)
+    items = md.car_items(P, cabin_water=cabin_level(t), cut_left=True) + person_at(P, p)
     tex = TEX['phone']
     glow = 1.0
     if t > 9.1: Mph = P @ chain(T(.26, .95, .05), Ry(np.pi - np.radians(25)), Rx(np.radians(-60)))
@@ -227,7 +248,7 @@ def s4_choice(t):
     rad = 6.6 - 1.2 * seg(t, frz, 18.6)
     ctr = W(P, (0, .95, 0))
     c = cam(ctr + np.array([np.sin(ang) * rad, 1.75 - .3 * seg(t, frz, 18.6), np.cos(ang) * rad]), ctr, fov=40, ap=.15)
-    items = md.car_items(P)
+    items = md.car_items(P, cabin_water=cabin_level(t))
     glow_door = seg(t, wt('door'), wt('door') + .25) * (1 - seg(t, wt('Smash'), wt('Smash') + .3))
     glow_ws = seg(t, wt('windshield'), wt('windshield') + .25) * (1 - seg(t, wt('Or'), wt('Or') + .3))
     items += door_panel(P, 0.0, 0.0)
@@ -247,7 +268,7 @@ def s5_door(t):
         c = cam((3.6, 1.5, -2.6), W(P, (.8, .7, .2)), fov=40, ap=.2)
         c['target'] = c['target'] + np.array([0, .25 * sink, 0])
         c = shake(c, t, .02 + .03 * sink)
-        items = md.car_items(P, door_cut=ang > .01) + door_panel(P, ang)
+        items = md.car_items(P, door_cut=ang > .01, cabin_water=cabin_level(t) + .7 * ease_in(seg(t, 20.0, 22.4))) + door_panel(P, ang)
         p = pose(handL=(.0, .4, .55), handR=(.48, .3, .3), elbowR=(.6, .1, -.2), head=(.5, -.1), eyes='wide', brow=.5, mouth=.5 * sink)
         items += person_at(P, p)
         # inflow stream
@@ -264,9 +285,10 @@ def s5_door(t):
         return sc, dict(shot='S5a', P=P, sink=sink)
     # the water pins it shut: car deeper (water above the door), x-ray water, pressure arrows
     P = chain(T(0, -1.05 + .02 * np.sin(t * 1.7), 0), Rx(np.radians(9)))
-    c = cam((3.9, 1.6, 2.2), W(P, (.9, .75, -.05)), fov=40, ap=.18)
-    c['eye'] = c['eye'] + np.array([-.4, -.15, -.3]) * seg(t, split, 26.1)
-    items = md.car_items(P) + door_panel(P, 0.0)
+    # side-on at the waterline: the surface cuts across the closed door, arrows press on the part under water
+    c = cam((4.6, -.55, 2.4), W(P, (.9, .75, .2)), fov=40, ap=.08)
+    c['eye'] = c['eye'] + np.array([-.45, -.05, -.35]) * ease_io(seg(t, split, 26.1))
+    items = md.car_items(P, cabin_water=cabin_level(t)) + door_panel(P, 0.0)
     push = .5 + .5 * np.sin(t * 9)
     p = pose(handL=(.38, .45, .35), handR=(.42, .3, .05), elbowL=(-.1, .0, .1), elbowR=(.2, -.1, -.3), head=(.6, .1), eyes='shut' if push > .6 else 'wide', brow=.6, mouth=.6, lean=-.25)
     items += person_at(P, p)
@@ -286,7 +308,7 @@ def s6_windshield(t):
     c['eye'] = c['eye'] + (W(P, (-.3, 1.55, 2.6)) - c['eye']) * ease_io(seg(t, 26.1, 31.8))
     hit = wt('crack'); prog = ease_out(seg(t, hit - .05, hit + .6)) * .65 + .35 * seg(t, hit + .6, 31.5)
     if t < hit - .05: prog = 0
-    items = md.car_items(P, wind_crack=crack_mat(prog))
+    items = md.car_items(P, cabin_water=cabin_level(t), wind_crack=crack_mat(prog))
     sw = seg(t, hit - .4, hit - .05) * (1 - seg(t, hit + .1, hit + .5))
     p = pose(handR=tuple(mix3((.15, .45, .56), (.05, .62, .78), sw)), elbowR=(.4, .3, .1), eyes='wide' if t < hit else 'shut' if t < hit + .2 else 'wide', brow=.5, mouth=.5 * sw, head=(0, .1))
     items += person_at(P, p)
@@ -316,7 +338,7 @@ def s8_traps(t):
     P = float_P(t)
     u = ease_out(seg(t, 36.6, 38.15))
     c = cam((5.5 - 1.2 * u, 1.3, 4.8 - 1.0 * u), W(P, (0, .9, 0)), fov=42, ap=.9, focus=2.0)
-    items = md.car_items(P) + person_at(P, pose(eyes='wide', brow=.5))
+    items = md.car_items(P, cabin_water=cabin_level(t)) + person_at(P, pose(eyes='wide', brow=.5))
     L = head_lights(P) + cabin_light(P)
     sc = base_scene(t, c, items, L, post=dict(sat=.5, vig=.7, expo=.8), hole=P)
     return sc, dict(shot='S8', P=P)
@@ -327,7 +349,7 @@ def s9_window(t):
     b = cam((2.8, .42, 1.6), W(P, (.8, 1.0, .3)), fov=36, ap=.3)
     c = lerpcam(a, b, ease_io(seg(t, 38.1, 43.7)))
     k = smooth(seg(t, wt('window', 1), wt('window', 1) + .3))
-    items = md.car_items(P) + person_at(P, pose(eyes='open', brow=.2, head=(.7, 0), look=(1, 0)))
+    items = md.car_items(P, cabin_water=cabin_level(t)) + person_at(P, pose(eyes='open', brow=.2, head=(.7, 0), look=(1, 0)))
     L = head_lights(P) + cabin_light(P) + key_light(P, (2.0, 1.8, 1.2), (.8, .65, .5), 3.5)
     sc = base_scene(t, c, items, L, hole=P)
     return sc, dict(shot='S9', P=P, win_poly=WIN_POLY(P), win_k=k, win=W(P, (.85, 1.24, .38)), sill=W(P, (.85, 1.0, .38)), wl=np.array([W(P, (.85, 1.0, .38))[0], 0.0, W(P, (.85, 1.0, .38))[2]]))
@@ -349,10 +371,12 @@ def s10_escape(t):
         hpos = mix3(mix3(hpos, (.1, .1, .3), reach), (.5, .62, .5), swing)
     p = pose(handR=tuple(hpos), elbowR=(.5, .0, -.2), head=(.4 + .3 * (t > tnp), .05), eyes='wide', brow=.35, look=(1, 0))
     if t < tout:
-        c = cam(W(P, (3.0, 1.45, 1.5)), W(P, (.62, 1.1, .1)), fov=36, ap=.22)
-        c['eye'] = c['eye'] + (W(P, (2.35, 1.32, 1.05)) - c['eye']) * ease_io(seg(t, 43.7, 52.1))
-        items = md.car_items(P, window_drop=(1.5 if shatter else drop), interior=True, glass_hi=True)
-        items += md.belt_items(P, (.4, 1.08, -.04), None, (.66, .74, -.12), belt) if belt > 0 else md.belt_items(P, 0, 0, 0, 0)
+        # cutaway from the passenger side: hands on the buckle, the window dropping behind him, water at his shins
+        c = cam(W(P, (-1.85, 1.22, .45)), W(P, (.5, .92, -.05)), fov=50, ap=.15)
+        c['eye'] = c['eye'] + (W(P, (-1.4, 1.2, .25)) - c['eye']) * ease_io(seg(t, 43.7, 52.1))
+        c['focus'] = float(np.linalg.norm(W(P, (.45, 1.0, -.1)) - c['eye']))
+        items = md.car_items(P, cabin_water=cabin_level(t), window_drop=(1.5 if shatter else drop), interior=True, glass_hi=True, cut_left=True)
+        items += md.belt_items(P, (.36, 1.1, .1), None, (.68, .66, .0), belt) if belt > 0 else md.belt_items(P, 0, 0, 0, 0)
         items += person_at(P, p)
         if t > tnp + .3 and not (t > thit + .05):
             items += md.window_breaker(md.driver_root(P) @ T(*hpos) @ Rx(-.6))
@@ -385,7 +409,7 @@ def swimmer(t, start, heading=np.radians(80), t0=0.0):
 def escape_ext(t, P):
     tout = wt('Then')
     k = [(tout, (.42, .64, -.2), 0.0, 0.0), (tout + .3, (.62, .78, -.08), 1.2, .8), (tout + .65, (1.2, .86, .0), 1.5, 1.25), (tout + 1.05, (2.1, .35, .05), 1.57, 1.5)]
-    items = md.car_items(P, window_drop=1.5)
+    items = md.car_items(P, cabin_water=cabin_level(t), window_drop=1.5)
     c = cam((4.8, 1.1, 3.6), W(P, (1.2, .8, 0)), fov=40, ap=.18)
     c = lerpcam(c, cam((5.6, 1.4, 4.4), W(P, (1.8, .5, 0)), fov=40, ap=.15), ease_io(seg(t, tout, 53.8)))
     if t < k[-1][0]:
@@ -423,7 +447,7 @@ def s11_recap(t):
 
 TIMELINE = [(0.0, s1_fall), (3.0, s2_float), (7.05, s3_phone), (10.72, s4_choice), (18.6, s5_door), (26.15, s6_windshield),
             (31.85, s7_wait), (36.6, s8_traps), (38.15, s9_window), (43.72, s10_escape), (53.55, s11_recap)]
-END = 59.6
+END = END_OUT
 
 def shot_at(t):
     f = TIMELINE[0][1]

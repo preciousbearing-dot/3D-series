@@ -10,6 +10,6 @@ if '--size' in args: i = args.index('--size'); W, H = int(args[i + 1]), int(args
 out = args[0]; os.makedirs(out, exist_ok=True)
 R = Renderer(W, H, shadow_res=2048); md.register(R); shots.init_textures(R); U.init(W, H)
 for ts in args[1:]:
-    t = float(ts); sc, info = shots.build(t)
+    t = float(ts); sc, info = shots.build(t)   # animation time
     U.compose(Image.fromarray(R.render(sc)), t, sc, info).save(f'{out}/t{t:05.2f}.png')
     print(t, info['shot'], flush=True)
