@@ -1,0 +1,15 @@
+{"type": "sfx-search", "per": 3, "maxDur": 12, "queries": [
+ {"q": "car crash into water splash", "maxDur": 15, "per": 4}, {"q": "big splash water", "maxDur": 10, "per": 4}, "body splash water", "object falling into water",
+ {"q": "swimming", "maxDur": 30, "per": 4}, {"q": "swimming strokes surface", "maxDur": 30, "per": 3}, "swimmer breathing water", "gasp surfacing water",
+ {"q": "water pouring in", "maxDur": 20, "per": 3}, {"q": "water rushing flooding", "maxDur": 30, "per": 3}, "water gushing leak",
+ {"q": "underwater ambience", "maxDur": 60, "per": 4}, {"q": "underwater bubbles", "maxDur": 20, "per": 4}, "submerge underwater transition", "muffled underwater",
+ {"q": "river night ambience", "maxDur": 60, "per": 3}, {"q": "water lapping", "maxDur": 40, "per": 3}, {"q": "city night distant traffic", "maxDur": 60, "per": 3},
+ "car door open", "car door handle", "car door creak", "seatbelt unbuckle", "seat belt release", "power window", "car window electric motor",
+ "car tire screech", "guardrail crash metal", "car impact metal crunch", "car engine idle stop", "car horn",
+ "glass crack", "windshield crack", "tempered glass shatter", "car window break", "glass hammer hit",
+ "metal creak stress", "car creaking underwater", "metal groan",
+ "phone unlock", "phone dial tone", "phone tap screen",
+ {"q": "heartbeat", "maxDur": 30, "per": 3}, "breathing panic", "gasp",
+ "soft click ui", "subtle tick", "paper flip card", "whoosh soft", "swish swoosh", "tape whoosh", "light switch click", "camera shutter soft",
+ {"q": "clock ticking", "maxDur": 20, "per": 3}, "low impact boom", "sub drop", {"q": "riser tension", "maxDur": 15, "per": 3}
+]}
