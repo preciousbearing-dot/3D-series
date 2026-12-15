@@ -2,6 +2,9 @@ name: render
 # Full episode render, split into 16 parallel chunks (free minutes on this public repo).
 # Trigger: push render/<id>.json  {"episode": "ep04", "audio": "audio4.py", "out": "videos/<file>.mp4", "chunks": 16}
 # A job whose results/render-<id>/done exists is skipped. Output: the muxed video committed to "out", plus cues and safe-area boxes.
+# The 16 raw parts are kept as a GitHub release "parts-<id>". Partial re-render: add
+#   "reuse": "<earlier id>", "only": [5, 6]
+# to render only those chunks and take the rest from the earlier render's release ("only": [] = audio remix only).
 on:
   push:
     branches: [main]
@@ -45,10 +48,18 @@ jobs:
         run: |
           sudo apt-get update -q >/dev/null && sudo apt-get install -y -q libegl1 libegl-mesa0 libgbm1 libgl1-mesa-dri ffmpeg >/dev/null
           pip install -q moderngl pillow numpy scipy soundfile
-      - name: Render chunk
+      - name: Render chunk (or reuse an earlier one)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p work
-          python episodes/${{ needs.plan.outputs.episode }}/render.py work/part${{ matrix.i }}.mp4 --chunk ${{ matrix.i }} 16
+          mkdir -p work; i=${{ matrix.i }}; spec=render/${{ needs.plan.outputs.id }}.json
+          reuse=$(python3 -c "import json;s=json.load(open('$spec'));print(s['reuse'] if 'only' in s and $i not in s['only'] else '')")
+          if [ -n "$reuse" ]; then
+            echo "reusing part$i from parts-$reuse"
+            gh release download "parts-$reuse" -R "${{ github.repository }}" -p "part$i.mp4*" -D work
+          else
+            python episodes/${{ needs.plan.outputs.episode }}/render.py work/part$i.mp4 --chunk $i 16
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: part${{ matrix.i }}
@@ -90,6 +101,13 @@ jobs:
           for f in sorted(glob.glob('work/parts/part*.mp4.boxes.json')): b+=json.load(open(f))
           json.dump(b,open('results/render-$id/boxes.json','w'))"
           ls -la "$out"; ffprobe -v error -show_entries format=duration,size -of compact "$out" | tee results/render-$id/done
+      - name: Keep parts for partial re-renders
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=${{ needs.plan.outputs.id }}
+          gh release create "parts-$id" work/parts/part* -R "${{ github.repository }}" --title "Render parts $id" \
+             --notes "Raw chunks for partial re-renders" --prerelease || echo "release upload failed (partial re-render of $id will not be possible)"
       - name: Commit
         run: |
           git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"

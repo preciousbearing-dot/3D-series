@@ -15,8 +15,10 @@ import align
 from lib import norm_words, spoken_text
 
 VOICE = sys.argv[1] if len(sys.argv) > 1 else 'Gacrux'
-SPEC = json.load(open(os.path.join(ROOT, 'voice-tests/ep01-female/script.json')))
-SRC = os.path.join(ROOT, f'voice-tests/ep01-female/takes/gemini-{VOICE}.wav')
+TEST = next(d for d in ('ep01-female', 'ep01-male')
+            if os.path.exists(os.path.join(ROOT, f'voice-tests/{d}/takes/gemini-{VOICE}.wav')))
+SPEC = json.load(open(os.path.join(ROOT, f'voice-tests/{TEST}/script.json')))
+SRC = os.path.join(ROOT, f'voice-tests/{TEST}/takes/gemini-{VOICE}.wav')
 EP = os.path.join(ROOT, 'episodes/ep01v2')
 LEAD, TAIL = 0.25, 1.4
 COUNTDOWN = 3.4       # silence after line 5 (3-2-1 on screen)
