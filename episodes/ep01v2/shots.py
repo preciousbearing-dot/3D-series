@@ -195,7 +195,7 @@ def s1_fall(t):
         if t < SPLASH + .1:
             tau = 1.04 * (t / SPLASH) ** 1.5
             items.append(('box', chain(T(dx, 6.3 + .2 * i - 4.9 * tau * tau * sp, -6.6 + dz + 3 * tau), Rz(t * 3 + i), Rx(t * 2), S(.9, .08, .06)), M['rail']))
-    items += splash_particles(t, SPLASH, (0, 0, -1.2), power=1.1)
+    items += splash_particles(t, SPLASH, (0, 0, -1.2), n=260, power=.7, size=.6)
     L = head_lights(P) + cabin_light(P)
     sc = base_scene(t, c, items, L, wkw=dict(ripples=ripples_for(t)))
     return sc, dict(shot='S1', P=P)
@@ -255,7 +255,7 @@ def s4_choice(t):
     items += person_at(P, pose(eyes='wide', brow=.5, head=(.25 * np.sin(tw * 1.5), .05), look=(np.sin(tw * 2), 0)))
     L = head_lights(P) + cabin_light(P) + key_light(P, (1.8, 2, 1.5), (.6, .5, .4), 3.5)
     frozen = seg(t, frz, frz + .35)
-    sc = base_scene(tw, c, items, L, post=dict(sat=1.05 - .8 * frozen, contrast=1.08 + .1 * frozen, vig=.42 + .25 * frozen), hole=P)
+    sc = base_scene(tw, c, items, L, post=dict(sat=1.05 - .55 * frozen, contrast=1.08 + .1 * frozen, vig=.42 + .25 * frozen), hole=P)
     return sc, dict(shot='S4', P=P, frozen=frozen, door_poly=DOOR_POLY(P), door_k=glow_door, ws_poly=WS_POLY(P), ws_k=glow_ws)
 
 def s5_door(t):
@@ -319,8 +319,8 @@ def s6_windshield(t):
 def s7_wait(t):
     u = seg(t, 31.8, 36.7)
     P = chain(T(0, -2.0 - 3.2 * u, 1.0 * u), Rx(np.radians(26 + 6 * u)), Rz(.05 * np.sin(t * .8)))
-    eye = np.array([3.6, -3.0 - 2.4 * u, 4.6 - .6 * u])
-    c = cam(eye, W(P, (0, .7, .4)), fov=42, ap=.12)
+    eye = np.array([5.4, -2.6 - 2.6 * u, 6.2 - .8 * u])
+    c = cam(eye, W(P, (0, .8, .3)), fov=38, ap=.08)
     off = smooth(seg(t, wt('dark') - .05, wt('dark') + .05))
     flick = 1.0 if t < wt('dark') - .25 else (0.3 + .7 * (np.sin(t * 60) > 0)) * (1 - off)
     items = md.car_items(P, lights_on=flick) + person_at(P, pose(eyes='shut' if t > 35 else 'wide', brow=.6, mouth=.3, head=(.3, .3)))
@@ -400,7 +400,7 @@ def swimmer(t, start, heading=np.radians(80), t0=0.0):
     pos[1] = -.08 + .03 * np.sin(t * 5)
     R = chain(T(*pos), Ry(heading), Rx(np.radians(80)), S(.88))
     s = t * 5.0
-    p = dict(lean=0, eyes='open', head=(0, -.9), brow=.1,
+    p = dict(lean=0, eyes='open', head=(0, -.45), brow=.25,
              handR=(.25 * np.cos(s), .62 + .25 * np.sin(s), .25 * np.sin(s)), handL=(-.25 * np.cos(s + np.pi), .62 + .25 * np.sin(s + np.pi), .25 * np.sin(s + np.pi)),
              elbowR=(.6, .3, .2), elbowL=(-.6, .3, .2),
              footR=(.14, -.75, .12 * np.sin(s * 1.6)), footL=(-.14, -.75, -.12 * np.sin(s * 1.6)), kneeR=(.2, -.3, -.4), kneeL=(-.2, -.3, -.4), toe=(0, -1, 0))
@@ -434,12 +434,14 @@ def s11_recap(t):
     t0 = wt('Then') + 1.05
     u = seg(t, 53.4, 59.6)
     sink = ease_in(u)
-    P = chain(T(0, -.72 - 1.4 * sink, 0), Rx(np.radians(7 + 12 * sink)))
+    P = chain(T(0, -.72 - 2.6 * sink, 0), Rx(np.radians(7 + 16 * sink)))
     Pref = float_P(t0)
     start = W(Pref, (2.1, .7, 0)) * [1, 0, 1]
     sp, pos = swimmer(t, start, t0=t0)
-    mid = np.array([0, .3, 0]) * .25 + pos * .75
-    c = cam(mid + np.array([3.2 + 2.5 * u, 1.6 + 4.0 * ease_io(u), 5.0 + 2.5 * u]), mid, fov=40, ap=.06)
+    # close on the swimmer, the sinking car behind him; slow rise at the very end
+    car = W(P, (0, .8, 0)); fwd = np.array([np.sin(np.radians(80)), 0, np.cos(np.radians(80))])
+    mid = pos * .88 + car * .12 + np.array([0, .32, 0])
+    c = cam(pos + fwd * (2.2 + .9 * u) + np.array([0, .55 + .9 * ease_io(u), .55 + .4 * u]), mid, fov=44, ap=.12)
     items = md.car_items(P, window_drop=1.5, lights_on=1 - .7 * u) + sp + bubbles(t, P, n=30, src=((0, 1.3, 0),), rate=1.4)
     L = head_lights(P, 1 - .7 * u) + [dict(pos=(pos[0] + .5, 1.2, pos[2] + .5), col=(.5, .45, .35), radius=3)]
     sc = base_scene(t, c, items, L, wkw=dict(ripples=[(0, 0, 54.0, .5), (pos[0], pos[2], t - .8, .25)]))
