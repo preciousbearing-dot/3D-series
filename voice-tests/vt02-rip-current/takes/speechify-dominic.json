@@ -1,0 +1,1265 @@
+{
+ "engine": "speechify",
+ "model": "simba-3.5",
+ "voice": "dominic",
+ "duration": 70.17,
+ "billable_characters": 818,
+ "speech_marks": {
+  "type": "sentence",
+  "start": 0,
+  "end": 818,
+  "start_time": 0,
+  "end_time": 70162,
+  "value": "You're forty meters out. And the beach is moving away from you. Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand. So you swim for the shore. Hard. Arms burning. And you're not getting any closer. This is a rip current. A river of water running out to sea, faster than an Olympic swimmer. You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float. Pick one. Comment A, B, or C. Most people pick A. And that's exactly how most rip current drownings happen. The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help. Then B. Swim parallel to the shore, out of the current, and let the waves carry you in. Float. Sideways. Shore. Send this to the friend who always swims too far out.",
+  "chunks": [
+   {
+    "type": "word",
+    "start": 0,
+    "end": 6,
+    "start_time": 0,
+    "end_time": 217,
+    "value": "You're"
+   },
+   {
+    "type": "word",
+    "start": 7,
+    "end": 12,
+    "start_time": 217,
+    "end_time": 594,
+    "value": "forty"
+   },
+   {
+    "type": "word",
+    "start": 13,
+    "end": 19,
+    "start_time": 594,
+    "end_time": 973,
+    "value": "meters"
+   },
+   {
+    "type": "word",
+    "start": 20,
+    "end": 24,
+    "start_time": 973,
+    "end_time": 2060,
+    "value": "out."
+   },
+   {
+    "type": "word",
+    "start": 25,
+    "end": 28,
+    "start_time": 2060,
+    "end_time": 2202,
+    "value": "And"
+   },
+   {
+    "type": "word",
+    "start": 29,
+    "end": 32,
+    "start_time": 2202,
+    "end_time": 2391,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 33,
+    "end": 38,
+    "start_time": 2391,
+    "end_time": 2675,
+    "value": "beach"
+   },
+   {
+    "type": "word",
+    "start": 39,
+    "end": 41,
+    "start_time": 2675,
+    "end_time": 2911,
+    "value": "is"
+   },
+   {
+    "type": "word",
+    "start": 42,
+    "end": 48,
+    "start_time": 2911,
+    "end_time": 3384,
+    "value": "moving"
+   },
+   {
+    "type": "word",
+    "start": 49,
+    "end": 53,
+    "start_time": 3384,
+    "end_time": 3667,
+    "value": "away"
+   },
+   {
+    "type": "word",
+    "start": 54,
+    "end": 58,
+    "start_time": 3667,
+    "end_time": 3809,
+    "value": "from"
+   },
+   {
+    "type": "word",
+    "start": 59,
+    "end": 63,
+    "start_time": 3809,
+    "end_time": 4471,
+    "value": "you."
+   },
+   {
+    "type": "word",
+    "start": 63,
+    "end": 66,
+    "start_time": 4971,
+    "end_time": 5134,
+    "value": "Two"
+   },
+   {
+    "type": "word",
+    "start": 67,
+    "end": 74,
+    "start_time": 5134,
+    "end_time": 5390,
+    "value": "minutes"
+   },
+   {
+    "type": "word",
+    "start": 75,
+    "end": 78,
+    "start_time": 5390,
+    "end_time": 5689,
+    "value": "ago"
+   },
+   {
+    "type": "word",
+    "start": 79,
+    "end": 82,
+    "start_time": 5689,
+    "end_time": 5774,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 83,
+    "end": 87,
+    "start_time": 5774,
+    "end_time": 6030,
+    "value": "were"
+   },
+   {
+    "type": "word",
+    "start": 88,
+    "end": 96,
+    "start_time": 6030,
+    "end_time": 6329,
+    "value": "standing"
+   },
+   {
+    "type": "word",
+    "start": 97,
+    "end": 99,
+    "start_time": 6329,
+    "end_time": 6542,
+    "value": "in"
+   },
+   {
+    "type": "word",
+    "start": 100,
+    "end": 110,
+    "start_time": 6542,
+    "end_time": 7140,
+    "value": "waist-deep"
+   },
+   {
+    "type": "word",
+    "start": 111,
+    "end": 117,
+    "start_time": 7140,
+    "end_time": 7950,
+    "value": "water."
+   },
+   {
+    "type": "word",
+    "start": 118,
+    "end": 121,
+    "start_time": 7950,
+    "end_time": 8121,
+    "value": "Now"
+   },
+   {
+    "type": "word",
+    "start": 122,
+    "end": 126,
+    "start_time": 8121,
+    "end_time": 8334,
+    "value": "your"
+   },
+   {
+    "type": "word",
+    "start": 127,
+    "end": 131,
+    "start_time": 8334,
+    "end_time": 8633,
+    "value": "feet"
+   },
+   {
+    "type": "word",
+    "start": 132,
+    "end": 137,
+    "start_time": 8633,
+    "end_time": 8889,
+    "value": "can't"
+   },
+   {
+    "type": "word",
+    "start": 138,
+    "end": 142,
+    "start_time": 8889,
+    "end_time": 9102,
+    "value": "find"
+   },
+   {
+    "type": "word",
+    "start": 143,
+    "end": 146,
+    "start_time": 9102,
+    "end_time": 9273,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 147,
+    "end": 152,
+    "start_time": 9273,
+    "end_time": 10041,
+    "value": "sand."
+   },
+   {
+    "type": "word",
+    "start": 152,
+    "end": 154,
+    "start_time": 10441,
+    "end_time": 10582,
+    "value": "So"
+   },
+   {
+    "type": "word",
+    "start": 155,
+    "end": 158,
+    "start_time": 10582,
+    "end_time": 10741,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 159,
+    "end": 163,
+    "start_time": 10741,
+    "end_time": 11019,
+    "value": "swim"
+   },
+   {
+    "type": "word",
+    "start": 164,
+    "end": 167,
+    "start_time": 11019,
+    "end_time": 11097,
+    "value": "for"
+   },
+   {
+    "type": "word",
+    "start": 168,
+    "end": 171,
+    "start_time": 11097,
+    "end_time": 11256,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 172,
+    "end": 178,
+    "start_time": 11256,
+    "end_time": 11889,
+    "value": "shore."
+   },
+   {
+    "type": "word",
+    "start": 179,
+    "end": 184,
+    "start_time": 11889,
+    "end_time": 12919,
+    "value": "Hard."
+   },
+   {
+    "type": "word",
+    "start": 185,
+    "end": 189,
+    "start_time": 12919,
+    "end_time": 13394,
+    "value": "Arms"
+   },
+   {
+    "type": "word",
+    "start": 190,
+    "end": 198,
+    "start_time": 13394,
+    "end_time": 14186,
+    "value": "burning."
+   },
+   {
+    "type": "word",
+    "start": 200,
+    "end": 203,
+    "start_time": 14486,
+    "end_time": 14589,
+    "value": "And"
+   },
+   {
+    "type": "word",
+    "start": 204,
+    "end": 210,
+    "start_time": 14589,
+    "end_time": 14787,
+    "value": "you're"
+   },
+   {
+    "type": "word",
+    "start": 211,
+    "end": 214,
+    "start_time": 14787,
+    "end_time": 14985,
+    "value": "not"
+   },
+   {
+    "type": "word",
+    "start": 215,
+    "end": 222,
+    "start_time": 14985,
+    "end_time": 15223,
+    "value": "getting"
+   },
+   {
+    "type": "word",
+    "start": 223,
+    "end": 226,
+    "start_time": 15223,
+    "end_time": 15501,
+    "value": "any"
+   },
+   {
+    "type": "word",
+    "start": 227,
+    "end": 234,
+    "start_time": 15501,
+    "end_time": 16176,
+    "value": "closer."
+   },
+   {
+    "type": "word",
+    "start": 234,
+    "end": 238,
+    "start_time": 16676,
+    "end_time": 16882,
+    "value": "This"
+   },
+   {
+    "type": "word",
+    "start": 239,
+    "end": 241,
+    "start_time": 16882,
+    "end_time": 17061,
+    "value": "is"
+   },
+   {
+    "type": "word",
+    "start": 242,
+    "end": 243,
+    "start_time": 17061,
+    "end_time": 17240,
+    "value": "a"
+   },
+   {
+    "type": "word",
+    "start": 244,
+    "end": 247,
+    "start_time": 17240,
+    "end_time": 17509,
+    "value": "rip"
+   },
+   {
+    "type": "word",
+    "start": 248,
+    "end": 256,
+    "start_time": 17509,
+    "end_time": 18631,
+    "value": "current."
+   },
+   {
+    "type": "word",
+    "start": 257,
+    "end": 258,
+    "start_time": 18631,
+    "end_time": 18855,
+    "value": "A"
+   },
+   {
+    "type": "word",
+    "start": 259,
+    "end": 264,
+    "start_time": 18855,
+    "end_time": 19124,
+    "value": "river"
+   },
+   {
+    "type": "word",
+    "start": 265,
+    "end": 267,
+    "start_time": 19124,
+    "end_time": 19349,
+    "value": "of"
+   },
+   {
+    "type": "word",
+    "start": 268,
+    "end": 273,
+    "start_time": 19349,
+    "end_time": 19797,
+    "value": "water"
+   },
+   {
+    "type": "word",
+    "start": 274,
+    "end": 281,
+    "start_time": 19797,
+    "end_time": 20066,
+    "value": "running"
+   },
+   {
+    "type": "word",
+    "start": 282,
+    "end": 285,
+    "start_time": 20066,
+    "end_time": 20291,
+    "value": "out"
+   },
+   {
+    "type": "word",
+    "start": 286,
+    "end": 288,
+    "start_time": 20291,
+    "end_time": 20515,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 289,
+    "end": 293,
+    "start_time": 20515,
+    "end_time": 21411,
+    "value": "sea,"
+   },
+   {
+    "type": "word",
+    "start": 294,
+    "end": 300,
+    "start_time": 21411,
+    "end_time": 21905,
+    "value": "faster"
+   },
+   {
+    "type": "word",
+    "start": 301,
+    "end": 305,
+    "start_time": 21905,
+    "end_time": 21995,
+    "value": "than"
+   },
+   {
+    "type": "word",
+    "start": 306,
+    "end": 308,
+    "start_time": 21995,
+    "end_time": 22129,
+    "value": "an"
+   },
+   {
+    "type": "word",
+    "start": 309,
+    "end": 316,
+    "start_time": 22129,
+    "end_time": 22713,
+    "value": "Olympic"
+   },
+   {
+    "type": "word",
+    "start": 317,
+    "end": 325,
+    "start_time": 22713,
+    "end_time": 23430,
+    "value": "swimmer."
+   },
+   {
+    "type": "word",
+    "start": 325,
+    "end": 328,
+    "start_time": 23930,
+    "end_time": 24003,
+    "value": "You"
+   },
+   {
+    "type": "word",
+    "start": 329,
+    "end": 333,
+    "start_time": 24003,
+    "end_time": 24235,
+    "value": "have"
+   },
+   {
+    "type": "word",
+    "start": 334,
+    "end": 337,
+    "start_time": 24235,
+    "end_time": 24467,
+    "value": "one"
+   },
+   {
+    "type": "word",
+    "start": 338,
+    "end": 343,
+    "start_time": 24467,
+    "end_time": 25671,
+    "value": "move."
+   },
+   {
+    "type": "word",
+    "start": 344,
+    "end": 346,
+    "start_time": 25671,
+    "end_time": 26505,
+    "value": "A:"
+   },
+   {
+    "type": "word",
+    "start": 347,
+    "end": 351,
+    "start_time": 26505,
+    "end_time": 26830,
+    "value": "swim"
+   },
+   {
+    "type": "word",
+    "start": 352,
+    "end": 360,
+    "start_time": 26830,
+    "end_time": 27154,
+    "value": "straight"
+   },
+   {
+    "type": "word",
+    "start": 361,
+    "end": 365,
+    "start_time": 27154,
+    "end_time": 27386,
+    "value": "back"
+   },
+   {
+    "type": "word",
+    "start": 366,
+    "end": 368,
+    "start_time": 27386,
+    "end_time": 27478,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 369,
+    "end": 372,
+    "start_time": 27478,
+    "end_time": 27617,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 373,
+    "end": 379,
+    "start_time": 27617,
+    "end_time": 28776,
+    "value": "beach."
+   },
+   {
+    "type": "word",
+    "start": 380,
+    "end": 382,
+    "start_time": 28776,
+    "end_time": 29655,
+    "value": "B:"
+   },
+   {
+    "type": "word",
+    "start": 383,
+    "end": 387,
+    "start_time": 29655,
+    "end_time": 30027,
+    "value": "swim"
+   },
+   {
+    "type": "word",
+    "start": 388,
+    "end": 397,
+    "start_time": 30027,
+    "end_time": 30861,
+    "value": "sideways,"
+   },
+   {
+    "type": "word",
+    "start": 398,
+    "end": 403,
+    "start_time": 30861,
+    "end_time": 31092,
+    "value": "along"
+   },
+   {
+    "type": "word",
+    "start": 404,
+    "end": 407,
+    "start_time": 31092,
+    "end_time": 31278,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 408,
+    "end": 414,
+    "start_time": 31278,
+    "end_time": 32529,
+    "value": "shore."
+   },
+   {
+    "type": "word",
+    "start": 415,
+    "end": 417,
+    "start_time": 32529,
+    "end_time": 33547,
+    "value": "C:"
+   },
+   {
+    "type": "word",
+    "start": 418,
+    "end": 422,
+    "start_time": 33547,
+    "end_time": 33872,
+    "value": "stop"
+   },
+   {
+    "type": "word",
+    "start": 423,
+    "end": 432,
+    "start_time": 33872,
+    "end_time": 34845,
+    "value": "swimming,"
+   },
+   {
+    "type": "word",
+    "start": 433,
+    "end": 436,
+    "start_time": 34845,
+    "end_time": 35123,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 437,
+    "end": 443,
+    "start_time": 35123,
+    "end_time": 35725,
+    "value": "float."
+   },
+   {
+    "type": "word",
+    "start": 443,
+    "end": 447,
+    "start_time": 36025,
+    "end_time": 36285,
+    "value": "Pick"
+   },
+   {
+    "type": "word",
+    "start": 448,
+    "end": 452,
+    "start_time": 36285,
+    "end_time": 37401,
+    "value": "one."
+   },
+   {
+    "type": "word",
+    "start": 453,
+    "end": 460,
+    "start_time": 37401,
+    "end_time": 37893,
+    "value": "Comment"
+   },
+   {
+    "type": "word",
+    "start": 461,
+    "end": 463,
+    "start_time": 37893,
+    "end_time": 38473,
+    "value": "A,"
+   },
+   {
+    "type": "word",
+    "start": 464,
+    "end": 466,
+    "start_time": 38473,
+    "end_time": 38786,
+    "value": "B,"
+   },
+   {
+    "type": "word",
+    "start": 467,
+    "end": 469,
+    "start_time": 38786,
+    "end_time": 39054,
+    "value": "or"
+   },
+   {
+    "type": "word",
+    "start": 470,
+    "end": 472,
+    "start_time": 39054,
+    "end_time": 39366,
+    "value": "C."
+   },
+   {
+    "type": "word",
+    "start": 472,
+    "end": 476,
+    "start_time": 39866,
+    "end_time": 40217,
+    "value": "Most"
+   },
+   {
+    "type": "word",
+    "start": 477,
+    "end": 483,
+    "start_time": 40217,
+    "end_time": 40666,
+    "value": "people"
+   },
+   {
+    "type": "word",
+    "start": 484,
+    "end": 488,
+    "start_time": 40666,
+    "end_time": 41015,
+    "value": "pick"
+   },
+   {
+    "type": "word",
+    "start": 489,
+    "end": 491,
+    "start_time": 41015,
+    "end_time": 41813,
+    "value": "A."
+   },
+   {
+    "type": "word",
+    "start": 493,
+    "end": 496,
+    "start_time": 42113,
+    "end_time": 42266,
+    "value": "And"
+   },
+   {
+    "type": "word",
+    "start": 497,
+    "end": 503,
+    "start_time": 42266,
+    "end_time": 42516,
+    "value": "that's"
+   },
+   {
+    "type": "word",
+    "start": 504,
+    "end": 511,
+    "start_time": 42516,
+    "end_time": 43266,
+    "value": "exactly"
+   },
+   {
+    "type": "word",
+    "start": 512,
+    "end": 515,
+    "start_time": 43266,
+    "end_time": 43567,
+    "value": "how"
+   },
+   {
+    "type": "word",
+    "start": 516,
+    "end": 520,
+    "start_time": 43567,
+    "end_time": 44017,
+    "value": "most"
+   },
+   {
+    "type": "word",
+    "start": 521,
+    "end": 524,
+    "start_time": 44017,
+    "end_time": 44317,
+    "value": "rip"
+   },
+   {
+    "type": "word",
+    "start": 525,
+    "end": 532,
+    "start_time": 44317,
+    "end_time": 44668,
+    "value": "current"
+   },
+   {
+    "type": "word",
+    "start": 533,
+    "end": 542,
+    "start_time": 44668,
+    "end_time": 45167,
+    "value": "drownings"
+   },
+   {
+    "type": "word",
+    "start": 543,
+    "end": 550,
+    "start_time": 45167,
+    "end_time": 46269,
+    "value": "happen."
+   },
+   {
+    "type": "word",
+    "start": 550,
+    "end": 553,
+    "start_time": 46769,
+    "end_time": 46896,
+    "value": "The"
+   },
+   {
+    "type": "word",
+    "start": 554,
+    "end": 557,
+    "start_time": 46896,
+    "end_time": 47209,
+    "value": "rip"
+   },
+   {
+    "type": "word",
+    "start": 558,
+    "end": 563,
+    "start_time": 47209,
+    "end_time": 47478,
+    "value": "won't"
+   },
+   {
+    "type": "word",
+    "start": 564,
+    "end": 568,
+    "start_time": 47478,
+    "end_time": 47658,
+    "value": "pull"
+   },
+   {
+    "type": "word",
+    "start": 569,
+    "end": 572,
+    "start_time": 47658,
+    "end_time": 47793,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 573,
+    "end": 579,
+    "start_time": 47793,
+    "end_time": 48735,
+    "value": "under."
+   },
+   {
+    "type": "word",
+    "start": 580,
+    "end": 582,
+    "start_time": 48735,
+    "end_time": 49005,
+    "value": "It"
+   },
+   {
+    "type": "word",
+    "start": 583,
+    "end": 587,
+    "start_time": 49005,
+    "end_time": 49229,
+    "value": "only"
+   },
+   {
+    "type": "word",
+    "start": 588,
+    "end": 593,
+    "start_time": 49229,
+    "end_time": 49454,
+    "value": "pulls"
+   },
+   {
+    "type": "word",
+    "start": 594,
+    "end": 597,
+    "start_time": 49454,
+    "end_time": 49633,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 598,
+    "end": 602,
+    "start_time": 49633,
+    "end_time": 50620,
+    "value": "out."
+   },
+   {
+    "type": "word",
+    "start": 603,
+    "end": 605,
+    "start_time": 50620,
+    "end_time": 50889,
+    "value": "So"
+   },
+   {
+    "type": "word",
+    "start": 606,
+    "end": 612,
+    "start_time": 50889,
+    "end_time": 51742,
+    "value": "first,"
+   },
+   {
+    "type": "word",
+    "start": 613,
+    "end": 615,
+    "start_time": 51742,
+    "end_time": 51966,
+    "value": "C."
+   },
+   {
+    "type": "word",
+    "start": 616,
+    "end": 622,
+    "start_time": 51966,
+    "end_time": 52864,
+    "value": "Float."
+   },
+   {
+    "type": "word",
+    "start": 623,
+    "end": 631,
+    "start_time": 52864,
+    "end_time": 54121,
+    "value": "Breathe."
+   },
+   {
+    "type": "word",
+    "start": 632,
+    "end": 636,
+    "start_time": 54121,
+    "end_time": 54479,
+    "value": "Wave"
+   },
+   {
+    "type": "word",
+    "start": 637,
+    "end": 640,
+    "start_time": 54479,
+    "end_time": 54704,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 641,
+    "end": 645,
+    "start_time": 54704,
+    "end_time": 55108,
+    "value": "yell"
+   },
+   {
+    "type": "word",
+    "start": 646,
+    "end": 649,
+    "start_time": 55108,
+    "end_time": 55243,
+    "value": "for"
+   },
+   {
+    "type": "word",
+    "start": 650,
+    "end": 655,
+    "start_time": 55243,
+    "end_time": 56050,
+    "value": "help."
+   },
+   {
+    "type": "word",
+    "start": 655,
+    "end": 659,
+    "start_time": 56450,
+    "end_time": 56820,
+    "value": "Then"
+   },
+   {
+    "type": "word",
+    "start": 660,
+    "end": 662,
+    "start_time": 56820,
+    "end_time": 57072,
+    "value": "B."
+   },
+   {
+    "type": "word",
+    "start": 663,
+    "end": 667,
+    "start_time": 57072,
+    "end_time": 57533,
+    "value": "Swim"
+   },
+   {
+    "type": "word",
+    "start": 668,
+    "end": 676,
+    "start_time": 57533,
+    "end_time": 58036,
+    "value": "parallel"
+   },
+   {
+    "type": "word",
+    "start": 677,
+    "end": 679,
+    "start_time": 58036,
+    "end_time": 58120,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 680,
+    "end": 683,
+    "start_time": 58120,
+    "end_time": 58330,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 684,
+    "end": 690,
+    "start_time": 58330,
+    "end_time": 59085,
+    "value": "shore,"
+   },
+   {
+    "type": "word",
+    "start": 691,
+    "end": 694,
+    "start_time": 59085,
+    "end_time": 59211,
+    "value": "out"
+   },
+   {
+    "type": "word",
+    "start": 695,
+    "end": 697,
+    "start_time": 59211,
+    "end_time": 59336,
+    "value": "of"
+   },
+   {
+    "type": "word",
+    "start": 698,
+    "end": 701,
+    "start_time": 59336,
+    "end_time": 59503,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 702,
+    "end": 710,
+    "start_time": 59503,
+    "end_time": 60258,
+    "value": "current,"
+   },
+   {
+    "type": "word",
+    "start": 711,
+    "end": 714,
+    "start_time": 60258,
+    "end_time": 60426,
+    "value": "and"
+   },
+   {
+    "type": "word",
+    "start": 715,
+    "end": 718,
+    "start_time": 60426,
+    "end_time": 60552,
+    "value": "let"
+   },
+   {
+    "type": "word",
+    "start": 719,
+    "end": 722,
+    "start_time": 60552,
+    "end_time": 60720,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 723,
+    "end": 728,
+    "start_time": 60720,
+    "end_time": 61265,
+    "value": "waves"
+   },
+   {
+    "type": "word",
+    "start": 729,
+    "end": 734,
+    "start_time": 61265,
+    "end_time": 61517,
+    "value": "carry"
+   },
+   {
+    "type": "word",
+    "start": 735,
+    "end": 738,
+    "start_time": 61517,
+    "end_time": 61685,
+    "value": "you"
+   },
+   {
+    "type": "word",
+    "start": 739,
+    "end": 742,
+    "start_time": 61685,
+    "end_time": 62440,
+    "value": "in."
+   },
+   {
+    "type": "word",
+    "start": 742,
+    "end": 748,
+    "start_time": 62940,
+    "end_time": 64404,
+    "value": "Float."
+   },
+   {
+    "type": "word",
+    "start": 749,
+    "end": 758,
+    "start_time": 64404,
+    "end_time": 65819,
+    "value": "Sideways."
+   },
+   {
+    "type": "word",
+    "start": 759,
+    "end": 765,
+    "start_time": 65819,
+    "end_time": 66480,
+    "value": "Shore."
+   },
+   {
+    "type": "word",
+    "start": 765,
+    "end": 769,
+    "start_time": 66980,
+    "end_time": 67219,
+    "value": "Send"
+   },
+   {
+    "type": "word",
+    "start": 770,
+    "end": 774,
+    "start_time": 67219,
+    "end_time": 67432,
+    "value": "this"
+   },
+   {
+    "type": "word",
+    "start": 775,
+    "end": 777,
+    "start_time": 67432,
+    "end_time": 67517,
+    "value": "to"
+   },
+   {
+    "type": "word",
+    "start": 778,
+    "end": 781,
+    "start_time": 67517,
+    "end_time": 67731,
+    "value": "the"
+   },
+   {
+    "type": "word",
+    "start": 782,
+    "end": 788,
+    "start_time": 67731,
+    "end_time": 68157,
+    "value": "friend"
+   },
+   {
+    "type": "word",
+    "start": 789,
+    "end": 792,
+    "start_time": 68157,
+    "end_time": 68499,
+    "value": "who"
+   },
+   {
+    "type": "word",
+    "start": 793,
+    "end": 799,
+    "start_time": 68499,
+    "end_time": 68755,
+    "value": "always"
+   },
+   {
+    "type": "word",
+    "start": 800,
+    "end": 805,
+    "start_time": 68755,
+    "end_time": 69181,
+    "value": "swims"
+   },
+   {
+    "type": "word",
+    "start": 806,
+    "end": 809,
+    "start_time": 69181,
+    "end_time": 69395,
+    "value": "too"
+   },
+   {
+    "type": "word",
+    "start": 810,
+    "end": 813,
+    "start_time": 69395,
+    "end_time": 69608,
+    "value": "far"
+   },
+   {
+    "type": "word",
+    "start": 814,
+    "end": 818,
+    "start_time": 69608,
+    "end_time": 70162,
+    "value": "out."
+   }
+  ]
+ }
+}
