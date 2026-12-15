@@ -57,3 +57,17 @@
 - New Actions workflow render.yml: push render/<id>.json -> 16 parallel chunk jobs -> concat, mix, mux crf 22 -> commits the video to videos/ and cues/boxes to results/render-<id>/.
 - Full-res frames cost ~2-7 s each on 4 CPU cores (~1.5 h in the sandbox; ~15 min on Actions in parallel).
 - Posting pack: episodes/ep04/POST.md; credits: episodes/ep04/CREDITS.md.
+
+## 2026-12-15 round-2 visual upgrade in real Blender
+- Precious rejected the round-1 own-engine upgrade (no glow on characters/car; wants a "rendered in Blender by top artists" look,
+  real water physics and swimming, studio-style characters). He approved (cards) real Blender driven by code and fetching CC0 art.
+- Blender: pip `bpy` 5.3.1 in a venv (`python -m venv /opt/bpyenv && /opt/bpyenv/bin/pip install bpy`), Cycles CPU + OIDN, AgX Punchy.
+  apt Blender 4.0 lacks OIDN. Helpers in blender/bl.py; hero.py (Kunle-style hero), car.py (lofted sedan), river.py (night river set),
+  ep01_stills.py <shot> renders the 7 Episode 1 moments (bridge, floating, phone, door, window, underwater, swim).
+- CC0 assets: fetch.yml (push fetch/<id>.json) -> assets/3d/polyhaven (shanghai_bund HDRI = the skyline, concrete, asphalt).
+  Kenney kits failed (download link is JS-only); not needed, the hand-built car is better than low-poly kits.
+- Water tricks: water is a box (top face z=0) with bumped glass surface + absorption/scatter volume; shadow rays pass the surface
+  (Light Path mix) so moon/lamps light the underwater set without caustics. Use Geometry Position, not Object coords, on scaled cubes.
+  Fill lights: visible_glossy/transmission off, or they show as white squares in the glass.
+- Cost: 432x768 @40 spp about 40-70 s; 720x1280 @96 spp a few minutes per still on 4 cores. Full episodes need Actions chunks.
+- Next: Precious's verdict on the round-2 stills; then animate (camera moves, swim cycle, splash) and rebuild the episode pipeline on Blender.

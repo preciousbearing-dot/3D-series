@@ -100,7 +100,7 @@ def light(kind, loc, energy, color=(1, 1, 1), size=1.0, target=None, spot=None, 
     if kind == 'AREA': ld.size = size
     elif kind in ('POINT', 'SPOT'): ld.shadow_soft_size = size
     if kind == 'SPOT' and spot: ld.spot_size = math.radians(spot); ld.spot_blend = .4
-    ob = link(bpy.data.objects.new(name or kind, ld)); ob.location = loc
+    ob = link(bpy.data.objects.new(name or kind, ld)); ob.location = loc; ob.visible_camera = False
     if target is not None: look_at(ob, target)
     return ob
 
