@@ -1,0 +1,809 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py speechify-voices /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/speechify-voices.json
+saved /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/speechify-voices.json
+Speechify voices picked: [('alec', 'Alec'), ('alejandro', 'Alejandro'), ('alessio-agent', 'Alessio')]
+$ /home/runner/work/3D-series/3D-series/studio/tts.py speechify voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes --voice alec --voice alejandro --voice alessio-agent
+ok speechify alec: 44739.24 s (simba-3.5)
+ok speechify alejandro: 44739.24 s (simba-3.5)
+ok speechify alessio-agent: 44739.24 s (simba-3.5)
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes
+ok gemini Algenib: 84.57 s (gemini-3.8-flash-tts)
+ok gemini Charon: 79.0 s (gemini-3.8-flash-tts)
+ok gemini Orus: 82.89 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Algenib.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Algenib.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed disbelief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and building",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. <breath> And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and dread-filled",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and deliberate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "measured suspense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet challenge",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "rising hope",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that adhered strictly to the script and emotional directions. The audio quality is clean with no technical issues.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Charon.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and breathless",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and strained",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and deliberate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "measured and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet challenge",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hopeful and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed the script perfectly and captured the cinematic, intense tone required for the thriller-style short. All emotional directions were executed accurately with no technical glitches.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Orus.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/gemini-Orus.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and breathless",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and dread-filled",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and factual",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "measured suspense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet challenge",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hopeful and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator provided a flawless reading that perfectly captured the cinematic thriller tone requested. Every line matched the script verbatim with excellent emotional adherence.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alec.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alec.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and breathless",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. <breath> And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and strained",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and deliberate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A, swim straight back to the beach. B, swim sideways along the shore. C, stop swimming and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady and measured",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet challenge",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hopeful and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that matched the script and emotional directions exactly. The pacing and cinematic thriller tone were consistent throughout the recording.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alejandro.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alejandro.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and breathless",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and dread-filled",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and factual",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "measured and suspenseful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quietly challenging",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hopeful and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a perfect performance that matches the script and the cinematic thriller tone requested. All lines are accurate and the pacing is excellent.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/vt01-rip-current/script.json /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alessio-agent.wav --out /home/runner/work/3D-series/3D-series/voice-tests/vt01-rip-current/takes/speechify-alessio-agent.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're forty meters out. And the beach is moving away from you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed disbelief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Two minutes ago you were standing in waist-deep water. Now your feet can't find the sand.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "building tension",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So you swim for the shore. Hard. Arms burning. And you're not getting any closer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and strained",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "This is a rip current. A river of water running out to sea, faster than an Olympic swimmer.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "cold and deliberate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "You have one move. A: swim straight back to the beach. B: swim sideways, along the shore. C: stop swimming, and float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady suspense",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Pick one. Comment A, B, or C.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "quiet challenge",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Most people pick A. And that's exactly how most rip current drownings happen.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "whispered and ominous",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "The rip won't pull you under. It only pulls you out. So first, C. Float. Breathe. Wave and yell for help.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then B. Swim parallel to the shore, out of the current, and let the waves carry you in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "rising hope",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Float. Sideways. Shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "punchy and confident",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to the friend who always swims too far out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm and relaxed",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator provided a flawless performance that adhered strictly to the script and emotional cues. The cinematic intensity and pacing were perfectly executed for the thriller-style format.",
+  "lines_to_retake": []
+ }
+}
+# Voice test: Caught in a rip current (voice test, also the draft for a future episode)
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+| Take | Model | Length | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|
+| gemini-Algenib.wav | gemini-3.8-flash-tts | 84.57 s | pass | [] | [] | The narrator delivered a perfect performance that adhered strictly to the script and emotional directions. The audio quality is clean with no technical issues. |
+| gemini-Charon.wav | gemini-3.8-flash-tts | 79.0 s | pass | [] | [] | The narrator followed the script perfectly and captured the cinematic, intense tone required for the thriller-style short. All emotional directions were executed accurately with no technical glitches. |
+| gemini-Orus.wav | gemini-3.8-flash-tts | 82.89 s | pass | [] | [] | The narrator provided a flawless reading that perfectly captured the cinematic thriller tone requested. Every line matched the script verbatim with excellent emotional adherence. |
+| speechify-alec.wav | simba-3.5 | 44739.24 s | pass | [] | [] | The narrator delivered a perfect performance that matched the script and emotional directions exactly. The pacing and cinematic thriller tone were consistent throughout the recording. |
+| speechify-alejandro.wav | simba-3.5 | 44739.24 s | pass | [] | [] | The narrator delivered a perfect performance that matches the script and the cinematic thriller tone requested. All lines are accurate and the pacing is excellent. |
+| speechify-alessio-agent.wav | simba-3.5 | 44739.24 s | pass | [] | [] | The narrator provided a flawless performance that adhered strictly to the script and emotional cues. The cinematic intensity and pacing were perfectly executed for the thriller-style format. |
