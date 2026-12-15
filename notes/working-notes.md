@@ -90,3 +90,10 @@
 - Rendered on Actions via render/ep01-v2.json (16 chunks, ~17 min). Output videos/the-last-minute-ep01-car-off-a-bridge-v2.mp4 (66 MB, crf 22); a 27 MB copy went to Precious. Posting pack: episodes/ep01v2/POST.md.
 - Fixes this round: inflow water droplets smaller and more transparent (were white blobs), water micro-ripple .5 -> .32.
 - Next: Precious reviews; talk before posting (do not post). Known weak spot: S3 phone shot head partly hidden by roof (same framing as original).
+
+## Dec 15 night: Episode 1 revision brief (cinematic Short) — in progress
+- Brief from Precious: audit, cinematic fixes, full seated body in the cabin + interior + rising cabin water, restrained UI, mature female narrator (Gemini), real Freesound SFX (no synth pops), verified safety facts, stills + voice before the full render. Report: episodes/ep01v2/REVISION.md.
+- Built: hollow cabin (floor .36, seats/pedals/console/gear lever/trim/mirror), driver scaled .8 and lowered, cutaway passenger-side cameras (S3 phone, S10 escape), cabin_level(t) water, underwater pressure shot, 3-2-1 countdown (shots.FREEZE), chips/fact slot UI, glass footnote, new ending framing.
+- Time warp: shots authored on original word times; words_new.json (voice_build.py) maps output time -> animation time (shots.anim_time); render.py uses it; audio_v3.py maps cues back (nt()).
+- Voice: voice-tests/ep01-female (Gacrux 143 Hz, Kore 161, Sulafat 189) and ep01-male (Algieba; Alnilam failed: Gemini TTS free tier = 10 requests/day). voice.wav currently Gacrux (recommended). Awaiting his voice pick, then: voice_build.py <Voice>, audio_v3.py, push render/<id>.json with audio audio_v3.py.
+- Freesound pack: audio/sfx-car-water-01.json (107 CC0 sounds). QA prompt in voice_test still assumes male in one place (Kore "fail" was that bug).
