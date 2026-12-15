@@ -39,6 +39,7 @@ def main():
     a = ap.parse_args()
     spec = json.load(open(a.spec)); base = os.path.dirname(os.path.abspath(a.spec)); takes = os.path.join(base, "takes")
     os.makedirs(takes, exist_ok=True)
+    if "engines" in spec: a.skip += [e for e in ("gemini", "speechify") if e not in spec["engines"]]
     tts = os.path.join(HERE, "tts.py")
     if "speechify" not in a.skip:
         vs = spec.get("speechify", {}).get("voices") or []
