@@ -1,0 +1,37 @@
+name: audio
+# Sound effects (Freesound CC0 only) and music downloads. Triggered by pushing audio/<id>.json, or run by hand.
+# A job with no results/<id>/result.json is pending; it waits (and stays pending) if the Freesound secret is missing.
+on:
+  push:
+    branches: [main]
+    paths: ['audio/*.json']
+  workflow_dispatch:
+concurrency:
+  group: audio
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run pending audio jobs
+        env:
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          FREESOUND: ${{ secrets.FREESOUND }}
+        run: |
+          for f in audio/*.json; do
+            id=$(basename "$f" .json)
+            [ -f "results/$id/result.json" ] && continue
+            echo "== $id"; node tools/audio.mjs "$id" || true
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Audio job results"; git pull --rebase origin main; git push origin HEAD:main

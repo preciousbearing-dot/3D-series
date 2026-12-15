@@ -1,0 +1,15 @@
+{"type": "sfx-search", "per": 3, "maxDur": 10, "queries": [
+ {"q": "smoke alarm", "maxDur": 30, "per": 4}, {"q": "smoke detector beeping", "maxDur": 30, "per": 3}, {"q": "fire alarm chirp", "maxDur": 15, "per": 2},
+ {"q": "fire crackling", "maxDur": 60, "per": 4}, {"q": "house fire burning", "maxDur": 60, "per": 4}, {"q": "fire roar", "maxDur": 30, "per": 3},
+ {"q": "fire whoosh", "maxDur": 10, "per": 4}, {"q": "flashover", "maxDur": 15, "per": 2}, {"q": "fire burst ignite", "maxDur": 10, "per": 3},
+ "wood crackle burning", "glass crack heat", "window glass crack", "wood creak house", "house settling creak",
+ "door handle", "door knob turn", "door close bedroom", "door slam", "hand on door", "knock wood door soft",
+ "towel cloth", "fabric drag floor", "bed sheets rustle", "blanket rustle",
+ "window open slide", "window latch", "window unlock", {"q": "night outside wind", "maxDur": 60, "per": 3},
+ "phone unlock", "phone flashlight click", "phone dial", "phone ringing call", "phone tap",
+ "cough smoke", "cough", "heavy breathing scared", "panting fear", {"q": "heartbeat", "maxDur": 30, "per": 3},
+ {"q": "fire truck siren", "maxDur": 40, "per": 3}, {"q": "siren distant", "maxDur": 40, "per": 3},
+ "crawling carpet", "knees floor", "body thud floor", "footsteps wooden floor bare",
+ "cinematic impact", "cinematic boom", "whoosh transition", {"q": "riser tension", "maxDur": 15, "per": 3}, "sub drop",
+ {"q": "room tone night house", "maxDur": 60, "per": 3}, "clock tick", "wall clock ticking"
+]}
