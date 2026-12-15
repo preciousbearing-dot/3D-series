@@ -83,3 +83,10 @@
 - Comparisons: /mnt/project-files/visual-upgrade-test/round3-own-engine/.
 - Next: his verdict; then interior light (seat back reads black), denser windows, animation (pose per frame needs fast export or
   engine-side rig), 2D arrow overlays in ui.
+
+## Dec 15 late: Episode 1 remake (v2) rendered
+- episodes/ep01v2: same script, shots, camera moves and timing as ep01; new look (Shanghai Bund HDRI city, reflective water, pat-13 lit buildings, textured bridge, AgX grade), new hero (hero_rt.py, built from engine primitives, no glow), explainers drawn in 2D (ui.py outline/arrow2d).
+- Audio: audio_orig.py reuses the original ep01 mix (Kokoro af_heart voice + code-made music/sfx) so every word lands where it did. 59.6 s, -15.1 LUFS, -1.5 dBTP.
+- Rendered on Actions via render/ep01-v2.json (16 chunks, ~17 min). Output videos/the-last-minute-ep01-car-off-a-bridge-v2.mp4 (66 MB, crf 22); a 27 MB copy went to Precious. Posting pack: episodes/ep01v2/POST.md.
+- Fixes this round: inflow water droplets smaller and more transparent (were white blobs), water micro-ripple .5 -> .32.
+- Next: Precious reviews; talk before posting (do not post). Known weak spot: S3 phone shot head partly hidden by roof (same framing as original).
