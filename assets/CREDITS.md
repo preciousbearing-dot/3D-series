@@ -292,3 +292,35 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/low-impact-boom-149966.mp3: "Muffled Distant Explosion" by NenadSimic, Freesound #149966, CC0
 - assets/sfx/low-impact-boom-348243.mp3: "PUNCH-BOXING-02.wav" by newagesoup, Freesound #348243, CC0
 - assets/sfx/low-impact-boom-397596.mp3: "Heavy Impacts" by Nightflame, Freesound #397596, CC0
+- assets/sfx/backpack-drop-ground-494615.mp3: "Bag Drops.aif" by Anakronizm, Freesound #494615, CC0
+- assets/sfx/backpack-zipper-536234.mp3: "Zipper Regular Pull 01" by Rudmer_Rotteveel, Freesound #536234, CC0
+- assets/sfx/backpack-zipper-519477.mp3: "Foley_Bag_Backpack_Zipper_Mono.wav" by Nox_Sound, Freesound #519477, CC0
+- assets/sfx/backpack-zipper-469296.mp3: "zippering a backpack.WAV" by julietclarke, Freesound #469296, CC0
+- assets/sfx/rustling-dry-leaves-hands-867127.mp3: "Revolver Hojas Otonales - Shuffling Autumn Leaves" by Diim_1, Freesound #867127, CC0
+- assets/sfx/rain-jacket-movement-658410.mp3: "Nylon Jacket or Raincoat" by IENBA, Freesound #658410, CC0
+- assets/sfx/katydids-night-245393.mp3: "SummerNighthawkandInsects19August2014.wav" by kvgarlic, Freesound #245393, CC0
+- assets/sfx/katydids-night-222640.mp3: "Bugs at night Kauai.wav" by tec_studio, Freesound #222640, CC0
+- assets/sfx/katydids-night-829810.mp3: "crickets katydids cicadas insect sound at night" by Attia.phonatics, Freesound #829810, CC0
+- assets/sfx/night-insects-forest-387092.mp3: "Birds Chirping at Night" by ChristianArns, Freesound #387092, CC0
+- assets/sfx/night-insects-forest-587787.mp3: "North Georgia Forest Ambience at Night" by sillygrizzlies, Freesound #587787, CC0
+- assets/sfx/night-insects-forest-268962.mp3: "Cicada Insects 8_26_13 8_06 PM.wav" by harryScary, Freesound #268962, CC0
+- assets/sfx/owl-hoot-distant-784609.mp3: "Birds of Prey - Barred Owl Hooting, Distant" by TheKingOfGeeks360, Freesound #784609, CC0
+- assets/sfx/owl-hoot-distant-871240.mp3: "Owl-4" by SyntaxSeed, Freesound #871240, CC0
+- assets/sfx/owl-hoot-distant-863463.mp3: "Birds of Prey - Great Horned Owl Hooting; Distant, Reverberant" by TheKingOfGeeks360, Freesound #863463, CC0
+- assets/sfx/small-waterfall-188295.mp3: "Small Waterfall at the Mill" by willstepp, Freesound #188295, CC0
+- assets/sfx/small-waterfall-363119.mp3: "Water Pouring Onto Stone" by TheWoodlandNomad, Freesound #363119, CC0
+- assets/sfx/small-waterfall-548373.mp3: "Ambiance_Stream_Calm_Loop_Stereo.wav" by Nox_Sound, Freesound #548373, CC0
+- assets/sfx/creek-stream-close-349067.mp3: "Water Flowing Through Close Rapids 6" by Yoyodaman234, Freesound #349067, CC0
+- assets/sfx/creek-stream-close-349068.mp3: "Water Flowing Through Close Rapids 5" by Yoyodaman234, Freesound #349068, CC0
+- assets/sfx/creek-stream-close-349063.mp3: "Water Flowing Through Close Rapids 4" by Yoyodaman234, Freesound #349063, CC0
+- assets/sfx/phone-vibrate-476836.mp3: "phone short buzz" by richwise, Freesound #476836, CC0
+- assets/sfx/phone-vibrate-369841.mp3: "Cell phone vibrate, in hand with loose grip.wav" by SpliceSound, Freesound #369841, CC0
+- assets/sfx/phone-vibrate-369840.mp3: "Cell phone vibrate, in hand with tight grip.wav" by SpliceSound, Freesound #369840, CC0
+- assets/sfx/referee-whistle-218318.mp3: "Referee whistle blow, gymnasium.wav" by SpliceSound, Freesound #218318, CC0
+- assets/sfx/referee-whistle-316746.mp3: "Large Creature or Machinery Sound.wav" by Arcadium1, Freesound #316746, CC0
+- assets/sfx/emergency-whistle-870418.mp3: "Rising Slide Whistle Siren Alarm [JWmcopa sample]" by qubodup, Freesound #870418, CC0
+- assets/sfx/footsteps-dry-leaves-forest-walking-419311.mp3: "Woodland Footsteps (Stereo)" by James.Keeble, Freesound #419311, CC0
+- assets/sfx/footsteps-dry-leaves-forest-walking-419312.mp3: "Woodland Footsteps (Mono).wav" by James.Keeble, Freesound #419312, CC0
+- assets/sfx/footsteps-dry-leaves-forest-walking-679104.mp3: "Walking on leaves (Brezzo di Bedero- Italy).wav" by IlMotografo, Freesound #679104, CC0
+- assets/sfx/twig-snap-forest-437360.mp3: "Twigs snapping" by giddster, Freesound #437360, CC0
+- assets/sfx/twig-snap-forest-379176.mp3: "the snapping of twigs underfoot" by 13F_Panska_Petruzelova_Anna, Freesound #379176, CC0
