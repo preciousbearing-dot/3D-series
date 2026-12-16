@@ -392,3 +392,29 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/flashlight-click-770346.mp3: "flashlightClick" by quetum, Freesound #770346, CC0
 - assets/sfx/message-sent-sound-113986.mp3: "Chatton.mp3" by Kastenfrosch, Freesound #113986, CC0
 - assets/sfx/message-sent-sound-592772.mp3: "Message sound.wav" by Sunart1, Freesound #592772, CC0
+- assets/sfx/dark-ambient-drone-237363.mp3: "126 The Shimmering D (polished).wav" by fran_ky, Freesound #237363, CC0
+- assets/sfx/dark-ambient-drone-452999.mp3: "Postapocalyptic Drone" by Breviceps, Freesound #452999, CC0
+- assets/sfx/dark-ambient-drone-607205.mp3: "ooooo + Chorus and Reverb" by Fupicat, Freesound #607205, CC0
+- assets/sfx/dark-ambient-drone-479328.mp3: "Sci-Fi Drone #2" by Kinoton, Freesound #479328, CC0
+- assets/sfx/suspense-drone-714699.mp3: "Enchanted cave" by xkeril, Freesound #714699, CC0
+- assets/sfx/suspense-drone-400360.mp3: "strings 12" by phantastonia, Freesound #400360, CC0
+- assets/sfx/suspense-drone-253445.mp3: "Scary Halloween sound" by jmayoff, Freesound #253445, CC0
+- assets/sfx/cinematic-tension-drone-397091.mp3: "Soft Tonal Wind_01" by janbezouska, Freesound #397091, CC0
+- assets/sfx/cinematic-tension-drone-261210.mp3: "Mechanical Synth Swell.wav" by Stereo Surgeon, Freesound #261210, CC0
+- assets/sfx/cinematic-tension-drone-203119.mp3: "TenseSurrealDrone.wav" by Sclolex, Freesound #203119, CC0
+- assets/sfx/eerie-atmosphere-686237.mp3: "Space Station Drone" by db3005, Freesound #686237, CC0
+- assets/sfx/eerie-atmosphere-278132.mp3: "MetalScrape4.wav" by warrenXG, Freesound #278132, CC0
+- assets/sfx/low-drone-pad-223318.mp3: "SubsonicAtmosOne.ogg" by Diboz, Freesound #223318, CC0
+- assets/sfx/low-drone-pad-332246.mp3: "Drone - 15.12.2015" by cabled_mess, Freesound #332246, CC0
+- assets/sfx/suspense-swell-738827.mp3: "Soft suspense" by mariannadeoliveira, Freesound #738827, CC0
+- assets/sfx/cinematic-hit-dark-578543.mp3: "Church Bell 1" by nomiqbomi, Freesound #578543, CC0
+- assets/sfx/frogs-night-268959.mp3: "Cicada Insects 8_26_13 7_54 AM.wav" by harryScary, Freesound #268959, CC0
+- assets/sfx/frogs-night-572768.mp3: "whip-poor-wills at night" by mycompasstv, Freesound #572768, CC0
+- assets/sfx/tree-creak-wind-141143.mp3: "Ambient_Winter.wav" by MHCerberus, Freesound #141143, CC0
+- assets/sfx/tree-creak-wind-95263.mp3: "tree_creak_05.wav" by Department64, Freesound #95263, CC0
+- assets/sfx/tree-creak-wind-95261.mp3: "tree_creak_03.wav" by Department64, Freesound #95261, CC0
+- assets/sfx/footstep-leaves-single-842187.mp3: "Footstep Leaves 2" by AardsReal, Freesound #842187, CC0
+- assets/sfx/footstep-leaves-single-842188.mp3: "Footstep Leaves" by AardsReal, Freesound #842188, CC0
+- assets/sfx/waterfall-close-555458.mp3: "Waterfall" by snds_good, Freesound #555458, CC0
+- assets/sfx/waterfall-close-184818.mp3: "nature_river_birds.wav" by divaldo11, Freesound #184818, CC0
+- assets/sfx/waterfall-close-698306.mp3: "Ambiance_Waterfall_Small_Close_Loop_02_Stereo" by Nox_Sound, Freesound #698306, CC0
