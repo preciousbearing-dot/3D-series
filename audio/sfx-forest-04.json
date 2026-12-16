@@ -1,0 +1,6 @@
+{"type": "sfx-search", "per": 3, "maxDur": 30, "queries": [
+ {"q": "people calling distance", "maxDur": 30, "per": 4}, {"q": "man shouting hello", "maxDur": 10, "per": 4}, {"q": "search party", "maxDur": 30, "per": 3},
+ {"q": "shouting in the woods", "maxDur": 30, "per": 3}, {"q": "deer alarm", "maxDur": 10, "per": 3}, {"q": "whistle blow", "maxDur": 6, "per": 4},
+ {"q": "sports whistle", "maxDur": 6, "per": 3}, {"q": "footsteps boots forest", "maxDur": 30, "per": 3}, {"q": "animal moving in bushes", "maxDur": 15, "per": 3},
+ {"q": "bushes rustling", "maxDur": 10, "per": 4}
+]}
