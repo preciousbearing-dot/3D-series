@@ -1,0 +1,16 @@
+Algieba: matched 176/176 words; voice 76.56 s (take 72.10 s)
+L1     0.25-  4.99 It's pitch black. Your phone's at nine percent. And something just moved in the trees.
+L2     5.45-  9.67 You're lost. And what your legs want to do now... is what gets people killed.
+L3     9.97- 15.24 So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.
+L4    15.49- 16.80 Pick one. Right now.
+L5    20.40- 25.19 Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.
+L6    25.56- 33.11 The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.
+L7    33.60- 37.06 Climbing? Every step takes you further from where they'll look.
+L8    37.86- 43.50 Every one of those keeps you moving. The way out... is to stop.
+L9    43.86- 48.44 Searchers start where you were last seen. Stay put, stay findable.
+L10   48.99- 56.10 Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.
+L11   56.65- 60.24 Get off the cold ground. Sit on your pack. Pile up leaves.
+L12   60.57- 63.35 That rustle? Just a deer. Stay put.
+L13   63.85- 68.01 Hear voices? Three blasts on a whistle. Pause. Three again.
+L14   68.71- 71.09 Stop. Stay. Signal.
+L15   71.35- 75.00 Send this to the friend who always says, "I know a shortcut."
