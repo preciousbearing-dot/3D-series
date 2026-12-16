@@ -21,6 +21,12 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
 - Captions and shots keyed to real word times from the take (`studio/align.py`), never estimates.
 - Look: HDRI light, AgX grade, textures, reflections (engine3d/gl.py opt-ins); Ep01-style hero, always readable; camera moves
   for a reason; explainers drawn as 2D overlays; restrained UI, one label at a time, never over a face, inside the safe area.
+- Hands and feet (Precious, 16 Dec: "pay close attention to the hand grip and the feet"): build arms, legs and hands with
+  `engine3d/limb.py` (smooth tapered capsules, no seams) and `engine3d/hands.py` (3-joint fingers that close onto the held
+  object's shape; thumb by target, by closing, or wrapped over the index for a fist). Never let a finger pass through an object:
+  give every held prop an SDF (`sdf_box`, `sdf_capsule`, ...) and use a grip (`phone_grip`, fist with `thumb_wrap`, `rest_on`).
+  Plant feet with a ground function (`HK.GROUND` in ep05 `hiker5.py`): soles sit on the surface, never in it. Check grips from
+  six angles with `tools/handlab.py OUT.png phone|whistle|relaxed` before stills.
 - Sound: real Freesound CC0 recordings (fetch with `audio.yml`), each cue with a visible cause; no synth pops; voice about
   15-21 dB over the rest; -15 LUFS.
 - Claude cannot hear or feel motion: use `studio/qa.py` (Gemini) as a second opinion and say what was not checked.

@@ -7,6 +7,7 @@ import numpy as np
 from engine3d.mathx import T, S, Rx, Ry, Rz, chain, norm, smooth, seg, lerp, mix3, noise1, ease_out, ease_io, ease_in, clamp01
 from engine3d.gl import Mat
 import forest5 as F, hiker5 as HK, fx5 as fx, tex5 as TX
+HK.GROUND = lambda x, z: float(F.height(x, z))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORDS = json.load(open(os.path.join(HERE, 'words.json')))
@@ -235,7 +236,7 @@ def s6(t):
     else:               # from out over the drop, looking back up at him: the lip he can't see sits between us
         u = ease_io(seg(t, tl, t1)); xl = F.stream_x(F.CLIFF_Z) + 1.75; yl = gy(xl, F.CLIFF_Z + .3)
         a = cam((xl + 1.2, yl + 1.9, F.CLIFF_Z - 3.2), (x - .6, gy(x, z) + .6, z), fov=46, ap=.02)
-        b = cam((xl + 1.0, yl + 2.3, F.CLIFF_Z - 3.6), (xl - 1.6, yl - 7.5, F.CLIFF_Z - 1.0), fov=50, ap=.02)
+        b = cam((xl + .9, yl + 1.55, F.CLIFF_Z - 2.5), (x - .5, gy(x, z) + .35, z), fov=44, ap=.02)   # slow push over the lip, he stays in frame
         c = lerpcam(a, b, u)
     c = handheld(c, t, .9)
     L = hero_lights(info, c, 1.0, 0, rim=.6)
@@ -370,9 +371,9 @@ SEARCH0 = [(-1.3, 17.0), (1.7, 18.5)]
 def searchers(t, t0):
     out = []; lights = []
     for i, (x0, z0) in enumerate(SEARCH0):
-        s = max(0.0, t - t0); zs = 3.3 + .4 * i; dist = z0 - zs; v = dist / (lt(14) + .6 - t0)
+        s = max(0.0, t - t0); zs = 4.2 + .35 * i; dist = z0 - zs; v = dist / (lt(14) + .6 - t0)
         go = min(s * v, dist); mv = clamp01((dist - s * v) / .4)
-        z = z0 - go; x = x0 * (1 - .35 * go / dist)
+        z = z0 - go; x = x0 * (1 - .58 * go / dist)
         aim = np.arctan2(SIT_AT[0] - x, SIT_AT[1] - z)
         yaw = lerp(np.pi + .15 * np.sin(t * .7 + i), aim, smooth(seg(t, lt(14) - 1.0, lt(14))))
         P = chain(T(x, gy(x, z), z), Ry(yaw))
@@ -393,7 +394,7 @@ def s13(t):
     s_it, s_L = searchers(t, lt(13) - 2.5); it += s_it
     face = info['face']
     if bl[0] - .25 <= t < bl[-1] + .4:     # front: the whistle is the visible cause of every blast
-        c = cam(face + np.array([.35, -.08, 1.15]), face + np.array([0, .14, 0]), fov=36, ap=.1)
+        c = cam(face + np.array([-.85, -.12, .95]), face + np.array([.05, -.04, .05]), fov=36, ap=.1)
     else:                                  # beside his head: the headlamps between the trees
         c = cam(face + np.array([-.55, .28, -.42]), np.array([.2, gy(0, 12) + 1.0, 12]), fov=46, ap=.05, focus=1.0)
     c = handheld(c, t, .5)

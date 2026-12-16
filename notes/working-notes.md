@@ -120,3 +120,10 @@
 - Sound: sfx-forest-01 left gaps (deer, search voices, falls, wind, whistle); sfx-forest-02 pushed with wider queries.
 - Render tools installed in Claude's sandbox on Precious's yes (16 Dec): moderngl, scipy, soundfile, libegl1, libegl-mesa0, libgbm1.
 - Next: his pick -> voice_build -> audio mix -> render on Actions -> QA -> POST.md.
+
+## 2026-12-16 13:00 ep05 forest round 2: hands, feet, voice (Claude Duet)
+- Precious's decisions (16 Dec, round 1 review): loved the stills. All three hushed takes rejected; use male Algieba with Ep01's delivery (energy, smoothness, firmness, not bossy), a little less urgent than Ep01. Hand grip must be fixed for every object and every episode (a finger went through the phone). Feet must stand on the ground. Polish the stills, then show him the new take and stills before any full render.
+- Engine: new `engine3d/limb.py` (seamless tapered limbs) and `engine3d/hands.py` (grip solver: fingers close onto an SDF of the held object; phone grip, fist with wrapped thumb, palm resting on a knee, relaxed hand with the thumb along the index). `tools/handlab.py` renders a grip from six angles. Rule added to the skill.
+- ep05: hiker5 uses both; feet snap to `HK.GROUND` (forest height + leaf litter), pelvis drops if a foot can't reach. Deer and searchers rebuilt with smooth limbs; searchers now wear rescue jackets with reflective tape and end up flanking him in the last shot. S6 no longer tilts into the abstract cliff face; S13 whistle seen from the side.
+- Voice round 2: voice-tests/ep05-forest-v2 (A: 71.3 s, 96%, QA flagged line 12 with a nonsense reason) and -v2b (B: 72.1 s, 97%, QA pass). About 18 s of that is pauses; voice_build trims them, so the cut lands near 60 s.
+- Next: his pick of take A or B and his yes on the stills -> voice_build -> audio mix (sfx-forest-02 is in main) -> render on Actions -> QA -> POST.md.

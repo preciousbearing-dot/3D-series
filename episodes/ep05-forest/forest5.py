@@ -310,44 +310,77 @@ def owl_items(P, look=0.0, blink=0.0, mats=None):
     it.append(('cone', H @ chain(T(0, -.02, .085), Rx(1.9), S(.012, .03, .012)), Mat((.25, .22, .15), .5)))
     return it
 def deer_items(P, ph=0.0, moving=0.0, head_up=1.0, eyes=1.0):
-    """P: root at hips height 0 (ground), +z forward. ph: walk cycle phase."""
-    c = Mat((.36, .25, .16), .85, wrap=.45); cb = Mat((.62, .54, .44), .85, wrap=.45); dk = Mat((.06, .05, .045), .6)
+    """white-tailed deer built from smooth tapered limbs. P: root on the ground, +z forward. ph: walk phase.
+    head_up 1 = alert, 0 = grazing. Hooves sit on the root's ground plane."""
+    from engine3d import limb as LB
+    c = Mat((.36, .25, .16), .85, wrap=.45); cb = Mat((.66, .58, .48), .85, wrap=.45); dk = Mat((.05, .04, .035), .55)
+    wh = Mat((.82, .8, .76), .8, wrap=.45)
     ey = Mat((.9, .95, .75), .2, emis=(2.8 * eyes, 3.2 * eyes, 2.0 * eyes), shadow=False)
-    it = [('sph', P @ chain(T(0, .95, 0), S(.2, .22, .55)), c), ('sph', P @ chain(T(0, .9, -.03), S(.16, .16, .45)), cb),
-          ('sph', P @ chain(T(0, 1.04, -.5), S(.09, .07, .08)), cb)]   # body, belly, tail
-    nk = P @ chain(T(0, 1.12, .42), Rx(-.75 * head_up - .2 * (1 - head_up)))
-    it.append(('cyl', nk @ S(.085, .45, .1), c))
-    Hh = nk @ chain(T(0, .47, 0), Rx(1.1 + .6 * (1 - head_up)))
-    it += [('sph', Hh @ chain(T(0, 0, .06), S(.075, .085, .15)), c), ('sph', Hh @ chain(T(0, -.02, .19), S(.045, .045, .05)), dk)]
+    R3 = P[:3, :3]
+    def w(x, y, z): return (P @ np.array([x, y, z, 1.0]))[:3]
+    it = []
+    it += LB.limb(w(0, .93, -.34), w(0, .96, .30), .165, .18, c)                       # barrel
+    it += LB.ball(w(0, .95, -.36), .175, c, 1, 1.02, 1.0, R3)                          # rump
+    it += LB.ball(w(0, .84, -.02), 1.0, cb, .13, .1, .34, R3)                          # pale belly
+    it += LB.ball(w(0, 1.02, -.52), 1.0, wh, .045, .07, .035, R3)                      # white tail, raised
+    hu = float(np.clip(head_up, 0, 1))
+    nb = np.array([0, 1.04, .36]); nt = np.array([0, .55, .86]) * (1 - hu) + np.array([0, 1.48, .58]) * hu
+    it += LB.limb(w(*nb), w(*nt), .1, .062, c)                                          # neck
+    fwd = np.array([0, -.55, .84]) * hu + np.array([0, -.9, .44]) * (1 - hu); fwd /= np.linalg.norm(fwd)
+    mz = nt + fwd * .22
+    it += LB.limb(w(*nt), w(*mz), .078, .042, c)                                        # head to muzzle
+    it += LB.ball(w(*(mz + fwd * .03)), .03, dk)                                        # nose
+    up = np.cross(np.array([1.0, 0, 0]), fwd); up /= np.linalg.norm(up)
     for sx in (1, -1):
-        it.append(('sph', Hh @ chain(T(sx * .085, .07, -.02), Rz(-sx * .6), S(.03, .085, .018)), c))
-        it.append(('sph', Hh @ chain(T(sx * .052, .03, .1), S(.016)), ey))
-    for i, (lx, lz, off) in enumerate(((.12, .38, 0), (-.12, .38, .5), (.12, -.38, .5), (-.12, -.38, 0))):
-        sw = np.sin(2 * np.pi * (ph + off)) * .45 * moving; lift = max(0, np.cos(2 * np.pi * (ph + off))) * .12 * moving
-        top = P @ np.array([lx, .88, lz, 1]); kn = top[:3] + (P[:3, :3] @ np.array([0, -.45, np.sin(sw) * .45]))
-        ft = kn + P[:3, :3] @ np.array([0, -.43 + lift, np.sin(sw) * .2 + (.05 if lz < 0 else 0)])
-        from hero_rt import taper
-        it += taper(top[:3], kn, .045, c, .7) + taper(kn, ft, .028, c, .72)
-        it.append(('sph', chain(T(*ft), S(.028, .035, .04)), dk))
+        ep = nt + up * .07 + np.array([sx * .07, 0, 0]) - fwd * .02
+        Re = R3 @ Rz(-sx * .55)[:3, :3]
+        it += LB.ball(w(*ep), 1.0, c, .026, .07, .014, Re)                              # ears
+        it += LB.ball(w(*(nt + fwd * .07 + up * .03 + np.array([sx * .052, 0, 0]))), .014, ey)
+    legs = (((.1, .84, .3), (.1, .55, .29), (.1, .3, .31), (.1, .075, .33), 0.0),       # front: elbow, knee forward
+            ((-.1, .84, .3), (-.1, .55, .29), (-.1, .3, .31), (-.1, .075, .33), .5),
+            ((.11, .9, -.36), (.11, .6, -.24), (.11, .37, -.46), (.11, .075, -.42), .5),  # hind: stifle, hock back
+            ((-.11, .9, -.36), (-.11, .6, -.24), (-.11, .37, -.46), (-.11, .075, -.42), 0.0))
+    for top, j1, j2, j3, off in legs:
+        sw = np.sin(2 * np.pi * (ph + off)) * .32 * moving; lift = max(0., np.cos(2 * np.pi * (ph + off))) * .09 * moving
+        t0 = np.array(top); pts = [t0]
+        for j in (j1, j2, j3):
+            d = np.array(j) - t0; cs, sn = np.cos(sw), np.sin(sw)
+            pts.append(t0 + np.array([d[0], d[1] * cs - d[2] * sn, d[1] * sn + d[2] * cs]))
+        pts[-1] = pts[-1] + np.array([0, lift, 0]); pts[-2] = pts[-2] + np.array([0, lift * .6, 0])
+        hoof = pts[-1] + np.array([0, -.05, .03])
+        W_ = [w(*q) for q in pts] + [w(*hoof)]
+        it += LB.chain_limb(np.array(W_), np.array([.07, .042, .03, .022, .02]), c)
+        it += LB.ball(w(*(hoof + np.array([0, .01, .005]))), 1.0, dk, .024, .02, .032, R3)
     return it
 
 def searcher_items(P, ph=0.0, moving=1.0, lamp=1.0):
-    """a searcher in a dark jacket with a headlamp; P root at the ground, +z forward."""
-    jk = Mat((.05, .06, .075), .8, wrap=.35); hv = Mat((.5, .45, .05), .6, wrap=.4)   # dull hi-vis band
-    sk = Mat((.2, .12, .08), .6, wrap=.4); tr = Mat((.03, .03, .035), .85)
+    """a searcher in a dark jacket with a headlamp, smooth limbs; P root at the ground, +z forward. Boots on the ground."""
+    from engine3d import limb as LB
+    jk = Mat((.12, .2, .32), .75, wrap=.45); hv = Mat((.8, .75, .2), .5, wrap=.4, emis=(.9, .85, .25))   # rescue jacket, reflective tape
+    pk = Mat((.25, .08, .05), .8, wrap=.4)
+    sk = Mat((.2, .12, .08), .6, wrap=.4); tr = Mat((.05, .05, .06), .85); bt = Mat((.04, .035, .03), .7)
     lampM = Mat((1, 1, 1), .2, emis=(40 * lamp, 38 * lamp, 32 * lamp), shadow=False)
-    from hero_rt import taper
-    it = [('sph', P @ chain(T(0, 1.32, 0), S(.21, .34, .16)), jk), ('cyl', P @ chain(T(0, 1.18, 0), S(.215, .05, .165)), hv),
-          ('sph', P @ chain(T(0, 1.8, .01), S(.12, .14, .13)), sk), ('sph', P @ chain(T(0, 1.86, -.01), S(.128, .1, .13)), tr)]
-    it.append(('cyl', P @ chain(T(0, 1.84, 0), S(.13, .025, .135)), tr))
-    it.append(('sph', P @ chain(T(0, 1.85, .13), S(.025, .02, .012)), lampM))
+    R3 = P[:3, :3]
+    def w(x, y, z): return (P @ np.array([x, y, z, 1.0]))[:3]
+    it = LB.limb(w(0, 1.0, 0), w(0, 1.5, .01), .17, .2, jk)                             # torso
+    it += LB.ball(w(0, 1.2, 0), 1.0, hv, .195, .03, .158, R3)                             # reflective band
+    it += LB.ball(w(0, 1.3, -.17), 1.0, pk, .15, .19, .08, R3)                            # rescue pack
+    it += LB.limb(w(0, 1.62, .0), w(0, 1.7, .01), .055, .055, sk)                        # neck
+    it += LB.ball(w(0, 1.8, .01), 1.0, sk, .115, .135, .125, R3)                         # head
+    it += LB.ball(w(0, 1.86, -.01), 1.0, tr, .123, .095, .13, R3)                        # beanie
+    it += LB.ball(w(0, 1.84, .125), 1.0, lampM, .025, .02, .012, R3)
     for sx in (1, -1):
-        sw = np.sin(2 * np.pi * ph + (0 if sx > 0 else np.pi)) * .35 * moving
-        hip = (P @ np.r_[sx * .1, .98, 0, 1])[:3]; ft = (P @ np.r_[sx * .1, .06 + .08 * max(0, np.cos(2 * np.pi * ph + (0 if sx > 0 else np.pi))) * moving, sw * .55, 1])[:3]
-        kn = (hip + ft) / 2 + P[:3, 2] * .06
-        it += taper(hip, kn, .08, tr, .85) + taper(kn, ft, .065, tr, .8)
-        sh = (P @ np.r_[sx * .24, 1.55, 0, 1])[:3]; hd = (P @ np.r_[sx * .27, 1.0, -sw * .4, 1])[:3]
-        it += taper(sh, hd, .06, jk, .8)
+        q = 2 * np.pi * ph + (0 if sx > 0 else np.pi)
+        sw = np.sin(q) * .32 * moving; lift = max(0., np.cos(q)) * .09 * moving
+        hip = np.array([sx * .1, .95, 0]); ank = np.array([sx * .1, .1 + lift, sw * .5])
+        kn = (hip + ank) / 2 + np.array([0, 0, .05 + .05 * lift / .09])
+        it += LB.chain_limb(np.array([w(*hip), w(*kn), w(*ank)]), np.array([.095, .075, .058]), tr)
+        it += LB.ball(w(*(ank + np.array([0, -.05, .05]))), 1.0, bt, .055, .05, .12, R3)   # boot, sole at y=0
+        sh = np.array([sx * .23, 1.5, 0]); el = np.array([sx * .27, 1.22, -sw * .25]); hd = np.array([sx * .27, 1.06, -sw * .4 + .08])
+        it += LB.chain_limb(np.array([w(*sh), w(*el), w(*hd)]), np.array([.068, .056, .046]), jk)
+        it += LB.ball(w(*(sh * .45 + el * .55)), 1.0, hv, .072, .018, .072, R3)             # arm tape
+        it += LB.ball(w(*(kn * .4 + ank * .6)), 1.0, hv, .07, .016, .07, R3)               # leg tape
+        it += LB.ball(w(*(hd + np.array([0, -.06, .01]))), 1.0, sk, .04, .055, .035, R3)
     return it
 
 def headlamp(P, power=1.0, pitch=.18):
