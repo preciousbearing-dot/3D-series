@@ -2,6 +2,7 @@
 rust-orange rain shell with zip, collar and rolled hood, dark trail trousers, brown boots, grey daypack with
 straps and an orange whistle on the chest strap, phone in the right hand with a working flashlight.
 person(P, pose) -> (items, info). Root at the pelvis, +z forward, +y up."""
+import os
 import numpy as np
 from engine3d.mathx import T, S, Rx, Ry, Rz, chain, norm, smooth, lerp
 from engine3d.gl import Mat
@@ -124,7 +125,7 @@ def person(P, pose, screen=None, torch=False, pack='back', whistle='strap'):
     # ---- whistle frame (in the mouth) before the arms, so a hand can hold it
     mth = W(H, (0, -.112, .2)); fw = H[:3, 2] / np.linalg.norm(H[:3, 2])
     if pose.get('blow'):
-        wa = mth - fw * .008; wb = mth + fw * WHISTLE_L
+        wa = mth - fw * .03; wb = mth + fw * (WHISTLE_L - .012)        # mouthpiece sits inside the pursed lips
         info['whistle'] = (wa, wb); info['mouth'] = mth
     # ---- arms and hands
     for side, key in ((1, 'R'), (-1, 'L')):
@@ -149,15 +150,16 @@ def person(P, pose, screen=None, torch=False, pack='back', whistle='strap'):
             hkw = dict(sdf=sdf, thumb_tip=thumb)
         elif pose.get('blow') and key == pose.get('whistleHand', 'R'):
             wa, wb = info['whistle']
-            ax = norm(wa - wb)                                  # thumb side points into the mouth
-            # fist from below: wrist under the whistle, knuckles up, fingers curl over the top, thumb by the lips
-            for sg in (1, -1):
-                ez = norm(np.cross(ax, B[:3, 1]) * sg)
-                ey = side * np.cross(ez, ax)
+            ax = norm(wa - wb)                                  # along the whistle, into the mouth
+            # palm side faces across his face (medially), so the curled fingers wrapped round the whistle face the
+            # camera on that side; wrist under the whistle, forearm up from outside
+            md = -side * B[:3, 0]; ez = norm(md - ax * (md @ ax))
+            for th in (ax, -ax):
+                ey = side * np.cross(ez, th)
                 if ey @ B[:3, 1] > 0: break
-            ey = norm(ey - ez * .25)                            # tip the hand so the forearm comes up from outside
+            ey = norm(ey - ez * .3)
             ez = norm(ez - ey * (ez @ ey))
-            c = wb - ax * .028                                  # grip the outer end
+            c = wb - ax * .032
             org = c - ey * .075 - ez * (HD.PALM_HALF_T + WHISTLE_R + .004)
             Hm = HD.frame(org, ey, ez, side)
             hkw = dict(sdf=HD.sdf_capsule(wa, wb, WHISTLE_R), thumb_opp=.45, thumb_wrap=True)
@@ -193,6 +195,7 @@ def person(P, pose, screen=None, torch=False, pack='back', whistle='strap'):
     if pose.get('blow'):
         wa, wb = info['whistle']
         it += LB.limb(wa, wb, WHISTLE_R, WHISTLE_R * .92, O['whistle'])
+        it += LB.ball(W(H, (0, -.112, .176)), .02, HR.HM['lip'], 1.15, .95, .7, H[:3, :3])   # pursed lips round the mouthpiece
         it += LB.ball(wb + fw * .002, WHISTLE_R * .5, O['cord'])                                   # the ring for the cord
         it += LB.limb(wb, W(B, (.05, .5, .12)), .003, .003, O['cord'])                              # cord back to the collar
     info['mouthPos'] = W(H, (0, -.11, .2)); info['face'] = W(H, (0, .0, .22)); info['eyes'] = W(H, (0, .03, .2))
@@ -246,7 +249,7 @@ SIT = dict(lean=-.28, footR=(.17, -.32, .62), footL=(-.17, -.32, .58), kneeR=(.2
            curlR=.5, curlL=.5, restR='knee', restL='knee', head=(0, .05), eyes='open', brow=.4)
 SIT_PHONE = P_(SIT, restR=None, phone='R', handR=(.04, .42, .34), elbowR=(.4, .1, .1), palmR=(-.1, .65, -.75), curlR=.75,
                head=(0, .38), look=(0, -.6))
-SIT_WHISTLE = P_(SIT, lean=-.15, restR=None, handR=(.1, .6, .3), elbowR=(.6, -.45, .2), blow=True, head=(0, -.08), eyes='wide', brow=.2)
+SIT_WHISTLE = P_(SIT, lean=-.15, restR=None, handR=(.1, .6, .3), elbowR=(.3, -.45, .5), blow=True, head=(0, -.08), eyes='wide', brow=.2)
 WAVE = P_(STAND, handR=(.32, 1.25, .12), elbowR=(.6, .6, -.1), palmR=(0, 0, 1), curlR=.1, handL=(-.27, -.03, .1), head=(0, -.1), mouth=.35, eyes='open', brow=.1)
 STUMBLE = dict(freeFeet=True, lean=.75, footR=(.12, -.62, .55), footL=(-.12, -.75, -.3), kneeR=(.15, -.2, .8), kneeL=(-.15, -.5, .4), toeR=(.1, -.5, 1), toeL=(-.1, .3, 1),
                handR=(.32, -.1, .6), handL=(-.32, -.05, .55), elbowR=(.55, .2, .2), elbowL=(-.55, .2, .2), palmR=(0, -1, .3), palmL=(0, -1, .3),
