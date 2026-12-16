@@ -1,0 +1,41 @@
+name: listen
+# Gemini listens to a finished sound mix against its cue sheet (studio/qa.py mix). No video needed.
+# Trigger: push listen/<id>.json  {"audio": "path/to/mix.mp3", "cues": "path/to/cues.json", "notes": "..."}
+# Writes results/listen-<id>/qa.json (skipped once that exists).
+on:
+  push:
+    branches: [main]
+    paths: ['listen/*.json']
+  workflow_dispatch:
+concurrency:
+  group: listen
+permissions:
+  contents: write
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Listen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for f in listen/*.json; do
+            id=$(basename "$f" .json); [ -f "results/listen-$id/qa.json" ] && continue
+            mkdir -p results/listen-$id
+            a=$(python3 -c "import json;print(json.load(open('$f'))['audio'])")
+            c=$(python3 -c "import json;print(json.load(open('$f'))['cues'])")
+            n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
+            python3 studio/qa.py mix "$a" "$c" --notes "$n" --out results/listen-$id/qa.json 2>&1 | tail -5 || true
+            [ -f results/listen-$id/qa.json ] || echo '{"error":"no result"}' > results/listen-$id/qa.json
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "Listen results"; git pull --rebase origin main; git push origin HEAD:main

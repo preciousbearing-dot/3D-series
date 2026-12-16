@@ -1,0 +1,1004 @@
+[
+ {
+  "t": 0.0,
+  "stem": "forest",
+  "sound": "night forest (night-forest-ambience-587907)",
+  "cause": "the forest around him"
+ },
+ {
+  "t": 0.0,
+  "stem": "forest",
+  "sound": "crickets (night-insects-forest-587787)",
+  "cause": "night forest"
+ },
+ {
+  "t": 0.0,
+  "stem": "forest",
+  "sound": "wind in the leaves (wind-trees-leaves-378725)",
+  "cause": "leaves moving overhead; gusts as the camera cranes up"
+ },
+ {
+  "t": 0.0,
+  "stem": "sfx",
+  "sound": "jacket (rain-jacket-movement-658410)",
+  "cause": "his jacket as he shifts"
+ },
+ {
+  "t": 0.0,
+  "stem": "bed",
+  "sound": "drone (dark-ambient-drone-607205)",
+  "cause": "suspense under the hook and the choice"
+ },
+ {
+  "t": 3.53,
+  "stem": "bed",
+  "sound": "string swell (suspense-drone-400360)",
+  "cause": "eyes in the dark"
+ },
+ {
+  "t": 3.57,
+  "stem": "sfx",
+  "sound": "bush rustle (bush-rustle-106114)",
+  "cause": "something moves in the trees (eyes appear)"
+ },
+ {
+  "t": 3.57,
+  "stem": "bed",
+  "sound": "string bed (suspense-drone-400360)",
+  "cause": "tension under the hook and the bad choices"
+ },
+ {
+  "t": 3.81,
+  "stem": "sfx",
+  "sound": "twig snap (twig-snap-164472)",
+  "cause": "a branch cracks where the eyes are"
+ },
+ {
+  "t": 3.87,
+  "stem": "sfx",
+  "sound": "jacket rustle (cloth-rustle-789038)",
+  "cause": "he whips his head round"
+ },
+ {
+  "t": 6.68,
+  "stem": "forest",
+  "sound": "owl (owl-hoot-distant-784609)",
+  "cause": "wide shot: the forest goes on forever"
+ },
+ {
+  "t": 10.89,
+  "stem": "forest",
+  "sound": "tree creak (tree-creak-wind-95263)",
+  "cause": "tall trunks swaying around him"
+ },
+ {
+  "t": 11.52,
+  "stem": "sfx",
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"Walk\" pops in"
+ },
+ {
+  "t": 12.2,
+  "stem": "forest",
+  "sound": "stream, far (creek-stream-close-349063)",
+  "cause": "camera turns toward the stream"
+ },
+ {
+  "t": 12.37,
+  "stem": "sfx",
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"Follow\" pops in"
+ },
+ {
+  "t": 14.16,
+  "stem": "sfx",
+  "sound": "card swish (swish-swoosh-393811)",
+  "cause": "choice card for \"climb\" pops in"
+ },
+ {
+  "t": 15.45,
+  "stem": "sfx",
+  "sound": "soft click (soft-click-ui-528561)",
+  "cause": "PICK ONE label"
+ },
+ {
+  "t": 17.09,
+  "stem": "sfx",
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 3"
+ },
+ {
+  "t": 17.09,
+  "stem": "bed",
+  "sound": "heartbeat (heartbeat-493132)",
+  "cause": "everything freezes on the choice"
+ },
+ {
+  "t": 18.12,
+  "stem": "sfx",
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 2"
+ },
+ {
+  "t": 19.14,
+  "stem": "sfx",
+  "sound": "count tick (subtle-tick-171697)",
+  "cause": "countdown shows 1"
+ },
+ {
+  "t": 20.21,
+  "stem": "bed",
+  "sound": "string bed (suspense-drone-400360)",
+  "cause": "tension under the hook and the bad choices"
+ },
+ {
+  "t": 20.21,
+  "stem": "bed",
+  "sound": "drone (dark-ambient-drone-452999)",
+  "cause": "the bad choices play out, the moon dims"
+ },
+ {
+  "t": 20.58,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 20.98,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 21.58,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 21.89,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 22.29,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 22.63,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 23.01,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (side wide)"
+ },
+ {
+  "t": 23.17,
+  "stem": "sfx",
+  "sound": "root snap (twig-snap-164472)",
+  "cause": "his foot catches the root"
+ },
+ {
+  "t": 23.54,
+  "stem": "sfx",
+  "sound": "body into leaves (fall-leaves-body-853591)",
+  "cause": "he goes down into the leaves"
+ },
+ {
+  "t": 23.54,
+  "stem": "bed",
+  "sound": "low impact (low-impact-boom-149966)",
+  "cause": "he falls"
+ },
+ {
+  "t": 23.6,
+  "stem": "sfx",
+  "sound": "thud (body-fall-thud-346692)",
+  "cause": "he hits the ground"
+ },
+ {
+  "t": 24.83,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "LOST AND HURT label"
+ },
+ {
+  "t": 25.42,
+  "stem": "forest",
+  "sound": "stream close (creek-stream-close-349067)",
+  "cause": "he walks beside the water"
+ },
+ {
+  "t": 25.42,
+  "stem": "forest",
+  "sound": "waterfall (waterfall-close-698306)",
+  "cause": "the drop ahead; loud once the camera hangs over it"
+ },
+ {
+  "t": 25.87,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 26.62,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 26.75,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "WATER FINDS THE STEEPEST WAY label"
+ },
+ {
+  "t": 27.35,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 27.88,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 28.48,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 29.03,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream"
+ },
+ {
+  "t": 29.52,
+  "stem": "forest",
+  "sound": "water on rock (small-waterfall-363119)",
+  "cause": "water pouring over the lip"
+ },
+ {
+  "t": 29.72,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 30.44,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 31.17,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 31.84,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 31.99,
+  "stem": "sfx",
+  "sound": "call fails (phone-dial-178820)",
+  "cause": "NO CONNECTION"
+ },
+ {
+  "t": 32.39,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 32.61,
+  "stem": "bed",
+  "sound": "string swell (suspense-drone-400360)",
+  "cause": "the edge he cannot see"
+ },
+ {
+  "t": 32.7,
+  "stem": "sfx",
+  "sound": "pebbles over the lip (rocks-falling-398698)",
+  "cause": "red line traces the edge he cannot see"
+ },
+ {
+  "t": 32.78,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 33.26,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps beside the stream (seen from over the drop)"
+ },
+ {
+  "t": 33.78,
+  "stem": "sfx",
+  "sound": "jacket (rain-jacket-movement-658410)",
+  "cause": "arm up, climbing"
+ },
+ {
+  "t": 33.95,
+  "stem": "sfx",
+  "sound": "ring tone (phone-dial-tone-475550)",
+  "cause": "phone shows CALLING, nobody picks up"
+ },
+ {
+  "t": 34.04,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 34.84,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 34.86,
+  "stem": "sfx",
+  "sound": "grit slips (gravel-slide-536760)",
+  "cause": "his boot slides on the slope"
+ },
+ {
+  "t": 35.42,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 35.75,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "AWAY FROM WHERE THEY'LL LOOK label"
+ },
+ {
+  "t": 35.8,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 35.82,
+  "stem": "sfx",
+  "sound": "grit slips (gravel-slide-536760)",
+  "cause": "his boot slides on the slope"
+ },
+ {
+  "t": 36.2,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 36.52,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 36.54,
+  "stem": "sfx",
+  "sound": "grit slips (gravel-slide-536760)",
+  "cause": "his boot slides on the slope"
+ },
+ {
+  "t": 37.01,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 37.74,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps up the slope"
+ },
+ {
+  "t": 37.77,
+  "stem": "sfx",
+  "sound": "grit slips (gravel-slide-536760)",
+  "cause": "his boot slides on the slope"
+ },
+ {
+  "t": 37.96,
+  "stem": "sfx",
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card A"
+ },
+ {
+  "t": 38.32,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 38.87,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 38.9,
+  "stem": "sfx",
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card B"
+ },
+ {
+  "t": 39.23,
+  "stem": "forest",
+  "sound": "tree creak (tree-creak-wind-95263)",
+  "cause": "tall trunks swaying around him"
+ },
+ {
+  "t": 39.26,
+  "stem": "sfx",
+  "sound": "strike swish (swish-swoosh-321489)",
+  "cause": "red line crosses card C"
+ },
+ {
+  "t": 39.38,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 39.94,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 40.2,
+  "stem": "bed",
+  "sound": "riser (riser-tension-648614)",
+  "cause": "his steps slow before he stops"
+ },
+ {
+  "t": 40.63,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 41.41,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 41.92,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his steps (cards crossing out above)"
+ },
+ {
+  "t": 42.39,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "his last step: he plants his feet and stops"
+ },
+ {
+  "t": 42.82,
+  "stem": "bed",
+  "sound": "stop hit (cinematic-impact-755054)",
+  "cause": "STOP lands, he plants his feet"
+ },
+ {
+  "t": 43.43,
+  "stem": "bed",
+  "sound": "drone (dark-ambient-drone-607205)",
+  "cause": "calm, but still alone in the dark"
+ },
+ {
+  "t": 43.86,
+  "stem": "sfx",
+  "sound": "soft whoosh (whoosh-soft-701104)",
+  "cause": "yellow ring draws around him"
+ },
+ {
+  "t": 45.35,
+  "stem": "forest",
+  "sound": "owl (tawny-owl-450214)",
+  "cause": "overhead shot of the clearing"
+ },
+ {
+  "t": 45.45,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "LAST SEEN pin drops"
+ },
+ {
+  "t": 47.76,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "STAY FINDABLE label"
+ },
+ {
+  "t": 48.8,
+  "stem": "sfx",
+  "sound": "screen tap (phone-tap-screen-332713)",
+  "cause": "his thumb taps call"
+ },
+ {
+  "t": 48.99,
+  "stem": "forest",
+  "sound": "night birds (frogs-night-572768)",
+  "cause": "he sits still and the forest comes back"
+ },
+ {
+  "t": 49.06,
+  "stem": "sfx",
+  "sound": "ring tone (phone-dial-tone-475550)",
+  "cause": "phone screen: CALLING"
+ },
+ {
+  "t": 51.17,
+  "stem": "sfx",
+  "sound": "typing (phone-tap-640365)",
+  "cause": "he types his location"
+ },
+ {
+  "t": 53.42,
+  "stem": "sfx",
+  "sound": "message sent (message-sent-760370)",
+  "cause": "screen: SENT"
+ },
+ {
+  "t": 55.54,
+  "stem": "sfx",
+  "sound": "torch off (phone-flashlight-click-704392)",
+  "cause": "the phone light goes out"
+ },
+ {
+  "t": 55.83,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "BATTERY SAVED label"
+ },
+ {
+  "t": 56.59,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "OFF THE COLD GROUND label"
+ },
+ {
+  "t": 57.15,
+  "stem": "forest",
+  "sound": "tree creak (tree-creak-wind-95263)",
+  "cause": "tall trunks swaying around him"
+ },
+ {
+  "t": 57.96,
+  "stem": "sfx",
+  "sound": "jacket (rain-jacket-movement-658410)",
+  "cause": "he lifts himself"
+ },
+ {
+  "t": 58.51,
+  "stem": "sfx",
+  "sound": "sits on the pack (backpack-drop-ground-494615)",
+  "cause": "he drops onto his pack"
+ },
+ {
+  "t": 58.55,
+  "stem": "sfx",
+  "sound": "leaves (leaves-rustle-178615)",
+  "cause": "leaves crunch under the pack"
+ },
+ {
+  "t": 59.43,
+  "stem": "sfx",
+  "sound": "leaf scoop (leaves-pile-106130)",
+  "cause": "his hands scoop leaves onto his legs"
+ },
+ {
+  "t": 59.58,
+  "stem": "forest",
+  "sound": "owl (owl-hoot-distant-871240)",
+  "cause": "sitting still in the dark"
+ },
+ {
+  "t": 60.01,
+  "stem": "sfx",
+  "sound": "leaf scoop (leaves-pile-106131)",
+  "cause": "his hands scoop leaves onto his legs"
+ },
+ {
+  "t": 60.39,
+  "stem": "sfx",
+  "sound": "leaf scoop (leaves-rustle-178615)",
+  "cause": "his hands scoop leaves onto his legs"
+ },
+ {
+  "t": 60.41,
+  "stem": "sfx",
+  "sound": "bush rustle (bush-rustle-106114)",
+  "cause": "the deer moves through the brush"
+ },
+ {
+  "t": 60.46,
+  "stem": "bed",
+  "sound": "string swell (suspense-drone-400360)",
+  "cause": "that rustle?"
+ },
+ {
+  "t": 60.65,
+  "stem": "sfx",
+  "sound": "twig snap (twig-snap-164472)",
+  "cause": "a twig breaks under the deer"
+ },
+ {
+  "t": 60.89,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 60.97,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 61.19,
+  "stem": "bed",
+  "sound": "drone (dark-ambient-drone-607205)",
+  "cause": "waiting; headlamps far off"
+ },
+ {
+  "t": 61.63,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 61.69,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 62.31,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 62.36,
+  "stem": "sfx",
+  "sound": "leaves (leaves-rustle-178615)",
+  "cause": "the deer lowers its head to graze"
+ },
+ {
+  "t": 62.39,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 63.1,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 63.17,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 63.7,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 63.76,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "deer hooves in the leaves"
+ },
+ {
+  "t": 64.01,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 64.22,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 64.42,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 64.55,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 64.56,
+  "stem": "sfx",
+  "sound": "jacket rustle (cloth-rustle-789038)",
+  "cause": "he brings the whistle to his mouth"
+ },
+ {
+  "t": 64.78,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 64.89,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 64.96,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 65.09,
+  "stem": "sfx",
+  "sound": "soft click",
+  "cause": "3 BLASTS = HELP label"
+ },
+ {
+  "t": 65.1,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 65.17,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 65.44,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 65.51,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 65.57,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 65.83,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 65.84,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 65.86,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 66.11,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 66.12,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 66.39,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 66.43,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 66.73,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 66.82,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 67.15,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 67.28,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 67.39,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 67.54,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 67.68,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 67.9,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 67.91,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 68.08,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 68.27,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 68.32,
+  "stem": "bed",
+  "sound": "warm pad (code-made)",
+  "cause": "the beams find him; he stands and waves"
+ },
+ {
+  "t": 68.39,
+  "stem": "bed",
+  "sound": "soft swell (whoosh-soft-521044)",
+  "cause": "he stands into the light"
+ },
+ {
+  "t": 68.43,
+  "stem": "sfx",
+  "sound": "whistle blast (whistle-blow-538422)",
+  "cause": "he blows the whistle (blast dot lights)"
+ },
+ {
+  "t": 68.48,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 68.58,
+  "stem": "sfx",
+  "sound": "jacket (rain-jacket-movement-658410)",
+  "cause": "he stands up off the pack"
+ },
+ {
+  "t": 68.63,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 68.67,
+  "stem": "sfx",
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 68.88,
+  "stem": "sfx",
+  "sound": "leaves (leaves-pile-106131)",
+  "cause": "leaves slide off his legs as he stands"
+ },
+ {
+  "t": 68.93,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 69.08,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 69.45,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 69.46,
+  "stem": "sfx",
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 69.58,
+  "stem": "sfx",
+  "sound": "leaf step",
+  "cause": "searcher 2 walking in through the leaves"
+ },
+ {
+  "t": 70.43,
+  "stem": "sfx",
+  "sound": "jacket (rain-jacket-movement-658410)",
+  "cause": "he waves his arm"
+ },
+ {
+  "t": 70.45,
+  "stem": "sfx",
+  "sound": "recap swish (swish-swoosh-422495)",
+  "cause": "recap word lands"
+ }
+]
