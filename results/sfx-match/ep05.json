@@ -1,0 +1,1252 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 47 and no red flag above it",
+ "files": 46,
+ "pass": 34,
+ "check": 12,
+ "likely_wrong": [
+  "assets/sfx/fall-leaves-body-853591.mp3",
+  "assets/sfx/swish-swoosh-321489.mp3"
+ ],
+ "quarantined_in_use": [
+  "assets/sfx/fall-leaves-body-853591.mp3",
+  "assets/sfx/swish-swoosh-321489.mp3",
+  "assets/sfx/whoosh-soft-701104.mp3",
+  "assets/sfx/message-sent-760370.mp3",
+  "assets/sfx/leaves-pile-106130.mp3",
+  "assets/sfx/leaves-pile-106131.mp3"
+ ],
+ "unchecked_cues": [
+  "leaf step",
+  "soft click",
+  "warm pad (code-made)"
+ ],
+ "rows": [
+  {
+   "file": "assets/sfx/night-forest-ambience-587907.mp3",
+   "label": "night forest ambience",
+   "name": "Forest at Night Ambience",
+   "id": null,
+   "score": 0.519,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "night insects forest",
+     0.547
+    ],
+    [
+     "night forest ambience",
+     0.519
+    ],
+    [
+     "frogs night",
+     0.482
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-insects-forest-587787.mp3",
+   "label": "night insects forest",
+   "name": "North Georgia Forest Ambience at Night",
+   "id": null,
+   "score": 0.673,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "night forest ambience",
+     0.682
+    ],
+    [
+     "night insects forest",
+     0.673
+    ],
+    [
+     "frogs night",
+     0.576
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/wind-trees-leaves-378725.mp3",
+   "label": "wind trees leaves",
+   "name": "Leaves Rustling in Wind - Zoom H6.wav",
+   "id": null,
+   "score": 0.415,
+   "rank": 6,
+   "of": 47,
+   "top3": [
+    [
+     "bush rustle",
+     0.653
+    ],
+    [
+     "fall leaves body",
+     0.552
+    ],
+    [
+     "leaves pile",
+     0.478
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rain-jacket-movement-658410.mp3",
+   "label": "rain jacket movement",
+   "name": "Nylon Jacket or Raincoat",
+   "id": null,
+   "score": 0.177,
+   "rank": 5,
+   "of": 47,
+   "top3": [
+    [
+     "cloth rustle",
+     0.264
+    ],
+    [
+     "body fall thud",
+     0.257
+    ],
+    [
+     "fall leaves body",
+     0.205
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-607205.mp3",
+   "label": "dark ambient drone",
+   "name": "ooooo + Chorus and Reverb",
+   "id": null,
+   "score": 0.193,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "suspense drone",
+     0.244
+    ],
+    [
+     "dark ambient drone",
+     0.193
+    ],
+    [
+     "riser tension",
+     0.127
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/suspense-drone-400360.mp3",
+   "label": "suspense drone",
+   "name": "strings 12",
+   "id": null,
+   "score": 0.32,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "cinematic impact",
+     0.368
+    ],
+    [
+     "suspense drone",
+     0.32
+    ],
+    [
+     "riser tension",
+     0.31
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/bush-rustle-106114.mp3",
+   "label": "bush rustle",
+   "name": "bushmovement.wav",
+   "id": null,
+   "score": 0.466,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "bush rustle",
+     0.466
+    ],
+    [
+     "fall leaves body",
+     0.387
+    ],
+    [
+     "rain jacket movement",
+     0.26
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/twig-snap-164472.mp3",
+   "label": "twig snap",
+   "name": "Crack of branch 3.wav",
+   "id": null,
+   "score": 0.604,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "twig snap",
+     0.604
+    ],
+    [
+     "backpack drop ground",
+     0.38
+    ],
+    [
+     "body fall thud",
+     0.317
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/cloth-rustle-789038.mp3",
+   "label": "cloth rustle",
+   "name": "Fabric_Foley_1",
+   "id": null,
+   "score": 0.25,
+   "rank": 5,
+   "of": 47,
+   "top3": [
+    [
+     "body fall thud",
+     0.316
+    ],
+    [
+     "swish swoosh",
+     0.261
+    ],
+    [
+     "backpack drop ground",
+     0.256
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/owl-hoot-distant-784609.mp3",
+   "label": "owl hoot distant",
+   "name": "Birds of Prey - Barred Owl Hooting, Distant",
+   "id": null,
+   "score": 0.402,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "tawny owl",
+     0.525
+    ],
+    [
+     "owl hoot distant",
+     0.402
+    ],
+    [
+     "whistle blow",
+     0.376
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/tree-creak-wind-95263.mp3",
+   "label": "tree creak wind",
+   "name": "tree_creak_05.wav",
+   "id": null,
+   "score": 0.361,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "tree creak wind",
+     0.361
+    ],
+    [
+     "twig snap",
+     0.318
+    ],
+    [
+     "rain jacket movement",
+     0.311
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-393811.mp3",
+   "label": "swish swoosh",
+   "name": "Swish Single 4",
+   "id": null,
+   "score": 0.607,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "swish swoosh",
+     0.607
+    ],
+    [
+     "hey shout male",
+     0.283
+    ],
+    [
+     "whoosh soft",
+     0.222
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/creek-stream-close-349063.mp3",
+   "label": "creek stream close",
+   "name": "Water Flowing Through Close Rapids 4",
+   "id": null,
+   "score": 0.569,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "creek stream close",
+     0.569
+    ],
+    [
+     "small waterfall",
+     0.449
+    ],
+    [
+     "waterfall close",
+     0.445
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-click-ui-528561.mp3",
+   "label": "soft click ui",
+   "name": "Soft UI Button Click",
+   "id": null,
+   "score": 0.394,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "soft click ui",
+     0.394
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "a video game sound effect",
+     0.179
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/subtle-tick-171697.mp3",
+   "label": "subtle tick",
+   "name": "Menu Selection Click",
+   "id": null,
+   "score": 0.102,
+   "rank": 10,
+   "of": 47,
+   "top3": [
+    [
+     "soft click ui",
+     0.46
+    ],
+    [
+     "electronic glitch noise",
+     0.268
+    ],
+    [
+     "creek stream close",
+     0.22
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/heartbeat-493132.mp3",
+   "label": "heartbeat",
+   "name": "Simple heartbeat",
+   "id": null,
+   "score": 0.657,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "heartbeat",
+     0.657
+    ],
+    [
+     "hip hop beat loop",
+     0.434
+    ],
+    [
+     "body fall thud",
+     0.356
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-452999.mp3",
+   "label": "dark ambient drone",
+   "name": "Postapocalyptic Drone",
+   "id": null,
+   "score": 0.285,
+   "rank": 3,
+   "of": 47,
+   "top3": [
+    [
+     "suspense drone",
+     0.332
+    ],
+    [
+     "riser tension",
+     0.307
+    ],
+    [
+     "dark ambient drone",
+     0.285
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/fall-leaves-body-853591.mp3",
+   "label": "fall leaves body",
+   "name": "A body falling to the ground, with leaf crush",
+   "id": null,
+   "score": 0.09,
+   "rank": 9,
+   "of": 47,
+   "top3": [
+    [
+     "body fall thud",
+     0.714
+    ],
+    [
+     "backpack drop ground",
+     0.554
+    ],
+    [
+     "a video game sound effect",
+     0.188
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/low-impact-boom-149966.mp3",
+   "label": "low impact boom",
+   "name": "Muffled Distant Explosion",
+   "id": null,
+   "score": 0.625,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "low impact boom",
+     0.625
+    ],
+    [
+     "cinematic impact",
+     0.477
+    ],
+    [
+     "an explosion",
+     0.368
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-fall-thud-346692.mp3",
+   "label": "body fall thud",
+   "name": "Body fall_04.wav",
+   "id": null,
+   "score": 0.579,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "body fall thud",
+     0.579
+    ],
+    [
+     "backpack drop ground",
+     0.22
+    ],
+    [
+     "heartbeat",
+     0.158
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/creek-stream-close-349067.mp3",
+   "label": "creek stream close",
+   "name": "Water Flowing Through Close Rapids 6",
+   "id": null,
+   "score": 0.511,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "waterfall close",
+     0.525
+    ],
+    [
+     "creek stream close",
+     0.511
+    ],
+    [
+     "small waterfall",
+     0.468
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/waterfall-close-698306.mp3",
+   "label": "waterfall close",
+   "name": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo",
+   "id": null,
+   "score": 0.419,
+   "rank": 3,
+   "of": 47,
+   "top3": [
+    [
+     "creek stream close",
+     0.526
+    ],
+    [
+     "small waterfall",
+     0.423
+    ],
+    [
+     "waterfall close",
+     0.419
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/small-waterfall-363119.mp3",
+   "label": "small waterfall",
+   "name": "Water Pouring Onto Stone",
+   "id": null,
+   "score": 0.394,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "rain jacket movement",
+     0.424
+    ],
+    [
+     "small waterfall",
+     0.394
+    ],
+    [
+     "waterfall close",
+     0.378
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-dial-178820.mp3",
+   "label": "phone dial",
+   "name": "busy signal_us.mp3",
+   "id": null,
+   "score": 0.311,
+   "rank": 4,
+   "of": 47,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.471
+    ],
+    [
+     "phone dial tone",
+     0.407
+    ],
+    [
+     "message sent",
+     0.39
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rocks-falling-398698.mp3",
+   "label": "rocks falling",
+   "name": "Slow Pebble Tumble.wav",
+   "id": null,
+   "score": 0.287,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "rocks falling",
+     0.287
+    ],
+    [
+     "backpack drop ground",
+     0.252
+    ],
+    [
+     "rain jacket movement",
+     0.241
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-dial-tone-475550.mp3",
+   "label": "phone dial tone",
+   "name": "Ring Back Tone",
+   "id": null,
+   "score": 0.562,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "phone dial tone",
+     0.562
+    ],
+    [
+     "phone dial",
+     0.41
+    ],
+    [
+     "a video game sound effect",
+     0.396
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/gravel-slide-536760.mp3",
+   "label": "gravel slide",
+   "name": "Gravel.ogg",
+   "id": null,
+   "score": 0.256,
+   "rank": 3,
+   "of": 47,
+   "top3": [
+    [
+     "body fall thud",
+     0.293
+    ],
+    [
+     "a video game sound effect",
+     0.264
+    ],
+    [
+     "gravel slide",
+     0.256
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-321489.mp3",
+   "label": "swish swoosh",
+   "name": "Water Swish",
+   "id": null,
+   "score": -0.031,
+   "rank": 30,
+   "of": 47,
+   "top3": [
+    [
+     "rain jacket movement",
+     0.236
+    ],
+    [
+     "rocks falling",
+     0.219
+    ],
+    [
+     "gravel slide",
+     0.141
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect",
+    "an explosion",
+    "silence",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/riser-tension-648614.mp3",
+   "label": "riser tension",
+   "name": "Cinematic Woosh SFX-009.wav",
+   "id": null,
+   "score": 0.321,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "riser tension",
+     0.321
+    ],
+    [
+     "cinematic impact",
+     0.32
+    ],
+    [
+     "body fall thud",
+     0.282
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-impact-755054.mp3",
+   "label": "cinematic impact",
+   "name": "Sound Design Elements Impact SFX PS 017",
+   "id": null,
+   "score": 0.378,
+   "rank": 3,
+   "of": 47,
+   "top3": [
+    [
+     "body fall thud",
+     0.535
+    ],
+    [
+     "backpack drop ground",
+     0.427
+    ],
+    [
+     "cinematic impact",
+     0.378
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-soft-701104.mp3",
+   "label": "whoosh soft",
+   "name": "Whoosh stereo light (transition)",
+   "id": null,
+   "score": 0.101,
+   "rank": 8,
+   "of": 47,
+   "top3": [
+    [
+     "swish swoosh",
+     0.438
+    ],
+    [
+     "body fall thud",
+     0.284
+    ],
+    [
+     "bush rustle",
+     0.229
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/tawny-owl-450214.mp3",
+   "label": "tawny owl",
+   "name": "Tawny Owl in Molkom, Sweden.",
+   "id": null,
+   "score": 0.657,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "tawny owl",
+     0.657
+    ],
+    [
+     "whistle blow",
+     0.516
+    ],
+    [
+     "owl hoot distant",
+     0.491
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-tap-screen-332713.mp3",
+   "label": "phone tap screen",
+   "name": "Tap.flac",
+   "id": null,
+   "score": 0.216,
+   "rank": 4,
+   "of": 47,
+   "top3": [
+    [
+     "soft click ui",
+     0.423
+    ],
+    [
+     "phone flashlight click",
+     0.34
+    ],
+    [
+     "subtle tick",
+     0.229
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/frogs-night-572768.mp3",
+   "label": "frogs night",
+   "name": "whip-poor-wills at night",
+   "id": null,
+   "score": 0.492,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "night insects forest",
+     0.495
+    ],
+    [
+     "frogs night",
+     0.492
+    ],
+    [
+     "night forest ambience",
+     0.486
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-tap-640365.mp3",
+   "label": "phone tap",
+   "name": "iPhone text type keypress keyboard",
+   "id": null,
+   "score": 0.181,
+   "rank": 10,
+   "of": 47,
+   "top3": [
+    [
+     "soft click ui",
+     0.466
+    ],
+    [
+     "a video game sound effect",
+     0.325
+    ],
+    [
+     "hip hop beat loop",
+     0.3
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "hip hop beat loop",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/message-sent-760370.mp3",
+   "label": "message sent",
+   "name": "Message Sent",
+   "id": null,
+   "score": 0.136,
+   "rank": 7,
+   "of": 47,
+   "top3": [
+    [
+     "swish swoosh",
+     0.241
+    ],
+    [
+     "soft click ui",
+     0.224
+    ],
+    [
+     "a video game sound effect",
+     0.221
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/phone-flashlight-click-704392.mp3",
+   "label": "phone flashlight click",
+   "name": "Click.wav",
+   "id": null,
+   "score": 0.376,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "phone flashlight click",
+     0.376
+    ],
+    [
+     "twig snap",
+     0.336
+    ],
+    [
+     "soft click ui",
+     0.241
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/backpack-drop-ground-494615.mp3",
+   "label": "backpack drop ground",
+   "name": "Bag Drops.aif",
+   "id": null,
+   "score": 0.493,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "backpack drop ground",
+     0.493
+    ],
+    [
+     "body fall thud",
+     0.381
+    ],
+    [
+     "hey shout male",
+     0.159
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/leaves-rustle-178615.mp3",
+   "label": "leaves rustle",
+   "name": "The Rustle of a Bush",
+   "id": null,
+   "score": 0.204,
+   "rank": 6,
+   "of": 47,
+   "top3": [
+    [
+     "bush rustle",
+     0.47
+    ],
+    [
+     "fall leaves body",
+     0.327
+    ],
+    [
+     "gravel slide",
+     0.312
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-pile-106130.mp3",
+   "label": "leaves pile",
+   "name": "leafpilehit.wav",
+   "id": null,
+   "score": 0.203,
+   "rank": 9,
+   "of": 47,
+   "top3": [
+    [
+     "bush rustle",
+     0.497
+    ],
+    [
+     "fall leaves body",
+     0.422
+    ],
+    [
+     "gravel slide",
+     0.388
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/owl-hoot-distant-871240.mp3",
+   "label": "owl hoot distant",
+   "name": "Owl-4",
+   "id": null,
+   "score": 0.463,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "tawny owl",
+     0.597
+    ],
+    [
+     "owl hoot distant",
+     0.463
+    ],
+    [
+     "whistle blow",
+     0.435
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/leaves-pile-106131.mp3",
+   "label": "leaves pile",
+   "name": "leafrustle.wav",
+   "id": null,
+   "score": 0.106,
+   "rank": 9,
+   "of": 47,
+   "top3": [
+    [
+     "bush rustle",
+     0.382
+    ],
+    [
+     "fall leaves body",
+     0.352
+    ],
+    [
+     "rain jacket movement",
+     0.285
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK",
+   "quarantined": true
+  },
+  {
+   "file": "assets/sfx/hey-shout-male-345083.mp3",
+   "label": "hey shout male",
+   "name": "HEY VERY LOW 4.WAV",
+   "id": null,
+   "score": 0.352,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "hey shout male",
+     0.352
+    ],
+    [
+     "body fall thud",
+     0.14
+    ],
+    [
+     "a video game sound effect",
+     0.127
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-blow-538422.mp3",
+   "label": "whistle blow",
+   "name": "Referee whistle sound.wav",
+   "id": null,
+   "score": 0.384,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "whistle blow",
+     0.384
+    ],
+    [
+     "hey shout male",
+     0.171
+    ],
+    [
+     "a video game sound effect",
+     0.168
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-soft-521044.mp3",
+   "label": "whoosh soft",
+   "name": "Whoosh_Simple_ER_SFX_1.wav",
+   "id": null,
+   "score": 0.4,
+   "rank": 2,
+   "of": 47,
+   "top3": [
+    [
+     "swish swoosh",
+     0.424
+    ],
+    [
+     "whoosh soft",
+     0.4
+    ],
+    [
+     "riser tension",
+     0.377
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-422495.mp3",
+   "label": "swish swoosh",
+   "name": "Swinging staff whoosh (low) 03.wav",
+   "id": null,
+   "score": 0.575,
+   "rank": 1,
+   "of": 47,
+   "top3": [
+    [
+     "swish swoosh",
+     0.575
+    ],
+    [
+     "body fall thud",
+     0.287
+    ],
+    [
+     "hey shout male",
+     0.217
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  }
+ ]
+}
