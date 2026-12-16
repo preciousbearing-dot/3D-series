@@ -1,0 +1,45 @@
+name: voice-build
+# Cuts the picked narration take and writes real word times (CPU recogniser, no keys).
+# Trigger: push voice-build/<id>.json  {"episode": "ep05-forest", "voice": "Algieba"}
+# Runs episodes/<episode>/voice_build.py <voice> and commits voice.wav + words_new.json + the log.
+# A job whose results/voice-build-<id>/done exists is skipped.
+on:
+  push:
+    branches: [main]
+    paths: ['voice-build/*.json']
+  workflow_dispatch:
+concurrency:
+  group: voice-build
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Setup
+        run: |
+          sudo apt-get update -q >/dev/null && sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q numpy scipy soundfile
+          sudo mkdir -p /opt/studio-tools && sudo chmod 777 /opt/studio-tools
+          STUDIO_TOOLS=/opt/studio-tools bash studio/setup_tools.sh
+      - name: Build pending
+        run: |
+          for f in voice-build/*.json; do
+            id=$(basename "$f" .json); [ -f "results/voice-build-$id/done" ] && continue
+            ep=$(python3 -c "import json;print(json.load(open('$f'))['episode'])")
+            v=$(python3 -c "import json;print(json.load(open('$f')).get('voice',''))")
+            mkdir -p results/voice-build-$id
+            STUDIO_TOOLS=/opt/studio-tools python3 episodes/$ep/voice_build.py $v 2>&1 | tee results/voice-build-$id/log.txt
+            date -u > results/voice-build-$id/done
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results episodes
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice build"; git pull --rebase origin main; git push origin HEAD:main
