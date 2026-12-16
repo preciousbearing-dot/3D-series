@@ -136,3 +136,10 @@
 - New `listen.yml` + `studio/qa.py mix`: Gemini listens to a mix against its cue list. v1 verdict: pass, voice clear everywhere, bed helps the mood. v2 adds two far-off "Hey!" calls from the searchers (63.3 s, 66.2 s).
 - Not found on Freesound CC0: a real distant search party or deer snort; the whistle is a referee-style blast with tree echoes added.
 - Next: his listen and choice (with or without bed), then the full render on Actions with that mix, QA, POST.md, CREDITS.md. No render before his yes.
+
+## 2026-12-16 15:05 ep05 forest rendered (Claude Duet)
+- Precious's decisions (16 Dec): full mix with the suspense bed ("Full mix, render it"). The first frame is the Short's cover, so it must stop a scroller.
+- Fixes before the render: sleeve ends in a cuff at the wrist (no seam), all shots. New T0 cover shot in shots.py (0 to 0.3 s): scared face lit by the phone, glowing eyes in the trees behind him, title and a red 9 % chip, then a cut into the hook. `thumbnail.jpg` is that frame.
+- Render: ep05-v1 (all 16 chunks), then ep05-v2 = chunk 0 re-rendered with the cover, other parts reused. Output videos/the-last-minute-ep05-lost-in-the-forest-v2.mp4, 1080x1920, 30 fps, 76.56 s, -15.0 LUFS, peak -1.4 dBFS.
+- New `watch.yml` (Gemini video QA, contact sheet, loudness, first frame). studio/lib.py now retries Gemini timeouts. QA v2: pass; one minor note (thumb close to the phone edge at 0:50, looks fine in the still).
+- POST.md and CREDITS.md written (Freesound CC0, Poly Haven CC0 HDRI, Gemini TTS Algieba). Not posted: Precious posts after he watches.
