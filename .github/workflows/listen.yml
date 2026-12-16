@@ -2,7 +2,8 @@ name: listen
 # Gemini listens to a finished sound mix against its cue sheet (studio/qa.py mix). No video needed.
 # Trigger: push listen/<id>.json  {"audio": "path/to/mix.mp3", "cues": "path/to/cues.json", "notes": "...",
 #          "scene": "one line", "stems": "what each stem is", "script": "episodes/<ep>/words_new.json"}  (last three optional)
-# Writes results/listen-<id>/qa.json (skipped once that exists).
+# Writes results/listen-<id>/sfx-match.json (measured sound check, rule 15) and results/listen-<id>/qa.json
+# (skipped once qa.json exists). Sounds the check flags are named in Gemini's notes so it listens to them closely.
 on:
   push:
     branches: [main]
@@ -15,12 +16,22 @@ permissions:
 jobs:
   listen:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Sound check first (rule 15, tools/sfx_match.py)
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet 'transformers>=4.40,<5' librosa soundfile
+          for f in listen/*.json; do
+            id=$(basename "$f" .json); [ -f "results/listen-$id/qa.json" ] && continue
+            mkdir -p results/listen-$id
+            c=$(python3 -c "import json;print(json.load(open('$f'))['cues'])")
+            python3 tools/sfx_match.py "$c" --out results/listen-$id/sfx-match.json 2>&1 | tail -3 || true
+          done
       - name: Listen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -31,6 +42,9 @@ jobs:
             a=$(python3 -c "import json;print(json.load(open('$f'))['audio'])")
             c=$(python3 -c "import json;print(json.load(open('$f'))['cues'])")
             n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
+            if [ -f results/listen-$id/sfx-match.json ]; then
+              n="$n $(python3 -c "import json;d=json.load(open('results/listen-$id/sfx-match.json'));b=sorted({r['label']+' ('+r['file'].split('/')[-1]+')' for r in d['rows'] if r.get('tier')=='LIKELY_WRONG' or r.get('quarantined')});print('Sound check (CLAP) flagged these as possibly not matching their label; listen closely at their cue times and say whether each fits: '+'; '.join(b) if b else '')")"
+            fi
             sc=$(python3 -c "import json;print(json.load(open('$f')).get('scene',''))")
             st=$(python3 -c "import json;print(json.load(open('$f')).get('stems',''))")
             sp=$(python3 -c "import json;print(json.load(open('$f')).get('script',''))")

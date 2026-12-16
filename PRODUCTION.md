@@ -40,7 +40,7 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     (a) the stills, including the cover frame at phone size; (b) the full mix: voice + effects + ambience + background bed;
     (c) voice + effects only. The audio script writes all three (`mix.wav`, `mix_nobed.wav`, `mix_voice_sfx.wav`).
     No full render until he says so.
-11. **Audio QA by a listening model, with a written checklist.** Claude cannot hear, so every mix goes to Gemini through
+11. **Audio QA by a listening model, with a written checklist.** After the measured sound check (rule 15), every mix goes to Gemini through
     `listen.yml` (`studio/qa.py mix`): the cue sheet, the script (`"script": "episodes/<ep>/words_new.json"`), a one-line
     scene and what each stem is. The checklist covers voice clarity, each cue's timing and sound, levels and ducking,
     clipping and clicks, the bed never drowning the voice, pacing and pauses, word match, fake loops; plus an open
@@ -52,10 +52,18 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     tools worth adding.
 14. **Self-review before he sees anything.** Look at every still and crop the hands, feet, faces and new props up close; fix what
     you would flag yourself. Only then build the preview.
+15. **Sound check before every mix (Precious, 16 Dec: "Make it a step").** Before any mix goes to Gemini or Precious,
+    `tools/sfx_match.py` (LAION CLAP) scores every sound file in the episode's cues against its library label.
+    `listen.yml` runs it automatically first and names flagged sounds in Gemini's notes; to run it alone, use
+    `sfx-match.yml` with `items` = the episode's `cues.json`. Tiers: PASS, CHECK (borderline, listen), LIKELY_WRONG
+    (listen, then replace). Files in `assets/sfx/quarantine.json` (66 set aside after the 16 Dec library check, not
+    deleted, about 1 in 3 false alarms) are not used in a mix until someone has listened and taken them off that list.
+    Every cue names its file id in brackets, e.g. `"bush rustle (bush-rustle-106114)"`, so nothing goes unchecked.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
+| R&D 16 Dec | A measured check of all 434 library sounds caught 15 of 16 known-wrong files (music box as "deer", hip-hop loops as "search party"). Ep05's red-line strike (0:38 to 0:39) uses a file named "Water Swish". | Rule 15: `tools/sfx_match.py` before every mix, inside `listen.yml`; 66 flagged files set aside in `assets/sfx/quarantine.json`. |
 | Ep05 | Hands showed the back of the hand, a whistle grip looked upside down, the deer's legs tangled, a wrist seam showed. Precious had to spot them. | Self-review first (rule 14). Next engine task: `tools/contact_check.py` that flags fingers inside a prop's SDF, soles below `GROUND`, and which side of each hand faces the shot camera, run on every shot before stills. Sleeve cuff (sleeve ends in a darker cuff, wrist comes out of it) is in ep05 `hiker5.py`: promote to the shared hero. |
 | Ep05 | Sound was added late; he asked for leaf steps on every step, rustles, water, whistle. | PLAN.md carries a cue for every visible action from day one. `episodes/ep05-forest/audio5.py` is the template: three stems, a footstep on every heel strike of the walk cycle, voice ducking, -15 LUFS, limiter at -1.5 dBFS, three exports, `cues.json` with causes. |
 | Ep05 | Free sound search returns wrong things (a "man calling" hit was a gunshot clip, "search party" hits were hip-hop loops). No CC0 recording of a deer snort or a real search party. | Read each file's real name and description in `assets/sfx/index.json` before using it. Build missing sounds from single recordings (filtered, echoed, placed) and say so in the report. |
@@ -72,7 +80,7 @@ able to run on Actions:
 - **Gemini Pro for the final listen** (Flash for quick checks): stronger reasoning on long audio, same API key.
 - **CLAP audio-text matching** (LAION CLAP, open weights): scores each cue's audio clip against its label ("whistle blast",
   "footsteps on dry leaves"), so a wrong or silent sound is caught by a number, not by ear.
-  Built and tested 16 Dec: `tools/sfx_match.py` + `sfx-match.yml` (see `rnd/2026-12-16.md`). Not a required step until Precious says so.
+  Built and tested 16 Dec: `tools/sfx_match.py` + `sfx-match.yml` (see `rnd/2026-12-16.md`). Required step since 16 Dec (rule 15).
 - **faster-whisper word timing** (open source) on the final mix: confirms the voice is understood over the sound and that
   captions sit within 0.12 s of each word.
 - **Level checks we already compute** (LUFS, peak, voice-over-stem dB per line) written to the preview report.

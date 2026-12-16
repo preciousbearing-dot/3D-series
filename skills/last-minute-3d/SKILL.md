@@ -48,7 +48,9 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
 4. `voice_build.py` (copy from ep05-forest; runs on Actions via `voice-build.yml`, no local sherpa needed): align, trim pauses over ~0.55 s, insert the countdown gap. Nothing else.
 5. Set, hero, `shots.py` (8-12 shots on `wt()`, plus the `T0` cover), `ui.py`. Stills and contact sheets every 1 s;
    self-review with close crops of hands, feet, faces and props; fix framing.
-6. `audio.py`: cue list with causes, three exports (full, no bed, voice + effects), loudness; `listen.yml` QA on the full mix.
+6. `audio.py`: cue list with causes (every cue names its file id in brackets), three exports (full, no bed, voice + effects),
+   loudness. Sound check first (PRODUCTION.md rule 15): pick no file from `assets/sfx/quarantine.json` without a listen;
+   `listen.yml` runs `tools/sfx_match.py` on the cues, then Gemini QA on the full mix with the flagged sounds named.
 7. Preview gate: send Precious the stills (cover at phone size), the three mixes and the Gemini findings. Wait for his yes.
 8. Full render on Actions: push `render/<id>.json` to main (16 chunks, about 40 min). Fix chunks with `"reuse"` + `"only"`.
 9. QA: `watch.yml` (Gemini watch, contact sheet, loudness, first frame); safe area; captions within 0.12 s of the voice.

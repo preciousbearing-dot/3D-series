@@ -162,3 +162,12 @@
   `results/sfx-match/library.json`: 15 of 16 known-wrong files caught, 66 likely wrong. Engine itself untouched.
 - Key money fact: Partner Program bar doubles 1 Feb 2027 (8,000 watch hours or 20M Shorts views in 90 days).
 - Next: his yes or no on making sfx-match a required step; Stable Audio Open Small needs his Hugging Face licence OK.
+
+## 2026-12-16 17:40 Sound check is now a required step (Claude Duet)
+- Precious (16 Dec): "Make it a step". PRODUCTION.md rule 15: `tools/sfx_match.py` runs before every mix. `listen.yml` now runs it
+  first on the episode's cues (results/listen-<id>/sfx-match.json) and names flagged sounds in Gemini's notes.
+- `sfx_match.py` reads episode cues.json (file id in brackets), adds tiers (PASS / CHECK / LIKELY_WRONG), marks quarantined
+  files, lists cues with no file id, has --dry and --write-quarantine.
+- 66 likely-wrong library files set aside in `assets/sfx/quarantine.json` (not deleted). Listen, then remove an entry if it fits.
+- Correction: Ep05's "Water Swish" is the red-line strike at 0:38 to 0:39, not the choice cards at 0:11 to 0:14 (those pass).
+- Next: tomorrow's R&D run; Ep05's footstep cues ("leaf step") carry no file id, so the next audio script should add it.
