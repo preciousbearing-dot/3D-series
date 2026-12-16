@@ -209,6 +209,11 @@ for i, (x0, z0) in enumerate(SEARCH0):
         d = max(z0 - (t_ - t0s) * v - 1.0, 1.0)
         if t_ - t0s > dist / v: break
         step(t_, -22 - 14 * np.log10(d), (-.35 if i == 0 else .35), f'searcher {i + 1} walking in through the leaves', bright=.35)
+# far-off searchers calling: one call just before "Hear voices?", one answering the first three blasts
+for to_, g_, pn in ((63.32, -9, -.45), (66.22, -7, .4)):
+    hc = lowpass(clip('hey-shout-male-345083', fade_out=.12), 1700)
+    put('sfx', to_, hc, g_, pn, 'far-off searcher calling "Hey!" (hey-shout-male-345083)', 'searchers calling from the trees (beams off screen)', out_time=True)
+    put('sfx', to_ + .23, lowpass(hc, 1100), g_ - 9, -pn, None, out_time=True); put('sfx', to_ + .52, lowpass(hc, 800), g_ - 15, pn * .5, None, out_time=True)
 # S14 the beams find him: he stands and waves
 put('sfx', lt(14) - .1, clip('rain-jacket-movement-658410', 1.4, skip=6.2, fade_out=.5), -16, 0, 'jacket (rain-jacket-movement-658410)', 'he stands up off the pack')
 put('sfx', lt(14) + .1, clip('leaves-pile-106131', fade_out=.4), -17, 0, 'leaves (leaves-pile-106131)', 'leaves slide off his legs as he stands')

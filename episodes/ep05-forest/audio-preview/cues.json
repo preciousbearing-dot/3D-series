@@ -708,6 +708,12 @@
   "cause": "deer hooves in the leaves"
  },
  {
+  "t": 63.32,
+  "stem": "sfx",
+  "sound": "far-off searcher calling \"Hey!\" (hey-shout-male-345083)",
+  "cause": "searchers calling from the trees (beams off screen)"
+ },
+ {
   "t": 63.7,
   "stem": "sfx",
   "sound": "leaf step",
@@ -832,6 +838,12 @@
   "stem": "sfx",
   "sound": "leaf step",
   "cause": "searcher 1 walking in through the leaves"
+ },
+ {
+  "t": 66.22,
+  "stem": "sfx",
+  "sound": "far-off searcher calling \"Hey!\" (hey-shout-male-345083)",
+  "cause": "searchers calling from the trees (beams off screen)"
  },
  {
   "t": 66.39,
