@@ -2,7 +2,9 @@
 
 This repo is the single source of truth for **The Last Minute**, Precious's 3D survival Shorts series for YouTube.
 A new chat has no memory of earlier chats, so everything needed to continue lives here. Read `README.md`,
-`HANDOFF.md`, the newest entry in `notes/working-notes.md`, then `skills/last-minute-3d/SKILL.md`.
+`PRODUCTION.md` (who is making what, sync rules), `BENCHMARK.md` (Episode 1 v3, posted 16 Dec 2026: the floor every
+episode must beat), `HANDOFF.md`, the newest entry in `notes/working-notes.md`, then `skills/last-minute-3d/SKILL.md`.
+Two workspaces share this repo: the Claude app project "3D series" and Claude Duet. Follow PRODUCTION.md so both stay in sync.
 
 ## Mission
 Produce and post these videos on YouTube, and keep raising the quality from what episodes 1 to 3 showed.

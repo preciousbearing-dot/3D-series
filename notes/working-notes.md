@@ -104,3 +104,10 @@
 - Rendered on Actions: videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4 (64.26 s, -15.0 LUFS).
 - render.yml now keeps the 16 raw parts as release parts-<id>. Partial re-render: new render/<id>.json with "reuse": "ep01-v3", "only": [chunk numbers] (each chunk ~4 s of output; "only": [] = audio remix only).
 - Not posted. Next: Precious's review notes, then partial fixes; Alnilam take still unrecorded (quota).
+
+## 2026-12-16 Ep01 posted: benchmark, sync with Claude Duet, Ep05 brief (Claude app)
+- Precious posted Ep01 v3 ("Your car just went off a bridge") on YouTube on 16 Dec. It is now the benchmark: keep its DNA, adapt per episode, raise quality.
+- New: `BENCHMARK.md` (the DNA, what flexes, the v3 recipe, weak spots), `PRODUCTION.md` (episode board + sync rules for the two workspaces: Claude app project and Claude Duet), `episodes/ep05-forest/BRIEF.md` (facts with sources, DNA adaptation, draft script, assets).
+- `skills/last-minute-3d/SKILL.md` rewritten for the v3 pipeline (Gemini voice, Actions render, stills gate). CLAUDE.md and README point to the new files.
+- Draft message for Claude Duet: `notes/claude-duet-message.md` (Precious sends it himself).
+- Next: Claude Duet produces Ep05 "Lost in the forest at night" (owner on the board). The changes must be on main before Duet starts.
