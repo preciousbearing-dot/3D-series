@@ -1,0 +1,41 @@
+name: sfx-match
+# Measured sound check (tools/sfx_match.py, LAION CLAP on CPU): scores every sound file against its label.
+# Trigger: Actions tab > sfx-match > Run workflow (items = a JSON list of {file, query|label}; out = result name).
+# Writes results/sfx-match/<out>.json. Free on this public repo; about 15-25 min for the full library.
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: 'JSON list of {file, query|label}'
+        default: 'assets/sfx/index.json'
+      out:
+        description: 'result name'
+        default: 'library'
+concurrency:
+  group: sfx-match
+permissions:
+  contents: write
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers librosa soundfile
+      - name: Match
+        env:
+          ITEMS: ${{ inputs.items }}
+          OUT: ${{ inputs.out }}
+        run: python3 tools/sfx_match.py "$ITEMS" --out "results/sfx-match/$OUT.json"
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "sfx-match results"; git pull --rebase origin main; git push origin HEAD:main
