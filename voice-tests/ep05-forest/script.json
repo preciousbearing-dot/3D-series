@@ -1,0 +1,51 @@
+{
+ "id": "ep05-forest",
+ "title": "Episode 5: Lost in the Forest at Night (narration takes)",
+ "qa_context": "a 66-second second-person survival YouTube Short: you are lost in a forest at night with 9% phone battery, narrated by one mature male voice, hushed and close, tightening at the choice, certain at the answer",
+ "persona": "Mature male narrator with a low, warm-dark voice, speaking close to the listener's ear in a dark forest. Hushed but fully voiced and clear, never a whisper you can't understand. Controlled suspense and quiet authority. Not cheerful, not calm and soothing, not theatrical, not a horror trailer, not an AI assistant.",
+ "style_base": "mature male narrator, low and close to the mic, hushed but clearly voiced, controlled suspense, every consonant crisp; never cheerful, never a horror-trailer growl; unhurried pace around 160 words per minute, short natural pauses",
+ "engines": ["gemini"],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": ["Algieba", "Enceladus", "Charon"]
+ },
+ "facts": [
+  "US Forest Service: if you get lost, stop, stay calm, stay put; at nightfall stay in place.",
+  "NPS Outdoor Emergency Plan: changing location makes it difficult for authorities to find you; blow a whistle three times, pause, three again.",
+  "Koester, Lost Person Behavior: searchers start from the last known position; lost hikers drift downhill and follow streams.",
+  "Colorado Mountain Club 911 guide: with minimal bars a basic text may still get through; many 911 lines cannot take texts."
+ ],
+ "lines": [
+  {"text": "It's pitch black. Your phone's at nine percent. And something just moved in the trees.",
+   "style": "hushed and very close, as if beside the listener in the dark; slow on 'pitch black', a held breath of a pause before 'And something just moved in the trees', which drops lower and tighter"},
+  {"text": "You're lost. And what your legs want to do now... is what gets people killed.",
+   "style": "quiet, grave certainty; 'You're lost.' flat and plain; lean in on the loaded pause, then low and deliberate on 'is what gets people killed'"},
+  {"text": "So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.",
+   "style": "tension tightening, a little faster; put each of the three options to the listener evenly, one small beat each"},
+  {"text": "Pick one. Right now.",
+   "style": "short, urgent, low pressure, nearly whispered but clear: 'Pick one.' a beat, 'Right now.'"},
+  {"text": "Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.",
+   "style": "tight and analytical debunk; quick on the roots and holes, weight on 'lost and hurt'"},
+  {"text": "The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.",
+   "style": "darker and slower; 'Ledges. Waterfalls.' as two quiet heavy beats; 'You won't see the edge' low and chilling, not theatrical"},
+  {"text": "Climbing? Every step takes you further from where they'll look.",
+   "style": "crisp, matter-of-fact, quietly final"},
+  {"text": "Every one of those keeps you moving. The way out... is to stop.",
+   "style": "the reveal: slow down, low and certain, a real pause before 'is to stop', which lands softly but firmly"},
+  {"text": "Searchers start where you were last seen. Stay put, stay findable.",
+   "style": "steady, sure and reassuring authority, not soothing; clear and even"},
+  {"text": "Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.",
+   "style": "calm expert giving precise instructions, brisk and clear, each step its own beat; 'Light off.' short and decisive"},
+  {"text": "Get off the cold ground. Sit on your pack. Pile up leaves.",
+   "style": "practical, firm, quick instructions, three clear beats"},
+  {"text": "That rustle? Just a deer. Stay put.",
+   "style": "hushed again on 'That rustle?', then a small release of tension on 'Just a deer', firm and quiet on 'Stay put'"},
+  {"text": "Hear voices? Three blasts on a whistle. Pause. Three again.",
+   "style": "alert, rising urgency with hope underneath; clear rhythm on 'Three blasts... Pause... Three again'"},
+  {"text": "Stop. Stay. Signal.",
+   "style": "recap: three firm, separate, low beats, slower, memorable"},
+  {"text": "Send this to the friend who always says, \"I know a shortcut.\"",
+   "style": "lower and personal, a hint of dry warmth on 'I know a shortcut', land the last words"}
+ ]
+}

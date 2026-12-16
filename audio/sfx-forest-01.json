@@ -1,0 +1,15 @@
+{"type": "sfx-search", "per": 3, "maxDur": 12, "queries": [
+ {"q": "deer snort", "maxDur": 10, "per": 4}, {"q": "deer walking leaves", "maxDur": 20, "per": 3}, "deer running forest",
+ {"q": "search party calling distant", "maxDur": 25, "per": 4}, {"q": "people shouting distance forest", "maxDur": 25, "per": 3}, {"q": "calling name distant woods", "maxDur": 25, "per": 3},
+ "backpack drop ground", "backpack zipper", "rucksack put down",
+ {"q": "sitting down leaves", "maxDur": 10, "per": 3}, {"q": "rustling dry leaves hands", "maxDur": 15, "per": 3},
+ {"q": "nylon jacket rustle", "maxDur": 10, "per": 4}, "rain jacket movement",
+ {"q": "stumble footsteps forest", "maxDur": 8, "per": 3}, "foot slip dirt", {"q": "pebbles falling slope", "maxDur": 8, "per": 3}, "stone falling cliff",
+ {"q": "katydids night", "maxDur": 60, "per": 3}, {"q": "night insects forest", "maxDur": 60, "per": 3},
+ {"q": "wind gust pine trees", "maxDur": 30, "per": 3}, {"q": "owl hoot distant", "maxDur": 15, "per": 3},
+ {"q": "small waterfall", "maxDur": 30, "per": 3}, {"q": "creek stream close", "maxDur": 30, "per": 3},
+ "phone vibrate", "call failed tone", "mobile no signal beep",
+ {"q": "whistle three blasts", "maxDur": 10, "per": 4}, {"q": "referee whistle", "maxDur": 6, "per": 3}, "emergency whistle",
+ {"q": "footsteps dry leaves forest walking", "maxDur": 20, "per": 3}, {"q": "twig snap forest", "maxDur": 5, "per": 3},
+ {"q": "bush rustle animal", "maxDur": 8, "per": 3}
+]}
