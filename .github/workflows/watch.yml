@@ -1,0 +1,44 @@
+name: watch
+# Gemini watches a finished video (studio/qa.py video) and ffmpeg makes a contact sheet (one frame every 2 s).
+# Trigger: push watch/<id>.json  {"video": "videos/<file>.mp4", "notes": "what to check"}
+# Writes results/watch-<id>/qa.json and contact.jpg (skipped once qa.json exists).
+on:
+  push:
+    branches: [main]
+    paths: ['watch/*.json']
+  workflow_dispatch:
+concurrency:
+  group: watch
+permissions:
+  contents: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Watch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for f in watch/*.json; do
+            id=$(basename "$f" .json); [ -f "results/watch-$id/qa.json" ] && continue
+            mkdir -p results/watch-$id
+            v=$(python3 -c "import json;print(json.load(open('$f'))['video'])")
+            n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
+            ffmpeg -y -loglevel error -i "$v" -vf "fps=1/2,scale=216:384,tile=8x5" -frames:v 1 -q:v 3 results/watch-$id/contact.jpg || true
+            ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate,sample_rate,channels -of compact "$v" > results/watch-$id/probe.txt || true
+            ffmpeg -nostats -i "$v" -af ebur128=peak=true -f null - 2>&1 | tail -14 > results/watch-$id/loudness.txt || true
+            python3 studio/qa.py video "$v" --notes "$n" --out results/watch-$id/qa.json 2>&1 | tail -5 || true
+            [ -f results/watch-$id/qa.json ] || echo '{"error":"no result"}' > results/watch-$id/qa.json
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "Watch results"; git pull --rebase origin main; git push origin HEAD:main
