@@ -3,10 +3,12 @@
 60-second second-person survival Shorts for YouTube, rendered in 3D from code (no Blender).
 This repo is the whole workspace: research, engine, episodes, sounds, voice tools, finished videos.
 
-Start with `CLAUDE.md` (rules), then `HANDOFF.md` (how an episode is made), then the newest entry in `notes/working-notes.md`.
+Start with `CLAUDE.md` (rules), `PRODUCTION.md` (board), `BENCHMARK.md` (the standard), then `HANDOFF.md` (how an episode is made), then the newest entry in `notes/working-notes.md`.
 
 | Folder | What |
 |---|---|
+| `PRODUCTION.md` | Episode board and the sync rules between Claude app and Claude Duet |
+| `BENCHMARK.md` | Episode 1 v3 (posted): the DNA to keep and what flexes per episode |
 | `NICHE.md` | Niche research and the 30-episode idea list |
 | `engine3d/` | The renderer (moderngl) and Kokoro voice helpers |
 | `episodes/ep01..ep03` | Built episodes: script, voice, word times, shots, graphics, sound, render, QA |
