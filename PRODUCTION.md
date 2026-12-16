@@ -72,6 +72,7 @@ able to run on Actions:
 - **Gemini Pro for the final listen** (Flash for quick checks): stronger reasoning on long audio, same API key.
 - **CLAP audio-text matching** (LAION CLAP, open weights): scores each cue's audio clip against its label ("whistle blast",
   "footsteps on dry leaves"), so a wrong or silent sound is caught by a number, not by ear.
+  Built and tested 16 Dec: `tools/sfx_match.py` + `sfx-match.yml` (see `rnd/2026-12-16.md`). Not a required step until Precious says so.
 - **faster-whisper word timing** (open source) on the final mix: confirms the voice is understood over the sound and that
   captions sit within 0.12 s of each word.
 - **Level checks we already compute** (LUFS, peak, voice-over-stem dB per line) written to the preview report.

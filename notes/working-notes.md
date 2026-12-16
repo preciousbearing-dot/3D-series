@@ -154,3 +154,11 @@
 - Code: audio5.py writes mix_voice_sfx.wav too; `studio/qa.py mix` takes --scene, --stems, --script and returns a checklist
   plus "anything_else"; listen.yml passes those keys. Skill steps updated (preview gate, cover frame, watch.yml).
 - Next episode starts with `tools/contact_check.py` and promoting the sleeve cuff and the T0 cover pattern to shared code.
+
+## 2026-12-16 17:00 R&D lab run 1 (Claude Duet)
+- Precious asked for a daily research lab (growth, engine, workflow, money) that tests one idea a day and shows a sample.
+- New: `rnd/IDEAS.md` (log of every finding with source and status), `rnd/2026-12-16.md` (today's run), `rnd/ROUTINE.md`.
+- New tool: `tools/sfx_match.py` + `sfx-match.yml` (LAION CLAP sound-vs-label check on Actions). Library result in
+  `results/sfx-match/library.json`: 15 of 16 known-wrong files caught, 66 likely wrong. Engine itself untouched.
+- Key money fact: Partner Program bar doubles 1 Feb 2027 (8,000 watch hours or 20M Shorts views in 90 days).
+- Next: his yes or no on making sfx-match a required step; Stable Audio Open Small needs his Hugging Face licence OK.
