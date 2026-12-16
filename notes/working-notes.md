@@ -127,3 +127,12 @@
 - ep05: hiker5 uses both; feet snap to `HK.GROUND` (forest height + leaf litter), pelvis drops if a foot can't reach. Deer and searchers rebuilt with smooth limbs; searchers now wear rescue jackets with reflective tape and end up flanking him in the last shot. S6 no longer tilts into the abstract cliff face; S13 whistle seen from the side.
 - Voice round 2: voice-tests/ep05-forest-v2 (A: 71.3 s, 96%, QA flagged line 12 with a nonsense reason) and -v2b (B: 72.1 s, 97%, QA pass). About 18 s of that is pauses; voice_build trims them, so the cut lands near 60 s.
 - Next: his pick of take A or B and his yes on the stills -> voice_build -> audio mix (sfx-forest-02 is in main) -> render on Actions -> QA -> POST.md.
+
+## 2026-12-16 13:25 ep05 forest round 3: take B cut, whistle hand, audio preview (Claude Duet)
+- Precious's decisions (16 Dec): Take B. Fix the deer. Sound must sell the video: bush rustle when something moves, leaf footsteps on every step, stream, waterfall, whistle, everything. Background is an ambient or cinematic suspense bed, not music, only if it suits. Whistle hand must show the inner palm with the fingers curled round the whistle (camera on his right). He wants to listen to the full mix (voice, effects, suspense bed) before the full render; whether the bed stays is his call.
+- New `voice-build.yml` (Actions runs episodes/<ep>/voice_build.py with sherpa). Take B cut: 176/176 words matched, 76.56 s (calmer delivery, so longer than Ep01's 59 s).
+- hiker5: whistle hand frame turned so palm and curled fingers face the shot camera, forearm straight under the fist, pursed lips, mouthpiece between them. forest5: deer hind legs re-jointed (stifle inside the flank). Stills 07-deer and 08-whistle re-rendered.
+- New `audio5.py`: sfx / forest / bed stems from Freesound CC0 (list in cues.json), footsteps placed on every heel strike, voice ducking, -15 LUFS, -1.5 dBFS limiter. Writes mix.wav and mix_nobed.wav. Previews in episodes/ep05-forest/audio-preview.
+- New `listen.yml` + `studio/qa.py mix`: Gemini listens to a mix against its cue list. v1 verdict: pass, voice clear everywhere, bed helps the mood. v2 adds two far-off "Hey!" calls from the searchers (63.3 s, 66.2 s).
+- Not found on Freesound CC0: a real distant search party or deer snort; the whistle is a referee-style blast with tree echoes added.
+- Next: his listen and choice (with or without bed), then the full render on Actions with that mix, QA, POST.md, CREDITS.md. No render before his yes.
