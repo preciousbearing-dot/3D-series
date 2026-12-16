@@ -1,0 +1,11183 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 196 and no red flag above it",
+ "files": 434,
+ "pass": 260,
+ "check": 174,
+ "rows": [
+  {
+   "file": "assets/sfx/earthquake-51114.mp3",
+   "label": "earthquake",
+   "name": "Sounds For Earthquakes - Shaking Closets 3.wav",
+   "id": 51114,
+   "score": 0.23,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "office chair rolling",
+     0.352
+    ],
+    [
+     "drawer",
+     0.264
+    ],
+    [
+     "earthquake",
+     0.23
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/sprinkler-62403.mp3",
+   "label": "sprinkler",
+   "name": "Sprinkler.wav",
+   "id": 62403,
+   "score": 0.235,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "fire burst ignite",
+     0.307
+    ],
+    [
+     "house fire burning",
+     0.276
+    ],
+    [
+     "cough smoke",
+     0.275
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/sirens-distant-city-93110.mp3",
+   "label": "sirens distant city",
+   "name": "city_street_distant_siren.wav",
+   "id": 93110,
+   "score": 0.315,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "fire truck siren",
+     0.462
+    ],
+    [
+     "fire alarm building",
+     0.414
+    ],
+    [
+     "search party",
+     0.365
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/leaves-pile-106130.mp3",
+   "label": "leaves pile",
+   "name": "leafpilehit.wav",
+   "id": 106130,
+   "score": 0.203,
+   "rank": 31,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.497
+    ],
+    [
+     "footsteps dry leaves forest walking",
+     0.486
+    ],
+    [
+     "footstep leaves single",
+     0.474
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-pile-106131.mp3",
+   "label": "leaves pile",
+   "name": "leafrustle.wav",
+   "id": 106131,
+   "score": 0.106,
+   "rank": 36,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.529
+    ],
+    [
+     "footstep leaves single",
+     0.473
+    ],
+    [
+     "footsteps leaves slow",
+     0.389
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/tremor-119782.mp3",
+   "label": "tremor",
+   "name": "cinematic_deep_tremor.wav",
+   "id": 119782,
+   "score": 0.512,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "sub drop",
+     0.662
+    ],
+    [
+     "deep sub rumble",
+     0.619
+    ],
+    [
+     "dark ambient drone",
+     0.552
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/ceramic-break-148036.mp3",
+   "label": "ceramic break",
+   "name": "tiles smashing.mp3",
+   "id": 148036,
+   "score": 0.443,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "glass window shatter",
+     0.558
+    ],
+    [
+     "mug break",
+     0.532
+    ],
+    [
+     "glass break",
+     0.53
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/twig-snap-164472.mp3",
+   "label": "twig snap",
+   "name": "Crack of branch 3.wav",
+   "id": 164472,
+   "score": 0.604,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "branch snap",
+     0.682
+    ],
+    [
+     "twig snap forest",
+     0.605
+    ],
+    [
+     "twig snap",
+     0.604
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/heartbeat-164648.mp3",
+   "label": "heartbeat",
+   "name": "Heartbeat_1.WAV",
+   "id": 164648,
+   "score": 0.609,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "heartbeat",
+     0.609
+    ],
+    [
+     "body thud floor",
+     0.452
+    ],
+    [
+     "deep sub rumble",
+     0.418
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/waterfall-178734.mp3",
+   "label": "waterfall",
+   "name": "Rushing River Water.aif",
+   "id": 178734,
+   "score": 0.382,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.486
+    ],
+    [
+     "water rushing flooding",
+     0.433
+    ],
+    [
+     "waterfall close",
+     0.424
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/office-room-tone-192529.mp3",
+   "label": "office room tone",
+   "name": "Room tone with computer noise",
+   "id": 192529,
+   "score": 0.445,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "car engine idle stop",
+     0.448
+    ],
+    [
+     "office room tone",
+     0.445
+    ],
+    [
+     "car window electric motor",
+     0.434
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/rain-indoor-216134.mp3",
+   "label": "rain indoor",
+   "name": "INT Rainy ambience (rain heard from inside a room)",
+   "id": 216134,
+   "score": 0.115,
+   "rank": 54,
+   "of": 196,
+   "top3": [
+    [
+     "fire roar",
+     0.435
+    ],
+    [
+     "earthquake",
+     0.333
+    ],
+    [
+     "fabric drag floor",
+     0.321
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "white noise static",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-window-shatter-221528.mp3",
+   "label": "glass window shatter",
+   "name": "Glass Break",
+   "id": 221528,
+   "score": 0.601,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "glass break",
+     0.618
+    ],
+    [
+     "mug break",
+     0.618
+    ],
+    [
+     "glass window shatter",
+     0.601
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-stairs-running-233258.mp3",
+   "label": "footsteps stairs running",
+   "name": "Escaping downstairs",
+   "id": 233258,
+   "score": 0.533,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps stairs running",
+     0.533
+    ],
+    [
+     "running footsteps fast",
+     0.442
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.351
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/building-creak-238288.mp3",
+   "label": "building creak",
+   "name": "Quiet Creak",
+   "id": 238288,
+   "score": 0.168,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.393
+    ],
+    [
+     "house settling creak",
+     0.296
+    ],
+    [
+     "metal creak stress",
+     0.284
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/plastic-crash-321294.mp3",
+   "label": "plastic crash",
+   "name": "plastic_boxes_fall_01.wav",
+   "id": 321294,
+   "score": 0.316,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.359
+    ],
+    [
+     "plastic crash",
+     0.316
+    ],
+    [
+     "crumble",
+     0.249
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/deep-sub-rumble-321812.mp3",
+   "label": "deep sub rumble",
+   "name": "Cinematic Deep Bass Rumble",
+   "id": 321812,
+   "score": 0.598,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.598
+    ],
+    [
+     "low drone pad",
+     0.418
+    ],
+    [
+     "fire roar",
+     0.416
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/drawer-323421.mp3",
+   "label": "drawer",
+   "name": "Glass Slide 9",
+   "id": 323421,
+   "score": 0.302,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "office chair rolling",
+     0.346
+    ],
+    [
+     "furniture scrape",
+     0.31
+    ],
+    [
+     "drawer",
+     0.302
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/dishes-rattle-329557.mp3",
+   "label": "dishes rattle",
+   "name": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav",
+   "id": 329557,
+   "score": 0.233,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "office chair rolling",
+     0.328
+    ],
+    [
+     "dishes rattle",
+     0.233
+    ],
+    [
+     "earthquake",
+     0.196
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smartphone-click-335241.mp3",
+   "label": "smartphone click",
+   "name": "Smartphone Button Click.wav",
+   "id": 335241,
+   "score": 0.366,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.385
+    ],
+    [
+     "smartphone click",
+     0.366
+    ],
+    [
+     "phone tap screen",
+     0.358
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/mug-break-338018.mp3",
+   "label": "mug break",
+   "name": "Mug Breaking.wav",
+   "id": 338018,
+   "score": 0.658,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.658
+    ],
+    [
+     "glass break",
+     0.607
+    ],
+    [
+     "glass window shatter",
+     0.582
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-fall-thud-346692.mp3",
+   "label": "body fall thud",
+   "name": "Body fall_04.wav",
+   "id": 346692,
+   "score": 0.579,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.579
+    ],
+    [
+     "sit down ground",
+     0.515
+    ],
+    [
+     "body fall ground",
+     0.482
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-fall-thud-346695.mp3",
+   "label": "body fall thud",
+   "name": "Body fall_01.wav",
+   "id": 346695,
+   "score": 0.459,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.459
+    ],
+    [
+     "sit down ground",
+     0.346
+    ],
+    [
+     "body thud floor",
+     0.345
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/waterfall-348826.mp3",
+   "label": "waterfall",
+   "name": "Waterfall - Reflected from Cave Wall",
+   "id": 348826,
+   "score": 0.548,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "waterfall close",
+     0.613
+    ],
+    [
+     "waterfall",
+     0.548
+    ],
+    [
+     "small waterfall",
+     0.543
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/impact-wood-349273.mp3",
+   "label": "impact wood",
+   "name": "Clatter wood_11.wav",
+   "id": 349273,
+   "score": 0.28,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.413
+    ],
+    [
+     "body fall ground",
+     0.333
+    ],
+    [
+     "body thud floor",
+     0.325
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/branch-snap-354103.mp3",
+   "label": "branch snap",
+   "name": "few small branches snapping, close up, high frequency,H6.wav",
+   "id": 354103,
+   "score": 0.585,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "twig snap forest",
+     0.626
+    ],
+    [
+     "branch snap",
+     0.585
+    ],
+    [
+     "twig snap",
+     0.547
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wind-trees-leaves-378725.mp3",
+   "label": "wind trees leaves",
+   "name": "Leaves Rustling in Wind - Zoom H6.wav",
+   "id": 378725,
+   "score": 0.415,
+   "rank": 16,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.653
+    ],
+    [
+     "fall leaves body",
+     0.552
+    ],
+    [
+     "rustling dry leaves hands",
+     0.538
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/breaker-switch-404049.mp3",
+   "label": "breaker switch",
+   "name": "Breaker-1.wav",
+   "id": 404049,
+   "score": 0.222,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "door slam",
+     0.321
+    ],
+    [
+     "car door handle",
+     0.281
+    ],
+    [
+     "door close bedroom",
+     0.262
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-alarm-building-405592.mp3",
+   "label": "fire alarm building",
+   "name": "Siren ( Carpeted Hallway Direct ).wav",
+   "id": 405592,
+   "score": 0.583,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire alarm building",
+     0.583
+    ],
+    [
+     "fire alarm chirp",
+     0.509
+    ],
+    [
+     "smoke alarm",
+     0.49
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/glass-shards-407431.mp3",
+   "label": "glass shards",
+   "name": "bottle break.wav",
+   "id": 407431,
+   "score": 0.392,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "glass window shatter",
+     0.595
+    ],
+    [
+     "mug break",
+     0.587
+    ],
+    [
+     "glass break",
+     0.54
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/flashlight-click-410359.mp3",
+   "label": "flashlight click",
+   "name": "Torch Click 1",
+   "id": 410359,
+   "score": 0.326,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "flashlight click",
+     0.326
+    ],
+    [
+     "phone flashlight click",
+     0.27
+    ],
+    [
+     "soft click ui",
+     0.265
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/glass-shards-444134.mp3",
+   "label": "glass shards",
+   "name": "Glass Shatter 1",
+   "id": 444134,
+   "score": 0.454,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.608
+    ],
+    [
+     "glass break",
+     0.556
+    ],
+    [
+     "glass window shatter",
+     0.541
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-window-shatter-448004.mp3",
+   "label": "glass window shatter",
+   "name": "break-window.mp3",
+   "id": 448004,
+   "score": 0.681,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "glass window shatter",
+     0.681
+    ],
+    [
+     "glass break",
+     0.624
+    ],
+    [
+     "mug break",
+     0.593
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tawny-owl-450214.mp3",
+   "label": "tawny owl",
+   "name": "Tawny Owl in Molkom, Sweden.",
+   "id": 450214,
+   "score": 0.657,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "tawny owl",
+     0.657
+    ],
+    [
+     "whistle blow",
+     0.516
+    ],
+    [
+     "shouting hello",
+     0.496
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/branch-snap-452570.mp3",
+   "label": "branch snap",
+   "name": "branch breaking forest twig snap crunch.wav",
+   "id": 452570,
+   "score": 0.625,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "branch snap",
+     0.625
+    ],
+    [
+     "twig snap",
+     0.579
+    ],
+    [
+     "twig snap forest",
+     0.533
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/running-footsteps-fast-459965.mp3",
+   "label": "running footsteps fast",
+   "name": "Footsteps while running on wood",
+   "id": 459965,
+   "score": 0.392,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "running footsteps fast",
+     0.392
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.37
+    ],
+    [
+     "footsteps stairs running",
+     0.36
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/furniture-scrape-485145.mp3",
+   "label": "furniture scrape",
+   "name": "Wooden Chair Dragged Across Floor 3_3",
+   "id": 485145,
+   "score": 0.223,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.397
+    ],
+    [
+     "metal groan",
+     0.311
+    ],
+    [
+     "metal creak stress",
+     0.265
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/rock-fall-488660.mp3",
+   "label": "rock fall",
+   "name": "Tumbling Rocks",
+   "id": 488660,
+   "score": 0.604,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "rock fall",
+     0.604
+    ],
+    [
+     "tile drop",
+     0.471
+    ],
+    [
+     "backpack drop ground",
+     0.443
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/zoom-whoosh-494795.mp3",
+   "label": "zoom whoosh",
+   "name": "Jacket/Cloth Rustle 5",
+   "id": 494795,
+   "score": 0.319,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.647
+    ],
+    [
+     "body fall ground",
+     0.61
+    ],
+    [
+     "sit down ground",
+     0.497
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/body-fall-thud-504626.mp3",
+   "label": "body fall thud",
+   "name": "BODY FALL - V HVY - DIRT",
+   "id": 504626,
+   "score": 0.665,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.665
+    ],
+    [
+     "body fall ground",
+     0.63
+    ],
+    [
+     "sit down ground",
+     0.539
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/crumble-521955.mp3",
+   "label": "crumble",
+   "name": "Stone Crumble",
+   "id": 521955,
+   "score": 0.33,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "rock fall",
+     0.45
+    ],
+    [
+     "tile drop",
+     0.395
+    ],
+    [
+     "office chair rolling",
+     0.339
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-blow-538422.mp3",
+   "label": "whistle blow",
+   "name": "Referee whistle sound.wav",
+   "id": 538422,
+   "score": 0.384,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.475
+    ],
+    [
+     "car tire screech",
+     0.425
+    ],
+    [
+     "sports whistle",
+     0.419
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tile-drop-554367.mp3",
+   "label": "tile drop",
+   "name": "Foley_Impact_Smash_Tiles_Stereo.wav",
+   "id": 554367,
+   "score": 0.44,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.652
+    ],
+    [
+     "ceramic break",
+     0.595
+    ],
+    [
+     "glass window shatter",
+     0.569
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/breath-heavy-554906.mp3",
+   "label": "breath heavy",
+   "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+   "id": 554906,
+   "score": 0.54,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "breath heavy",
+     0.54
+    ],
+    [
+     "breathing panic",
+     0.423
+    ],
+    [
+     "gasp",
+     0.375
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/glass-break-566446.mp3",
+   "label": "glass break",
+   "name": "break03.wav",
+   "id": 566446,
+   "score": 0.463,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.539
+    ],
+    [
+     "glass window shatter",
+     0.475
+    ],
+    [
+     "glass break",
+     0.463
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/office-room-tone-570015.mp3",
+   "label": "office room tone",
+   "name": "Ambience Empty Office Hallway (Stereo)",
+   "id": 570015,
+   "score": 0.519,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "office room tone",
+     0.519
+    ],
+    [
+     "room tone night house",
+     0.393
+    ],
+    [
+     "house settling creak",
+     0.377
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/mug-break-583310.mp3",
+   "label": "mug break",
+   "name": "Tile Breaking",
+   "id": 583310,
+   "score": 0.604,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.604
+    ],
+    [
+     "glass window shatter",
+     0.596
+    ],
+    [
+     "ceramic break",
+     0.553
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/crickets-night-587911.mp3",
+   "label": "crickets night",
+   "name": "Country night.wav",
+   "id": 587911,
+   "score": 0.543,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.635
+    ],
+    [
+     "river night ambience",
+     0.617
+    ],
+    [
+     "night insects forest",
+     0.593
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/stream-588179.mp3",
+   "label": "stream",
+   "name": "Mountain River 001.wav",
+   "id": 588179,
+   "score": 0.452,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.598
+    ],
+    [
+     "stream",
+     0.452
+    ],
+    [
+     "water lapping",
+     0.443
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/power-down-636578.mp3",
+   "label": "power down",
+   "name": "Cutting Power",
+   "id": 636578,
+   "score": 0.425,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "power down",
+     0.425
+    ],
+    [
+     "sub drop",
+     0.23
+    ],
+    [
+     "a video game sound effect",
+     0.214
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-forest-ambience-662095.mp3",
+   "label": "night forest ambience",
+   "name": "amb_forest_night.wav",
+   "id": 662095,
+   "score": 0.538,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.538
+    ],
+    [
+     "katydids night",
+     0.514
+    ],
+    [
+     "night insects forest",
+     0.512
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/earthquake-680510.mp3",
+   "label": "earthquake",
+   "name": "earthquake 2023.wav",
+   "id": 680510,
+   "score": 0.471,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.514
+    ],
+    [
+     "metal creak stress",
+     0.511
+    ],
+    [
+     "earthquake",
+     0.471
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/water-spray-683102.mp3",
+   "label": "water spray",
+   "name": "water drop",
+   "id": 683102,
+   "score": 0.136,
+   "rank": 67,
+   "of": 196,
+   "top3": [
+    [
+     "whoosh transition",
+     0.427
+    ],
+    [
+     "tile drop",
+     0.422
+    ],
+    [
+     "a video game sound effect",
+     0.398
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/building-creak-710043.mp3",
+   "label": "building creak",
+   "name": "Creaking-Structure",
+   "id": 710043,
+   "score": 0.372,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.676
+    ],
+    [
+     "wood creak house",
+     0.39
+    ],
+    [
+     "metal groan",
+     0.384
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/high-rise-wind-window-718317.mp3",
+   "label": "high rise wind window",
+   "name": "20240102 - Storm Henk windows open",
+   "id": 718317,
+   "score": 0.458,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "high rise wind window",
+     0.458
+    ],
+    [
+     "power window",
+     0.448
+    ],
+    [
+     "car window electric motor",
+     0.423
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-leaves-744710.mp3",
+   "label": "footsteps leaves",
+   "name": "Forest_footsteps_6x",
+   "id": 744710,
+   "score": 0.364,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "footstep leaves single",
+     0.534
+    ],
+    [
+     "footsteps dry leaves forest walking",
+     0.514
+    ],
+    [
+     "footsteps boots forest",
+     0.447
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-impact-boom-749465.mp3",
+   "label": "cinematic impact boom",
+   "name": "Sound Design Elements Impact SFX PS 001",
+   "id": 749465,
+   "score": 0.606,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic impact boom",
+     0.606
+    ],
+    [
+     "cinematic hit dark",
+     0.586
+    ],
+    [
+     "cinematic boom",
+     0.583
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/message-sent-760370.mp3",
+   "label": "message sent",
+   "name": "Message Sent",
+   "id": 760370,
+   "score": 0.136,
+   "rank": 35,
+   "of": 196,
+   "top3": [
+    [
+     "underwater bubbles",
+     0.377
+    ],
+    [
+     "fire whoosh",
+     0.32
+    ],
+    [
+     "tile drop",
+     0.317
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/office-chair-rolling-761904.mp3",
+   "label": "office chair rolling",
+   "name": "office chair short roll to skid - 1",
+   "id": 761904,
+   "score": 0.564,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "office chair rolling",
+     0.564
+    ],
+    [
+     "backpack zipper",
+     0.338
+    ],
+    [
+     "sit down ground",
+     0.322
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cloth-rustle-789038.mp3",
+   "label": "cloth rustle",
+   "name": "Fabric_Foley_1",
+   "id": 789038,
+   "score": 0.25,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.491
+    ],
+    [
+     "body fall ground",
+     0.393
+    ],
+    [
+     "fire whoosh",
+     0.344
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/animal-running-forest-825209.mp3",
+   "label": "animal running forest",
+   "name": "Dog Zoomies Runby in Forest",
+   "id": 825209,
+   "score": 0.425,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body fall ground",
+     0.428
+    ],
+    [
+     "animal running forest",
+     0.425
+    ],
+    [
+     "rock fall",
+     0.395
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/furniture-scrape-832998.mp3",
+   "label": "furniture scrape",
+   "name": "Chair Scrape",
+   "id": 832998,
+   "score": 0.294,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.33
+    ],
+    [
+     "wood creak house",
+     0.327
+    ],
+    [
+     "office chair rolling",
+     0.311
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/furniture-scrape-871017.mp3",
+   "label": "furniture scrape",
+   "name": "dragging chair on concrete floor, wide room 05",
+   "id": 871017,
+   "score": 0.42,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.457
+    ],
+    [
+     "furniture scrape",
+     0.42
+    ],
+    [
+     "office chair rolling",
+     0.397
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-alarm-369848.mp3",
+   "label": "smoke alarm",
+   "name": "Smoke detector alarm, close perspective.wav",
+   "id": 369848,
+   "score": 0.511,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.574
+    ],
+    [
+     "smoke alarm",
+     0.511
+    ],
+    [
+     "fire alarm chirp",
+     0.444
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-alarm-170944.mp3",
+   "label": "smoke alarm",
+   "name": "smoke_alarm_piep_piep",
+   "id": 170944,
+   "score": 0.562,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.619
+    ],
+    [
+     "smoke alarm",
+     0.562
+    ],
+    [
+     "emergency whistle",
+     0.541
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-alarm-530094.mp3",
+   "label": "smoke alarm",
+   "name": "smoke detector fire alarm sound effect",
+   "id": 530094,
+   "score": 0.484,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.574
+    ],
+    [
+     "smoke alarm",
+     0.484
+    ],
+    [
+     "fire alarm chirp",
+     0.404
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-alarm-369847.mp3",
+   "label": "smoke alarm",
+   "name": "Smoke detector alarm, distant neighboring room perspective.wav",
+   "id": 369847,
+   "score": 0.568,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.617
+    ],
+    [
+     "smoke alarm",
+     0.568
+    ],
+    [
+     "fire alarm chirp",
+     0.523
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-detector-beeping-856778.mp3",
+   "label": "smoke detector beeping",
+   "name": "First Alert Smoke Detector Test Beep 02",
+   "id": 856778,
+   "score": 0.491,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.491
+    ],
+    [
+     "smoke alarm",
+     0.348
+    ],
+    [
+     "emergency whistle",
+     0.327
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-detector-beeping-856777.mp3",
+   "label": "smoke detector beeping",
+   "name": "First Alert Smoke Detector Test Beep 01",
+   "id": 856777,
+   "score": 0.419,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.419
+    ],
+    [
+     "soft click ui",
+     0.312
+    ],
+    [
+     "smoke alarm",
+     0.308
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/smoke-detector-beeping-856776.mp3",
+   "label": "smoke detector beeping",
+   "name": "First Alert Smoke Detector 1m Away",
+   "id": 856776,
+   "score": 0.556,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.556
+    ],
+    [
+     "smoke alarm",
+     0.491
+    ],
+    [
+     "fire alarm chirp",
+     0.422
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-alarm-chirp-428175.mp3",
+   "label": "fire alarm chirp",
+   "name": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav",
+   "id": 428175,
+   "score": 0.409,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "fire alarm building",
+     0.441
+    ],
+    [
+     "fire alarm chirp",
+     0.409
+    ],
+    [
+     "emergency whistle",
+     0.405
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-crackling-523249.mp3",
+   "label": "fire crackling",
+   "name": "Crackling",
+   "id": 523249,
+   "score": 0.254,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.32
+    ],
+    [
+     "crumble",
+     0.298
+    ],
+    [
+     "wood crackle burning",
+     0.292
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-crackling-676385.mp3",
+   "label": "fire crackling",
+   "name": "Fire Crackling",
+   "id": 676385,
+   "score": 0.493,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.579
+    ],
+    [
+     "wood crackle burning",
+     0.508
+    ],
+    [
+     "fire roar",
+     0.496
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-crackling-417736.mp3",
+   "label": "fire crackling",
+   "name": "crackling bacon.m4a",
+   "id": 417736,
+   "score": 0.488,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.572
+    ],
+    [
+     "house fire burning",
+     0.542
+    ],
+    [
+     "fire crackling",
+     0.488
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-crackling-718202.mp3",
+   "label": "fire crackling",
+   "name": "Fireplace woodstove with the lid open",
+   "id": 718202,
+   "score": 0.507,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.574
+    ],
+    [
+     "wood crackle burning",
+     0.574
+    ],
+    [
+     "fire crackling",
+     0.507
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/house-fire-burning-630599.mp3",
+   "label": "house fire burning",
+   "name": "Fireplace in a forest house",
+   "id": 630599,
+   "score": 0.556,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.556
+    ],
+    [
+     "wood crackle burning",
+     0.551
+    ],
+    [
+     "fire crackling",
+     0.491
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/house-fire-burning-571589.mp3",
+   "label": "house fire burning",
+   "name": "Match Striking",
+   "id": 571589,
+   "score": 0.046,
+   "rank": 74,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.408
+    ],
+    [
+     "sit down ground",
+     0.253
+    ],
+    [
+     "car door handle",
+     0.245
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static",
+    "a gunshot",
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/house-fire-burning-520912.mp3",
+   "label": "house fire burning",
+   "name": "Fuego crujiendo.m4a",
+   "id": 520912,
+   "score": 0.451,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.451
+    ],
+    [
+     "wood crackle burning",
+     0.42
+    ],
+    [
+     "fire crackling",
+     0.39
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-roar-186374.mp3",
+   "label": "fire roar",
+   "name": "Bonfire Being Lit",
+   "id": 186374,
+   "score": 0.475,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "fire whoosh",
+     0.655
+    ],
+    [
+     "fire burst ignite",
+     0.652
+    ],
+    [
+     "wood crackle burning",
+     0.543
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fire-roar-145729.mp3",
+   "label": "fire roar",
+   "name": "Dragon Roar",
+   "id": 145729,
+   "score": 0.405,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.422
+    ],
+    [
+     "plastic crash",
+     0.409
+    ],
+    [
+     "fire roar",
+     0.405
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-roar-532156.mp3",
+   "label": "fire roar",
+   "name": "dragon breathe ire",
+   "id": 532156,
+   "score": 0.581,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire roar",
+     0.581
+    ],
+    [
+     "fire whoosh",
+     0.43
+    ],
+    [
+     "house fire burning",
+     0.426
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-whoosh-242721.mp3",
+   "label": "fire whoosh",
+   "name": "burning air",
+   "id": 242721,
+   "score": 0.509,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire whoosh",
+     0.509
+    ],
+    [
+     "fire roar",
+     0.38
+    ],
+    [
+     "gravel slide",
+     0.341
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-whoosh-181577.mp3",
+   "label": "fire whoosh",
+   "name": "Whoosh.wav",
+   "id": 181577,
+   "score": 0.417,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "fire burst ignite",
+     0.429
+    ],
+    [
+     "fire whoosh",
+     0.417
+    ],
+    [
+     "wood crackle burning",
+     0.379
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-whoosh-534702.mp3",
+   "label": "fire whoosh",
+   "name": "Lighting a Fire",
+   "id": 534702,
+   "score": 0.564,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire whoosh",
+     0.564
+    ],
+    [
+     "fire roar",
+     0.55
+    ],
+    [
+     "fire burst ignite",
+     0.493
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/flashover-367454.mp3",
+   "label": "flashover",
+   "name": "Flashover discharge 280KV.wav",
+   "id": 367454,
+   "score": 0.168,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "crumble",
+     0.338
+    ],
+    [
+     "fire roar",
+     0.249
+    ],
+    [
+     "fire burst ignite",
+     0.238
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fire-burst-ignite-186932.mp3",
+   "label": "fire burst ignite",
+   "name": "fire_explosion.wav",
+   "id": 186932,
+   "score": 0.531,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "fire roar",
+     0.628
+    ],
+    [
+     "fire whoosh",
+     0.587
+    ],
+    [
+     "fire burst ignite",
+     0.531
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-crackle-burning-232841.mp3",
+   "label": "wood crackle burning",
+   "name": "Spark sounds",
+   "id": 232841,
+   "score": 0.425,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.425
+    ],
+    [
+     "fire burst ignite",
+     0.381
+    ],
+    [
+     "house fire burning",
+     0.38
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-crackle-burning-558983.mp3",
+   "label": "wood crackle burning",
+   "name": "Fire crackling",
+   "id": 558983,
+   "score": 0.601,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.601
+    ],
+    [
+     "house fire burning",
+     0.594
+    ],
+    [
+     "fire crackling",
+     0.556
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-crackle-burning-852107.mp3",
+   "label": "wood crackle burning",
+   "name": "Fireplace",
+   "id": 852107,
+   "score": 0.69,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.69
+    ],
+    [
+     "house fire burning",
+     0.655
+    ],
+    [
+     "fire crackling",
+     0.631
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/window-glass-crack-206156.mp3",
+   "label": "window glass crack",
+   "name": "IceCrackonPour44.wav",
+   "id": 206156,
+   "score": 0.137,
+   "rank": 17,
+   "of": 196,
+   "top3": [
+    [
+     "tile drop",
+     0.294
+    ],
+    [
+     "mug break",
+     0.219
+    ],
+    [
+     "rock fall",
+     0.215
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wood-creak-house-502507.mp3",
+   "label": "wood creak house",
+   "name": "Creaking Wood 4 Steps",
+   "id": 502507,
+   "score": 0.451,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.451
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.381
+    ],
+    [
+     "office chair rolling",
+     0.365
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-creak-house-502511.mp3",
+   "label": "wood creak house",
+   "name": "Wood Creak Single V3",
+   "id": 502511,
+   "score": 0.424,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.424
+    ],
+    [
+     "sit down ground",
+     0.296
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.295
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-creak-house-502505.mp3",
+   "label": "wood creak house",
+   "name": "Wood Creak Single V1",
+   "id": 502505,
+   "score": 0.43,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.43
+    ],
+    [
+     "office chair rolling",
+     0.307
+    ],
+    [
+     "house settling creak",
+     0.288
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/house-settling-creak-590169.mp3",
+   "label": "house settling creak",
+   "name": "Creaking in Room 6.wav",
+   "id": 590169,
+   "score": 0.398,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.705
+    ],
+    [
+     "wood creak house",
+     0.66
+    ],
+    [
+     "metal groan",
+     0.422
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/house-settling-creak-590161.mp3",
+   "label": "house settling creak",
+   "name": "Creaking in Room 11.wav",
+   "id": 590161,
+   "score": 0.494,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.698
+    ],
+    [
+     "metal creak stress",
+     0.6
+    ],
+    [
+     "house settling creak",
+     0.494
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/house-settling-creak-590160.mp3",
+   "label": "house settling creak",
+   "name": "Creaking in Room 12.wav",
+   "id": 590160,
+   "score": 0.43,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.719
+    ],
+    [
+     "metal creak stress",
+     0.611
+    ],
+    [
+     "house settling creak",
+     0.43
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-handle-335748.mp3",
+   "label": "door handle",
+   "name": "door_handle.wav",
+   "id": 335748,
+   "score": 0.169,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.393
+    ],
+    [
+     "seatbelt unbuckle",
+     0.373
+    ],
+    [
+     "door knob turn",
+     0.284
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-handle-330828.mp3",
+   "label": "door handle",
+   "name": "Door Handle Click .wav",
+   "id": 330828,
+   "score": 0.482,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.657
+    ],
+    [
+     "door slam",
+     0.56
+    ],
+    [
+     "window latch",
+     0.497
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-handle-393797.mp3",
+   "label": "door handle",
+   "name": "DOOR CREAKS CLOSES RATTLES 4.wav",
+   "id": 393797,
+   "score": 0.288,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.402
+    ],
+    [
+     "wood creak house",
+     0.396
+    ],
+    [
+     "car door creak",
+     0.378
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/door-knob-turn-153558.mp3",
+   "label": "door knob turn",
+   "name": "Light Hollow Wooden Door Open Close.wav",
+   "id": 153558,
+   "score": 0.259,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.48
+    ],
+    [
+     "door slam",
+     0.369
+    ],
+    [
+     "door handle",
+     0.301
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/door-knob-turn-86130.mp3",
+   "label": "door knob turn",
+   "name": "door knob_1-2.aif",
+   "id": 86130,
+   "score": 0.384,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.405
+    ],
+    [
+     "seatbelt unbuckle",
+     0.401
+    ],
+    [
+     "door knob turn",
+     0.384
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-knob-turn-702170.mp3",
+   "label": "door knob turn",
+   "name": "Door Knob Wiggling",
+   "id": 702170,
+   "score": 0.426,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.539
+    ],
+    [
+     "drawer",
+     0.431
+    ],
+    [
+     "door knob turn",
+     0.426
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-close-bedroom-360949.mp3",
+   "label": "door close bedroom",
+   "name": "Drawer",
+   "id": 360949,
+   "score": 0.1,
+   "rank": 23,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.486
+    ],
+    [
+     "drawer",
+     0.376
+    ],
+    [
+     "office chair rolling",
+     0.259
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/door-close-bedroom-273466.mp3",
+   "label": "door close bedroom",
+   "name": "Big door creak.wav",
+   "id": 273466,
+   "score": 0.303,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "wood creak house",
+     0.415
+    ],
+    [
+     "house settling creak",
+     0.357
+    ],
+    [
+     "car door creak",
+     0.309
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-close-bedroom-518738.mp3",
+   "label": "door close bedroom",
+   "name": "Door Slammed",
+   "id": 518738,
+   "score": 0.405,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.503
+    ],
+    [
+     "door slam",
+     0.469
+    ],
+    [
+     "body fall thud",
+     0.465
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/door-slam-268757.mp3",
+   "label": "door slam",
+   "name": "oven door slam",
+   "id": 268757,
+   "score": 0.477,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "door slam",
+     0.477
+    ],
+    [
+     "door close bedroom",
+     0.4
+    ],
+    [
+     "car impact metal crunch",
+     0.367
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-slam-537737.mp3",
+   "label": "door slam",
+   "name": "Closet Door Close 01.wav",
+   "id": 537737,
+   "score": 0.377,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.465
+    ],
+    [
+     "door slam",
+     0.377
+    ],
+    [
+     "knock wood door soft",
+     0.353
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/door-slam-465807.mp3",
+   "label": "door slam",
+   "name": "big stone door suddenly slamming shut",
+   "id": 465807,
+   "score": 0.364,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic boom",
+     0.475
+    ],
+    [
+     "fire burst ignite",
+     0.46
+    ],
+    [
+     "cinematic impact boom",
+     0.453
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/knock-wood-door-soft-556709.mp3",
+   "label": "knock wood door soft",
+   "name": "Knock on Door",
+   "id": 556709,
+   "score": 0.621,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "knock wood door soft",
+     0.621
+    ],
+    [
+     "door close bedroom",
+     0.353
+    ],
+    [
+     "body thud floor",
+     0.321
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/knock-wood-door-soft-351144.mp3",
+   "label": "knock wood door soft",
+   "name": "Triple Knock on Door",
+   "id": 351144,
+   "score": 0.529,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "knock wood door soft",
+     0.529
+    ],
+    [
+     "door close bedroom",
+     0.231
+    ],
+    [
+     "impact wood",
+     0.209
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/knock-wood-door-soft-635282.mp3",
+   "label": "knock wood door soft",
+   "name": "soft knocks on door",
+   "id": 635282,
+   "score": 0.685,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "knock wood door soft",
+     0.685
+    ],
+    [
+     "impact wood",
+     0.408
+    ],
+    [
+     "door slam",
+     0.399
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/towel-cloth-667271.mp3",
+   "label": "towel cloth",
+   "name": "Cloth Grab",
+   "id": 667271,
+   "score": 0.33,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.592
+    ],
+    [
+     "body fall thud",
+     0.503
+    ],
+    [
+     "body fall ground",
+     0.446
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/towel-cloth-478194.mp3",
+   "label": "towel cloth",
+   "name": "CLOTH_Plastic_Jacket_2.wav",
+   "id": 478194,
+   "score": 0.34,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.498
+    ],
+    [
+     "body fall ground",
+     0.423
+    ],
+    [
+     "sit down ground",
+     0.411
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/towel-cloth-389999.mp3",
+   "label": "towel cloth",
+   "name": "thump- cloth",
+   "id": 389999,
+   "score": 0.153,
+   "rank": 59,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.641
+    ],
+    [
+     "body fall ground",
+     0.538
+    ],
+    [
+     "sit down ground",
+     0.485
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "a gunshot",
+    "an explosion"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fabric-drag-floor-481863.mp3",
+   "label": "fabric drag floor",
+   "name": "R18-35-Drag Body Across Floor.wav",
+   "id": 481863,
+   "score": 0.304,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "fire roar",
+     0.404
+    ],
+    [
+     "fire whoosh",
+     0.355
+    ],
+    [
+     "gravel slide",
+     0.342
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/bed-sheets-rustle-444405.mp3",
+   "label": "bed sheets rustle",
+   "name": "Sheets Rustling.wav",
+   "id": 444405,
+   "score": 0.35,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "towel cloth",
+     0.431
+    ],
+    [
+     "blanket rustle",
+     0.421
+    ],
+    [
+     "bed sheets rustle",
+     0.35
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bed-sheets-rustle-389417.mp3",
+   "label": "bed sheets rustle",
+   "name": "Comforter Cloth Pass.wav",
+   "id": 389417,
+   "score": 0.326,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "blanket rustle",
+     0.413
+    ],
+    [
+     "towel cloth",
+     0.374
+    ],
+    [
+     "sit down ground",
+     0.348
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bed-sheets-rustle-644490.mp3",
+   "label": "bed sheets rustle",
+   "name": "Rustling bed sheets",
+   "id": 644490,
+   "score": 0.315,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.446
+    ],
+    [
+     "blanket rustle",
+     0.363
+    ],
+    [
+     "towel cloth",
+     0.322
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/blanket-rustle-320144.mp3",
+   "label": "blanket rustle",
+   "name": "Blanket Movement 6",
+   "id": 320144,
+   "score": 0.284,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.372
+    ],
+    [
+     "blanket rustle",
+     0.284
+    ],
+    [
+     "body fall ground",
+     0.273
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/blanket-rustle-320141.mp3",
+   "label": "blanket rustle",
+   "name": "Blanket Movement 3",
+   "id": 320141,
+   "score": 0.401,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "blanket rustle",
+     0.401
+    ],
+    [
+     "bed sheets rustle",
+     0.356
+    ],
+    [
+     "towel cloth",
+     0.347
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/blanket-rustle-320137.mp3",
+   "label": "blanket rustle",
+   "name": "Blanket Movement 1",
+   "id": 320137,
+   "score": 0.395,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "blanket rustle",
+     0.395
+    ],
+    [
+     "towel cloth",
+     0.363
+    ],
+    [
+     "fabric drag floor",
+     0.345
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/window-open-slide-51047.mp3",
+   "label": "window open slide",
+   "name": "Window Opening Squeaks Slide.wav",
+   "id": 51047,
+   "score": 0.267,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.362
+    ],
+    [
+     "sit down ground",
+     0.325
+    ],
+    [
+     "car tire screech",
+     0.315
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/window-open-slide-50890.mp3",
+   "label": "window open slide",
+   "name": "car electrical window 1 button opens.wav",
+   "id": 50890,
+   "score": 0.326,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "car window electric motor",
+     0.517
+    ],
+    [
+     "window open slide",
+     0.326
+    ],
+    [
+     "car door handle",
+     0.321
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/window-open-slide-50893.mp3",
+   "label": "window open slide",
+   "name": "car electrical window 4 button opens or closes .wav",
+   "id": 50893,
+   "score": 0.288,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "car window electric motor",
+     0.542
+    ],
+    [
+     "car door handle",
+     0.484
+    ],
+    [
+     "power window",
+     0.372
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/window-latch-448393.mp3",
+   "label": "window latch",
+   "name": "Satisfying Plastic Handle Unlock",
+   "id": 448393,
+   "score": 0.218,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.323
+    ],
+    [
+     "car door handle",
+     0.309
+    ],
+    [
+     "branch snap",
+     0.291
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/window-latch-669069.mp3",
+   "label": "window latch",
+   "name": "window click and slide open and close.wav",
+   "id": 669069,
+   "score": 0.06,
+   "rank": 40,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.412
+    ],
+    [
+     "twig snap",
+     0.251
+    ],
+    [
+     "branch snap",
+     0.227
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/window-latch-455806.mp3",
+   "label": "window latch",
+   "name": "metal latch window or door lock catcher flip back and forth1.flac",
+   "id": 455806,
+   "score": 0.211,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.354
+    ],
+    [
+     "door knob turn",
+     0.258
+    ],
+    [
+     "car door handle",
+     0.257
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/night-outside-wind-777709.mp3",
+   "label": "night outside wind",
+   "name": "Synced applause edited 1",
+   "id": 777709,
+   "score": -0.123,
+   "rank": 163,
+   "of": 196,
+   "top3": [
+    [
+     "calling out name",
+     0.212
+    ],
+    [
+     "shouting hello",
+     0.199
+    ],
+    [
+     "crowd distant shouting",
+     0.16
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "electronic glitch noise",
+    "a video game sound effect",
+    "a gunshot",
+    "an explosion",
+    "white noise static",
+    "silence"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/night-outside-wind-587000.mp3",
+   "label": "night outside wind",
+   "name": "Heavy rain outside window",
+   "id": 587000,
+   "score": 0.144,
+   "rank": 31,
+   "of": 196,
+   "top3": [
+    [
+     "waterfall close",
+     0.515
+    ],
+    [
+     "waterfall",
+     0.462
+    ],
+    [
+     "rain indoor",
+     0.458
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/night-outside-wind-427369.mp3",
+   "label": "night outside wind",
+   "name": "birds swarm in bush.wav",
+   "id": 427369,
+   "score": 0.174,
+   "rank": 23,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.367
+    ],
+    [
+     "bushes rustling",
+     0.302
+    ],
+    [
+     "katydids night",
+     0.257
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-unlock-544371.mp3",
+   "label": "phone unlock",
+   "name": "iPhone unlock and lock",
+   "id": 544371,
+   "score": 0.357,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.436
+    ],
+    [
+     "car door handle",
+     0.434
+    ],
+    [
+     "door knob turn",
+     0.428
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-unlock-347240.mp3",
+   "label": "phone unlock",
+   "name": "unlock smarphone.wav",
+   "id": 347240,
+   "score": 0.302,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.4
+    ],
+    [
+     "door knob turn",
+     0.355
+    ],
+    [
+     "door handle",
+     0.31
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-unlock-440919.mp3",
+   "label": "phone unlock",
+   "name": "Opening The Front Door",
+   "id": 440919,
+   "score": 0.25,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.44
+    ],
+    [
+     "door knob turn",
+     0.417
+    ],
+    [
+     "window latch",
+     0.413
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-flashlight-click-704392.mp3",
+   "label": "phone flashlight click",
+   "name": "Click.wav",
+   "id": 704392,
+   "score": 0.376,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "flashlight click",
+     0.431
+    ],
+    [
+     "phone flashlight click",
+     0.376
+    ],
+    [
+     "twig snap",
+     0.336
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-dial-178817.mp3",
+   "label": "phone dial",
+   "name": "DTMF_dial.mp3",
+   "id": 178817,
+   "score": 0.315,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.423
+    ],
+    [
+     "phone button click",
+     0.338
+    ],
+    [
+     "a video game sound effect",
+     0.315
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-dial-556499.mp3",
+   "label": "phone dial",
+   "name": "Rotary Phone Ring loopable",
+   "id": 556499,
+   "score": 0.399,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "phone ringing call",
+     0.537
+    ],
+    [
+     "phone dial tone",
+     0.475
+    ],
+    [
+     "phone dial",
+     0.399
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-dial-178820.mp3",
+   "label": "phone dial",
+   "name": "busy signal_us.mp3",
+   "id": 178820,
+   "score": 0.311,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.483
+    ],
+    [
+     "a video game sound effect",
+     0.471
+    ],
+    [
+     "phone dial tone",
+     0.407
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-ringing-call-60901.mp3",
+   "label": "phone ringing call",
+   "name": "phone.wav",
+   "id": 60901,
+   "score": 0.395,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.41
+    ],
+    [
+     "phone ringing call",
+     0.395
+    ],
+    [
+     "message sent sound",
+     0.35
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-ringing-call-50699.mp3",
+   "label": "phone ringing call",
+   "name": "Cell Phone Interference Noise 1.wav",
+   "id": 50699,
+   "score": 0.17,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.248
+    ],
+    [
+     "seatbelt unbuckle",
+     0.235
+    ],
+    [
+     "backpack zipper",
+     0.232
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-ringing-call-164690.mp3",
+   "label": "phone ringing call",
+   "name": "Phone_ring.wav",
+   "id": 164690,
+   "score": 0.502,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone ringing call",
+     0.502
+    ],
+    [
+     "phone dial tone",
+     0.443
+    ],
+    [
+     "phone dial",
+     0.394
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-tap-640365.mp3",
+   "label": "phone tap",
+   "name": "iPhone text type keypress keyboard",
+   "id": 640365,
+   "score": 0.181,
+   "rank": 28,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.466
+    ],
+    [
+     "tile drop",
+     0.354
+    ],
+    [
+     "a video game sound effect",
+     0.325
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "hip hop beat loop",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-tap-469297.mp3",
+   "label": "phone tap",
+   "name": "PhoneTaps.wav",
+   "id": 469297,
+   "score": 0.254,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.382
+    ],
+    [
+     "phone button click",
+     0.364
+    ],
+    [
+     "seatbelt unbuckle",
+     0.349
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-tap-444683.mp3",
+   "label": "phone tap",
+   "name": "Smart Phone Click",
+   "id": 444683,
+   "score": 0.127,
+   "rank": 35,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.493
+    ],
+    [
+     "seatbelt unbuckle",
+     0.478
+    ],
+    [
+     "door knob turn",
+     0.445
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/cough-smoke-368380.mp3",
+   "label": "cough smoke",
+   "name": "Cigarette girl",
+   "id": 368380,
+   "score": 0.478,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.565
+    ],
+    [
+     "cough smoke",
+     0.478
+    ],
+    [
+     "mug break",
+     0.286
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cough-smoke-459607.mp3",
+   "label": "cough smoke",
+   "name": "cough.m4a",
+   "id": 459607,
+   "score": 0.521,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.626
+    ],
+    [
+     "cough smoke",
+     0.521
+    ],
+    [
+     "gasp",
+     0.268
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cough-smoke-484026.mp3",
+   "label": "cough smoke",
+   "name": "Person Coughing 1_1",
+   "id": 484026,
+   "score": 0.39,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.49
+    ],
+    [
+     "gasp",
+     0.46
+    ],
+    [
+     "cough smoke",
+     0.39
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cough-561013.mp3",
+   "label": "cough",
+   "name": "Polite coughing",
+   "id": 561013,
+   "score": 0.656,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.656
+    ],
+    [
+     "cough smoke",
+     0.547
+    ],
+    [
+     "gasp",
+     0.429
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cough-566006.mp3",
+   "label": "cough",
+   "name": "cough.mp3",
+   "id": 566006,
+   "score": 0.692,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.692
+    ],
+    [
+     "cough smoke",
+     0.571
+    ],
+    [
+     "gasp",
+     0.334
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cough-360460.mp3",
+   "label": "cough",
+   "name": "Coughing.mp3",
+   "id": 360460,
+   "score": 0.729,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "cough",
+     0.729
+    ],
+    [
+     "cough smoke",
+     0.594
+    ],
+    [
+     "gasp",
+     0.362
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/heavy-breathing-scared-508390.mp3",
+   "label": "heavy breathing scared",
+   "name": "HeavyBreathing.m4a",
+   "id": 508390,
+   "score": 0.493,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "breath heavy",
+     0.56
+    ],
+    [
+     "breathing panic",
+     0.545
+    ],
+    [
+     "gasp",
+     0.508
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/heartbeat-332819.mp3",
+   "label": "heartbeat",
+   "name": "heartbeat-80bpm-limited.wav",
+   "id": 332819,
+   "score": 0.613,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "heartbeat",
+     0.613
+    ],
+    [
+     "hip hop beat loop",
+     0.432
+    ],
+    [
+     "body thud floor",
+     0.351
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/heartbeat-493132.mp3",
+   "label": "heartbeat",
+   "name": "Simple heartbeat",
+   "id": 493132,
+   "score": 0.657,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "heartbeat",
+     0.657
+    ],
+    [
+     "body thud floor",
+     0.455
+    ],
+    [
+     "hip hop beat loop",
+     0.434
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/heartbeat-232481.mp3",
+   "label": "heartbeat",
+   "name": "RWHeart.wav",
+   "id": 232481,
+   "score": 0.27,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "fire burst ignite",
+     0.361
+    ],
+    [
+     "fire whoosh",
+     0.345
+    ],
+    [
+     "seatbelt unbuckle",
+     0.335
+    ]
+   ],
+   "beaten_by_flags": [
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fire-truck-siren-658724.mp3",
+   "label": "fire truck siren",
+   "name": "Sirens.wav",
+   "id": 658724,
+   "score": 0.483,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire truck siren",
+     0.483
+    ],
+    [
+     "fire alarm building",
+     0.455
+    ],
+    [
+     "emergency whistle",
+     0.389
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-truck-siren-315758.mp3",
+   "label": "fire truck siren",
+   "name": "Fire Truck Siren",
+   "id": 315758,
+   "score": 0.531,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire truck siren",
+     0.531
+    ],
+    [
+     "fire alarm building",
+     0.485
+    ],
+    [
+     "emergency whistle",
+     0.389
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-truck-siren-465700.mp3",
+   "label": "fire truck siren",
+   "name": "German fire engine",
+   "id": 465700,
+   "score": 0.498,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "fire truck siren",
+     0.498
+    ],
+    [
+     "fire alarm building",
+     0.412
+    ],
+    [
+     "emergency whistle",
+     0.368
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/siren-distant-208714.mp3",
+   "label": "siren distant",
+   "name": "ship horn.wav",
+   "id": 208714,
+   "score": 0.178,
+   "rank": 17,
+   "of": 196,
+   "top3": [
+    [
+     "search party",
+     0.305
+    ],
+    [
+     "car horn",
+     0.303
+    ],
+    [
+     "calling out name",
+     0.282
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/siren-distant-320789.mp3",
+   "label": "siren distant",
+   "name": "horn 01",
+   "id": 320789,
+   "score": 0.178,
+   "rank": 38,
+   "of": 196,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.48
+    ],
+    [
+     "power down",
+     0.37
+    ],
+    [
+     "suspense swell",
+     0.332
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music",
+    "an explosion",
+    "electronic glitch noise",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/siren-distant-469363.mp3",
+   "label": "siren distant",
+   "name": "Distant Ambulance Siren",
+   "id": 469363,
+   "score": 0.356,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "fire alarm building",
+     0.466
+    ],
+    [
+     "fire truck siren",
+     0.413
+    ],
+    [
+     "fire alarm chirp",
+     0.379
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-thud-floor-447922.mp3",
+   "label": "body thud floor",
+   "name": "Thud / Falling on wooden floor / Snapping, breaking neck",
+   "id": 447922,
+   "score": 0.263,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.5
+    ],
+    [
+     "body fall ground",
+     0.449
+    ],
+    [
+     "backpack drop ground",
+     0.362
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/footsteps-wooden-floor-bare-119871.mp3",
+   "label": "footsteps wooden floor bare",
+   "name": "footsteps_wood.aif",
+   "id": 119871,
+   "score": 0.216,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.299
+    ],
+    [
+     "office chair rolling",
+     0.227
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.216
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-wooden-floor-bare-864782.mp3",
+   "label": "footsteps wooden floor bare",
+   "name": "Walking In Socks",
+   "id": 864782,
+   "score": 0.507,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body thud floor",
+     0.526
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.507
+    ],
+    [
+     "sit down ground",
+     0.498
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-impact-754422.mp3",
+   "label": "cinematic impact",
+   "name": "DSGNImpt_Deep Cinematic Impact 3_ZAZZ",
+   "id": 754422,
+   "score": 0.572,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic impact boom",
+     0.662
+    ],
+    [
+     "cinematic boom",
+     0.644
+    ],
+    [
+     "cinematic hit dark",
+     0.582
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-impact-511876.mp3",
+   "label": "cinematic impact",
+   "name": "Riser Hit sfx 024.wav",
+   "id": 511876,
+   "score": 0.358,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic hit dark",
+     0.38
+    ],
+    [
+     "cinematic impact boom",
+     0.367
+    ],
+    [
+     "cinematic impact",
+     0.358
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-impact-755054.mp3",
+   "label": "cinematic impact",
+   "name": "Sound Design Elements Impact SFX PS 017",
+   "id": 755054,
+   "score": 0.378,
+   "rank": 15,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.588
+    ],
+    [
+     "body fall thud",
+     0.535
+    ],
+    [
+     "ceramic break",
+     0.502
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/cinematic-boom-757897.mp3",
+   "label": "cinematic boom",
+   "name": "Riser Hit sfx 108",
+   "id": 757897,
+   "score": 0.493,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.561
+    ],
+    [
+     "car impact metal crunch",
+     0.516
+    ],
+    [
+     "cinematic impact boom",
+     0.494
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-transition-683185.mp3",
+   "label": "whoosh transition",
+   "name": "Power Up",
+   "id": 683185,
+   "score": 0.1,
+   "rank": 27,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.404
+    ],
+    [
+     "a video game sound effect",
+     0.35
+    ],
+    [
+     "message sent",
+     0.33
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whoosh-transition-475893.mp3",
+   "label": "whoosh transition",
+   "name": "ESE - WHOOSH - EPIC - Sword Smith.wav",
+   "id": 475893,
+   "score": 0.323,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic hit dark",
+     0.445
+    ],
+    [
+     "cinematic impact",
+     0.44
+    ],
+    [
+     "cinematic impact boom",
+     0.376
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/riser-tension-648614.mp3",
+   "label": "riser tension",
+   "name": "Cinematic Woosh SFX-009.wav",
+   "id": 648614,
+   "score": 0.321,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "whoosh transition",
+     0.405
+    ],
+    [
+     "flashover",
+     0.392
+    ],
+    [
+     "cinematic hit dark",
+     0.367
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/riser-tension-822419.mp3",
+   "label": "riser tension",
+   "name": "Riser Hit sfx 119",
+   "id": 822419,
+   "score": 0.411,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic hit dark",
+     0.458
+    ],
+    [
+     "riser tension",
+     0.411
+    ],
+    [
+     "suspense swell",
+     0.36
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/sub-drop-361592.mp3",
+   "label": "sub drop",
+   "name": "Explosion drop.mp3",
+   "id": 361592,
+   "score": 0.551,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "sub drop",
+     0.551
+    ],
+    [
+     "cinematic impact boom",
+     0.511
+    ],
+    [
+     "cinematic boom",
+     0.504
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/sub-drop-475005.mp3",
+   "label": "sub drop",
+   "name": "Synth Bass Drop Impact",
+   "id": 475005,
+   "score": 0.57,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "sub drop",
+     0.57
+    ],
+    [
+     "cinematic impact boom",
+     0.525
+    ],
+    [
+     "cinematic boom",
+     0.498
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/sub-drop-674303.mp3",
+   "label": "sub drop",
+   "name": "Drop That Sub SFX",
+   "id": 674303,
+   "score": 0.459,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.504
+    ],
+    [
+     "sub drop",
+     0.459
+    ],
+    [
+     "power down",
+     0.357
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/room-tone-night-house-656629.mp3",
+   "label": "room tone night house",
+   "name": "Room tone, house, night.",
+   "id": 656629,
+   "score": 0.491,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "room tone night house",
+     0.491
+    ],
+    [
+     "office room tone",
+     0.445
+    ],
+    [
+     "bed sheets rustle",
+     0.421
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/clock-tick-398275.mp3",
+   "label": "clock tick",
+   "name": "Clock Tick",
+   "id": 398275,
+   "score": 0.397,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "clock ticking",
+     0.397
+    ],
+    [
+     "clock tick",
+     0.397
+    ],
+    [
+     "wall clock ticking",
+     0.387
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/clock-tick-321582.mp3",
+   "label": "clock tick",
+   "name": "clock ticking",
+   "id": 321582,
+   "score": 0.453,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.472
+    ],
+    [
+     "clock tick",
+     0.453
+    ],
+    [
+     "wall clock ticking",
+     0.442
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/clock-tick-125320.mp3",
+   "label": "clock tick",
+   "name": "Clock Wind.wav",
+   "id": 125320,
+   "score": 0.238,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.277
+    ],
+    [
+     "clock ticking",
+     0.253
+    ],
+    [
+     "metal creak stress",
+     0.252
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wall-clock-ticking-212181.mp3",
+   "label": "wall clock ticking",
+   "name": "Loopable Ticking Clock",
+   "id": 212181,
+   "score": 0.465,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "wall clock ticking",
+     0.465
+    ],
+    [
+     "car door handle",
+     0.449
+    ],
+    [
+     "clock ticking",
+     0.43
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wall-clock-ticking-534094.mp3",
+   "label": "wall clock ticking",
+   "name": "clock-tick-01.flac",
+   "id": 534094,
+   "score": 0.419,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.421
+    ],
+    [
+     "wall clock ticking",
+     0.419
+    ],
+    [
+     "clock tick",
+     0.417
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/wall-clock-ticking-339069.mp3",
+   "label": "wall clock ticking",
+   "name": "Wall clock [loop]",
+   "id": 339069,
+   "score": 0.481,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.508
+    ],
+    [
+     "wall clock ticking",
+     0.481
+    ],
+    [
+     "clock tick",
+     0.479
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/big-splash-water-442773.mp3",
+   "label": "big splash water",
+   "name": "Big Water Splash",
+   "id": 442773,
+   "score": 0.561,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.58
+    ],
+    [
+     "big splash water",
+     0.561
+    ],
+    [
+     "body fall ground",
+     0.462
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/big-splash-water-469608.mp3",
+   "label": "big splash water",
+   "name": "Watersplash",
+   "id": 469608,
+   "score": 0.642,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.659
+    ],
+    [
+     "big splash water",
+     0.642
+    ],
+    [
+     "body fall ground",
+     0.473
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/big-splash-water-316744.mp3",
+   "label": "big splash water",
+   "name": "Big Splash.wav",
+   "id": 316744,
+   "score": 0.557,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.611
+    ],
+    [
+     "big splash water",
+     0.557
+    ],
+    [
+     "body fall ground",
+     0.506
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/big-splash-water-676380.mp3",
+   "label": "big splash water",
+   "name": "Va\u0306ng Nu\u031bo\u031b\u0301c - Lo\u031b\u0301n Tie\u0302\u0301ng - \u0110o\u031bn K\u00eanh",
+   "id": 676380,
+   "score": 0.611,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "big splash water",
+     0.611
+    ],
+    [
+     "body splash water",
+     0.598
+    ],
+    [
+     "body fall ground",
+     0.476
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-splash-water-67882.mp3",
+   "label": "body splash water",
+   "name": "dive_mixdown.wav",
+   "id": 67882,
+   "score": 0.409,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "big splash water",
+     0.495
+    ],
+    [
+     "cinematic boom",
+     0.485
+    ],
+    [
+     "muffled underwater",
+     0.48
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/body-splash-water-637823.mp3",
+   "label": "body splash water",
+   "name": "splash body dive into water pool.flac",
+   "id": 637823,
+   "score": 0.677,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.677
+    ],
+    [
+     "big splash water",
+     0.573
+    ],
+    [
+     "swimming",
+     0.507
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-splash-water-482953.mp3",
+   "label": "body splash water",
+   "name": "splash_1.wav",
+   "id": 482953,
+   "score": 0.672,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.672
+    ],
+    [
+     "big splash water",
+     0.602
+    ],
+    [
+     "swimming",
+     0.483
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/swimming-585744.mp3",
+   "label": "swimming",
+   "name": "Foley_Natural_Water_Jump_Mono.wav",
+   "id": 585744,
+   "score": 0.531,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.64
+    ],
+    [
+     "big splash water",
+     0.587
+    ],
+    [
+     "swimming",
+     0.531
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/swimming-530150.mp3",
+   "label": "swimming",
+   "name": "POOL SPLASH 2",
+   "id": 530150,
+   "score": 0.539,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.637
+    ],
+    [
+     "swimming",
+     0.539
+    ],
+    [
+     "big splash water",
+     0.517
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/swimming-445353.mp3",
+   "label": "swimming",
+   "name": "Vibrations 02",
+   "id": 445353,
+   "score": -0.056,
+   "rank": 187,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.575
+    ],
+    [
+     "sub drop",
+     0.4
+    ],
+    [
+     "phone vibrate",
+     0.366
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "an explosion",
+    "a gunshot",
+    "hip hop beat loop",
+    "music",
+    "silence",
+    "white noise static",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/swimming-445244.mp3",
+   "label": "swimming",
+   "name": "Vibrations 01",
+   "id": 445244,
+   "score": -0.033,
+   "rank": 176,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.574
+    ],
+    [
+     "sub drop",
+     0.417
+    ],
+    [
+     "heartbeat",
+     0.408
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "hip hop beat loop",
+    "an explosion",
+    "a gunshot",
+    "music",
+    "silence",
+    "white noise static",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gasp-surfacing-water-169931.mp3",
+   "label": "gasp surfacing water",
+   "name": "Gasp Inhale",
+   "id": 169931,
+   "score": 0.215,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "breath heavy",
+     0.602
+    ],
+    [
+     "breathing panic",
+     0.526
+    ],
+    [
+     "gasp",
+     0.514
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/water-rushing-flooding-530167.mp3",
+   "label": "water rushing flooding",
+   "name": "Underwater Beneath Waterfall or Rain (Loopable).wav",
+   "id": 530167,
+   "score": 0.372,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "underwater ambience",
+     0.463
+    ],
+    [
+     "muffled underwater",
+     0.442
+    ],
+    [
+     "underwater bubbles",
+     0.434
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/water-rushing-flooding-661211.mp3",
+   "label": "water rushing flooding",
+   "name": "THE ABERFAN NIGHTMARE.wav",
+   "id": 661211,
+   "score": -0.017,
+   "rank": 112,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.367
+    ],
+    [
+     "earthquake",
+     0.362
+    ],
+    [
+     "metal creak stress",
+     0.332
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a video game sound effect",
+    "hip hop beat loop",
+    "a gunshot",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/water-rushing-flooding-530168.mp3",
+   "label": "water rushing flooding",
+   "name": "Rapidly Flowing Water (loopable).wav",
+   "id": 530168,
+   "score": 0.419,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.526
+    ],
+    [
+     "waterfall close",
+     0.494
+    ],
+    [
+     "waterfall",
+     0.441
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/underwater-ambience-504641.mp3",
+   "label": "underwater ambience",
+   "name": "Underwater Ambience",
+   "id": 504641,
+   "score": 0.585,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater ambience",
+     0.585
+    ],
+    [
+     "underwater bubbles",
+     0.49
+    ],
+    [
+     "muffled underwater",
+     0.464
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-ambience-567347.mp3",
+   "label": "underwater ambience",
+   "name": "Underwater ambience.wav",
+   "id": 567347,
+   "score": 0.609,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater ambience",
+     0.609
+    ],
+    [
+     "underwater bubbles",
+     0.545
+    ],
+    [
+     "muffled underwater",
+     0.498
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-ambience-673463.mp3",
+   "label": "underwater ambience",
+   "name": "Whale Sound made out of door creaking",
+   "id": 673463,
+   "score": 0.304,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "eerie atmosphere",
+     0.423
+    ],
+    [
+     "metal groan",
+     0.418
+    ],
+    [
+     "dark ambient drone",
+     0.414
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/underwater-ambience-482116.mp3",
+   "label": "underwater ambience",
+   "name": "Ambiance_Underwater_Stereo.wav",
+   "id": 482116,
+   "score": 0.477,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.518
+    ],
+    [
+     "fire roar",
+     0.499
+    ],
+    [
+     "underwater ambience",
+     0.477
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-bubbles-539823.mp3",
+   "label": "underwater bubbles",
+   "name": "Bubbles 001.wav",
+   "id": 539823,
+   "score": 0.585,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater bubbles",
+     0.585
+    ],
+    [
+     "underwater ambience",
+     0.315
+    ],
+    [
+     "muffled underwater",
+     0.287
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-bubbles-539819.mp3",
+   "label": "underwater bubbles",
+   "name": "Bubbles 004.wav",
+   "id": 539819,
+   "score": 0.598,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater bubbles",
+     0.598
+    ],
+    [
+     "underwater ambience",
+     0.314
+    ],
+    [
+     "muffled underwater",
+     0.292
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-bubbles-539822.mp3",
+   "label": "underwater bubbles",
+   "name": "Bubbles 002.wav",
+   "id": 539822,
+   "score": 0.613,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater bubbles",
+     0.613
+    ],
+    [
+     "underwater ambience",
+     0.34
+    ],
+    [
+     "muffled underwater",
+     0.305
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/underwater-bubbles-539820.mp3",
+   "label": "underwater bubbles",
+   "name": "Bubbles 003.wav",
+   "id": 539820,
+   "score": 0.58,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "underwater bubbles",
+     0.58
+    ],
+    [
+     "underwater ambience",
+     0.323
+    ],
+    [
+     "muffled underwater",
+     0.3
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/muffled-underwater-448460.mp3",
+   "label": "muffled underwater",
+   "name": "Underwater White Noise.wav",
+   "id": 448460,
+   "score": 0.355,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.512
+    ],
+    [
+     "muffled underwater",
+     0.355
+    ],
+    [
+     "power down",
+     0.323
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/muffled-underwater-159402.mp3",
+   "label": "muffled underwater",
+   "name": "OverheadExplosion.wav",
+   "id": 159402,
+   "score": 0.249,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.435
+    ],
+    [
+     "deep sub rumble",
+     0.376
+    ],
+    [
+     "message sent sound",
+     0.346
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/muffled-underwater-575314.mp3",
+   "label": "muffled underwater",
+   "name": "underwater roar.wav",
+   "id": 575314,
+   "score": 0.28,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.52
+    ],
+    [
+     "low drone pad",
+     0.431
+    ],
+    [
+     "dark ambient drone",
+     0.396
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/river-night-ambience-734642.mp3",
+   "label": "river night ambience",
+   "name": "Night crickets",
+   "id": 734642,
+   "score": 0.444,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.477
+    ],
+    [
+     "katydids night",
+     0.473
+    ],
+    [
+     "night insects forest",
+     0.469
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/river-night-ambience-212146.mp3",
+   "label": "river night ambience",
+   "name": "120307_ManhattanWide01.wav",
+   "id": 212146,
+   "score": 0.449,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "water lapping",
+     0.48
+    ],
+    [
+     "river night ambience",
+     0.449
+    ],
+    [
+     "underwater ambience",
+     0.42
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/river-night-ambience-212145.mp3",
+   "label": "river night ambience",
+   "name": "120307_ManhattanWide02.wav",
+   "id": 212145,
+   "score": 0.483,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "water lapping",
+     0.507
+    ],
+    [
+     "river night ambience",
+     0.483
+    ],
+    [
+     "underwater ambience",
+     0.464
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/water-lapping-212143.mp3",
+   "label": "water lapping",
+   "name": "SPLASH (by blaukreuz)",
+   "id": 212143,
+   "score": 0.215,
+   "rank": 47,
+   "of": 196,
+   "top3": [
+    [
+     "big splash water",
+     0.606
+    ],
+    [
+     "body splash water",
+     0.602
+    ],
+    [
+     "body fall ground",
+     0.505
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/water-lapping-528067.mp3",
+   "label": "water lapping",
+   "name": "Water lapping on lake Pukaki,South Island,New Zealand.mp3",
+   "id": 528067,
+   "score": 0.463,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "swimming",
+     0.471
+    ],
+    [
+     "water lapping",
+     0.463
+    ],
+    [
+     "creek stream close",
+     0.396
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/water-lapping-376796.mp3",
+   "label": "water lapping",
+   "name": "Gentle Waves - Quiet Beach 2",
+   "id": 376796,
+   "score": 0.49,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "water lapping",
+     0.49
+    ],
+    [
+     "swimming",
+     0.413
+    ],
+    [
+     "underwater ambience",
+     0.321
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/city-night-distant-traffic-761486.mp3",
+   "label": "city night distant traffic",
+   "name": "Background room tone with muffled music and bass",
+   "id": 761486,
+   "score": 0.299,
+   "rank": 16,
+   "of": 196,
+   "top3": [
+    [
+     "room tone night house",
+     0.472
+    ],
+    [
+     "house settling creak",
+     0.46
+    ],
+    [
+     "office room tone",
+     0.44
+    ]
+   ],
+   "beaten_by_flags": [
+    "silence"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/city-night-distant-traffic-513527.mp3",
+   "label": "city night distant traffic",
+   "name": "TRUCK_BACKING_UP_04_14_2020_010.wav",
+   "id": 513527,
+   "score": 0.023,
+   "rank": 78,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.385
+    ],
+    [
+     "fire alarm building",
+     0.349
+    ],
+    [
+     "smoke alarm",
+     0.333
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "white noise static",
+    "hip hop beat loop",
+    "a video game sound effect",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/city-night-distant-traffic-513530.mp3",
+   "label": "city night distant traffic",
+   "name": "TRUCK_RAMP_04_14_2020_011.wav",
+   "id": 513530,
+   "score": 0.044,
+   "rank": 67,
+   "of": 196,
+   "top3": [
+    [
+     "search party",
+     0.32
+    ],
+    [
+     "fire alarm building",
+     0.256
+    ],
+    [
+     "tawny owl",
+     0.234
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static",
+    "hip hop beat loop",
+    "music",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-door-open-242815.mp3",
+   "label": "car door open",
+   "name": "car door opening and closing 002.WAV",
+   "id": 242815,
+   "score": 0.432,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.545
+    ],
+    [
+     "door close bedroom",
+     0.442
+    ],
+    [
+     "car door open",
+     0.432
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-open-629322.mp3",
+   "label": "car door open",
+   "name": "car door open from inside with bell.wav",
+   "id": 629322,
+   "score": 0.413,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.517
+    ],
+    [
+     "car door handle",
+     0.493
+    ],
+    [
+     "car window electric motor",
+     0.428
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-open-123020.mp3",
+   "label": "car door open",
+   "name": "cardooropen_2.wav",
+   "id": 123020,
+   "score": 0.083,
+   "rank": 18,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.35
+    ],
+    [
+     "sit down ground",
+     0.294
+    ],
+    [
+     "body fall thud",
+     0.277
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-door-handle-50697.mp3",
+   "label": "car door handle",
+   "name": "Car Door Handle.wav",
+   "id": 50697,
+   "score": 0.559,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.559
+    ],
+    [
+     "door knob turn",
+     0.448
+    ],
+    [
+     "door handle",
+     0.409
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-handle-50698.mp3",
+   "label": "car door handle",
+   "name": "Car Door Porter Closing Muffled.wav",
+   "id": 50698,
+   "score": 0.486,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car door handle",
+     0.486
+    ],
+    [
+     "body fall thud",
+     0.464
+    ],
+    [
+     "door slam",
+     0.457
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-handle-322922.mp3",
+   "label": "car door handle",
+   "name": "Opening car hatchback door inside garage (2003 Subaru Forester)",
+   "id": 322922,
+   "score": 0.347,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "power window",
+     0.351
+    ],
+    [
+     "car window electric motor",
+     0.351
+    ],
+    [
+     "car door handle",
+     0.347
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-creak-86230.mp3",
+   "label": "car door creak",
+   "name": "Car_Door-Shut_Creak_PlymouthAcclaim_Bulky.aif",
+   "id": 86230,
+   "score": 0.218,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "door close bedroom",
+     0.423
+    ],
+    [
+     "car door handle",
+     0.411
+    ],
+    [
+     "car door open",
+     0.346
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-door-creak-508279.mp3",
+   "label": "car door creak",
+   "name": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav",
+   "id": 508279,
+   "score": 0.179,
+   "rank": 12,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.287
+    ],
+    [
+     "car door open",
+     0.255
+    ],
+    [
+     "building creak",
+     0.244
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-door-creak-214872.mp3",
+   "label": "car door creak",
+   "name": "The Big Squeak (2) The Door/open",
+   "id": 214872,
+   "score": 0.36,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.376
+    ],
+    [
+     "car door creak",
+     0.36
+    ],
+    [
+     "wood creak house",
+     0.34
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/seatbelt-unbuckle-384406.mp3",
+   "label": "seatbelt unbuckle",
+   "name": "Seat belt unbuckle & buckling",
+   "id": 384406,
+   "score": 0.456,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.456
+    ],
+    [
+     "car door handle",
+     0.384
+    ],
+    [
+     "car window electric motor",
+     0.345
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/power-window-369057.mp3",
+   "label": "power window",
+   "name": "car_window_open.wav",
+   "id": 369057,
+   "score": 0.362,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "car window electric motor",
+     0.538
+    ],
+    [
+     "car door handle",
+     0.412
+    ],
+    [
+     "car door open",
+     0.403
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/power-window-127909.mp3",
+   "label": "power window",
+   "name": "-Hero_of_the_Winds-_Power Scale.wav",
+   "id": 127909,
+   "score": 0.083,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "music",
+     0.271
+    ],
+    [
+     "a video game sound effect",
+     0.22
+    ],
+    [
+     "hip hop beat loop",
+     0.127
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/power-window-369060.mp3",
+   "label": "power window",
+   "name": "car_window_close.wav",
+   "id": 369060,
+   "score": 0.355,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "car window electric motor",
+     0.571
+    ],
+    [
+     "seatbelt unbuckle",
+     0.406
+    ],
+    [
+     "car door handle",
+     0.402
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-window-electric-motor-50899.mp3",
+   "label": "car window electric motor",
+   "name": "Car Keys Electrical Window Opening Switches.wav",
+   "id": 50899,
+   "score": 0.359,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.401
+    ],
+    [
+     "car door handle",
+     0.365
+    ],
+    [
+     "car window electric motor",
+     0.359
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-window-electric-motor-818301.mp3",
+   "label": "car window electric motor",
+   "name": "Car Windows Down, Up",
+   "id": 818301,
+   "score": 0.604,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car window electric motor",
+     0.604
+    ],
+    [
+     "power window",
+     0.448
+    ],
+    [
+     "car door handle",
+     0.421
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-tire-screech-104026.mp3",
+   "label": "car tire screech",
+   "name": "Tires Squeaking.aif",
+   "id": 104026,
+   "score": 0.592,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car tire screech",
+     0.592
+    ],
+    [
+     "wood creak house",
+     0.37
+    ],
+    [
+     "emergency whistle",
+     0.336
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-tire-screech-76804.mp3",
+   "label": "car tire screech",
+   "name": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
+   "id": 76804,
+   "score": 0.462,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car tire screech",
+     0.462
+    ],
+    [
+     "car impact metal crunch",
+     0.281
+    ],
+    [
+     "fire alarm building",
+     0.242
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-tire-screech-71741.mp3",
+   "label": "car tire screech",
+   "name": "Nissan Maxima handbrake turn (04-25-2009).wav",
+   "id": 71741,
+   "score": 0.453,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car tire screech",
+     0.453
+    ],
+    [
+     "windshield crack",
+     0.261
+    ],
+    [
+     "car impact metal crunch",
+     0.24
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-impact-metal-crunch-726486.mp3",
+   "label": "car impact metal crunch",
+   "name": "Impact on metal",
+   "id": 726486,
+   "score": 0.411,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.411
+    ],
+    [
+     "plastic crash",
+     0.334
+    ],
+    [
+     "a video game sound effect",
+     0.32
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-impact-metal-crunch-874341.mp3",
+   "label": "car impact metal crunch",
+   "name": "Making Fun of Gen AI Coding Sound Effects",
+   "id": 874341,
+   "score": 0.066,
+   "rank": 65,
+   "of": 196,
+   "top3": [
+    [
+     "power down",
+     0.384
+    ],
+    [
+     "trip fall",
+     0.372
+    ],
+    [
+     "riser tension",
+     0.319
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise",
+    "an explosion",
+    "a gunshot",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-engine-idle-stop-369054.mp3",
+   "label": "car engine idle stop",
+   "name": "car_idle_ext_loop.wav",
+   "id": 369054,
+   "score": 0.37,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car engine idle stop",
+     0.37
+    ],
+    [
+     "car window electric motor",
+     0.32
+    ],
+    [
+     "power window",
+     0.268
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-engine-idle-stop-839043.mp3",
+   "label": "car engine idle stop",
+   "name": "car_idle_engineoff_windy",
+   "id": 839043,
+   "score": 0.039,
+   "rank": 108,
+   "of": 196,
+   "top3": [
+    [
+     "house fire burning",
+     0.472
+    ],
+    [
+     "wood crackle burning",
+     0.459
+    ],
+    [
+     "fire crackling",
+     0.428
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "hip hop beat loop",
+    "white noise static",
+    "a video game sound effect",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/car-horn-457425.mp3",
+   "label": "car horn",
+   "name": "boedie_alfa_romeo_MiTo_honking_car_horn.wav",
+   "id": 457425,
+   "score": 0.541,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car horn",
+     0.541
+    ],
+    [
+     "fire alarm chirp",
+     0.377
+    ],
+    [
+     "smoke alarm",
+     0.349
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-horn-569613.mp3",
+   "label": "car horn",
+   "name": "Car Horn_Irritated driver stuck in traffic.wav",
+   "id": 569613,
+   "score": 0.501,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car horn",
+     0.501
+    ],
+    [
+     "fire alarm chirp",
+     0.353
+    ],
+    [
+     "car door handle",
+     0.346
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-horn-436587.mp3",
+   "label": "car horn",
+   "name": "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav",
+   "id": 436587,
+   "score": 0.372,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "car horn",
+     0.372
+    ],
+    [
+     "car tire screech",
+     0.235
+    ],
+    [
+     "hey shout male",
+     0.228
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/glass-crack-212698.mp3",
+   "label": "glass crack",
+   "name": "Breaking a glass bottle",
+   "id": 212698,
+   "score": 0.43,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "backpack drop ground",
+     0.577
+    ],
+    [
+     "glass break",
+     0.553
+    ],
+    [
+     "glass window shatter",
+     0.542
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-crack-418194.mp3",
+   "label": "glass crack",
+   "name": "Hard Glass Impact",
+   "id": 418194,
+   "score": 0.252,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.516
+    ],
+    [
+     "glass window shatter",
+     0.451
+    ],
+    [
+     "car impact metal crunch",
+     0.42
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-crack-329744.mp3",
+   "label": "glass crack",
+   "name": "Ice break",
+   "id": 329744,
+   "score": 0.237,
+   "rank": 12,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.528
+    ],
+    [
+     "house fire burning",
+     0.49
+    ],
+    [
+     "fire crackling",
+     0.473
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/windshield-crack-523230.mp3",
+   "label": "windshield crack",
+   "name": "Hard Swing 1",
+   "id": 523230,
+   "score": 0.097,
+   "rank": 48,
+   "of": 196,
+   "top3": [
+    [
+     "swish swoosh",
+     0.659
+    ],
+    [
+     "zoom whoosh",
+     0.603
+    ],
+    [
+     "whoosh transition",
+     0.592
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/windshield-crack-806423.mp3",
+   "label": "windshield crack",
+   "name": "Car windshield crack",
+   "id": 806423,
+   "score": 0.387,
+   "rank": 18,
+   "of": 196,
+   "top3": [
+    [
+     "backpack drop ground",
+     0.617
+    ],
+    [
+     "car impact metal crunch",
+     0.604
+    ],
+    [
+     "glass window shatter",
+     0.589
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/windshield-crack-652438.mp3",
+   "label": "windshield crack",
+   "name": "Body Cracking On Wind Sheild-.mp3",
+   "id": 652438,
+   "score": 0.17,
+   "rank": 34,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.483
+    ],
+    [
+     "mug break",
+     0.479
+    ],
+    [
+     "car impact metal crunch",
+     0.473
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-hammer-hit-784151.mp3",
+   "label": "glass hammer hit",
+   "name": "Glass break hammer",
+   "id": 784151,
+   "score": 0.298,
+   "rank": 13,
+   "of": 196,
+   "top3": [
+    [
+     "mug break",
+     0.617
+    ],
+    [
+     "glass break",
+     0.595
+    ],
+    [
+     "glass window shatter",
+     0.578
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-hammer-hit-862565.mp3",
+   "label": "glass hammer hit",
+   "name": "Phonk Car Crash Impact 1",
+   "id": 862565,
+   "score": 0.403,
+   "rank": 15,
+   "of": 196,
+   "top3": [
+    [
+     "glass window shatter",
+     0.631
+    ],
+    [
+     "car impact metal crunch",
+     0.594
+    ],
+    [
+     "glass break",
+     0.559
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/glass-hammer-hit-540450.mp3",
+   "label": "glass hammer hit",
+   "name": "Breaking Glass 1",
+   "id": 540450,
+   "score": 0.284,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "glass window shatter",
+     0.588
+    ],
+    [
+     "mug break",
+     0.581
+    ],
+    [
+     "glass break",
+     0.547
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/metal-creak-stress-172407.mp3",
+   "label": "metal creak stress",
+   "name": "Creaking Metal - With Metallic Reverb",
+   "id": 172407,
+   "score": 0.261,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.41
+    ],
+    [
+     "suspense swell",
+     0.302
+    ],
+    [
+     "breathing panic",
+     0.289
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/metal-creak-stress-508281.mp3",
+   "label": "metal creak stress",
+   "name": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav",
+   "id": 508281,
+   "score": 0.415,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.415
+    ],
+    [
+     "wood creak house",
+     0.404
+    ],
+    [
+     "house settling creak",
+     0.276
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/metal-groan-556714.mp3",
+   "label": "metal groan",
+   "name": "Bending Metal",
+   "id": 556714,
+   "score": 0.666,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.666
+    ],
+    [
+     "metal creak stress",
+     0.491
+    ],
+    [
+     "wood creak house",
+     0.38
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/metal-groan-496836.mp3",
+   "label": "metal groan",
+   "name": "Metallic Groan",
+   "id": 496836,
+   "score": 0.514,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.514
+    ],
+    [
+     "metal creak stress",
+     0.475
+    ],
+    [
+     "building creak",
+     0.4
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/metal-groan-483163.mp3",
+   "label": "metal groan",
+   "name": "Gate Creak.mp3",
+   "id": 483163,
+   "score": 0.376,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.505
+    ],
+    [
+     "car door creak",
+     0.449
+    ],
+    [
+     "house settling creak",
+     0.433
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-unlock-125384.mp3",
+   "label": "phone unlock",
+   "name": "Iphone.wav",
+   "id": 125384,
+   "score": 0.271,
+   "rank": 10,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.489
+    ],
+    [
+     "phone flashlight click",
+     0.429
+    ],
+    [
+     "flashlight click",
+     0.428
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-dial-tone-432313.mp3",
+   "label": "phone dial tone",
+   "name": "dialing numbers.wav",
+   "id": 432313,
+   "score": 0.475,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.475
+    ],
+    [
+     "phone dial",
+     0.39
+    ],
+    [
+     "phone button click",
+     0.37
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-dial-tone-475550.mp3",
+   "label": "phone dial tone",
+   "name": "Ring Back Tone",
+   "id": 475550,
+   "score": 0.562,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.562
+    ],
+    [
+     "phone ringing call",
+     0.424
+    ],
+    [
+     "message sent sound",
+     0.418
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-tap-screen-583554.mp3",
+   "label": "phone tap screen",
+   "name": "Notification Sound",
+   "id": 583554,
+   "score": 0.264,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.487
+    ],
+    [
+     "a video game sound effect",
+     0.473
+    ],
+    [
+     "message sent sound",
+     0.421
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-tap-screen-332713.mp3",
+   "label": "phone tap screen",
+   "name": "Tap.flac",
+   "id": 332713,
+   "score": 0.216,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.423
+    ],
+    [
+     "flashlight click",
+     0.379
+    ],
+    [
+     "phone flashlight click",
+     0.34
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/breathing-panic-844097.mp3",
+   "label": "breathing panic",
+   "name": "heavy_breathing_female",
+   "id": 844097,
+   "score": 0.569,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "breath heavy",
+     0.658
+    ],
+    [
+     "breathing panic",
+     0.569
+    ],
+    [
+     "gasp",
+     0.502
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/gasp-447460.mp3",
+   "label": "gasp",
+   "name": "yawning sound by a man",
+   "id": 447460,
+   "score": 0.473,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "gasp",
+     0.473
+    ],
+    [
+     "gasp surfacing water",
+     0.383
+    ],
+    [
+     "breathing panic",
+     0.33
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/gasp-541993.mp3",
+   "label": "gasp",
+   "name": "GASP_UI_Pop_1.wav",
+   "id": 541993,
+   "score": 0.05,
+   "rank": 119,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.426
+    ],
+    [
+     "whoosh transition",
+     0.396
+    ],
+    [
+     "tile drop",
+     0.394
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise",
+    "hip hop beat loop",
+    "music",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gasp-542042.mp3",
+   "label": "gasp",
+   "name": "GASP_UI_Alert_2.wav",
+   "id": 542042,
+   "score": 0.03,
+   "rank": 161,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.568
+    ],
+    [
+     "electronic glitch noise",
+     0.496
+    ],
+    [
+     "a video game sound effect",
+     0.471
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "a video game sound effect",
+    "hip hop beat loop",
+    "a gunshot",
+    "an explosion",
+    "music",
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/soft-click-ui-531510.mp3",
+   "label": "soft click ui",
+   "name": "Correct Blips",
+   "id": 531510,
+   "score": 0.267,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.562
+    ],
+    [
+     "message sent",
+     0.43
+    ],
+    [
+     "a video game sound effect",
+     0.399
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/soft-click-ui-531512.mp3",
+   "label": "soft click ui",
+   "name": "Positive Blip Effect",
+   "id": 531512,
+   "score": 0.254,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.592
+    ],
+    [
+     "message sent",
+     0.419
+    ],
+    [
+     "a video game sound effect",
+     0.414
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/soft-click-ui-528561.mp3",
+   "label": "soft click ui",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "score": 0.394,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.394
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "whistle",
+     0.187
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/subtle-tick-171697.mp3",
+   "label": "subtle tick",
+   "name": "Menu Selection Click",
+   "id": 171697,
+   "score": 0.102,
+   "rank": 26,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.46
+    ],
+    [
+     "flashlight click",
+     0.27
+    ],
+    [
+     "electronic glitch noise",
+     0.268
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/subtle-tick-268108.mp3",
+   "label": "subtle tick",
+   "name": "Button Tick",
+   "id": 268108,
+   "score": 0.057,
+   "rank": 62,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.445
+    ],
+    [
+     "hey shout male",
+     0.345
+    ],
+    [
+     "whoosh transition",
+     0.329
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "hip hop beat loop",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/subtle-tick-721514.mp3",
+   "label": "subtle tick",
+   "name": "Points_Tick2",
+   "id": 721514,
+   "score": 0.076,
+   "rank": 94,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.499
+    ],
+    [
+     "tile drop",
+     0.419
+    ],
+    [
+     "rock fall",
+     0.381
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/paper-flip-card-511699.mp3",
+   "label": "paper flip card",
+   "name": "document folder open-close #2.wav",
+   "id": 511699,
+   "score": 0.317,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.371
+    ],
+    [
+     "branch snap",
+     0.366
+    ],
+    [
+     "whoosh transition",
+     0.36
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/paper-flip-card-651514.mp3",
+   "label": "paper flip card",
+   "name": "paper",
+   "id": 651514,
+   "score": 0.084,
+   "rank": 37,
+   "of": 196,
+   "top3": [
+    [
+     "fire whoosh",
+     0.276
+    ],
+    [
+     "body fall thud",
+     0.272
+    ],
+    [
+     "body fall ground",
+     0.259
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/paper-flip-card-511639.mp3",
+   "label": "paper flip card",
+   "name": "document folder open-close.flac",
+   "id": 511639,
+   "score": 0.381,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "paper flip card",
+     0.381
+    ],
+    [
+     "body fall thud",
+     0.371
+    ],
+    [
+     "a video game sound effect",
+     0.367
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-soft-701104.mp3",
+   "label": "whoosh soft",
+   "name": "Whoosh stereo light (transition)",
+   "id": 701104,
+   "score": 0.101,
+   "rank": 41,
+   "of": 196,
+   "top3": [
+    [
+     "swish swoosh",
+     0.438
+    ],
+    [
+     "whoosh transition",
+     0.434
+    ],
+    [
+     "zoom whoosh",
+     0.419
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whoosh-soft-521044.mp3",
+   "label": "whoosh soft",
+   "name": "Whoosh_Simple_ER_SFX_1.wav",
+   "id": 521044,
+   "score": 0.4,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "whoosh transition",
+     0.549
+    ],
+    [
+     "zoom whoosh",
+     0.508
+    ],
+    [
+     "swish swoosh",
+     0.424
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-422495.mp3",
+   "label": "swish swoosh",
+   "name": "Swinging staff whoosh (low) 03.wav",
+   "id": 422495,
+   "score": 0.575,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "swish swoosh",
+     0.575
+    ],
+    [
+     "zoom whoosh",
+     0.488
+    ],
+    [
+     "whoosh transition",
+     0.391
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-321489.mp3",
+   "label": "swish swoosh",
+   "name": "Water Swish",
+   "id": 321489,
+   "score": -0.031,
+   "rank": 148,
+   "of": 196,
+   "top3": [
+    [
+     "body splash water",
+     0.406
+    ],
+    [
+     "swimming",
+     0.368
+    ],
+    [
+     "water lapping",
+     0.317
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect",
+    "an explosion",
+    "silence",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/swish-swoosh-393811.mp3",
+   "label": "swish swoosh",
+   "name": "Swish Single 4",
+   "id": 393811,
+   "score": 0.607,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "swish swoosh",
+     0.607
+    ],
+    [
+     "zoom whoosh",
+     0.588
+    ],
+    [
+     "whoosh transition",
+     0.54
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tape-whoosh-221083.mp3",
+   "label": "tape whoosh",
+   "name": "Alexthegr81_Punchy Snare_Evolution_2.wav",
+   "id": 221083,
+   "score": 0.009,
+   "rank": 172,
+   "of": 196,
+   "top3": [
+    [
+     "window open slide",
+     0.306
+    ],
+    [
+     "electronic glitch noise",
+     0.268
+    ],
+    [
+     "door slam",
+     0.245
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "a video game sound effect",
+    "a gunshot",
+    "white noise static",
+    "an explosion",
+    "silence",
+    "music",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/tape-whoosh-463756.mp3",
+   "label": "tape whoosh",
+   "name": "V40 001.wav",
+   "id": 463756,
+   "score": 0.184,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "swish swoosh",
+     0.194
+    ],
+    [
+     "tape whoosh",
+     0.184
+    ],
+    [
+     "whoosh transition",
+     0.135
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/light-switch-click-238290.mp3",
+   "label": "light switch click",
+   "name": "Light Switch",
+   "id": 238290,
+   "score": 0.278,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "flashlight click",
+     0.322
+    ],
+    [
+     "light switch click",
+     0.278
+    ],
+    [
+     "seatbelt unbuckle",
+     0.278
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/light-switch-click-326465.mp3",
+   "label": "light switch click",
+   "name": "Switch OWI.wav",
+   "id": 326465,
+   "score": 0.194,
+   "rank": 12,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.467
+    ],
+    [
+     "twig snap",
+     0.392
+    ],
+    [
+     "branch snap",
+     0.348
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/light-switch-click-557509.mp3",
+   "label": "light switch click",
+   "name": "Foley_Object_Flashlight_Small_SingleButton_Mono.wav",
+   "id": 557509,
+   "score": 0.205,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "soft click ui",
+     0.398
+    ],
+    [
+     "flashlight click",
+     0.356
+    ],
+    [
+     "phone flashlight click",
+     0.316
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/clock-ticking-759503.mp3",
+   "label": "clock ticking",
+   "name": "Tick Tock Echoing with Quarter Ticks",
+   "id": 759503,
+   "score": 0.208,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "metal creak stress",
+     0.427
+    ],
+    [
+     "animal running forest",
+     0.26
+    ],
+    [
+     "tape whoosh",
+     0.238
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/clock-ticking-132340.mp3",
+   "label": "clock ticking",
+   "name": "Old alarm clock (ticking and ringing)",
+   "id": 132340,
+   "score": 0.214,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "smoke alarm",
+     0.368
+    ],
+    [
+     "fire alarm building",
+     0.366
+    ],
+    [
+     "fire alarm chirp",
+     0.326
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/low-impact-boom-149966.mp3",
+   "label": "low impact boom",
+   "name": "Muffled Distant Explosion",
+   "id": 149966,
+   "score": 0.625,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic impact boom",
+     0.694
+    ],
+    [
+     "cinematic boom",
+     0.689
+    ],
+    [
+     "sub drop",
+     0.675
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/low-impact-boom-348243.mp3",
+   "label": "low impact boom",
+   "name": "PUNCH-BOXING-02.wav",
+   "id": 348243,
+   "score": 0.3,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.437
+    ],
+    [
+     "body thud floor",
+     0.388
+    ],
+    [
+     "body fall ground",
+     0.339
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/low-impact-boom-397596.mp3",
+   "label": "low impact boom",
+   "name": "Heavy Impacts",
+   "id": 397596,
+   "score": 0.126,
+   "rank": 33,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.498
+    ],
+    [
+     "body thud floor",
+     0.482
+    ],
+    [
+     "body fall thud",
+     0.475
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/backpack-drop-ground-494615.mp3",
+   "label": "backpack drop ground",
+   "name": "Bag Drops.aif",
+   "id": 494615,
+   "score": 0.493,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "backpack drop ground",
+     0.493
+    ],
+    [
+     "sit down ground",
+     0.479
+    ],
+    [
+     "body fall thud",
+     0.381
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/backpack-zipper-536234.mp3",
+   "label": "backpack zipper",
+   "name": "Zipper Regular Pull 01",
+   "id": 536234,
+   "score": 0.642,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "backpack zipper",
+     0.642
+    ],
+    [
+     "seatbelt unbuckle",
+     0.26
+    ],
+    [
+     "sit down ground",
+     0.163
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/backpack-zipper-519477.mp3",
+   "label": "backpack zipper",
+   "name": "Foley_Bag_Backpack_Zipper_Mono.wav",
+   "id": 519477,
+   "score": 0.72,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "backpack zipper",
+     0.72
+    ],
+    [
+     "sit down ground",
+     0.27
+    ],
+    [
+     "hey shout male",
+     0.265
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/backpack-zipper-469296.mp3",
+   "label": "backpack zipper",
+   "name": "zippering a backpack.WAV",
+   "id": 469296,
+   "score": 0.615,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "backpack zipper",
+     0.615
+    ],
+    [
+     "seatbelt unbuckle",
+     0.358
+    ],
+    [
+     "sit down ground",
+     0.234
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/rustling-dry-leaves-hands-867127.mp3",
+   "label": "rustling dry leaves hands",
+   "name": "Revolver Hojas Otonales - Shuffling Autumn Leaves",
+   "id": 867127,
+   "score": 0.335,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "fall leaves body",
+     0.514
+    ],
+    [
+     "bush rustle",
+     0.461
+    ],
+    [
+     "crumble",
+     0.395
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rain-jacket-movement-658410.mp3",
+   "label": "rain jacket movement",
+   "name": "Nylon Jacket or Raincoat",
+   "id": 658410,
+   "score": 0.177,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "blanket rustle",
+     0.386
+    ],
+    [
+     "sit down ground",
+     0.339
+    ],
+    [
+     "fabric drag floor",
+     0.337
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/katydids-night-245393.mp3",
+   "label": "katydids night",
+   "name": "SummerNighthawkandInsects19August2014.wav",
+   "id": 245393,
+   "score": 0.581,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.601
+    ],
+    [
+     "katydids night",
+     0.581
+    ],
+    [
+     "night insects forest",
+     0.575
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/katydids-night-222640.mp3",
+   "label": "katydids night",
+   "name": "Bugs at night Kauai.wav",
+   "id": 222640,
+   "score": 0.478,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "night insects forest",
+     0.565
+    ],
+    [
+     "katydids night",
+     0.478
+    ],
+    [
+     "night forest ambience",
+     0.476
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/katydids-night-829810.mp3",
+   "label": "katydids night",
+   "name": "crickets katydids cicadas insect sound at night",
+   "id": 829810,
+   "score": 0.335,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "crickets night",
+     0.417
+    ],
+    [
+     "night forest ambience",
+     0.348
+    ],
+    [
+     "night insects forest",
+     0.341
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-insects-forest-387092.mp3",
+   "label": "night insects forest",
+   "name": "Birds Chirping at Night",
+   "id": 387092,
+   "score": 0.568,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "river night ambience",
+     0.647
+    ],
+    [
+     "night forest ambience",
+     0.622
+    ],
+    [
+     "katydids night",
+     0.605
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-insects-forest-587787.mp3",
+   "label": "night insects forest",
+   "name": "North Georgia Forest Ambience at Night",
+   "id": 587787,
+   "score": 0.673,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.682
+    ],
+    [
+     "night insects forest",
+     0.673
+    ],
+    [
+     "katydids night",
+     0.588
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-insects-forest-268962.mp3",
+   "label": "night insects forest",
+   "name": "Cicada Insects 8_26_13 8_06 PM.wav",
+   "id": 268962,
+   "score": 0.472,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "night insects forest",
+     0.472
+    ],
+    [
+     "night forest ambience",
+     0.418
+    ],
+    [
+     "katydids night",
+     0.377
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/owl-hoot-distant-784609.mp3",
+   "label": "owl hoot distant",
+   "name": "Birds of Prey - Barred Owl Hooting, Distant",
+   "id": 784609,
+   "score": 0.402,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "tawny owl",
+     0.525
+    ],
+    [
+     "owl hoot distant",
+     0.402
+    ],
+    [
+     "whistle blow",
+     0.376
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/owl-hoot-distant-871240.mp3",
+   "label": "owl hoot distant",
+   "name": "Owl-4",
+   "id": 871240,
+   "score": 0.463,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "tawny owl",
+     0.597
+    ],
+    [
+     "owl hoot distant",
+     0.463
+    ],
+    [
+     "whistle blow",
+     0.435
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/owl-hoot-distant-863463.mp3",
+   "label": "owl hoot distant",
+   "name": "Birds of Prey - Great Horned Owl Hooting; Distant, Reverberant",
+   "id": 863463,
+   "score": 0.166,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "whistle",
+     0.324
+    ],
+    [
+     "referee whistle",
+     0.284
+    ],
+    [
+     "emergency whistle",
+     0.279
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/small-waterfall-188295.mp3",
+   "label": "small waterfall",
+   "name": "Small Waterfall at the Mill",
+   "id": 188295,
+   "score": 0.498,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.55
+    ],
+    [
+     "waterfall close",
+     0.514
+    ],
+    [
+     "small waterfall",
+     0.498
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/small-waterfall-363119.mp3",
+   "label": "small waterfall",
+   "name": "Water Pouring Onto Stone",
+   "id": 363119,
+   "score": 0.394,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "rain jacket movement",
+     0.424
+    ],
+    [
+     "small waterfall",
+     0.394
+    ],
+    [
+     "waterfall close",
+     0.378
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/small-waterfall-548373.mp3",
+   "label": "small waterfall",
+   "name": "Ambiance_Stream_Calm_Loop_Stereo.wav",
+   "id": 548373,
+   "score": 0.348,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.488
+    ],
+    [
+     "small waterfall",
+     0.348
+    ],
+    [
+     "underwater bubbles",
+     0.346
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/creek-stream-close-349067.mp3",
+   "label": "creek stream close",
+   "name": "Water Flowing Through Close Rapids 6",
+   "id": 349067,
+   "score": 0.511,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "waterfall close",
+     0.525
+    ],
+    [
+     "creek stream close",
+     0.511
+    ],
+    [
+     "small waterfall",
+     0.468
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/creek-stream-close-349068.mp3",
+   "label": "creek stream close",
+   "name": "Water Flowing Through Close Rapids 5",
+   "id": 349068,
+   "score": 0.507,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "waterfall close",
+     0.56
+    ],
+    [
+     "creek stream close",
+     0.507
+    ],
+    [
+     "small waterfall",
+     0.487
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/creek-stream-close-349063.mp3",
+   "label": "creek stream close",
+   "name": "Water Flowing Through Close Rapids 4",
+   "id": 349063,
+   "score": 0.569,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.569
+    ],
+    [
+     "small waterfall",
+     0.449
+    ],
+    [
+     "waterfall close",
+     0.445
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-vibrate-476836.mp3",
+   "label": "phone vibrate",
+   "name": "phone short buzz",
+   "id": 476836,
+   "score": 0.501,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone vibrate",
+     0.501
+    ],
+    [
+     "phone dial tone",
+     0.304
+    ],
+    [
+     "soft click ui",
+     0.261
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-vibrate-369841.mp3",
+   "label": "phone vibrate",
+   "name": "Cell phone vibrate, in hand with loose grip.wav",
+   "id": 369841,
+   "score": 0.581,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone vibrate",
+     0.581
+    ],
+    [
+     "phone dial tone",
+     0.404
+    ],
+    [
+     "phone tap screen",
+     0.359
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-vibrate-369840.mp3",
+   "label": "phone vibrate",
+   "name": "Cell phone vibrate, in hand with tight grip.wav",
+   "id": 369840,
+   "score": 0.635,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone vibrate",
+     0.635
+    ],
+    [
+     "phone dial tone",
+     0.464
+    ],
+    [
+     "phone tap screen",
+     0.342
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/referee-whistle-218318.mp3",
+   "label": "referee whistle",
+   "name": "Referee whistle blow, gymnasium.wav",
+   "id": 218318,
+   "score": 0.721,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.783
+    ],
+    [
+     "sports whistle",
+     0.766
+    ],
+    [
+     "whistle blow",
+     0.757
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/referee-whistle-316746.mp3",
+   "label": "referee whistle",
+   "name": "Large Creature or Machinery Sound.wav",
+   "id": 316746,
+   "score": 0.166,
+   "rank": 35,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.494
+    ],
+    [
+     "house settling creak",
+     0.331
+    ],
+    [
+     "metal creak stress",
+     0.319
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/emergency-whistle-870418.mp3",
+   "label": "emergency whistle",
+   "name": "Rising Slide Whistle Siren Alarm [JWmcopa sample]",
+   "id": 870418,
+   "score": 0.492,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.492
+    ],
+    [
+     "smoke alarm",
+     0.479
+    ],
+    [
+     "fire alarm chirp",
+     0.474
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-dry-leaves-forest-walking-419311.mp3",
+   "label": "footsteps dry leaves forest walking",
+   "name": "Woodland Footsteps (Stereo)",
+   "id": 419311,
+   "score": 0.639,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.639
+    ],
+    [
+     "footstep leaves single",
+     0.582
+    ],
+    [
+     "footsteps leaves slow",
+     0.553
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-dry-leaves-forest-walking-419312.mp3",
+   "label": "footsteps dry leaves forest walking",
+   "name": "Woodland Footsteps (Mono).wav",
+   "id": 419312,
+   "score": 0.65,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.65
+    ],
+    [
+     "footstep leaves single",
+     0.584
+    ],
+    [
+     "footsteps leaves slow",
+     0.558
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-dry-leaves-forest-walking-679104.mp3",
+   "label": "footsteps dry leaves forest walking",
+   "name": "Walking on leaves (Brezzo di Bedero- Italy).wav",
+   "id": 679104,
+   "score": 0.629,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.629
+    ],
+    [
+     "footsteps leaves slow",
+     0.54
+    ],
+    [
+     "animal walking leaves",
+     0.503
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/twig-snap-forest-437360.mp3",
+   "label": "twig snap forest",
+   "name": "Twigs snapping",
+   "id": 437360,
+   "score": 0.619,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "branch snap",
+     0.655
+    ],
+    [
+     "twig snap forest",
+     0.619
+    ],
+    [
+     "twig snap",
+     0.613
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/twig-snap-forest-379176.mp3",
+   "label": "twig snap forest",
+   "name": "the snapping of twigs underfoot",
+   "id": 379176,
+   "score": 0.493,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.54
+    ],
+    [
+     "footsteps boots forest",
+     0.527
+    ],
+    [
+     "twig snap forest",
+     0.493
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/deer-369148.mp3",
+   "label": "deer",
+   "name": "Music Box - The Flea Waltz",
+   "id": 369148,
+   "score": -0.067,
+   "rank": 86,
+   "of": 196,
+   "top3": [
+    [
+     "music",
+     0.245
+    ],
+    [
+     "trip fall",
+     0.156
+    ],
+    [
+     "backpack zipper",
+     0.147
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "hip hop beat loop",
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/deer-351113.mp3",
+   "label": "deer",
+   "name": "Deer Meewing 01.wav",
+   "id": 351113,
+   "score": 0.3,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.305
+    ],
+    [
+     "deer",
+     0.3
+    ],
+    [
+     "animal running forest",
+     0.243
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/deer-405.mp3",
+   "label": "deer",
+   "name": "iceloop1.aif",
+   "id": 405,
+   "score": 0.208,
+   "rank": 38,
+   "of": 196,
+   "top3": [
+    [
+     "branch snap",
+     0.471
+    ],
+    [
+     "twig snap forest",
+     0.449
+    ],
+    [
+     "ceramic break",
+     0.424
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/deer-369145.mp3",
+   "label": "deer",
+   "name": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
+   "id": 369145,
+   "score": -0.175,
+   "rank": 192,
+   "of": 196,
+   "top3": [
+    [
+     "electronic glitch noise",
+     0.46
+    ],
+    [
+     "fire burst ignite",
+     0.223
+    ],
+    [
+     "a video game sound effect",
+     0.208
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "a video game sound effect",
+    "white noise static",
+    "an explosion",
+    "hip hop beat loop",
+    "a gunshot",
+    "silence",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/animal-walking-leaves-812538.mp3",
+   "label": "animal walking leaves",
+   "name": "Big Monster Stomp",
+   "id": 812538,
+   "score": 0.04,
+   "rank": 116,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.657
+    ],
+    [
+     "body thud floor",
+     0.557
+    ],
+    [
+     "body fall ground",
+     0.549
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "an explosion",
+    "a gunshot",
+    "hip hop beat loop",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/footsteps-leaves-slow-118984.mp3",
+   "label": "footsteps leaves slow",
+   "name": "female-foot-run-walk-marble.wav",
+   "id": 118984,
+   "score": -0.003,
+   "rank": 124,
+   "of": 196,
+   "top3": [
+    [
+     "running footsteps fast",
+     0.501
+    ],
+    [
+     "footsteps stairs running",
+     0.5
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.338
+    ]
+   ],
+   "beaten_by_flags": [
+    "hip hop beat loop",
+    "a video game sound effect",
+    "music",
+    "a gunshot",
+    "an explosion"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/footsteps-leaves-slow-420390.mp3",
+   "label": "footsteps leaves slow",
+   "name": "walking the leaves",
+   "id": 420390,
+   "score": 0.527,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.616
+    ],
+    [
+     "footstep leaves single",
+     0.536
+    ],
+    [
+     "footsteps leaves slow",
+     0.527
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/voices-distant-249596.mp3",
+   "label": "voices distant",
+   "name": "Electricity.wav",
+   "id": 249596,
+   "score": 0.185,
+   "rank": 61,
+   "of": 196,
+   "top3": [
+    [
+     "sub drop",
+     0.587
+    ],
+    [
+     "cinematic impact boom",
+     0.553
+    ],
+    [
+     "cinematic hit dark",
+     0.523
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a video game sound effect",
+    "silence",
+    "electronic glitch noise",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/voices-distant-168985.mp3",
+   "label": "voices distant",
+   "name": "Creepy dream call",
+   "id": 168985,
+   "score": -0.033,
+   "rank": 101,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.385
+    ],
+    [
+     "suspense swell",
+     0.321
+    ],
+    [
+     "eerie atmosphere",
+     0.3
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/voices-distant-75402.mp3",
+   "label": "voices distant",
+   "name": "voice horn.wav",
+   "id": 75402,
+   "score": -0.016,
+   "rank": 125,
+   "of": 196,
+   "top3": [
+    [
+     "suspense swell",
+     0.366
+    ],
+    [
+     "low drone pad",
+     0.36
+    ],
+    [
+     "suspense drone",
+     0.31
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect",
+    "silence",
+    "hip hop beat loop"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/voices-distant-438801.mp3",
+   "label": "voices distant",
+   "name": "G51-02-Lady Macbeth Scream.wav",
+   "id": 438801,
+   "score": 0.05,
+   "rank": 96,
+   "of": 196,
+   "top3": [
+    [
+     "car tire screech",
+     0.541
+    ],
+    [
+     "metal groan",
+     0.354
+    ],
+    [
+     "car door creak",
+     0.332
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot",
+    "a video game sound effect",
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/crowd-distant-shouting-580303.mp3",
+   "label": "crowd distant shouting",
+   "name": "Crowd celebrates 5",
+   "id": 580303,
+   "score": 0.134,
+   "rank": 46,
+   "of": 196,
+   "top3": [
+    [
+     "fire alarm building",
+     0.429
+    ],
+    [
+     "eerie atmosphere",
+     0.4
+    ],
+    [
+     "search party",
+     0.394
+    ]
+   ],
+   "beaten_by_flags": [
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/crowd-distant-shouting-407154.mp3",
+   "label": "crowd distant shouting",
+   "name": "market ext busy on big open street second hand clothing medium active crowd close and nearby vendors shout in Logandan4 +distant light traffic, female vendor Kampala, Uganda, Africa 2016.wav",
+   "id": 407154,
+   "score": 0.169,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "search party",
+     0.274
+    ],
+    [
+     "crowd distant shouting",
+     0.169
+    ],
+    [
+     "calling out name",
+     0.161
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/crowd-distant-shouting-109745.mp3",
+   "label": "crowd distant shouting",
+   "name": "hit with distant whoa.aiff",
+   "id": 109745,
+   "score": 0.27,
+   "rank": 17,
+   "of": 196,
+   "top3": [
+    [
+     "fire burst ignite",
+     0.456
+    ],
+    [
+     "fire roar",
+     0.429
+    ],
+    [
+     "an explosion",
+     0.417
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/shouting-hello-718048.mp3",
+   "label": "shouting hello",
+   "name": "20231228 - D\u00fcsseldorf metro guard hallo",
+   "id": 718048,
+   "score": 0.39,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.466
+    ],
+    [
+     "shouting hello",
+     0.39
+    ],
+    [
+     "calling out name",
+     0.28
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/calling-out-name-33063.mp3",
+   "label": "calling out name",
+   "name": "Noise 1.wav",
+   "id": 33063,
+   "score": 0.076,
+   "rank": 23,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.29
+    ],
+    [
+     "a video game sound effect",
+     0.223
+    ],
+    [
+     "shouting hello",
+     0.215
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise",
+    "white noise static"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/calling-out-name-33095.mp3",
+   "label": "calling out name",
+   "name": "Solve This.wav",
+   "id": 33095,
+   "score": 0.005,
+   "rank": 32,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.173
+    ],
+    [
+     "phone dial",
+     0.167
+    ],
+    [
+     "hip hop beat loop",
+     0.135
+    ]
+   ],
+   "beaten_by_flags": [
+    "hip hop beat loop",
+    "music",
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/calling-out-name-33045.mp3",
+   "label": "calling out name",
+   "name": "Digital Puking.wav",
+   "id": 33045,
+   "score": -0.085,
+   "rank": 58,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.245
+    ],
+    [
+     "message sent sound",
+     0.207
+    ],
+    [
+     "phone unlock",
+     0.186
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise",
+    "music",
+    "hip hop beat loop",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/calling-out-name-33018.mp3",
+   "label": "calling out name",
+   "name": "1 2.wav",
+   "id": 33018,
+   "score": -0.062,
+   "rank": 49,
+   "of": 196,
+   "top3": [
+    [
+     "phone dial tone",
+     0.273
+    ],
+    [
+     "message sent sound",
+     0.247
+    ],
+    [
+     "phone unlock",
+     0.19
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music",
+    "hip hop beat loop",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-rustle-648958.mp3",
+   "label": "leaves rustle",
+   "name": "Plant Growing",
+   "id": 648958,
+   "score": -0.002,
+   "rank": 89,
+   "of": 196,
+   "top3": [
+    [
+     "animal running forest",
+     0.381
+    ],
+    [
+     "crumble",
+     0.337
+    ],
+    [
+     "body fall ground",
+     0.332
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-rustle-347557.mp3",
+   "label": "leaves rustle",
+   "name": "Rustling leaves",
+   "id": 347557,
+   "score": 0.171,
+   "rank": 25,
+   "of": 196,
+   "top3": [
+    [
+     "fall leaves body",
+     0.495
+    ],
+    [
+     "bush rustle",
+     0.422
+    ],
+    [
+     "rustling dry leaves hands",
+     0.376
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-rustle-178615.mp3",
+   "label": "leaves rustle",
+   "name": "The Rustle of a Bush",
+   "id": 178615,
+   "score": 0.204,
+   "rank": 24,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.47
+    ],
+    [
+     "branch rustle",
+     0.4
+    ],
+    [
+     "fire whoosh",
+     0.352
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaves-rustle-445788.mp3",
+   "label": "leaves rustle",
+   "name": "Rustling foliage.WAV",
+   "id": 445788,
+   "score": 0.37,
+   "rank": 15,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.655
+    ],
+    [
+     "rustling dry leaves hands",
+     0.515
+    ],
+    [
+     "branch rustle",
+     0.5
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/leaf-pile-106129.mp3",
+   "label": "leaf pile",
+   "name": "leafdigging.wav",
+   "id": 106129,
+   "score": 0.454,
+   "rank": 10,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.606
+    ],
+    [
+     "rustling dry leaves hands",
+     0.556
+    ],
+    [
+     "footsteps dry leaves forest walking",
+     0.549
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/sit-down-ground-186437.mp3",
+   "label": "sit down ground",
+   "name": "chair dragged.wav",
+   "id": 186437,
+   "score": 0.234,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "furniture scrape",
+     0.45
+    ],
+    [
+     "drawer",
+     0.447
+    ],
+    [
+     "office chair rolling",
+     0.433
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/body-fall-ground-325270.mp3",
+   "label": "body fall ground",
+   "name": "Body fall 1.wav",
+   "id": 325270,
+   "score": 0.697,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.762
+    ],
+    [
+     "body fall ground",
+     0.697
+    ],
+    [
+     "sit down ground",
+     0.596
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/body-fall-ground-325269.mp3",
+   "label": "body fall ground",
+   "name": "Body fall 2.wav",
+   "id": 325269,
+   "score": 0.631,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.663
+    ],
+    [
+     "body fall ground",
+     0.631
+    ],
+    [
+     "whoosh transition",
+     0.505
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/trip-fall-504627.mp3",
+   "label": "trip fall",
+   "name": "BODY FALL - STAGGER - GET UP",
+   "id": 504627,
+   "score": 0.098,
+   "rank": 32,
+   "of": 196,
+   "top3": [
+    [
+     "body fall ground",
+     0.489
+    ],
+    [
+     "body fall thud",
+     0.48
+    ],
+    [
+     "sit down ground",
+     0.478
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/trip-fall-156651.mp3",
+   "label": "trip fall",
+   "name": "Kitchen Bench Impact.mp3",
+   "id": 156651,
+   "score": 0.062,
+   "rank": 72,
+   "of": 196,
+   "top3": [
+    [
+     "door slam",
+     0.432
+    ],
+    [
+     "drawer",
+     0.393
+    ],
+    [
+     "body fall thud",
+     0.391
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fall-leaves-body-853591.mp3",
+   "label": "fall leaves body",
+   "name": "A body falling to the ground, with leaf crush",
+   "id": 853591,
+   "score": 0.09,
+   "rank": 58,
+   "of": 196,
+   "top3": [
+    [
+     "body fall thud",
+     0.714
+    ],
+    [
+     "body fall ground",
+     0.628
+    ],
+    [
+     "sit down ground",
+     0.619
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/fall-leaves-body-852980.mp3",
+   "label": "fall leaves body",
+   "name": "Civil War Battle",
+   "id": 852980,
+   "score": -0.157,
+   "rank": 172,
+   "of": 196,
+   "top3": [
+    [
+     "search party",
+     0.24
+    ],
+    [
+     "sports whistle",
+     0.224
+    ],
+    [
+     "crowd distant shouting",
+     0.215
+    ]
+   ],
+   "beaten_by_flags": [
+    "a gunshot",
+    "an explosion",
+    "music",
+    "a video game sound effect",
+    "hip hop beat loop",
+    "silence",
+    "white noise static",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rocks-falling-567249.mp3",
+   "label": "rocks falling",
+   "name": "Bricks/Stones/Rocks/Gravel Falling",
+   "id": 567249,
+   "score": 0.415,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "rock fall",
+     0.632
+    ],
+    [
+     "car impact metal crunch",
+     0.507
+    ],
+    [
+     "body fall ground",
+     0.475
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rocks-falling-336023.mp3",
+   "label": "rocks falling",
+   "name": "Rocks.wav",
+   "id": 336023,
+   "score": 0.342,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "crumble",
+     0.515
+    ],
+    [
+     "rock fall",
+     0.495
+    ],
+    [
+     "car impact metal crunch",
+     0.403
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rocks-falling-567251.mp3",
+   "label": "rocks falling",
+   "name": "Stones Falling",
+   "id": 567251,
+   "score": 0.437,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "rock fall",
+     0.624
+    ],
+    [
+     "running footsteps fast",
+     0.488
+    ],
+    [
+     "body fall ground",
+     0.464
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/rocks-falling-398698.mp3",
+   "label": "rocks falling",
+   "name": "Slow Pebble Tumble.wav",
+   "id": 398698,
+   "score": 0.287,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "crumble",
+     0.499
+    ],
+    [
+     "wood crackle burning",
+     0.405
+    ],
+    [
+     "office chair rolling",
+     0.403
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gravel-slide-426174.mp3",
+   "label": "gravel slide",
+   "name": "Soil Slide",
+   "id": 426174,
+   "score": 0.383,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.588
+    ],
+    [
+     "footsteps leaves slow",
+     0.534
+    ],
+    [
+     "branch rustle",
+     0.52
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gravel-slide-536760.mp3",
+   "label": "gravel slide",
+   "name": "Gravel.ogg",
+   "id": 536760,
+   "score": 0.256,
+   "rank": 20,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.459
+    ],
+    [
+     "window open slide",
+     0.368
+    ],
+    [
+     "plastic crash",
+     0.363
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gravel-slide-819656.mp3",
+   "label": "gravel slide",
+   "name": "Human jumping down to gravel w/ impact",
+   "id": 819656,
+   "score": 0.276,
+   "rank": 27,
+   "of": 196,
+   "top3": [
+    [
+     "backpack drop ground",
+     0.669
+    ],
+    [
+     "car impact metal crunch",
+     0.638
+    ],
+    [
+     "body fall thud",
+     0.566
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-trees-184276.mp3",
+   "label": "wind trees",
+   "name": "WindThroughLeavesPlusEndTrainApril2013.wav",
+   "id": 184276,
+   "score": 0.299,
+   "rank": 14,
+   "of": 196,
+   "top3": [
+    [
+     "tree creak wind",
+     0.415
+    ],
+    [
+     "high rise wind window",
+     0.394
+    ],
+    [
+     "gravel slide",
+     0.371
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-trees-726217.mp3",
+   "label": "wind trees",
+   "name": "Tree creaks",
+   "id": 726217,
+   "score": 0.192,
+   "rank": 34,
+   "of": 196,
+   "top3": [
+    [
+     "tree creak wind",
+     0.46
+    ],
+    [
+     "wood creak house",
+     0.378
+    ],
+    [
+     "house settling creak",
+     0.342
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-trees-527838.mp3",
+   "label": "wind trees",
+   "name": "Creaky tree in woodland.WAV",
+   "id": 527838,
+   "score": 0.216,
+   "rank": 41,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.408
+    ],
+    [
+     "house settling creak",
+     0.38
+    ],
+    [
+     "tawny owl",
+     0.374
+    ]
+   ],
+   "beaten_by_flags": [
+    "silence"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-trees-523391.mp3",
+   "label": "wind trees",
+   "name": "Forest, light rain.wav",
+   "id": 523391,
+   "score": 0.508,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "tree creak wind",
+     0.606
+    ],
+    [
+     "bush rustle",
+     0.577
+    ],
+    [
+     "wind forest night",
+     0.575
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-forest-night-459981.mp3",
+   "label": "wind forest night",
+   "name": "Strong Wind",
+   "id": 459981,
+   "score": 0.236,
+   "rank": 26,
+   "of": 196,
+   "top3": [
+    [
+     "fire whoosh",
+     0.576
+    ],
+    [
+     "zoom whoosh",
+     0.541
+    ],
+    [
+     "tape whoosh",
+     0.52
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-forest-night-245824.mp3",
+   "label": "wind forest night",
+   "name": "Nightscapes Asplund ett min.mp3",
+   "id": 245824,
+   "score": 0.321,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "fall leaves body",
+     0.399
+    ],
+    [
+     "bush rustle",
+     0.398
+    ],
+    [
+     "rain jacket movement",
+     0.37
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/wind-forest-night-106134.mp3",
+   "label": "wind forest night",
+   "name": "windynight.wav",
+   "id": 106134,
+   "score": 0.318,
+   "rank": 9,
+   "of": 196,
+   "top3": [
+    [
+     "water rushing flooding",
+     0.476
+    ],
+    [
+     "waterfall close",
+     0.428
+    ],
+    [
+     "waterfall",
+     0.428
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/night-forest-ambience-719558.mp3",
+   "label": "night forest ambience",
+   "name": "Forest At Night Ambience",
+   "id": 719558,
+   "score": 0.453,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "tawny owl",
+     0.604
+    ],
+    [
+     "katydids night",
+     0.491
+    ],
+    [
+     "night forest ambience",
+     0.453
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-forest-ambience-587907.mp3",
+   "label": "night forest ambience",
+   "name": "Forest at Night Ambience",
+   "id": 587907,
+   "score": 0.519,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "night insects forest",
+     0.547
+    ],
+    [
+     "night forest ambience",
+     0.519
+    ],
+    [
+     "frogs night",
+     0.482
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-forest-ambience-344975.mp3",
+   "label": "night forest ambience",
+   "name": "Stormy Night",
+   "id": 344975,
+   "score": 0.149,
+   "rank": 53,
+   "of": 196,
+   "top3": [
+    [
+     "water rushing flooding",
+     0.48
+    ],
+    [
+     "waterfall",
+     0.436
+    ],
+    [
+     "waterfall close",
+     0.435
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static",
+    "music",
+    "hip hop beat loop",
+    "electronic glitch noise",
+    "silence"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/night-forest-ambience-699141.mp3",
+   "label": "night forest ambience",
+   "name": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav",
+   "id": 699141,
+   "score": 0.659,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.659
+    ],
+    [
+     "river night ambience",
+     0.63
+    ],
+    [
+     "night insects forest",
+     0.625
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/crickets-night-254270.mp3",
+   "label": "crickets night",
+   "name": "Midnight train horn, with a dose of crickets. ",
+   "id": 254270,
+   "score": 0.478,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "katydids night",
+     0.523
+    ],
+    [
+     "crickets night",
+     0.478
+    ],
+    [
+     "river night ambience",
+     0.467
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-405547.mp3",
+   "label": "whistle",
+   "name": "Affirmative decision chime",
+   "id": 405547,
+   "score": 0.129,
+   "rank": 44,
+   "of": 196,
+   "top3": [
+    [
+     "smoke detector beeping",
+     0.356
+    ],
+    [
+     "car door handle",
+     0.34
+    ],
+    [
+     "fire alarm chirp",
+     0.32
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whistle-499386.mp3",
+   "label": "whistle",
+   "name": "01_Whistle-01.wav",
+   "id": 499386,
+   "score": 0.638,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.716
+    ],
+    [
+     "sports whistle",
+     0.659
+    ],
+    [
+     "whistle",
+     0.638
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-132328.mp3",
+   "label": "whistle",
+   "name": "Long Whistle #2",
+   "id": 132328,
+   "score": 0.607,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.628
+    ],
+    [
+     "whistle",
+     0.607
+    ],
+    [
+     "whistle blow",
+     0.599
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-395830.mp3",
+   "label": "whistle",
+   "name": "Bird-Sing-3.mp3",
+   "id": 395830,
+   "score": 0.171,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.217
+    ],
+    [
+     "emergency whistle",
+     0.185
+    ],
+    [
+     "whistle",
+     0.171
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-109354.mp3",
+   "label": "whistle",
+   "name": "short whistle it tunnel.aiff",
+   "id": 109354,
+   "score": 0.417,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "whistle",
+     0.417
+    ],
+    [
+     "whistle blow",
+     0.411
+    ],
+    [
+     "referee whistle",
+     0.409
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bush-rustle-106114.mp3",
+   "label": "bush rustle",
+   "name": "bushmovement.wav",
+   "id": 106114,
+   "score": 0.466,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.466
+    ],
+    [
+     "fall leaves body",
+     0.387
+    ],
+    [
+     "footstep leaves single",
+     0.381
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bush-rustle-106113.mp3",
+   "label": "bush rustle",
+   "name": "bushhit.wav",
+   "id": 106113,
+   "score": 0.512,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "twig snap forest",
+     0.6
+    ],
+    [
+     "branch snap",
+     0.58
+    ],
+    [
+     "footstep leaves single",
+     0.564
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bush-rustle-327894.mp3",
+   "label": "bush rustle",
+   "name": "Bush Cut.wav",
+   "id": 327894,
+   "score": 0.196,
+   "rank": 23,
+   "of": 196,
+   "top3": [
+    [
+     "body fall ground",
+     0.491
+    ],
+    [
+     "swish swoosh",
+     0.456
+    ],
+    [
+     "zoom whoosh",
+     0.447
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/branch-rustle-244987.mp3",
+   "label": "branch rustle",
+   "name": "small bird",
+   "id": 244987,
+   "score": 0.258,
+   "rank": 11,
+   "of": 196,
+   "top3": [
+    [
+     "towel cloth",
+     0.401
+    ],
+    [
+     "bush rustle",
+     0.4
+    ],
+    [
+     "tape whoosh",
+     0.332
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/branch-rustle-244989.mp3",
+   "label": "branch rustle",
+   "name": "small bird 3",
+   "id": 244989,
+   "score": 0.309,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "towel cloth",
+     0.446
+    ],
+    [
+     "tape whoosh",
+     0.414
+    ],
+    [
+     "bush rustle",
+     0.381
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-button-click-244437.mp3",
+   "label": "phone button click",
+   "name": "celular click.WAV",
+   "id": 244437,
+   "score": 0.403,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "phone button click",
+     0.403
+    ],
+    [
+     "phone unlock",
+     0.392
+    ],
+    [
+     "phone dial tone",
+     0.345
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/phone-button-click-348031.mp3",
+   "label": "phone button click",
+   "name": "Crack.wav",
+   "id": 348031,
+   "score": 0.065,
+   "rank": 57,
+   "of": 196,
+   "top3": [
+    [
+     "twig snap forest",
+     0.32
+    ],
+    [
+     "twig snap",
+     0.309
+    ],
+    [
+     "crumble",
+     0.295
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/phone-button-click-815493.mp3",
+   "label": "phone button click",
+   "name": "Mechanical switch (latch) 02",
+   "id": 815493,
+   "score": 0.062,
+   "rank": 21,
+   "of": 196,
+   "top3": [
+    [
+     "seatbelt unbuckle",
+     0.374
+    ],
+    [
+     "car door handle",
+     0.335
+    ],
+    [
+     "breaker switch",
+     0.301
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/flashlight-click-187335.mp3",
+   "label": "flashlight click",
+   "name": "Flashlight Clicking On.wav",
+   "id": 187335,
+   "score": 0.312,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "flashlight click",
+     0.312
+    ],
+    [
+     "branch snap",
+     0.281
+    ],
+    [
+     "twig snap",
+     0.278
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/flashlight-click-502506.mp3",
+   "label": "flashlight click",
+   "name": "Small_Flashlight_Click_on_Fast.wav",
+   "id": 502506,
+   "score": 0.29,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "twig snap",
+     0.362
+    ],
+    [
+     "branch snap",
+     0.32
+    ],
+    [
+     "soft click ui",
+     0.3
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/flashlight-click-770346.mp3",
+   "label": "flashlight click",
+   "name": "flashlightClick",
+   "id": 770346,
+   "score": 0.389,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "flashlight click",
+     0.389
+    ],
+    [
+     "soft click ui",
+     0.379
+    ],
+    [
+     "light switch click",
+     0.326
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/message-sent-sound-113986.mp3",
+   "label": "message sent sound",
+   "name": "Chatton.mp3",
+   "id": 113986,
+   "score": 0.41,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.41
+    ],
+    [
+     "a video game sound effect",
+     0.356
+    ],
+    [
+     "soft click ui",
+     0.284
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/message-sent-sound-592772.mp3",
+   "label": "message sent sound",
+   "name": "Message sound.wav",
+   "id": 592772,
+   "score": 0.259,
+   "rank": 18,
+   "of": 196,
+   "top3": [
+    [
+     "tile drop",
+     0.446
+    ],
+    [
+     "a video game sound effect",
+     0.383
+    ],
+    [
+     "soft click ui",
+     0.36
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-237363.mp3",
+   "label": "dark ambient drone",
+   "name": "126 The Shimmering D (polished).wav",
+   "id": 237363,
+   "score": 0.425,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "suspense drone",
+     0.442
+    ],
+    [
+     "dark ambient drone",
+     0.425
+    ],
+    [
+     "suspense swell",
+     0.412
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-452999.mp3",
+   "label": "dark ambient drone",
+   "name": "Postapocalyptic Drone",
+   "id": 452999,
+   "score": 0.285,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "low drone pad",
+     0.478
+    ],
+    [
+     "cinematic tension drone",
+     0.372
+    ],
+    [
+     "sub drop",
+     0.35
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-607205.mp3",
+   "label": "dark ambient drone",
+   "name": "ooooo + Chorus and Reverb",
+   "id": 607205,
+   "score": 0.193,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "low drone pad",
+     0.39
+    ],
+    [
+     "cinematic tension drone",
+     0.278
+    ],
+    [
+     "suspense drone",
+     0.244
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/dark-ambient-drone-479328.mp3",
+   "label": "dark ambient drone",
+   "name": "Sci-Fi Drone #2",
+   "id": 479328,
+   "score": 0.554,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "low drone pad",
+     0.591
+    ],
+    [
+     "deep sub rumble",
+     0.578
+    ],
+    [
+     "dark ambient drone",
+     0.554
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/suspense-drone-714699.mp3",
+   "label": "suspense drone",
+   "name": "Enchanted cave",
+   "id": 714699,
+   "score": 0.339,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "eerie atmosphere",
+     0.376
+    ],
+    [
+     "cinematic tension drone",
+     0.343
+    ],
+    [
+     "suspense drone",
+     0.339
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/suspense-drone-400360.mp3",
+   "label": "suspense drone",
+   "name": "strings 12",
+   "id": 400360,
+   "score": 0.32,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "trip fall",
+     0.46
+    ],
+    [
+     "suspense swell",
+     0.42
+    ],
+    [
+     "cinematic impact",
+     0.368
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/suspense-drone-253445.mp3",
+   "label": "suspense drone",
+   "name": "Scary Halloween sound",
+   "id": 253445,
+   "score": 0.302,
+   "rank": 6,
+   "of": 196,
+   "top3": [
+    [
+     "riser tension",
+     0.443
+    ],
+    [
+     "suspense swell",
+     0.368
+    ],
+    [
+     "cinematic tension drone",
+     0.357
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/cinematic-tension-drone-397091.mp3",
+   "label": "cinematic tension drone",
+   "name": "Soft Tonal Wind_01",
+   "id": 397091,
+   "score": 0.505,
+   "rank": 7,
+   "of": 196,
+   "top3": [
+    [
+     "suspense drone",
+     0.61
+    ],
+    [
+     "eerie atmosphere",
+     0.59
+    ],
+    [
+     "dark ambient drone",
+     0.59
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/cinematic-tension-drone-261210.mp3",
+   "label": "cinematic tension drone",
+   "name": "Mechanical Synth Swell.wav",
+   "id": 261210,
+   "score": 0.441,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "suspense swell",
+     0.543
+    ],
+    [
+     "riser tension",
+     0.477
+    ],
+    [
+     "cinematic impact",
+     0.465
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-tension-drone-203119.mp3",
+   "label": "cinematic tension drone",
+   "name": "TenseSurrealDrone.wav",
+   "id": 203119,
+   "score": 0.331,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "suspense drone",
+     0.424
+    ],
+    [
+     "suspense swell",
+     0.42
+    ],
+    [
+     "eerie atmosphere",
+     0.369
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/eerie-atmosphere-686237.mp3",
+   "label": "eerie atmosphere",
+   "name": "Space Station Drone",
+   "id": 686237,
+   "score": 0.412,
+   "rank": 5,
+   "of": 196,
+   "top3": [
+    [
+     "cinematic tension drone",
+     0.508
+    ],
+    [
+     "suspense drone",
+     0.477
+    ],
+    [
+     "low drone pad",
+     0.477
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/eerie-atmosphere-278132.mp3",
+   "label": "eerie atmosphere",
+   "name": "MetalScrape4.wav",
+   "id": 278132,
+   "score": 0.535,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "suspense swell",
+     0.63
+    ],
+    [
+     "riser tension",
+     0.629
+    ],
+    [
+     "eerie atmosphere",
+     0.535
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/low-drone-pad-223318.mp3",
+   "label": "low drone pad",
+   "name": "SubsonicAtmosOne.ogg",
+   "id": 223318,
+   "score": 0.595,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "deep sub rumble",
+     0.607
+    ],
+    [
+     "low drone pad",
+     0.595
+    ],
+    [
+     "dark ambient drone",
+     0.58
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/low-drone-pad-332246.mp3",
+   "label": "low drone pad",
+   "name": "Drone - 15.12.2015",
+   "id": 332246,
+   "score": 0.524,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "low drone pad",
+     0.524
+    ],
+    [
+     "cinematic tension drone",
+     0.35
+    ],
+    [
+     "suspense drone",
+     0.331
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/suspense-swell-738827.mp3",
+   "label": "suspense swell",
+   "name": "Soft suspense",
+   "id": 738827,
+   "score": 0.637,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "suspense swell",
+     0.637
+    ],
+    [
+     "eerie atmosphere",
+     0.518
+    ],
+    [
+     "suspense drone",
+     0.512
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/cinematic-hit-dark-578543.mp3",
+   "label": "cinematic hit dark",
+   "name": "Church Bell 1",
+   "id": 578543,
+   "score": 0.13,
+   "rank": 23,
+   "of": 196,
+   "top3": [
+    [
+     "message sent sound",
+     0.413
+    ],
+    [
+     "message sent",
+     0.379
+    ],
+    [
+     "a video game sound effect",
+     0.277
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/frogs-night-268959.mp3",
+   "label": "frogs night",
+   "name": "Cicada Insects 8_26_13 7_54 AM.wav",
+   "id": 268959,
+   "score": 0.37,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "night forest ambience",
+     0.492
+    ],
+    [
+     "night insects forest",
+     0.483
+    ],
+    [
+     "bush rustle",
+     0.476
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/frogs-night-572768.mp3",
+   "label": "frogs night",
+   "name": "whip-poor-wills at night",
+   "id": 572768,
+   "score": 0.492,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "night insects forest",
+     0.495
+    ],
+    [
+     "frogs night",
+     0.492
+    ],
+    [
+     "night forest ambience",
+     0.486
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tree-creak-wind-141143.mp3",
+   "label": "tree creak wind",
+   "name": "Ambient_Winter.wav",
+   "id": 141143,
+   "score": 0.614,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "tree creak wind",
+     0.614
+    ],
+    [
+     "wind forest night",
+     0.57
+    ],
+    [
+     "wind trees leaves",
+     0.535
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tree-creak-wind-95263.mp3",
+   "label": "tree creak wind",
+   "name": "tree_creak_05.wav",
+   "id": 95263,
+   "score": 0.361,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "wood crackle burning",
+     0.383
+    ],
+    [
+     "animal running forest",
+     0.371
+    ],
+    [
+     "house fire burning",
+     0.366
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/tree-creak-wind-95261.mp3",
+   "label": "tree creak wind",
+   "name": "tree_creak_03.wav",
+   "id": 95261,
+   "score": 0.482,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "tree creak wind",
+     0.482
+    ],
+    [
+     "high rise wind window",
+     0.396
+    ],
+    [
+     "water lapping",
+     0.369
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footstep-leaves-single-842187.mp3",
+   "label": "footstep leaves single",
+   "name": "Footstep Leaves 2",
+   "id": 842187,
+   "score": 0.37,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.457
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.387
+    ],
+    [
+     "body fall ground",
+     0.383
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footstep-leaves-single-842188.mp3",
+   "label": "footstep leaves single",
+   "name": "Footstep Leaves",
+   "id": 842188,
+   "score": 0.219,
+   "rank": 20,
+   "of": 196,
+   "top3": [
+    [
+     "sit down ground",
+     0.534
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.467
+    ],
+    [
+     "footsteps stairs running",
+     0.349
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/waterfall-close-555458.mp3",
+   "label": "waterfall close",
+   "name": "Waterfall",
+   "id": 555458,
+   "score": 0.438,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.577
+    ],
+    [
+     "waterfall close",
+     0.438
+    ],
+    [
+     "small waterfall",
+     0.414
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/waterfall-close-184818.mp3",
+   "label": "waterfall close",
+   "name": "nature_river_birds.wav",
+   "id": 184818,
+   "score": 0.199,
+   "rank": 17,
+   "of": 196,
+   "top3": [
+    [
+     "wind forest night",
+     0.381
+    ],
+    [
+     "river night ambience",
+     0.363
+    ],
+    [
+     "creek stream close",
+     0.319
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/waterfall-close-698306.mp3",
+   "label": "waterfall close",
+   "name": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo",
+   "id": 698306,
+   "score": 0.419,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "creek stream close",
+     0.526
+    ],
+    [
+     "small waterfall",
+     0.423
+    ],
+    [
+     "waterfall close",
+     0.419
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/search-party-238334.mp3",
+   "label": "search party",
+   "name": "Afro chords loop (ESG - UFO) with initial kick - 1 bar - 96 BPM",
+   "id": 238334,
+   "score": 0.133,
+   "rank": 77,
+   "of": 196,
+   "top3": [
+    [
+     "hip hop beat loop",
+     0.462
+    ],
+    [
+     "music",
+     0.431
+    ],
+    [
+     "trip fall",
+     0.387
+    ]
+   ],
+   "beaten_by_flags": [
+    "hip hop beat loop",
+    "music",
+    "a video game sound effect",
+    "an explosion"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/search-party-238672.mp3",
+   "label": "search party",
+   "name": "Afro chords loop (ESG - UFO) - 2 bar - 100 BPM",
+   "id": 238672,
+   "score": 0.065,
+   "rank": 49,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.324
+    ],
+    [
+     "car tire screech",
+     0.269
+    ],
+    [
+     "music",
+     0.262
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/search-party-238671.mp3",
+   "label": "search party",
+   "name": "Afro chords loop (ESG - UFO) - 1 bar - 100 BPM",
+   "id": 238671,
+   "score": 0.045,
+   "rank": 67,
+   "of": 196,
+   "top3": [
+    [
+     "metal groan",
+     0.343
+    ],
+    [
+     "a video game sound effect",
+     0.305
+    ],
+    [
+     "message sent sound",
+     0.302
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whistle-blow-422864.mp3",
+   "label": "whistle blow",
+   "name": "WindWhistleReverb.wav",
+   "id": 422864,
+   "score": 0.397,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "whoosh soft",
+     0.428
+    ],
+    [
+     "whistle blow",
+     0.397
+    ],
+    [
+     "tape whoosh",
+     0.391
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/whistle-blow-137106.mp3",
+   "label": "whistle blow",
+   "name": "Whistle 07",
+   "id": 137106,
+   "score": 0.483,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "whistle",
+     0.544
+    ],
+    [
+     "sports whistle",
+     0.521
+    ],
+    [
+     "emergency whistle",
+     0.499
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/sports-whistle-418564.mp3",
+   "label": "sports whistle",
+   "name": "Whistle.WAV",
+   "id": 418564,
+   "score": 0.721,
+   "rank": 3,
+   "of": 196,
+   "top3": [
+    [
+     "emergency whistle",
+     0.738
+    ],
+    [
+     "whistle blow",
+     0.722
+    ],
+    [
+     "sports whistle",
+     0.721
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-boots-forest-332719.mp3",
+   "label": "footsteps boots forest",
+   "name": "Hiking.wav",
+   "id": 332719,
+   "score": 0.546,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps dry leaves forest walking",
+     0.565
+    ],
+    [
+     "footsteps boots forest",
+     0.546
+    ],
+    [
+     "animal walking leaves",
+     0.471
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-boots-forest-253093.mp3",
+   "label": "footsteps boots forest",
+   "name": "Multiple Footsteps over Wooden Bridge",
+   "id": 253093,
+   "score": 0.441,
+   "rank": 2,
+   "of": 196,
+   "top3": [
+    [
+     "running footsteps fast",
+     0.472
+    ],
+    [
+     "footsteps boots forest",
+     0.441
+    ],
+    [
+     "footsteps stairs running",
+     0.412
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-boots-forest-253090.mp3",
+   "label": "footsteps boots forest",
+   "name": "Footsteps over Wooden Bridge (WAV)",
+   "id": 253090,
+   "score": 0.369,
+   "rank": 4,
+   "of": 196,
+   "top3": [
+    [
+     "footsteps stairs running",
+     0.506
+    ],
+    [
+     "footsteps wooden floor bare",
+     0.494
+    ],
+    [
+     "running footsteps fast",
+     0.476
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/bushes-rustling-59315.mp3",
+   "label": "bushes rustling",
+   "name": "looking_in_bushes.wav",
+   "id": 59315,
+   "score": 0.449,
+   "rank": 8,
+   "of": 196,
+   "top3": [
+    [
+     "bush rustle",
+     0.643
+    ],
+    [
+     "branch rustle",
+     0.546
+    ],
+    [
+     "fall leaves body",
+     0.526
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/bushes-rustling-178870.mp3",
+   "label": "bushes rustling",
+   "name": "Rustling Bushes",
+   "id": 178870,
+   "score": 0.171,
+   "rank": 30,
+   "of": 196,
+   "top3": [
+    [
+     "crumble",
+     0.357
+    ],
+    [
+     "bush rustle",
+     0.331
+    ],
+    [
+     "towel cloth",
+     0.325
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/distant-shout-109740.mp3",
+   "label": "distant shout",
+   "name": "hit loud with distant whoa.aiff",
+   "id": 109740,
+   "score": 0.14,
+   "rank": 39,
+   "of": 196,
+   "top3": [
+    [
+     "fire burst ignite",
+     0.363
+    ],
+    [
+     "an explosion",
+     0.353
+    ],
+    [
+     "fire whoosh",
+     0.34
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/distant-shout-844113.mp3",
+   "label": "distant shout",
+   "name": "scream_female_muffled",
+   "id": 844113,
+   "score": 0.26,
+   "rank": 18,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.415
+    ],
+    [
+     "tawny owl",
+     0.407
+    ],
+    [
+     "car tire screech",
+     0.404
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/distant-shout-737957.mp3",
+   "label": "distant shout",
+   "name": "Yaaaaah",
+   "id": 737957,
+   "score": 0.163,
+   "rank": 12,
+   "of": 196,
+   "top3": [
+    [
+     "shouting hello",
+     0.343
+    ],
+    [
+     "calling out name",
+     0.313
+    ],
+    [
+     "hey shout male",
+     0.285
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/man-calling-245604.mp3",
+   "label": "man calling",
+   "name": "TF2 Demoman \"Ka-Boom!\" taunt",
+   "id": 245604,
+   "score": 0.136,
+   "rank": 25,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.564
+    ],
+    [
+     "shouting hello",
+     0.442
+    ],
+    [
+     "sports whistle",
+     0.262
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/man-calling-348247.mp3",
+   "label": "man calling",
+   "name": "dogsled-passes-by-L-R-panning.wav",
+   "id": 348247,
+   "score": 0.061,
+   "rank": 134,
+   "of": 196,
+   "top3": [
+    [
+     "animal running forest",
+     0.367
+    ],
+    [
+     "fire whoosh",
+     0.366
+    ],
+    [
+     "trip fall",
+     0.352
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a video game sound effect",
+    "a gunshot"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/man-calling-198121.mp3",
+   "label": "man calling",
+   "name": "Man Getting Shot.wav",
+   "id": 198121,
+   "score": -0.009,
+   "rank": 66,
+   "of": 196,
+   "top3": [
+    [
+     "car impact metal crunch",
+     0.285
+    ],
+    [
+     "body fall thud",
+     0.251
+    ],
+    [
+     "a gunshot",
+     0.243
+    ]
+   ],
+   "beaten_by_flags": [
+    "a gunshot",
+    "an explosion",
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/man-calling-557374.mp3",
+   "label": "man calling",
+   "name": "Voice_Man_mmh_calling_closed-mouth.wav",
+   "id": 557374,
+   "score": 0.085,
+   "rank": 49,
+   "of": 196,
+   "top3": [
+    [
+     "phone vibrate",
+     0.287
+    ],
+    [
+     "tawny owl",
+     0.263
+    ],
+    [
+     "body fall thud",
+     0.232
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK"
+  },
+  {
+   "file": "assets/sfx/hey-shout-male-57204.mp3",
+   "label": "hey shout male",
+   "name": "Men Shouting Hey.wav",
+   "id": 57204,
+   "score": 0.545,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.545
+    ],
+    [
+     "shouting hello",
+     0.361
+    ],
+    [
+     "sit down ground",
+     0.285
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/hey-shout-male-527740.mp3",
+   "label": "hey shout male",
+   "name": "Hey - Men Shouting together - Jewish Wedding",
+   "id": 527740,
+   "score": 0.403,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.403
+    ],
+    [
+     "shouting hello",
+     0.298
+    ],
+    [
+     "calling out name",
+     0.18
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  },
+  {
+   "file": "assets/sfx/hey-shout-male-345083.mp3",
+   "label": "hey shout male",
+   "name": "HEY VERY LOW 4.WAV",
+   "id": 345083,
+   "score": 0.352,
+   "rank": 1,
+   "of": 196,
+   "top3": [
+    [
+     "hey shout male",
+     0.352
+    ],
+    [
+     "cough",
+     0.203
+    ],
+    [
+     "footstep leaves single",
+     0.166
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS"
+  }
+ ]
+}
