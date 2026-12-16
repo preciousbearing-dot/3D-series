@@ -1,0 +1,10 @@
+{"type": "sfx-search", "per": 3, "maxDur": 30, "queries": [
+ {"q": "deer", "maxDur": 30, "per": 4}, "deer footsteps", {"q": "animal walking leaves", "per": 4}, {"q": "footsteps leaves slow", "per": 3},
+ {"q": "voices distant", "per": 4}, {"q": "crowd distant shouting", "per": 3}, {"q": "shouting hello", "maxDur": 15, "per": 4}, {"q": "calling out name", "maxDur": 15, "per": 4},
+ {"q": "leaves rustle", "maxDur": 20, "per": 4}, "leaf pile", "sit down ground", "body fall ground", "trip fall", "slip gravel", {"q": "fall leaves body", "per": 3},
+ {"q": "rocks falling", "maxDur": 15, "per": 4}, {"q": "gravel slide", "maxDur": 15, "per": 3},
+ {"q": "wind trees", "maxDur": 90, "per": 4}, {"q": "wind forest night", "maxDur": 90, "per": 3}, {"q": "night forest ambience", "maxDur": 150, "per": 4}, {"q": "crickets night", "maxDur": 120, "per": 3},
+ {"q": "whistle", "maxDur": 6, "per": 5}, {"q": "safety whistle", "maxDur": 8, "per": 4}, {"q": "pea whistle", "maxDur": 6, "per": 3},
+ {"q": "bush rustle", "maxDur": 10, "per": 4}, {"q": "branch rustle", "maxDur": 10, "per": 3},
+ {"q": "phone button click", "maxDur": 3, "per": 4}, {"q": "flashlight click", "maxDur": 3, "per": 4}, {"q": "message sent sound", "maxDur": 3, "per": 3}
+]}

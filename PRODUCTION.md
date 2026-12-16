@@ -11,7 +11,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 02 | Earthquake 40 floors up | Old version (Kokoro voice, old look). Not up to benchmark | - | `episodes/ep02` | 2026-12-14 |
 | 03 | Lost in the forest at night (old) | Superseded by Ep05. Weak voice (processed Kokoro) | - | `episodes/ep03` | 2026-12-14 |
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
-| 05 | Lost in the forest at night (new) | **Planning** (claimed by Claude Duet) | Claude Duet | `episodes/ep05-forest/` | 2026-12-16 |
+| 05 | Lost in the forest at night (new) | **Voice takes + 8 stills ready, waiting on Precious's pick** | Claude Duet | `episodes/ep05-forest/` | 2026-12-16 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 

@@ -111,3 +111,12 @@
 - `skills/last-minute-3d/SKILL.md` rewritten for the v3 pipeline (Gemini voice, Actions render, stills gate). CLAUDE.md and README point to the new files.
 - Draft message for Claude Duet: `notes/claude-duet-message.md` (Precious sends it himself).
 - Next: Claude Duet produces Ep05 "Lost in the forest at night" (owner on the board). The changes must be on main before Duet starts.
+
+## 2026-12-16 12:05 ep05 forest: voice takes + 8 stills, waiting on Precious's pick (Claude Duet)
+- PLAN.md on main (facts re-checked, 176-word script, S1-S15). Voice takes on main: voice-tests/ep05-forest/takes (Algieba 83.8 s, Charon 89.4 s, Enceladus 89.6 s raw, all 96-97% word match; all say "going to" for "gonna"). Gemini QA only parsed for Charon (pass); the other two QA replies were malformed JSON.
+- Code: episodes/ep05-forest (forest5 set: ridge, leaf litter, roots, hole, searchers, headlamps; hiker5 outfit; tex5 phone screens; shots.py; ui.py battery-chip clock; stills.py; render.py). sys.path: ep05 dir, then ep01v2 (hero_rt, models), then repo root.
+- Look: moonlit_golf HDRI (tools/hdr_npz.py converts .hdr to the engine's npz without Blender), hdriRot .3818 puts the moon behind-left of the hero; AgX, expo 1.55; soft cool moon fill on the hero; static_items(clear=...) pulls trees/undergrowth off the camera's sight line.
+- Stills: episodes/ep05-forest/stills (1080x1920). Word times are provisional (words.json from est_words.py) until voice_build.py makes words_new.json from the picked take.
+- Sound: sfx-forest-01 left gaps (deer, search voices, falls, wind, whistle); sfx-forest-02 pushed with wider queries.
+- Render tools installed in Claude's sandbox on Precious's yes (16 Dec): moderngl, scipy, soundfile, libegl1, libegl-mesa0, libgbm1.
+- Next: his pick -> voice_build -> audio mix -> render on Actions -> QA -> POST.md.
