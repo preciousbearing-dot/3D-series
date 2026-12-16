@@ -10,10 +10,11 @@ All three are traps. Seatbelt off, window down (or break the side glass with a w
 Based on the cold-water car escape research of Prof. Gordon Giesbrecht (University of Manitoba): "Seatbelts, Windows, Out".
 This is general safety information. Keep a window breaker within reach of the driver's seat. Note: escape tools only break tempered glass; many newer cars have laminated side windows, so check yours.
 
-Narration voice: AI generated. Animation and music: original, made in code. Sound effects: Freesound (CC0).
 
 #TheLastMinute #survival #carsafety #whatwouldyoudo
 
 **Pinned comment:** Which one did you pick? Send this to the person who drives you home.
 
 **YouTube settings:** Altered or synthetic content: yes (AI voice). Made for kids: no.
+
+Note: no credit line needed for v3 (sfx are Freesound CC0, music is code-made). A CC BY track (Kevin MacLeod) would need one. Keep the YouTube 'Altered or synthetic content' switch on.
