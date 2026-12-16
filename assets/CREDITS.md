@@ -418,3 +418,14 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/waterfall-close-555458.mp3: "Waterfall" by snds_good, Freesound #555458, CC0
 - assets/sfx/waterfall-close-184818.mp3: "nature_river_birds.wav" by divaldo11, Freesound #184818, CC0
 - assets/sfx/waterfall-close-698306.mp3: "Ambiance_Waterfall_Small_Close_Loop_02_Stereo" by Nox_Sound, Freesound #698306, CC0
+- assets/sfx/search-party-238334.mp3: "Afro chords loop (ESG - UFO) with initial kick - 1 bar - 96 BPM" by Bronxio, Freesound #238334, CC0
+- assets/sfx/search-party-238672.mp3: "Afro chords loop (ESG - UFO) - 2 bar - 100 BPM" by Bronxio, Freesound #238672, CC0
+- assets/sfx/search-party-238671.mp3: "Afro chords loop (ESG - UFO) - 1 bar - 100 BPM" by Bronxio, Freesound #238671, CC0
+- assets/sfx/whistle-blow-422864.mp3: "WindWhistleReverb.wav" by ciaranm758, Freesound #422864, CC0
+- assets/sfx/whistle-blow-137106.mp3: "Whistle 07" by chaosportal, Freesound #137106, CC0
+- assets/sfx/sports-whistle-418564.mp3: "Whistle.WAV" by 14FPanskaBubik_Lukas, Freesound #418564, CC0
+- assets/sfx/footsteps-boots-forest-332719.mp3: "Hiking.wav" by sethlind, Freesound #332719, CC0
+- assets/sfx/footsteps-boots-forest-253093.mp3: "Multiple Footsteps over Wooden Bridge" by OBXJohn, Freesound #253093, CC0
+- assets/sfx/footsteps-boots-forest-253090.mp3: "Footsteps over Wooden Bridge (WAV)" by OBXJohn, Freesound #253090, CC0
+- assets/sfx/bushes-rustling-59315.mp3: "looking_in_bushes.wav" by vibe_crc, Freesound #59315, CC0
+- assets/sfx/bushes-rustling-178870.mp3: "Rustling Bushes" by nicholasolsen, Freesound #178870, CC0
