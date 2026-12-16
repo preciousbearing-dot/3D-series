@@ -13,7 +13,9 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
 (section 2), and raise the quality every episode. Decide and write down what flexes before building.
 
 ## Rules
-- Precious decides creative choices and posting. Show him the voice takes and 6-8 stills before a full render. Never post.
+- Precious decides creative choices and posting. Never post. Follow PRODUCTION.md standing rules 9-14: self-review first,
+  then the preview gate (stills with the cover frame, full mix, voice + effects only), then render only on his yes.
+  Read the PRODUCTION.md lessons log before starting; every new lesson goes there with where its fix lives.
 - Every survival claim from a reliable source, cited in PLAN.md. Drama is kept apart from guidance; add a footnote where advice has a catch.
 - Narrator: Gemini TTS (`studio/tts.py`), directed per line, mature and suspenseful, never calm or cheerful, never a horror trailer.
   No pitch shift, breath layer or saturation on any voice. Kokoro only as a labelled placeholder.
@@ -27,18 +29,28 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
   give every held prop an SDF (`sdf_box`, `sdf_capsule`, ...) and use a grip (`phone_grip`, fist with `thumb_wrap`, `rest_on`).
   Plant feet with a ground function (`HK.GROUND` in ep05 `hiker5.py`): soles sit on the surface, never in it. Check grips from
   six angles with `tools/handlab.py OUT.png phone|whistle|relaxed` before stills.
-- Sound: real Freesound CC0 recordings (fetch with `audio.yml`), each cue with a visible cause; no synth pops; voice about
-  15-21 dB over the rest; -15 LUFS.
-- Claude cannot hear or feel motion: use `studio/qa.py` (Gemini) as a second opinion and say what was not checked.
+- Sound: plan a cue for every visible action from day one (steps on every heel strike, rustles, water, props). Real Freesound
+  CC0 recordings (fetch with `audio.yml`; read each file's name in `assets/sfx/index.json`, tags lie), each cue with a
+  visible cause; no synth pops; voice about 15-21 dB over the rest; -15 LUFS, limiter at -1.5 dBFS. The background bed
+  (ambience, drones, music or silence) is chosen per episode in PLAN.md. Template: `episodes/ep05-forest/audio5.py`.
+- Length: fit the word count to the delivery before recording (calm Algieba about 2.3 words/s, so about 140 words for 60 s).
+- Cover: frame 1 is the Short's thumbnail. Plan it; build a 0.3 s `T0` cover shot (pattern: ep05 `shots.py` `thumb()`),
+  check it at 180 px wide, ship `thumbnail.jpg`.
+- Claude cannot hear or feel motion: `listen.yml` (mix + checklist + script) and `watch.yml` (video, contact sheet, loudness,
+  first frame) run Gemini on Actions. Send the findings with the preview and say what was not checked. When a limit blocks
+  a check, find a way round it with the tools we have and note it in PRODUCTION.md.
 
 ## Steps
 1. Claim the episode on the PRODUCTION.md board; push to main.
 2. Research > `episodes/epNN-<slug>/PLAN.md`: facts and sources, DNA checklist, what flexes and why, script, shot list, sound list.
 3. Voice: `voice-tests/<id>/script.json` (persona, base style, per-line style); 2-3 Gemini voices via `studio/tts.py`
    or `voice-test.yml` on Actions (free tier is about 10 TTS requests a day); `studio/qa.py voice`; Precious picks.
-4. `voice_build.py` (copy from ep01v2): align, trim pauses over ~0.55 s, insert the countdown gap. Nothing else.
-5. Set, hero, `shots.py` (8-12 shots on `wt()`), `ui.py`. Stills and contact sheets every 1 s; fix framing; show Precious.
-6. `audio.py`: cue list with causes, mix, measure loudness.
-7. Full render on Actions: push `render/<id>.json` to main (16 chunks, ~15-25 min). Fix chunks with `"reuse"` + `"only"`.
-8. QA on the final MP4 (safe area, captions within 0.12 s of the voice, contact sheet every 2 s), `POST.md`, `CREDITS.md`.
-9. Update the board and `notes/working-notes.md`, commit, push, merge. Deliver with what was not checked.
+4. `voice_build.py` (copy from ep05-forest; runs on Actions via `voice-build.yml`, no local sherpa needed): align, trim pauses over ~0.55 s, insert the countdown gap. Nothing else.
+5. Set, hero, `shots.py` (8-12 shots on `wt()`, plus the `T0` cover), `ui.py`. Stills and contact sheets every 1 s;
+   self-review with close crops of hands, feet, faces and props; fix framing.
+6. `audio.py`: cue list with causes, three exports (full, no bed, voice + effects), loudness; `listen.yml` QA on the full mix.
+7. Preview gate: send Precious the stills (cover at phone size), the three mixes and the Gemini findings. Wait for his yes.
+8. Full render on Actions: push `render/<id>.json` to main (16 chunks, about 40 min). Fix chunks with `"reuse"` + `"only"`.
+9. QA: `watch.yml` (Gemini watch, contact sheet, loudness, first frame); safe area; captions within 0.12 s of the voice.
+   `POST.md`, `CREDITS.md`; check every file name in them against `videos/`.
+10. Update the board, the lessons log and `notes/working-notes.md`, commit, push, merge. Deliver with what was not checked.

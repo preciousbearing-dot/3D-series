@@ -1,6 +1,7 @@
 name: listen
 # Gemini listens to a finished sound mix against its cue sheet (studio/qa.py mix). No video needed.
-# Trigger: push listen/<id>.json  {"audio": "path/to/mix.mp3", "cues": "path/to/cues.json", "notes": "..."}
+# Trigger: push listen/<id>.json  {"audio": "path/to/mix.mp3", "cues": "path/to/cues.json", "notes": "...",
+#          "scene": "one line", "stems": "what each stem is", "script": "episodes/<ep>/words_new.json"}  (last three optional)
 # Writes results/listen-<id>/qa.json (skipped once that exists).
 on:
   push:
@@ -30,7 +31,10 @@ jobs:
             a=$(python3 -c "import json;print(json.load(open('$f'))['audio'])")
             c=$(python3 -c "import json;print(json.load(open('$f'))['cues'])")
             n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
-            python3 studio/qa.py mix "$a" "$c" --notes "$n" --out results/listen-$id/qa.json 2>&1 | tail -5 || true
+            sc=$(python3 -c "import json;print(json.load(open('$f')).get('scene',''))")
+            st=$(python3 -c "import json;print(json.load(open('$f')).get('stems',''))")
+            sp=$(python3 -c "import json;print(json.load(open('$f')).get('script',''))")
+            python3 studio/qa.py mix "$a" "$c" --notes "$n" --scene "$sc" --stems "$st" --script "$sp" --out results/listen-$id/qa.json 2>&1 | tail -5 || true
             [ -f results/listen-$id/qa.json ] || echo '{"error":"no result"}' > results/listen-$id/qa.json
           done
       - name: Commit

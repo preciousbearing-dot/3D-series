@@ -4,7 +4,8 @@
   python3 studio/qa.py voice SPEC.json AUDIO       # does the take match the script and the direction?
   python3 studio/qa.py video VIDEO.mp4 [--notes "what to check"]
   python3 studio/qa.py transcribe AUDIO_OR_VIDEO   # plain transcript (reference clips, competitor videos)
-  python3 studio/qa.py mix MIX.mp3 CUES.json [--notes "..."]   # does every sound cue land, and is the voice always clear?
+  python3 studio/qa.py mix MIX.mp3 CUES.json [--notes ".."] [--scene ".."] [--stems ".."] [--script words_new.json]
+                                                    # checklist + open "anything else": cues, levels, clipping, pacing, word match
 
 Every mode prints JSON (and writes it next to the input with --out). Exit code 1 if verdict is "fail".
 The model only reports; Claude decides what to do with the findings.
@@ -56,7 +57,7 @@ Fail only for blocker or several major issues. Say nothing about story quality."
     return _json(gemini(MODEL, [{"text": prompt}, audio_part(prev, "video/mp4")], JSON_CFG))
 
 
-def qa_mix(audio, cues, notes=""):
+def qa_mix(audio, cues, notes="", scene="", stems="", script=""):
     """listen to a finished sound mix against its cue sheet (time, sound, visible cause)."""
     rows, steps = [], {}
     for c in cues:
@@ -66,11 +67,20 @@ def qa_mix(audio, cues, notes=""):
     for k, ts in steps.items():
         rows.append(f'{min(ts):6.2f}-{max(ts):.2f}s  [sfx] {len(ts)} footsteps on dry leaves  <- {k}')
     rows.sort()
-    prompt = f"""You are the sound QA listener for a 3D animated vertical survival Short ("lost in the forest at night"), one male narrator.
-Stems: [sfx] things seen on screen, [forest] the night-forest ambience, [bed] a cinematic suspense layer (drones, string swells, hits; no music).
+    scene = scene or 'lost in the forest at night'
+    stems = stems or ('[sfx] things seen on screen, [forest] the night-forest ambience, '
+                      '[bed] a cinematic suspense layer (drones, string swells, hits; no music)')
+    script_part = f"\nThe narration should say exactly this script:\n{script}\n" if script else ""
+    prompt = f"""You are the sound QA listener for a 3D animated vertical survival Short ("{scene}"), one male narrator.
+Stems: {stems}.
 The picture is not attached; judge the audio against this cue sheet (output times):
 {chr(10).join(rows)}
-{notes}
+{notes}{script_part}
+Checklist (answer every item): 1 the narrator is clear everywhere; 2 every cue lands at its time and sounds like its name;
+3 levels: effects, ambience and bed sit under the voice (ducking works, nothing jumps out); 4 no clipping, distortion,
+clicks or cut-off tails; 5 the background layer suits the scene and never drowns the voice; 6 pacing: pauses feel
+intentional, no dead air, no rushed lines; 7 the spoken words match the script (if given); 8 no audible loops or
+repeated grains that sound fake. Then flag ANYTHING ELSE you notice that is not on this list.
 Listen to the whole mix on a phone speaker standard. Be strict and literal; only report what you actually hear.
 Return ONLY JSON:
 {{"voice_clear_everywhere":true,"voice_masked_at":["mm:ss.s what covers it"],
@@ -78,7 +88,8 @@ Return ONLY JSON:
 "footsteps":{{"heard":true,"natural":true,"note":""}},
 "suspense_bed":{{"audible":true,"helps_the_mood":true,"distracts_from_voice":false,"note":""}},
 "forest":{{"believable":true,"note":""}},
-"problems":[{{"t":"mm:ss.s","severity":"blocker|major|minor","what":""}}],
+"pacing":{{"ok":true,"note":""}},"words_match_script":true,"word_errors":["what was said vs the script"],
+"problems":[{{"t":"mm:ss.s","severity":"blocker|major|minor","what":""}}],"anything_else":["things not on the checklist"],
 "verdict":"pass or fail","summary":"three sentences"}}
 List every non-footstep cue from the sheet in "cues". Fail for any blocker or masked narration."""
     return _json(gemini(MODEL, [{"text": prompt}, audio_part(audio)], JSON_CFG))
@@ -96,13 +107,18 @@ def main():
     w = sub.add_parser("video"); w.add_argument("video"); w.add_argument("--notes", default="")
     t = sub.add_parser("transcribe"); t.add_argument("path")
     m = sub.add_parser("mix"); m.add_argument("audio"); m.add_argument("cues"); m.add_argument("--notes", default="")
+    m.add_argument("--scene", default=""); m.add_argument("--stems", default=""); m.add_argument("--script", default="", help="script text or a .txt/.json path")
     for p in (v, w, t, m):
         p.add_argument("--out")
     a = ap.parse_args()
     if a.mode == "voice":
         r = qa_voice(json.load(open(a.spec)), a.audio)
     elif a.mode == "mix":
-        r = qa_mix(a.audio, json.load(open(a.cues)), a.notes)
+        sc = a.script
+        if sc and os.path.exists(sc):          # words_new.json / script.json lines, or a plain text file
+            try: d = json.load(open(sc)); sc = "\n".join(spoken_text(l["text"]) for l in d["lines"])
+            except Exception: sc = open(sc).read()
+        r = qa_mix(a.audio, json.load(open(a.cues)), a.notes, a.scene, a.stems, sc)
     elif a.mode == "video":
         r = qa_video(a.video, a.notes)
     else:

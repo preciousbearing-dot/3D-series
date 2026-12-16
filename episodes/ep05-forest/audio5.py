@@ -2,7 +2,7 @@
 (Freesound, assets/sfx), a night-forest bed, and a cinematic suspense bed (drones and swells, no music).
 Every effect has a visible cause (written beside it). Times are authored on animation time and mapped to output time.
 Stems: voice, sfx (things you see happen), forest (the place), bed (the suspense layer).
-Output: work/out_ep05/mix.wav (48 kHz stereo, -15 LUFS), mix_nobed.wav (same mix, same gain, no suspense bed),
+Output: work/out_ep05/mix.wav (48 kHz stereo, -15 LUFS), mix_nobed.wav (same mix, same gain, no suspense bed), mix_voice_sfx.wav (voice + effects only),
 cues.json.     python3 episodes/ep05-forest/audio5.py [--mp3]
 Decodes with soundfile (no ffmpeg needed); loudness is measured with BS.1770 K-weighting and gating."""
 import os, sys, json
@@ -294,9 +294,10 @@ spk = on[:L] > .9
 def db(x): return 10 * np.log10(np.mean(x ** 2) + 1e-12)
 full = voice + stems['sfx'] + stems['forest'] + stems['bed']
 nobed = voice + stems['sfx'] + stems['forest']
+vsfx = voice + stems['sfx']                                    # preview gate (c): voice + sound effects only
 gain = 10 ** ((-15 - lufs(full)) / 20)
 REPORT = {}
-for nm, x in (('mix', full), ('mix_nobed', nobed)):
+for nm, x in (('mix', full), ('mix_nobed', nobed), ('mix_voice_sfx', vsfx)):
     y = limit(x * gain); sf.write(f'{OUT}/{nm}.wav', y.astype(np.float32), SR, subtype='PCM_16')
     REPORT[nm] = dict(lufs=round(lufs(y), 1), peak_db=round(20 * np.log10(np.abs(y).max()), 1))
     if '--mp3' in sys.argv:

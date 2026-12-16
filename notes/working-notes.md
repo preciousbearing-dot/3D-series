@@ -143,3 +143,14 @@
 - Render: ep05-v1 (all 16 chunks), then ep05-v2 = chunk 0 re-rendered with the cover, other parts reused. Output videos/the-last-minute-ep05-lost-in-the-forest-v2.mp4, 1080x1920, 30 fps, 76.56 s, -15.0 LUFS, peak -1.4 dBFS.
 - New `watch.yml` (Gemini video QA, contact sheet, loudness, first frame). studio/lib.py now retries Gemini timeouts. QA v2: pass; one minor note (thumb close to the phone edge at 0:50, looks fine in the still).
 - POST.md and CREDITS.md written (Freesound CC0, Poly Haven CC0 HDRI, Gemini TTS Algieba). Not posted: Precious posts after he watches.
+
+## 2026-12-16 16:20 Ep05 approved; lessons and new rules written down (Claude Duet)
+- Precious watched Ep05 v2: "okay for now", he posts it tonight. Board updated.
+- His new standing rules (16 Dec) are PRODUCTION.md rules 9-14: the engine grows every episode, three-part preview gate
+  (stills, full mix, voice + effects only) before any render, Gemini audio QA with a written checklist plus "anything else",
+  background bed chosen per episode, work round every limit with the tools we have, self-review first.
+- PRODUCTION.md now has a lessons log (each lesson with where its fix lives) and a "tools to add next" list
+  (Gemini Pro final listen, CLAP cue matching, faster-whisper word timing, contact_check.py).
+- Code: audio5.py writes mix_voice_sfx.wav too; `studio/qa.py mix` takes --scene, --stems, --script and returns a checklist
+  plus "anything_else"; listen.yml passes those keys. Skill steps updated (preview gate, cover frame, watch.yml).
+- Next episode starts with `tools/contact_check.py` and promoting the sleeve cuff and the T0 cover pattern to shared code.

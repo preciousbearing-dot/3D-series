@@ -11,7 +11,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 02 | Earthquake 40 floors up | Old version (Kokoro voice, old look). Not up to benchmark | - | `episodes/ep02` | 2026-12-14 |
 | 03 | Lost in the forest at night (old) | Superseded by Ep05. Weak voice (processed Kokoro) | - | `episodes/ep03` | 2026-12-14 |
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
-| 05 | Lost in the forest at night (new) | **Rendered v2 (76.6 s, full mix, cover frame). QA pass. Waiting on Precious to watch and post; not posted** | Claude Duet | `episodes/ep05-forest/` | 2026-12-16 |
+| 05 | Lost in the forest at night (new) | **Approved by Precious 16 Dec ("okay for now"); he posts it tonight. Final: v2 (76.6 s, full mix, cover frame)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-16 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 
@@ -31,3 +31,48 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
 7. **Keys only from environment variables or Actions secrets** (`GEMINI_API_KEY` / `GEMINI_API_KEY2`, `SPEECHIFY`,
    Freesound). Never commit a key. If a workspace has no key, run the job on Actions instead (voice-test.yml, render.yml).
 8. **Never post to YouTube or call an episode final without Precious's OK.**
+
+## Standing rules from Precious (16 Dec, after Ep05). Every episode, both workspaces.
+9. **The engine must grow with every episode.** Every fix, mistake and lesson goes into the shared engine, tools, skill or
+   this file the same day, so it never has to be fixed again in the next episode. Episode-only code that proved itself
+   is promoted to the shared engine (opt-in) before the next episode starts. Log each lesson in the table below.
+10. **Pre-render preview gate.** After Claude's own checks (rule 14), Precious gets three things before any full render:
+    (a) the stills, including the cover frame at phone size; (b) the full mix: voice + effects + ambience + background bed;
+    (c) voice + effects only. The audio script writes all three (`mix.wav`, `mix_nobed.wav`, `mix_voice_sfx.wav`).
+    No full render until he says so.
+11. **Audio QA by a listening model, with a written checklist.** Claude cannot hear, so every mix goes to Gemini through
+    `listen.yml` (`studio/qa.py mix`): the cue sheet, the script (`"script": "episodes/<ep>/words_new.json"`), a one-line
+    scene and what each stem is. The checklist covers voice clarity, each cue's timing and sound, levels and ducking,
+    clipping and clicks, the bed never drowning the voice, pacing and pauses, word match, fake loops; plus an open
+    "anything else" field. Send its findings with the preview, including what it could not judge.
+12. **Background bed is chosen per episode.** Forest ambience + suspense drones fitted Ep05; another story may need room tone,
+    traffic, water, wind, a heartbeat, silence, or music. Decide it in PLAN.md with the reason, not by default.
+13. **Limits are problems to solve, not stops.** When a limit blocks a check or a fix (can't hear, can't watch motion, no key,
+    no ffmpeg), find a way with what we have (Gemini, other models, Actions, repo tools), note it here, and suggest
+    tools worth adding.
+14. **Self-review before he sees anything.** Look at every still and crop the hands, feet, faces and new props up close; fix what
+    you would flag yourself. Only then build the preview.
+
+## Lessons log (newest first). Each row says where the fix now lives.
+| From | Lesson | Fix / where it lives now |
+|---|---|---|
+| Ep05 | Hands showed the back of the hand, a whistle grip looked upside down, the deer's legs tangled, a wrist seam showed. Precious had to spot them. | Self-review first (rule 14). Next engine task: `tools/contact_check.py` that flags fingers inside a prop's SDF, soles below `GROUND`, and which side of each hand faces the shot camera, run on every shot before stills. Sleeve cuff (sleeve ends in a darker cuff, wrist comes out of it) is in ep05 `hiker5.py`: promote to the shared hero. |
+| Ep05 | Sound was added late; he asked for leaf steps on every step, rustles, water, whistle. | PLAN.md carries a cue for every visible action from day one. `episodes/ep05-forest/audio5.py` is the template: three stems, a footstep on every heel strike of the walk cycle, voice ducking, -15 LUFS, limiter at -1.5 dBFS, three exports, `cues.json` with causes. |
+| Ep05 | Free sound search returns wrong things (a "man calling" hit was a gunshot clip, "search party" hits were hip-hop loops). No CC0 recording of a deer snort or a real search party. | Read each file's real name and description in `assets/sfx/index.json` before using it. Build missing sounds from single recordings (filtered, echoed, placed) and say so in the report. |
+| Ep05 | 176 words ran 76.6 s at the calmer Algieba delivery he asked for (Ep01 ran 59 s). | Fit the word count to the delivery before recording: about 2.3 words a second for calm Algieba, so about 140 words for 60 s. Ep01 Algieba is the voice reference. |
+| Ep05 | The first frame is the Short's cover. Frame 1 had a blink and the title over the head. | Plan the cover in PLAN.md. Pattern: a 0.3 s `T0` cover shot in `shots.py` (`thumb()`, `THUMB_CAM`): clear face, the danger in the same frame, title plus one hook element (red 9 %). Check it at 180 px wide. Ship `thumbnail.jpg`; `watch.yml` saves the real `first-frame.jpg`. |
+| Ep05 | Order that worked: plan > voice takes > stills + three audio mixes (rule 10) > render > QA. | Steps in `skills/last-minute-3d/SKILL.md`. |
+| Ep05 | POST.md first named the v1 file after a v2 re-render. | Final check matches every file name and path in POST.md and the report against `videos/` and `results/`. |
+| Ep05 | Gemini timed out on a 77 s video; no tool watched the finished MP4. | `studio/lib.py` retries timeouts (600 s read). New `watch.yml`: Gemini video QA, contact sheet, loudness, first frame. New `listen.yml`: mix QA with a checklist. New `voice-build.yml`: aligns and cuts the picked take on Actions. |
+| Ep05 | Render times: 16 chunks about 40 min; one chunk plus mux about 25 min. | Fix late problems with `"reuse"` + `"only"` instead of a full render. |
+
+## Tools to add next (Claude's recommendation, 16 Dec)
+Gemini listening is a good second opinion but it can say "pass" too easily. Add measured checks next to it, all free and
+able to run on Actions:
+- **Gemini Pro for the final listen** (Flash for quick checks): stronger reasoning on long audio, same API key.
+- **CLAP audio-text matching** (LAION CLAP, open weights): scores each cue's audio clip against its label ("whistle blast",
+  "footsteps on dry leaves"), so a wrong or silent sound is caught by a number, not by ear.
+- **faster-whisper word timing** (open source) on the final mix: confirms the voice is understood over the sound and that
+  captions sit within 0.12 s of each word.
+- **Level checks we already compute** (LUFS, peak, voice-over-stem dB per line) written to the preview report.
+- **`tools/contact_check.py`** (see the lessons log) for hands, props and feet.
