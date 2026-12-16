@@ -10,5 +10,5 @@
 
   True peak:
     Peak:       -1.4 dBFS
-[out#0/null @ 0x5ab50cc4e9c0] video:933KiB audio:14356KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-frame= 2296 fps=376 q=-0.0 Lsize=N/A time=00:01:16.53 bitrate=N/A speed=12.5x elapsed=0:00:06.10    
+[out#0/null @ 0x5894bac9e9c0] video:933KiB audio:14356KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2296 fps=510 q=-0.0 Lsize=N/A time=00:01:16.53 bitrate=N/A speed=  17x elapsed=0:00:04.49    

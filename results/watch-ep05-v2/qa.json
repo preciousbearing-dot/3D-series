@@ -1,0 +1,19 @@
+{
+ "duration_seconds": 77,
+ "issues": [
+  {
+   "t": "00:50.0",
+   "kind": "pose",
+   "severity": "minor",
+   "what": "Thumb slightly clips into the side of the phone model while holding it."
+  }
+ ],
+ "transcript": "It's pitch black. Your phone's at nine percent. And something just moved in the trees. You're lost. And what your legs want to do now... is what gets people killed. So what's it gonna be? Walk back, follow the stream downhill, or climb for signal. Pick one. Comment A, B or C right now. 3, 2, 1. Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt. The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge. Climbing? Every step takes you further from where they'll look. Every one of those keeps you moving. The way out... is to stop. Searchers start where you were last seen. Stay put, stay findable. 1 Call for help. Won't connect? 2 Text your location. A text can slip through on one bar. 3 Light off. Battery saved. Off the cold ground. Sit on your pack. Pile up leaves. That rustle? Just a deer. Stay put. Hear voices? Three blasts on a whistle. Pause. Three again. Stop. Stay. Signal. Send this to the friend who always says, 'I know a shortcut.'",
+ "strengths": [
+  "Effective high-contrast cover frame for scrolling engagement.",
+  "Excellent audio-visual synchronization, especially with the whistle sound effects.",
+  "Clear and readable captions that match the narration perfectly."
+ ],
+ "verdict": "pass",
+ "summary": "The video effectively uses a strong hook and clear educational content to engage viewers. Animation is smooth with only minor clipping, and the audio production is high quality."
+}
