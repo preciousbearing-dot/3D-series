@@ -179,10 +179,10 @@ def person(P, pose, screen=None, torch=False, pack='back', whistle='strap'):
             el, wr = ik(Wsh, Hm[:3, 3], .3 * sc, .28 * sc, Wh)
         it.append(('sph', chain(T(*Wsh), S(.06 * sc)), O['shell']))
         cd = (wr - el) / np.linalg.norm(wr - el)
-        it += LB.limb(Wsh, el, .056 * sc, .049 * sc, O['shell']) + LB.limb(el, wr - cd * .035 * sc, .047 * sc, .04 * sc, O['shell'])
+        it += LB.limb(Wsh, el, .056 * sc, .049 * sc, O['shell']) + LB.limb(el, wr - cd * .075 * sc, .047 * sc, .04 * sc, O['shell'])
         Rc = np.r_[np.c_[_yalign(cd), np.zeros(3)], [[0, 0, 0, 1]]]
-        it.append(('cylT', chain(T(*(wr - cd * .06 * sc)), Rc, S(.041 * sc, .035 * sc, .041 * sc)), O['shellDk']))   # cuff
-        it += LB.limb(wr - cd * .04 * sc, wr, .026 * sc, .021 * sc, HM['skin'])
+        it.append(('cylT', chain(T(*(wr - cd * .07 * sc)), Rc, S(.045 * sc, .036 * sc, .045 * sc)), O['shellDk']))   # cuff: open sleeve end, wrist comes out of it
+        it += LB.limb(wr - cd * .05 * sc, wr, .026 * sc, .021 * sc, HM['skin'])
         if Hm is None:
             s_, d_, n_ = _hand_frame(wr, wr - el, inward)
             Hm = HD.frame(wr, d_, n_, side)
