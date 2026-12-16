@@ -1,0 +1,4 @@
+{"type": "sfx-search", "per": 3, "maxDur": 20, "queries": [
+ {"q": "distant shout", "per": 4}, {"q": "man calling", "per": 4}, {"q": "yelling far away", "per": 3},
+ {"q": "hey shout male", "per": 3}, {"q": "voices outdoors distant", "per": 3}, {"q": "rescue team", "per": 3}
+]}
