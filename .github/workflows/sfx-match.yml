@@ -27,7 +27,7 @@ jobs:
       - name: Install
         run: |
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet transformers librosa soundfile
+          pip install --quiet 'transformers>=4.40,<5' librosa soundfile
       - name: Match
         env:
           ITEMS: ${{ inputs.items }}

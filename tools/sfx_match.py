@@ -18,6 +18,14 @@ RED_FLAGS = ["music", "hip hop beat loop", "a gunshot", "an explosion", "electro
 TOPK = 5
 
 
+def _emb(x):
+    """transformers 4.x returns a tensor; 5.x returns an output object with pooler_output."""
+    import torch
+    if torch.is_tensor(x):
+        return x
+    return x.pooler_output if getattr(x, "pooler_output", None) is not None else x[0][:, 0]
+
+
 def load(path, sr=48000, win=10.0):
     import librosa
     y, _ = librosa.load(path, sr=sr, mono=True)
@@ -53,13 +61,16 @@ def main():
     allt = labels + RED_FLAGS
     with torch.no_grad():
         ti = proc(text=[f"the sound of {t}" for t in allt], return_tensors="pt", padding=True)
-        T = model.get_text_features(**ti)
+        T = _emb(model.get_text_features(**ti))
         T = torch.nn.functional.normalize(T, dim=-1)
         for i, r in enumerate(rows):
             try:
                 wins = load(r["file"])
-                ai = proc(audios=wins, sampling_rate=48000, return_tensors="pt")
-                A = model.get_audio_features(**ai)
+                try:
+                    ai = proc(audios=wins, sampling_rate=48000, return_tensors="pt")
+                except TypeError:
+                    ai = proc(audio=wins, sampling_rate=48000, return_tensors="pt")
+                A = _emb(model.get_audio_features(**ai))
                 A = torch.nn.functional.normalize(A, dim=-1).mean(0, keepdim=True)
                 A = torch.nn.functional.normalize(A, dim=-1)
                 s = (A @ T.T)[0].numpy()
