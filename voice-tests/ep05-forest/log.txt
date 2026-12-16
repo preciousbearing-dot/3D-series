@@ -1,0 +1,248 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep05-forest/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes
+ok gemini Algieba: 83.81 s (gemini-3.8-flash-tts)
+ok gemini Enceladus: 89.57 s (gemini-3.8-flash-tts)
+ok gemini Charon: 89.39 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep05-forest/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Algieba.qa.json
+Traceback (most recent call last):
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 87, in <module>
+    main()
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 73, in main
+    r = qa_voice(json.load(open(a.spec)), a.audio)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 42, in qa_voice
+    return _json(gemini(MODEL, [{"text": prompt}, audio_part(mp3)], JSON_CFG))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 22, in _json
+    return json.loads(t[t.index("{"): t.rindex("}") + 1]) if "{" in t else json.loads(t)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 123 column 6 (char 3660)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "It's pitch black. Your phone's at 9% and something just moved in the trees. You're lost. And what your legs want to do now is what gets people killed. So what's it going to be? Walk back, follow the stream downhill, or climb for signal? Pick one right now. Walking? You can't see the roots, the holes. One bad step and you're lost and hurt. The stream? Water finds the steepest way down. Ledges, waterfalls. You won't see the edge. Climbing? Every step takes you further from where they'll look. Every one of those keeps you moving. The way out is to stop. Search your start where you were last seen. Stay put.Stay findable.Call for help? Won't connect? Text your location. A text can slip through on one bar. Light off? Get off the cold ground. Sit on your pack. Pile up leaves. That rustle? Just a deer. Stay put. Hear voices? Three blasts on a whistle. Pause. Three again. Stop. Stay. Signal. Send this to the friend who always says, I know a shortcut."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep05-forest/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Charon.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "It's pitch black. Your phone's at nine percent. And something just moved in the trees.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed and intimate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "You're lost. And what your legs want to do now... is what gets people killed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "grave and deliberate",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and rhythmic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent whisper",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "analytical and tight",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dark and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Climbing? Every step takes you further from where they'll look.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Every one of those keeps you moving. The way out... is to stop.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "low and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Searchers start where you were last seen. Stay put, stay findable.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "brisk and clear",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Get off the cold ground. Sit on your pack. Pile up leaves.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "That rustle? Just a deer. Stay put.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "hushed then firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Hear voices? Three blasts on a whistle. Pause. Three again.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "alert and hopeful",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Stop. Stay. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "slow and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "heard": "Send this to the friend who always says, \"I know a shortcut.\"",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script and emotional directions perfectly. The pacing and tone are consistent with the survival theme.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Charon.transcript.json
+{
+ "transcript": "It's pitch black. Your phone's at 9% and something just moved in the trees. You're lost. And what your legs want to do now is what gets people killed. So what's it going to be? Walk back, follow the stream downhill, or climb for signal? Pick one right now. Walking? You can't see the roots, the holes. One bad step and you're lost and hurt. The stream? Water finds the steepest way down. Ledges, waterfalls, you won't see the edge. Climbing? Every step takes you further from where they'll look. Every one of those keeps you moving. The way out is to stop. Searchers start where you were last seen. Stay put.Stay findable.Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off. Get off the cold ground. Sit on your pack. Pile up leaves. That rustle? Just a deer. Stay put. Hear voices? Three blasts on a whistle. Pause. Three again. Stop. Stay. Signal. Send this to the friend who always says, I know a shortcut."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep05-forest/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Enceladus.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Enceladus.qa.json
+Traceback (most recent call last):
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 87, in <module>
+    main()
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 73, in main
+    r = qa_voice(json.load(open(a.spec)), a.audio)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 42, in qa_voice
+    return _json(gemini(MODEL, [{"text": prompt}, audio_part(mp3)], JSON_CFG))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/3D-series/3D-series/studio/qa.py", line 22, in _json
+    return json.loads(t[t.index("{"): t.rindex("}") + 1]) if "{" in t else json.loads(t)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 123 column 6 (char 3655)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Enceladus.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest/takes/gemini-Enceladus.transcript.json
+{
+ "transcript": "It's pitch black. Your phone's at 9% and something just moved in the trees. You're lost, and what your legs want to do now is what gets people killed. So, what's it going to be? Walk back, follow the stream downhill, or climb for signal? Pick one, right now. Walking? You can't see the roots, the holes. One bad step and you're lost and hurt. The stream? Water finds the steepest way down. Ledges, waterfalls. You won't see the edge. Climbing? Every step takes you further from where they'll look. Every one of those keeps you moving. The way out is to stop. Searchers start where you were last seen. Stay put.Stay findable.Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off. Get off the cold ground. Sit on your pack. Pile up leaves. That rustle? Just a deer. Stay put. Hear voices? Three blasts on a whistle. Pause. Three again. Stop. Stay. Signal. Send this to the friend who always says, I know a shortcut."
+}
+# Voice test: Episode 5: Lost in the Forest at Night (narration takes)
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 83.8 s | 126 | 31.2 s | 96% | no QA | [] | [] |  |
+| gemini-Charon.wav | gemini-3.8-flash-tts | 89.4 s | 118 | 36.3 s | 97% | pass | [] | [] | The narrator followed all script and emotional directions perfectly. The pacing and tone are consistent with the survival theme. |
+| gemini-Enceladus.wav | gemini-3.8-flash-tts | 89.6 s | 118 | 37.1 s | 97% | no QA | [] | [] |  |
