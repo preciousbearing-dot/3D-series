@@ -1,0 +1,7 @@
+{"type": "sfx-search", "per": 3, "maxDur": 30, "queries": [
+ {"q": "dark ambient drone", "maxDur": 120, "per": 4}, {"q": "suspense drone", "maxDur": 120, "per": 4}, {"q": "cinematic tension drone", "maxDur": 120, "per": 3},
+ {"q": "eerie atmosphere", "maxDur": 120, "per": 3}, {"q": "low drone pad", "maxDur": 120, "per": 3}, {"q": "suspense swell", "maxDur": 20, "per": 3},
+ {"q": "cinematic hit dark", "maxDur": 8, "per": 3}, {"q": "frogs night", "maxDur": 60, "per": 3}, {"q": "tree creak wind", "maxDur": 20, "per": 3},
+ {"q": "footstep leaves single", "maxDur": 5, "per": 4}, {"q": "whistle blast loud", "maxDur": 6, "per": 4}, {"q": "deer snort", "maxDur": 8, "per": 3},
+ {"q": "animal rustle bushes", "maxDur": 15, "per": 4}, {"q": "waterfall close", "maxDur": 60, "per": 3}
+]}
