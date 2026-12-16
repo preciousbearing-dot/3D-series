@@ -40,7 +40,7 @@ the searchers arriving at the end.
 | 11 | True and honest | Section 1; footnote at the text step |
 | 12 | Looks expensive | Moonlit HDRI, AgX grade, textured bark and leaf litter, hero always readable (warm phone key + cold moon rim), the camera moves for a reason, one label at a time |
 | 13 | Real sound | Section 6; every cue has a visible cause |
-| 14 | Narrator with weight | Gemini, directed per line: hushed and close, tightening at the choice, sure at the answer |
+| 14 | Narrator with weight | Gemini Algieba, directed per line like Ep01: energy, smoothness and firmness, a little less urgent than Ep01 (Precious, Dec 16) |
 
 ## 3. What flexes, and why (vs Ep01)
 - **Hook:** sound first (a twig snap in black, 0.5 s), then a sensory line. Ep01 opened on a flat statement; a lost-in-the-dark story starts with what you hear.
@@ -71,7 +71,7 @@ the searchers arriving at the end.
 15. Send this to the friend who always says, "I know a shortcut."
 
 Length: 176 words at about 160-165 words a minute plus the 3.4 s gap = about 66-68 s (BENCHMARK range 50-70 s).
-The brief's draft was cut from 206 words so the slower, hushed delivery still fits.
+The brief's draft was cut from 206 words to keep the video near 65 s.
 
 On-screen footnote at line 10 (small, 3 s): "Text-to-911 isn't available everywhere. Phone has satellite SOS? Use it."
 
@@ -126,11 +126,12 @@ Mix target: -15 LUFS integrated, peak below -1 dBTP; voice 15-21 dB over the res
 (that is what makes it immersive), never under a word.
 
 ## 7. Voice
-Gemini TTS (`gemini-3.8-flash-tts`), per-line direction. Takes: **Algieba** (continuity with Ep01), **Enceladus**
-(naturally breathy and close, so the hush comes from the voice itself, no processing), **Charon** (lowest, widest range in
-the Ep04 test). Run on Actions (`voice-test.yml`), 3 of the ~10 free TTS requests a day. Gemini QA + blind transcript
-for each; Precious picks by ear. No pitch shift, breath layer or saturation. `voice_build.py` trims pauses over ~0.6 s
-(longer than Ep01's 0.55 s because the hush needs air) and inserts the 3.4 s countdown gap.
+**Decision (Precious, 16 Dec):** all three round-1 takes (hushed, close delivery) rejected: no energy, no firmness.
+Round 2 uses **Algieba** with Ep01's delivery: energy, smoothness and firmness (not shouting, not bossy), slightly less
+urgent than the car episode because this scenario is less frantic, about 175 wpm. Spec: `voice-tests/ep05-forest-v2/`
+(plus a second roll of the same direction in `ep05-forest-v2b/` in case one generation comes out uneven). Run on
+Actions (`voice-test.yml`). Gemini QA + blind transcript for each; Precious picks by ear. No pitch shift, breath layer
+or saturation. `voice_build.py` trims pauses over ~0.6 s and opens a 3.4 s gap for the countdown.
 
 ## 8. Build and render
 - Set: new `forest5.py` built from ep03's heightfield, trees and stream/cliff ideas, upgraded to the v3 engine opt-ins:

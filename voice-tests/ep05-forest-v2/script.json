@@ -1,0 +1,85 @@
+{
+ "id": "ep05-forest-v2",
+ "title": "Episode 5: Lost in the Forest at Night (round 2, Algieba, Ep01-style delivery)",
+ "qa_context": "a 66-second second-person survival YouTube Short: you are lost in a forest at night with 9% phone battery, narrated by one mature male voice with energy, smoothness and firmness, like a confident expert talking you through it",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Energetic, smooth and firm: a confident expert talking the listener through danger, engaged and driving forward. Serious, immersive, intelligent, composed under pressure, naturally expressive. Fully projected voice, never hushed, never whispered. Not cheerful, not bossy or shouting, not robotic, not theatrical, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, fully voiced and projected (never hushed or whispered), smooth flowing delivery with steady energy and firmness, controlled intensity, crisp articulation, cinematic suspense; never cheerful, never bossy, never theatrical; brisk pace about 175 words per minute, pauses short",
+ "engines": [
+  "gemini"
+ ],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algieba"
+  ]
+ },
+ "facts": [
+  "US Forest Service: if you get lost, stop, stay calm, stay put; at nightfall stay in place.",
+  "NPS Outdoor Emergency Plan: changing location makes it difficult for authorities to find you; blow a whistle three times, pause, three again.",
+  "Koester, Lost Person Behavior: searchers start from the last known position; lost hikers drift downhill and follow streams.",
+  "Colorado Mountain Club 911 guide: with minimal bars a basic text may still get through; many 911 lines cannot take texts."
+ ],
+ "lines": [
+  {
+   "text": "It's pitch black. Your phone's at nine percent. And something just moved in the trees.",
+   "style": "immediate danger, gripping, as if it is happening to the listener right now; energetic and firm, a short beat before 'And something just moved in the trees', which lands with weight"
+  },
+  {
+   "text": "You're lost. And what your legs want to do now... is what gets people killed.",
+   "style": "firm certainty; 'You're lost.' plain and solid; a short loaded pause, then lean in with weight on 'is what gets people killed'"
+  },
+  {
+   "text": "So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.",
+   "style": "tension tightening, driving forward; put the three options to the listener evenly and deliberately, one small beat each, slightly faster at the end"
+  },
+  {
+   "text": "Pick one. Right now.",
+   "style": "short and pressing, firm, not whispered: 'Pick one.' then a beat, 'Right now.'"
+  },
+  {
+   "text": "Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.",
+   "style": "quick, confident debunk; brisk through 'the roots, the holes', weight on 'lost and hurt'"
+  },
+  {
+   "text": "The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.",
+   "style": "serious and a touch slower; 'Ledges. Waterfalls.' two firm beats; 'You won't see the edge' grave and certain, not theatrical"
+  },
+  {
+   "text": "Climbing? Every step takes you further from where they'll look.",
+   "style": "crisp, matter-of-fact, firm and final"
+  },
+  {
+   "text": "Every one of those keeps you moving. The way out... is to stop.",
+   "style": "the reveal: a beat before it, slower, low, certain and firm; a short pause before 'is to stop', which lands with authority"
+  },
+  {
+   "text": "Searchers start where you were last seen. Stay put, stay findable.",
+   "style": "steady, sure authority, confident and clear, smooth and even"
+  },
+  {
+   "text": "Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.",
+   "style": "decisive survival instructions, brisk, precise and firm like a confident expert in an emergency; each step its own beat; 'Light off.' short and decisive"
+  },
+  {
+   "text": "Get off the cold ground. Sit on your pack. Pile up leaves.",
+   "style": "practical, firm, quick instructions, three clear beats with energy"
+  },
+  {
+   "text": "That rustle? Just a deer. Stay put.",
+   "style": "a quick lift of tension on 'That rustle?', a small release on 'Just a deer', then firm on 'Stay put'"
+  },
+  {
+   "text": "Hear voices? Three blasts on a whistle. Pause. Three again.",
+   "style": "alert and energetic, rising with hope; clear firm rhythm on 'Three blasts on a whistle. Pause. Three again.'"
+  },
+  {
+   "text": "Stop. Stay. Signal.",
+   "style": "recap: three firm separate beats, slower, memorable"
+  },
+  {
+   "text": "Send this to the friend who always says, \"I know a shortcut.\"",
+   "style": "memorable payoff: a little lower and personal, a hint of dry warmth on 'I know a shortcut', land the last words"
+  }
+ ]
+}
