@@ -85,3 +85,46 @@ def chain_limb(pts, radii, mat):
     for i in range(len(pts) - 1):
         out += limb(pts[i], pts[i + 1], radii[i] * (1 if i == 0 else .965), radii[i + 1], mat)   # tuck inside the previous cap: no seam
     return out
+
+
+# ------------------------------------------------------------------ lofted bodies (animal torsos)
+def loft_mesh(zc, ytop, ybot, hw, n=72, nu=40, smooth=3):
+    """smooth body along +z with elliptical cross-sections. zc ascending control stations; ytop/ybot the top and
+    bottom of the section, hw its half width. Ends close to a point. Local space: +z forward, y up."""
+    zc = np.asarray(zc, float)
+    zz = np.linspace(zc[0], zc[-1], n)
+    def f(v):
+        y = np.interp(zz, zc, np.asarray(v, float))
+        if smooth:
+            k = np.exp(-np.linspace(-2, 2, 2 * smooth + 1) ** 2); k /= k.sum()
+            y = np.convolve(np.pad(y, smooth, mode='edge'), k, mode='valid')
+        return y
+    yt, yb, w = f(ytop), f(ybot), f(hw)
+    s = np.linspace(-1, 1, n); cap = np.sqrt(np.clip(1 - s ** 8, 0, 1))      # round the two ends
+    yc = (yt + yb) / 2; hh = (yt - yb) / 2 * cap; w = w * cap
+    zz, yc, hh, w = zz[::-1], yc[::-1], hh[::-1], w[::-1]                      # front -> back rows
+    u = np.linspace(0, 2 * np.pi, nu + 1)
+    U, Z = np.meshgrid(u, zz); _, YC = np.meshgrid(u, yc); _, HH = np.meshgrid(u, hh); _, WW = np.meshgrid(u, w)
+    Pg = np.stack([WW * np.cos(U), YC - HH * np.sin(U), Z], -1)
+    du = np.gradient(Pg, axis=1); dv = np.gradient(Pg, axis=0)
+    Ng = np.cross(du, dv); L = np.linalg.norm(Ng, axis=-1, keepdims=True)
+    out = Pg - np.stack([np.zeros_like(U), YC, Z], -1)
+    out[0] = [0, 0, 1]; out[-1] = [0, 0, -1]
+    Ng = np.where(L > 1e-9, Ng / np.maximum(L, 1e-9), out)
+    Ng[0] = [0, 0, 1]; Ng[-1] = [0, 0, -1]
+    Ng *= np.sign(np.sum(Ng * out, -1, keepdims=True) + 1e-12)
+    P = Pg.reshape(-1, 3); N = Ng.reshape(-1, 3)
+    UVu, UVv = np.meshgrid(u / (2 * np.pi), np.linspace(0, 1, n))
+    UV = np.stack([UVu, UVv], -1).reshape(-1, 2)
+    TR = geo.grid_faces(nu, n - 1)
+    # keep triangles facing out: test one and flip all if needed
+    a, b, c = P[TR[len(TR) // 2]]; fn = np.cross(b - a, c - a)
+    if fn @ N[TR[len(TR) // 2][0]] < 0: TR = TR[:, [0, 2, 1]]
+    return geo._pack(P, N, UV, TR)
+
+
+def loft(key, mat, M, **kw):
+    """register (once) and place a lofted body. M: 4x4 placement."""
+    if key not in _BUILT:
+        _R.mesh(key, lambda: loft_mesh(**kw)); _BUILT.add(key)
+    return [(key, M, mat)]

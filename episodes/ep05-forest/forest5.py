@@ -310,47 +310,71 @@ def owl_items(P, look=0.0, blink=0.0, mats=None):
     it.append(('cone', H @ chain(T(0, -.02, .085), Rx(1.9), S(.012, .03, .012)), Mat((.25, .22, .15), .5)))
     return it
 def deer_items(P, ph=0.0, moving=0.0, head_up=1.0, eyes=1.0):
-    """white-tailed deer built from smooth tapered limbs. P: root on the ground, +z forward. ph: walk phase.
-    head_up 1 = alert, 0 = grazing. Hooves sit on the root's ground plane."""
+    """white-tailed doe from overlapping ellipsoids and tapered limbs. P: root on the ground, +z forward.
+    ph: walk phase. head_up 1 = alert, 0 = head down sniffing the litter. eyes: eye-shine strength.
+    Proportions from a doe: shoulder ~.95 m, chest depth ~.45 m, hock ~.36 m, body ~1.05 m chest to rump."""
     from engine3d import limb as LB
-    c = Mat((.36, .25, .16), .85, wrap=.45); cb = Mat((.66, .58, .48), .85, wrap=.45); dk = Mat((.05, .04, .035), .55)
-    wh = Mat((.82, .8, .76), .8, wrap=.45)
-    ey = Mat((.9, .95, .75), .2, emis=(2.8 * eyes, 3.2 * eyes, 2.0 * eyes), shadow=False)
+    c = Mat((.38, .245, .14), .82, wrap=.5)          # grey-brown winter coat
+    cd = Mat((.27, .17, .1), .82, wrap=.5)           # darker back, top of the tail
+    wh = Mat((.82, .79, .73), .85, wrap=.5)          # belly, throat, under the tail, nose band
+    dk = Mat((.035, .03, .028), .45)                 # nose, hooves
+    ey = Mat((.02, .02, .025), .15, emis=(2.8 * eyes, 3.2 * eyes, 2.0 * eyes), shadow=False)
+    ear_in = Mat((.5, .38, .3), .8, wrap=.6)
     R3 = P[:3, :3]
-    def w(x, y, z): return (P @ np.array([x, y, z, 1.0]))[:3]
+    def w(*q): return (P @ np.array([q[0], q[1], q[2], 1.0]))[:3]
+    def E(cen, rad, m, Rl=None):                      # ellipsoid at a local centre, optional local rotation
+        RR = R3 if Rl is None else R3 @ Rl
+        return LB.ball(w(*cen), 1.0, m, rad[0], rad[1], rad[2], RR)
     it = []
-    it += LB.limb(w(0, .93, -.34), w(0, .96, .30), .165, .18, c)                       # barrel
-    it += LB.ball(w(0, .95, -.36), .175, c, 1, 1.02, 1.0, R3)                          # rump
-    it += LB.ball(w(0, .84, -.02), 1.0, cb, .13, .1, .34, R3)                          # pale belly
-    it += LB.ball(w(0, 1.02, -.52), 1.0, wh, .045, .07, .035, R3)                      # white tail, raised
-    hu = float(np.clip(head_up, 0, 1))
-    nb = np.array([0, 1.04, .36]); nt = np.array([0, .55, .86]) * (1 - hu) + np.array([0, 1.48, .58]) * hu
-    it += LB.limb(w(*nb), w(*nt), .1, .062, c)                                          # neck
-    fwd = np.array([0, -.55, .84]) * hu + np.array([0, -.9, .44]) * (1 - hu); fwd /= np.linalg.norm(fwd)
-    mz = nt + fwd * .22
-    it += LB.limb(w(*nt), w(*mz), .078, .042, c)                                        # head to muzzle
-    it += LB.ball(w(*(mz + fwd * .03)), .03, dk)                                        # nose
-    up = np.cross(np.array([1.0, 0, 0]), fwd); up /= np.linalg.norm(up)
+    # body: one smooth lofted torso (deep chest, tucked waist, round rump), then a pale belly and chest
+    it += LB.loft('deerTorso', c, P,
+                  zc=(-.58, -.52, -.42, -.3, -.16, -.02, .14, .28, .4, .5),
+                  ytop=(.83, .92, .965, .975, .94, .925, .94, .965, .93, .84),
+                  ybot=(.75, .63, .555, .525, .535, .525, .49, .47, .5, .64),
+                  hw=(.03, .1, .145, .155, .142, .135, .142, .148, .125, .05))
+    it += E((0, .545, .02), (.09, .04, .24), wh)                    # pale belly
+    # tail: brown top, white underside flared (alarm flag)
+    it += E((0, .87, -.535), (.045, .095, .03), cd, Rx(.5)[:3, :3])
+    it += E((0, .85, -.555), (.06, .085, .022), wh, Rx(.5)[:3, :3])
+    # neck swings about its base from alert (up and forward) to head down
+    hu = float(np.clip(head_up, 0, 1)); a = -1.0 + 2.1 * hu
+    nb = np.array([0, .84, .42]); nt = nb + .37 * np.array([0, np.sin(a), np.cos(a)])
+    it += LB.limb(w(*(nb + np.array([0, -.08, -.07]))), w(*nt), .12, .072, c)
+    fwd = np.array([0, -.5, .87]) * hu + np.array([0, -.97, .25]) * (1 - hu); fwd /= np.linalg.norm(fwd)
+    up = np.cross(fwd, np.array([1.0, 0, 0])); up /= np.linalg.norm(up)
+    if up[1] < 0: up = -up
+    Rh = np.c_[np.array([1.0, 0, 0]), up, fwd]                     # head frame: x right, y up, z along the muzzle
+    hc = nt + fwd * .03 + up * .01
+    it += E(hc, (.07, .075, .095), c, Rh)                           # skull
+    it += E(hc - up * .062 - fwd * .02, (.042, .028, .04), wh, Rh)  # white throat patch under the jaw
+    mz = hc + fwd * .165 - up * .015
+    it += LB.limb(w(*(hc + fwd * .03)), w(*mz), .06, .03, c)         # muzzle, tapering
+    it += E(mz - fwd * .03, (.03, .027, .018), wh, Rh)              # pale band behind the nose
+    it += E(mz + fwd * .008, (.026, .021, .02), dk, Rh)              # nose
     for sx in (1, -1):
-        ep = nt + up * .07 + np.array([sx * .07, 0, 0]) - fwd * .02
-        Re = R3 @ Rz(-sx * .55)[:3, :3]
-        it += LB.ball(w(*ep), 1.0, c, .026, .07, .014, Re)                              # ears
-        it += LB.ball(w(*(nt + fwd * .07 + up * .03 + np.array([sx * .052, 0, 0]))), .014, ey)
-    legs = (((.1, .84, .3), (.1, .55, .29), (.1, .3, .31), (.1, .075, .33), 0.0),       # front: elbow, knee forward
-            ((-.1, .84, .3), (-.1, .55, .29), (-.1, .3, .31), (-.1, .075, .33), .5),
-            ((.11, .9, -.36), (.11, .6, -.24), (.11, .37, -.46), (.11, .075, -.42), .5),  # hind: stifle, hock back
-            ((-.11, .9, -.36), (-.11, .6, -.24), (-.11, .37, -.46), (-.11, .075, -.42), 0.0))
-    for top, j1, j2, j3, off in legs:
-        sw = np.sin(2 * np.pi * (ph + off)) * .32 * moving; lift = max(0., np.cos(2 * np.pi * (ph + off))) * .09 * moving
-        t0 = np.array(top); pts = [t0]
-        for j in (j1, j2, j3):
-            d = np.array(j) - t0; cs, sn = np.cos(sw), np.sin(sw)
+        it += E(hc + fwd * .035 + up * .03 + np.array([sx * .062, 0, 0]), (.017, .017, .02), ey, Rh)   # eyes
+        er = Rh @ Rz(-sx * .7)[:3, :3] @ Rx(-.25)[:3, :3]
+        ep = hc - fwd * .03 + up * .07 + np.array([sx * .06, 0, 0]) + er @ np.array([0, .07, 0])
+        it += E(ep, (.034, .085, .014), c, er)                      # big ears, cupped forward
+        it += E(ep + er @ np.array([0, 0, .006]), (.024, .066, .009), ear_in, er)
+    # legs: slim, knee forward on the front legs, hock back on the hind legs; hooves on the ground plane
+    legs = (((.085, .62, .3), (.088, .46, .27), (.085, .27, .3), (.083, .065, .31), (.083, 0, .345), 0.0, (.058, .036, .023, .02, .018)),
+            ((-.085, .62, .3), (-.088, .46, .27), (-.085, .27, .3), (-.083, .065, .31), (-.083, 0, .345), .5, (.058, .036, .023, .02, .018)),
+            ((.085, .64, -.34), (.095, .46, -.22), (.088, .345, -.43), (.083, .065, -.4), (.083, 0, -.365), .5, (.068, .044, .027, .021, .019)),
+            ((-.085, .64, -.34), (-.095, .46, -.22), (-.088, .345, -.43), (-.083, .065, -.4), (-.083, 0, -.365), 0.0, (.068, .044, .027, .021, .019)))
+    for top, j1, j2, j3, j4, off, rr in legs:
+        sw = np.sin(2 * np.pi * (ph + off)) * .3 * moving; lift = max(0., np.cos(2 * np.pi * (ph + off))) * .08 * moving
+        t0 = np.array(top); pts = [t0]; cs, sn = np.cos(sw), np.sin(sw)
+        for j in (j1, j2, j3, j4):
+            d = np.array(j) - t0
             pts.append(t0 + np.array([d[0], d[1] * cs - d[2] * sn, d[1] * sn + d[2] * cs]))
-        pts[-1] = pts[-1] + np.array([0, lift, 0]); pts[-2] = pts[-2] + np.array([0, lift * .6, 0])
-        hoof = pts[-1] + np.array([0, -.05, .03])
-        W_ = [w(*q) for q in pts] + [w(*hoof)]
-        it += LB.chain_limb(np.array(W_), np.array([.07, .042, .03, .022, .02]), c)
-        it += LB.ball(w(*(hoof + np.array([0, .01, .005]))), 1.0, dk, .024, .02, .032, R3)
+        g = min(p[1] for p in pts[3:])                                # keep the planted hoof on the ground
+        for k in (3, 4): pts[k] = pts[k] + np.array([0, lift - (g if lift == 0 else 0), 0])
+        pts[2] = pts[2] + np.array([0, lift * .5, 0])
+        Wp = np.array([w(*q) for q in pts])
+        it += LB.chain_limb(Wp[:4], np.array(rr[:4]), c)
+        it += LB.limb(Wp[3], Wp[4], rr[3] * .95, rr[4], dk)           # pastern to hoof, dark
+        it += E(pts[4] + np.array([0, .012, -.006]), (.021, .016, .03), dk)
     return it
 
 def searcher_items(P, ph=0.0, moving=1.0, lamp=1.0):

@@ -150,8 +150,13 @@ def person(P, pose, screen=None, torch=False, pack='back', whistle='strap'):
         elif pose.get('blow') and key == pose.get('whistleHand', 'R'):
             wa, wb = info['whistle']
             ax = norm(wa - wb)                                  # thumb side points into the mouth
-            ez = norm(np.cross(ax, B[:3, 1]) * -side + B[:3, 1] * .35)
-            ey = side * np.cross(ez, ax)
+            # fist from below: wrist under the whistle, knuckles up, fingers curl over the top, thumb by the lips
+            for sg in (1, -1):
+                ez = norm(np.cross(ax, B[:3, 1]) * sg)
+                ey = side * np.cross(ez, ax)
+                if ey @ B[:3, 1] > 0: break
+            ey = norm(ey - ez * .25)                            # tip the hand so the forearm comes up from outside
+            ez = norm(ez - ey * (ez @ ey))
             c = wb - ax * .028                                  # grip the outer end
             org = c - ey * .075 - ez * (HD.PALM_HALF_T + WHISTLE_R + .004)
             Hm = HD.frame(org, ey, ez, side)

@@ -360,7 +360,7 @@ def s12(t):
     D = chain(T(dx, gy(dx, dz), dz), Ry(np.pi / 2 + .4))
     it += F.deer_items(D, ph=s * .9, moving=.5, head_up=1.0 - .6 * smooth(seg(t, wt('deer'), wt('deer') + .6)), eyes=0.0)
     face = info['face']; deer = np.array([dx, gy(dx, dz) + 1.1, dz])
-    c = cam(face + np.array([.42, .12, -.42]), deer + np.array([.6, -.3, 0]), fov=36, ap=.16)
+    c = cam(face + np.array([.95, .12, -.45]), deer + np.array([.15, -.15, 0]), fov=25, ap=.12)
     fd = lerp(np.linalg.norm(face - c['eye']), np.linalg.norm(deer - c['eye']), smooth(seg(t, wt('Just') - .2, wt('Just') + .4)))
     c['focus'] = float(fd); c = handheld(c, t, .5)
     L = hero_lights(info, c, 0, 0, rim=1.2) + [dict(pos=tuple(deer + np.array([-1.2, 1.4, 1.5])), col=(.3, .38, .6), radius=4.0)]
