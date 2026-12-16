@@ -24,7 +24,7 @@ def gemini(model, parts, config=None, retries=3):
         req = urllib.request.Request(API.format(m=model), data=data,
                                      headers={"Content-Type": "application/json", "x-goog-api-key": api_key()})
         try:
-            with urllib.request.urlopen(req, timeout=300) as r:
+            with urllib.request.urlopen(req, timeout=600) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:300]
@@ -33,6 +33,10 @@ def gemini(model, parts, config=None, retries=3):
                     raise SystemExit("Daily Gemini quota used up (resets 00:00 Pacific): " + msg)
                 time.sleep(8 * (attempt + 1)); continue
             raise SystemExit(f"Gemini error {e.code} on {model}: {msg}")
+        except (TimeoutError, urllib.error.URLError) as e:   # slow upload or read: try again
+            if attempt < retries:
+                time.sleep(10 * (attempt + 1)); continue
+            raise SystemExit(f"Gemini timed out on {model}: {e}")
 
 
 def text_of(res):
