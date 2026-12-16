@@ -324,3 +324,71 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/footsteps-dry-leaves-forest-walking-679104.mp3: "Walking on leaves (Brezzo di Bedero- Italy).wav" by IlMotografo, Freesound #679104, CC0
 - assets/sfx/twig-snap-forest-437360.mp3: "Twigs snapping" by giddster, Freesound #437360, CC0
 - assets/sfx/twig-snap-forest-379176.mp3: "the snapping of twigs underfoot" by 13F_Panska_Petruzelova_Anna, Freesound #379176, CC0
+- assets/sfx/deer-369148.mp3: "Music Box - The Flea Waltz" by Flying_Deer_Fx, Freesound #369148, CC0
+- assets/sfx/deer-351113.mp3: "Deer Meewing 01.wav" by msantoro11, Freesound #351113, CC0
+- assets/sfx/deer-405.mp3: "iceloop1.aif" by deer, Freesound #405, CC0
+- assets/sfx/deer-369145.mp3: "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)" by Flying_Deer_Fx, Freesound #369145, CC0
+- assets/sfx/animal-walking-leaves-812538.mp3: "Big Monster Stomp" by Yoyamen1212, Freesound #812538, CC0
+- assets/sfx/footsteps-leaves-slow-118984.mp3: "female-foot-run-walk-marble.wav" by ragamuffin, Freesound #118984, CC0
+- assets/sfx/footsteps-leaves-slow-420390.mp3: "walking the leaves" by Magdaadga, Freesound #420390, CC0
+- assets/sfx/voices-distant-249596.mp3: "Electricity.wav" by staticpony1, Freesound #249596, CC0
+- assets/sfx/voices-distant-168985.mp3: "Creepy dream call" by lavik89, Freesound #168985, CC0
+- assets/sfx/voices-distant-75402.mp3: "voice horn.wav" by hamlett, Freesound #75402, CC0
+- assets/sfx/voices-distant-438801.mp3: "G51-02-Lady Macbeth Scream.wav" by craigsmith, Freesound #438801, CC0
+- assets/sfx/crowd-distant-shouting-580303.mp3: "Crowd celebrates 5" by elise_admina, Freesound #580303, CC0
+- assets/sfx/crowd-distant-shouting-407154.mp3: "market ext busy on big open street second hand clothing medium active crowd close and nearby vendors shout in Logandan4 +distant light traffic, female vendor Kampala, Uganda, Africa 2016.wav" by kyles, Freesound #407154, CC0
+- assets/sfx/crowd-distant-shouting-109745.mp3: "hit with distant whoa.aiff" by SoundCollectah, Freesound #109745, CC0
+- assets/sfx/shouting-hello-718048.mp3: "20231228 - Düsseldorf metro guard hallo" by LG, Freesound #718048, CC0
+- assets/sfx/calling-out-name-33063.mp3: "Noise 1.wav" by KatHakaku, Freesound #33063, CC0
+- assets/sfx/calling-out-name-33095.mp3: "Solve This.wav" by KatHakaku, Freesound #33095, CC0
+- assets/sfx/calling-out-name-33045.mp3: "Digital Puking.wav" by KatHakaku, Freesound #33045, CC0
+- assets/sfx/calling-out-name-33018.mp3: "1 2.wav" by KatHakaku, Freesound #33018, CC0
+- assets/sfx/leaves-rustle-648958.mp3: "Plant Growing" by IENBA, Freesound #648958, CC0
+- assets/sfx/leaves-rustle-347557.mp3: "Rustling leaves" by Kinoton, Freesound #347557, CC0
+- assets/sfx/leaves-rustle-178615.mp3: "The Rustle of a Bush" by Montacue, Freesound #178615, CC0
+- assets/sfx/leaves-rustle-445788.mp3: "Rustling foliage.WAV" by DDT197, Freesound #445788, CC0
+- assets/sfx/leaf-pile-106129.mp3: "leafdigging.wav" by j1987, Freesound #106129, CC0
+- assets/sfx/sit-down-ground-186437.mp3: "chair dragged.wav" by jar jar vince, Freesound #186437, CC0
+- assets/sfx/body-fall-ground-325270.mp3: "Body fall 1.wav" by deleted_user_2104797, Freesound #325270, CC0
+- assets/sfx/body-fall-ground-325269.mp3: "Body fall 2.wav" by deleted_user_2104797, Freesound #325269, CC0
+- assets/sfx/trip-fall-504627.mp3: "BODY FALL - STAGGER - GET UP" by leonelmail, Freesound #504627, CC0
+- assets/sfx/trip-fall-156651.mp3: "Kitchen Bench Impact.mp3" by theironpaw, Freesound #156651, CC0
+- assets/sfx/fall-leaves-body-853591.mp3: "A body falling to the ground, with leaf crush" by Wigglesworth, Freesound #853591, CC0
+- assets/sfx/fall-leaves-body-852980.mp3: "Civil War Battle" by SoundsCoolio, Freesound #852980, CC0
+- assets/sfx/rocks-falling-567249.mp3: "Bricks/Stones/Rocks/Gravel Falling" by iwanPlays, Freesound #567249, CC0
+- assets/sfx/rocks-falling-336023.mp3: "Rocks.wav" by adamgryu, Freesound #336023, CC0
+- assets/sfx/rocks-falling-567251.mp3: "Stones Falling" by iwanPlays, Freesound #567251, CC0
+- assets/sfx/rocks-falling-398698.mp3: "Slow Pebble Tumble.wav" by bbrocer, Freesound #398698, CC0
+- assets/sfx/gravel-slide-426174.mp3: "Soil Slide" by NeoSpica, Freesound #426174, CC0
+- assets/sfx/gravel-slide-536760.mp3: "Gravel.ogg" by egomassive, Freesound #536760, CC0
+- assets/sfx/gravel-slide-819656.mp3: "Human jumping down to gravel w/ impact" by DeqstersLab, Freesound #819656, CC0
+- assets/sfx/wind-trees-184276.mp3: "WindThroughLeavesPlusEndTrainApril2013.wav" by kvgarlic, Freesound #184276, CC0
+- assets/sfx/wind-trees-726217.mp3: "Tree creaks" by Sacha.Julien, Freesound #726217, CC0
+- assets/sfx/wind-trees-527838.mp3: "Creaky tree in woodland.WAV" by jackmichaelking, Freesound #527838, CC0
+- assets/sfx/wind-trees-523391.mp3: "Forest, light rain.wav" by Anya_Media, Freesound #523391, CC0
+- assets/sfx/wind-forest-night-459981.mp3: "Strong Wind" by florianreichelt, Freesound #459981, CC0
+- assets/sfx/wind-forest-night-245824.mp3: "Nightscapes Asplund ett min.mp3" by 1ratatosk1, Freesound #245824, CC0
+- assets/sfx/wind-forest-night-106134.mp3: "windynight.wav" by j1987, Freesound #106134, CC0
+- assets/sfx/night-forest-ambience-719558.mp3: "Forest At Night Ambience" by fribergmusic2024, Freesound #719558, CC0
+- assets/sfx/night-forest-ambience-587907.mp3: "Forest at Night Ambience" by timothyd4y, Freesound #587907, CC0
+- assets/sfx/night-forest-ambience-344975.mp3: "Stormy Night" by VKProduktion, Freesound #344975, CC0
+- assets/sfx/night-forest-ambience-699141.mp3: "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav" by roisin.gleeson, Freesound #699141, CC0
+- assets/sfx/crickets-night-254270.mp3: "Midnight train horn, with a dose of crickets. " by PhilllChabbb, Freesound #254270, CC0
+- assets/sfx/whistle-405547.mp3: "Affirmative decision chime" by Raclure, Freesound #405547, CC0
+- assets/sfx/whistle-499386.mp3: "01_Whistle-01.wav" by 16GStepankovaS, Freesound #499386, CC0
+- assets/sfx/whistle-132328.mp3: "Long Whistle #2" by J_Bond, Freesound #132328, CC0
+- assets/sfx/whistle-395830.mp3: "Bird-Sing-3.mp3" by Wakerone, Freesound #395830, CC0
+- assets/sfx/whistle-109354.mp3: "short whistle it tunnel.aiff" by SoundCollectah, Freesound #109354, CC0
+- assets/sfx/bush-rustle-106114.mp3: "bushmovement.wav" by j1987, Freesound #106114, CC0
+- assets/sfx/bush-rustle-106113.mp3: "bushhit.wav" by j1987, Freesound #106113, CC0
+- assets/sfx/bush-rustle-327894.mp3: "Bush Cut.wav" by Kreastricon62, Freesound #327894, CC0
+- assets/sfx/branch-rustle-244987.mp3: "small bird" by VitaminL, Freesound #244987, CC0
+- assets/sfx/branch-rustle-244989.mp3: "small bird 3" by VitaminL, Freesound #244989, CC0
+- assets/sfx/phone-button-click-244437.mp3: "celular click.WAV" by milton., Freesound #244437, CC0
+- assets/sfx/phone-button-click-348031.mp3: "Crack.wav" by DeVern, Freesound #348031, CC0
+- assets/sfx/phone-button-click-815493.mp3: "Mechanical switch (latch) 02" by xkeril, Freesound #815493, CC0
+- assets/sfx/flashlight-click-187335.mp3: "Flashlight Clicking On.wav" by baidonovan, Freesound #187335, CC0
+- assets/sfx/flashlight-click-502506.mp3: "Small_Flashlight_Click_on_Fast.wav" by Rudmer_Rotteveel, Freesound #502506, CC0
+- assets/sfx/flashlight-click-770346.mp3: "flashlightClick" by quetum, Freesound #770346, CC0
+- assets/sfx/message-sent-sound-113986.mp3: "Chatton.mp3" by Kastenfrosch, Freesound #113986, CC0
+- assets/sfx/message-sent-sound-592772.mp3: "Message sound.wav" by Sunart1, Freesound #592772, CC0
