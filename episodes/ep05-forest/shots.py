@@ -143,10 +143,10 @@ def s1(t):
     return scene(t, c, it, L, parts=parts, noleaf=(HS[0], HS[1] + 2, 3.5), env=dict(hdriK=ENV['hdriK'] * .45), post=dict(expo=1.25)), dict(shot='S1', info=info, P=P)
 
 EYE_MAT = Mat((.9, 1, .8), .2, emis=(3.5, 4.2, 2.6), shadow=False)
-def eyeshine(p, k=1.0, gap=.11):
+def eyeshine(p, k=1.0, gap=.11, r=.03):
     if k <= .01: return []
     m = Mat((.85, 1, .8), .2, emis=(4.5 * k, 5.2 * k, 3.4 * k), shadow=False)
-    return [('sph', chain(T(p[0] + s * gap / 2, p[1], p[2]), S(.03)), m) for s in (1, -1)]
+    return [('sph', chain(T(p[0] + s * gap / 2, p[1], p[2]), S(r)), m) for s in (1, -1)]
 
 # ------------------------------------------------------------------ S2 wide: tiny figure, crane up (L2)
 def s2(t):
@@ -423,7 +423,29 @@ def s14(t):
     return scene(t, c, it, L, parts=parts, rad=40, noleaf=(1, 6, 5.0)), dict(shot='S14' if t < lt(15) else 'S15', info=info, P=P)
 
 # ------------------------------------------------------------------ dispatch
+
+# ------------------------------------------------------------------ T0 thumbnail frame (the first ~0.3 s doubles as the Short's cover)
+THUMB_T = 0.3
+THUMB_CAM = dict(d=1.6, side=-.3, up=-.2, fov=40, look_up=.2, tx=.42, head=.1, lk=.35, ez=3.0, ex=1.6, eh=1.9, env=.2, mist=.15, glow=3.2)
+def thumb(t):
+    P = stand_root(.25)
+    o = W(P, (0, 0, 0)); fwd = norm(W(P, (0, 0, 1)) - o); fwd[1] = 0; fwd = norm(fwd); rt = norm(np.cross(fwd, [0, 1, 0]))
+    k = THUMB_CAM
+    p = HK.P_(HK.LOOK_PHONE, head=(k['head'], .02), look=(k['lk'], .2), eyes='wide', brow=.95, mouth=.3)
+    it, info = HK.person(P, p, screen=screen_mat('torch'), torch=True)
+    face = info['face']
+    eye = face + fwd * k['d'] + rt * k['side'] + np.array([0, k['up'], 0])
+    tgt = face - fwd * .6 + rt * k['tx'] + np.array([0, k['look_up'], 0])
+    c = cam(eye, tgt, fov=k['fov'], ap=.0)
+    ey_ = face - fwd * k['ez'] + rt * k['ex']; ey_[1] = gy(ey_[0], ey_[2]) + k['eh']
+    it += eyeshine(ey_, 2.6, gap=.16, r=.04)
+    L = hero_lights(info, c, torch=.6, screen=k['glow'], rim=1.8, fill=.25, bounce=0.0)
+    Lt = L[0]
+    parts = fx.cat(fx.mist(t, (HS[0], 0, HS[1]), 10, torchfx(Lt), moon=moon_k(t) * k['mist']), fx.beam_motes(t, torchfx(Lt)))
+    return scene(t, c, it, L, parts=parts, noleaf=(HS[0], HS[1] - 2, 3.5), env=dict(hdriK=ENV['hdriK'] * k['env']), post=dict(expo=1.3)), dict(shot='T0', info=info, P=P)
+
 def build(t):
+    if t < THUMB_T: return thumb(t)
     if t < lt(2): return s1(t)
     if t < lt(3): return s2(t)
     if t < wt('Pick'): return s3(t)

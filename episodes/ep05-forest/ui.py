@@ -101,9 +101,10 @@ def battery_icon(pct, col):
     return im
 
 def draw_battery(L, t, info):
-    if t < 1.9: return
+    th = info.get('shot') == 'T0'   # thumbnail frame: the 9 % chip is on from frame 1, in red
+    if t < 1.9 and not th: return
     pct = shots.battery(t); saved = t >= wt('Light') + .3
-    col = GRN if saved else (RED if pct <= 5 else WHT)
+    col = GRN if saved else (RED if pct <= 5 or th else WHT)
     f = F(76); txt = f'{pct}%'; l, tp, r, b = _tb(txt, f)
     ic = battery_icon(pct, col); pad = int(30 * S); gap = int(18 * S)
     w = ic.size[0] + gap + (r - l) + 2 * pad; h = max(ic.size[1], b - tp) + int(30 * S)
@@ -115,7 +116,7 @@ def draw_battery(L, t, info):
     tick = 0.0
     for dt in (.02, .2):
         if shots.battery(t - dt) != pct: tick = 1.0 - dt * 4
-    L.sprite(im, Wd / 2, .135 * Ht, pop(t, 1.9) * (1 + .07 * max(0.0, tick)), name='battery')
+    L.sprite(im, Wd / 2, .135 * Ht, (1.0 if info.get('shot') == 'T0' else pop(t, 1.9)) * (1 + .07 * max(0.0, tick)), name='battery')
     if saved:
         L.sprite(pill('BATTERY SAVED', 38, fg=INK, bg=GRN + (255,), pad=(24, 10)), Wd / 2, .205 * Ht, pop(t, wt('Light') + .35), name='saved',
                  alpha=1 - seg(t, lt(11) - .2, lt(11)))
