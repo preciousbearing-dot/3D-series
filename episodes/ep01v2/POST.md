@@ -1,4 +1,4 @@
-# Ep 1 (remake) posting pack — not posted yet; review together first
+# Ep 1 (remake, v3) posting pack — upload videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4 (full quality, not the preview)
 
 **Title:** Your car just went off a bridge. What do you do? #shorts
 
@@ -8,9 +8,9 @@ Your car just went off a bridge and you have about 60 seconds. Open the door, sm
 All three are traps. Seatbelt off, window down (or break the side glass with a window breaker), then out and swim, while the water is still below the window.
 
 Based on the cold-water car escape research of Prof. Gordon Giesbrecht (University of Manitoba): "Seatbelts, Windows, Out".
-This is general safety information. Keep a window breaker within reach of the driver's seat.
+This is general safety information. Keep a window breaker within reach of the driver's seat. Note: escape tools only break tempered glass; many newer cars have laminated side windows, so check yours.
 
-Narration voice: AI generated. Music and animation: original, made in code.
+Narration voice: AI generated. Animation and music: original, made in code. Sound effects: Freesound (CC0).
 
 #TheLastMinute #survival #carsafety #whatwouldyoudo
 
