@@ -429,3 +429,13 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/footsteps-boots-forest-253090.mp3: "Footsteps over Wooden Bridge (WAV)" by OBXJohn, Freesound #253090, CC0
 - assets/sfx/bushes-rustling-59315.mp3: "looking_in_bushes.wav" by vibe_crc, Freesound #59315, CC0
 - assets/sfx/bushes-rustling-178870.mp3: "Rustling Bushes" by nicholasolsen, Freesound #178870, CC0
+- assets/sfx/distant-shout-109740.mp3: "hit loud with distant whoa.aiff" by SoundCollectah, Freesound #109740, CC0
+- assets/sfx/distant-shout-844113.mp3: "scream_female_muffled" by perspektywa_tn, Freesound #844113, CC0
+- assets/sfx/distant-shout-737957.mp3: "Yaaaaah" by qubodup, Freesound #737957, CC0
+- assets/sfx/man-calling-245604.mp3: "TF2 Demoman "Ka-Boom!" taunt" by unfa, Freesound #245604, CC0
+- assets/sfx/man-calling-348247.mp3: "dogsled-passes-by-L-R-panning.wav" by newagesoup, Freesound #348247, CC0
+- assets/sfx/man-calling-198121.mp3: "Man Getting Shot.wav" by 18hiltc, Freesound #198121, CC0
+- assets/sfx/man-calling-557374.mp3: "Voice_Man_mmh_calling_closed-mouth.wav" by ValentinPetiteau, Freesound #557374, CC0
+- assets/sfx/hey-shout-male-57204.mp3: "Men Shouting Hey.wav" by Jace, Freesound #57204, CC0
+- assets/sfx/hey-shout-male-527740.mp3: "Hey - Men Shouting together - Jewish Wedding" by khenshom, Freesound #527740, CC0
+- assets/sfx/hey-shout-male-345083.mp3: "HEY VERY LOW 4.WAV" by metrostock99, Freesound #345083, CC0
