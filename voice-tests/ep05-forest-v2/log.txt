@@ -1,0 +1,192 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep05-forest-v2/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest-v2/takes
+ok gemini Algieba: 71.34 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep05-forest-v2/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest-v2/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest-v2/takes/gemini-Algieba.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "It's pitch black. Your phone's at nine percent. And something just moved in the trees.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "You're lost. And what your legs want to do now... is what gets people killed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "serious and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Climbing? Every step takes you further from where they'll look.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Every one of those keeps you moving. The way out... is to stop.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "low and authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Searchers start where you were last seen. Stay put, stay findable.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and brisk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Get off the cold ground. Sit on your pack. Pile up leaves.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "practical and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "That rustle? Just a deer. Stay put.",
+   "words_match": false,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "alert then firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": "Narrator says 'rustle' instead of 'rustle'."
+  },
+  {
+   "n": 13,
+   "heard": "Hear voices? Three blasts on a whistle. Pause. Three again.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "alert and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Stop. Stay. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "heard": "Send this to the friend who always says, 'I know a shortcut.'",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "fail",
+  "summary": "The narrator performed with excellent energy and tone, matching the director's notes perfectly. However, line 12 contains a word error where 'rustle' was spoken instead of 'rustle'.",
+  "lines_to_retake": [
+   12
+  ]
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest-v2/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep05-forest-v2/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "It's pitch black. Your phone's at 9% and something just moved in the trees. You're lost, and what your legs want to do now is what gets people killed. So what's it going to be? Walk back, follow the stream downhill, or climb for signal? Pick one, right now. Walking? You can't see the roots, the holes. One bad step and you're lost and hurt. The stream? Water finds the steepest way down. Ledges, waterfalls, you won't see the edge. Climbing? Every step takes you further from where they'll look. Every one of those keeps you moving. The way out is to stop. Search or start where you were last seen. Stay put.Stay findable.Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off. Get off the cold ground. Sit on your pack. Pile up leaves. That rustle? Just a deer. Stay put. Hear voices? Three blasts on a whistle. Pause. Three again. Stop, stay, signal. Send this to the friend who always says, I know a shortcut."
+}
+# Voice test: Episode 5: Lost in the Forest at Night (round 2, Algieba, Ep01-style delivery)
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 71.3 s | 148 | 17.2 s | 96% | fail | [12] | [] | The narrator performed with excellent energy and tone, matching the director's notes perfectly. However, line 12 contains a word error where 'rustle' was spoken instead of 'rustle'. |

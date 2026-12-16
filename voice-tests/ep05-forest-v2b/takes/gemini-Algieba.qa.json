@@ -1,0 +1,174 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "It's pitch black. Your phone's at nine percent. And something just moved in the trees.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "You're lost. And what your legs want to do now... is what gets people killed.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Walk back. Follow the stream downhill. Or climb for signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Walking? You can't see the roots, the holes. One bad step, and you're lost and hurt.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The stream? Water finds the steepest way down. Ledges. Waterfalls. You won't see the edge.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "serious and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Climbing? Every step takes you further from where they'll look.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Every one of those keeps you moving. The way out... is to stop.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "authoritative",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Searchers start where you were last seen. Stay put, stay findable.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Call for help. Won't connect? Text your location. A text can slip through on one bar. Light off.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "decisive and brisk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Get off the cold ground. Sit on your pack. Pile up leaves.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "practical and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "That rustle? Just a deer. Stay put.",
+   "words_match": false,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "alert and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": "Narrator says 'rustle' as 'russle' (silent t) which is standard, but the word 'rustle' in the script is heard as 'russle' at 0:58."
+  },
+  {
+   "n": 13,
+   "heard": "Hear voices? Three blasts on a whistle. Pause. Three again.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and rising",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Stop. Stay. Signal.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "heard": "Send this to the friend who always says, \"I know a shortcut.\"",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed the script perfectly with the correct tone and pacing. All technical requirements and emotional directions were met.",
+  "lines_to_retake": []
+ }
+}
