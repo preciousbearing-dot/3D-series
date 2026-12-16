@@ -1,0 +1,852 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone (dark-ambient-drone-607205)",
+   "heard": true,
+   "sounds_like": "low dark drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "crickets (night-insects-forest-587887)",
+   "heard": true,
+   "sounds_like": "crickets chirping",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "night forest (night-forest-ambience-587907)",
+   "heard": true,
+   "sounds_like": "general forest air",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "wind in the leaves (wind-trees-leaves-378725)",
+   "heard": true,
+   "sounds_like": "rustling wind",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "jacket (rain-jacket-movement-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.5",
+   "cue": "string swell (suspense-drone-400360)",
+   "heard": true,
+   "sounds_like": "rising string tension",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.6",
+   "cue": "string bed (suspense-drone-400360)",
+   "heard": true,
+   "sounds_like": "sustained tension",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.6",
+   "cue": "bush rustle (bush-rustle-106114)",
+   "heard": true,
+   "sounds_like": "leaves moving",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.8",
+   "cue": "twig snap (twig-snap-164472)",
+   "heard": true,
+   "sounds_like": "sharp wood crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.9",
+   "cue": "jacket rustle (cloth-rustle-789038)",
+   "heard": true,
+   "sounds_like": "quick fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:06.7",
+   "cue": "owl (owl-hoot-distant-784609)",
+   "heard": true,
+   "sounds_like": "distant hoot",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:10.9",
+   "cue": "tree creak (tree-creak-wind-95263)",
+   "heard": true,
+   "sounds_like": "wood groaning",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.5",
+   "cue": "card swish (swish-swoosh-393811)",
+   "heard": true,
+   "sounds_like": "fast air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.2",
+   "cue": "stream, far (creek-stream-close-349063)",
+   "heard": true,
+   "sounds_like": "distant running water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.4",
+   "cue": "card swish (swish-swoosh-393811)",
+   "heard": true,
+   "sounds_like": "fast air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:14.2",
+   "cue": "card swish (swish-swoosh-393811)",
+   "heard": true,
+   "sounds_like": "fast air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.5",
+   "cue": "soft click (soft-click-ui-528561)",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.1",
+   "cue": "heartbeat (heartbeat-493132)",
+   "heard": true,
+   "sounds_like": "thumping pulse",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.1",
+   "cue": "count tick (subtle-tick-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.1",
+   "cue": "count tick (subtle-tick-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:19.1",
+   "cue": "count tick (subtle-tick-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.2",
+   "cue": "drone (dark-ambient-drone-452999)",
+   "heard": true,
+   "sounds_like": "darker drone shift",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.2",
+   "cue": "string bed (suspense-drone-400360)",
+   "heard": true,
+   "sounds_like": "sustained tension",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.2",
+   "cue": "root snap (twig-snap-164472)",
+   "heard": true,
+   "sounds_like": "sharp wood crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.5",
+   "cue": "low impact (low-impact-boom-149966)",
+   "heard": true,
+   "sounds_like": "muffled boom",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.5",
+   "cue": "body into leaves (fall-leaves-body-853591)",
+   "heard": true,
+   "sounds_like": "heavy leaf crunch",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.6",
+   "cue": "thud (body-fall-thud-346692)",
+   "heard": true,
+   "sounds_like": "dull impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.4",
+   "cue": "stream close (creek-stream-close-349067)",
+   "heard": true,
+   "sounds_like": "bubbling water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.4",
+   "cue": "waterfall (waterfall-close-698306)",
+   "heard": true,
+   "sounds_like": "heavy rushing water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:26.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:29.5",
+   "cue": "water on rock (small-waterfall-363119)",
+   "heard": true,
+   "sounds_like": "splashing water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:32.0",
+   "cue": "call fails (phone-dial-178820)",
+   "heard": true,
+   "sounds_like": "phone error tone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:32.6",
+   "cue": "string swell (suspense-drone-400360)",
+   "heard": true,
+   "sounds_like": "rising string tension",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:32.7",
+   "cue": "pebbles over the lip (rocks-falling-398698)",
+   "heard": true,
+   "sounds_like": "small rocks tumbling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:33.8",
+   "cue": "jacket (rain-jacket-movement-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.0",
+   "cue": "ring tone (phone-dial-tone-475550)",
+   "heard": true,
+   "sounds_like": "phone ringing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.9",
+   "cue": "grit slips (gravel-slide-536760)",
+   "heard": true,
+   "sounds_like": "sliding gravel",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:35.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:35.8",
+   "cue": "grit slips (gravel-slide-536760)",
+   "heard": true,
+   "sounds_like": "sliding gravel",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:36.5",
+   "cue": "grit slips (gravel-slide-536760)",
+   "heard": true,
+   "sounds_like": "sliding gravel",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:37.8",
+   "cue": "grit slips (gravel-slide-536760)",
+   "heard": true,
+   "sounds_like": "sliding gravel",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.0",
+   "cue": "strike swish (swish-swoosh-321489)",
+   "heard": true,
+   "sounds_like": "sharp swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.9",
+   "cue": "strike swish (swish-swoosh-321489)",
+   "heard": true,
+   "sounds_like": "sharp swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:39.2",
+   "cue": "tree creak (tree-creak-wind-95263)",
+   "heard": true,
+   "sounds_like": "wood groaning",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:39.3",
+   "cue": "strike swish (swish-swoosh-321489)",
+   "heard": true,
+   "sounds_like": "sharp swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.2",
+   "cue": "riser (riser-tension-648614)",
+   "heard": true,
+   "sounds_like": "electronic riser",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:42.8",
+   "cue": "stop hit (cinematic-impact-755054)",
+   "heard": true,
+   "sounds_like": "heavy cinematic hit",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.4",
+   "cue": "drone (dark-ambient-drone-607205)",
+   "heard": true,
+   "sounds_like": "calm drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.9",
+   "cue": "soft whoosh (whoosh-soft-701104)",
+   "heard": true,
+   "sounds_like": "gentle air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:45.4",
+   "cue": "owl (tawny-owl-450214)",
+   "heard": true,
+   "sounds_like": "clear owl hoot",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:45.5",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:47.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.8",
+   "cue": "screen tap (phone-tap-screen-332713)",
+   "heard": true,
+   "sounds_like": "glass tap",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.0",
+   "cue": "night birds (frogs-night-572768)",
+   "heard": true,
+   "sounds_like": "frogs and night birds",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.1",
+   "cue": "ring tone (phone-dial-tone-475550)",
+   "heard": true,
+   "sounds_like": "phone ringing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:51.2",
+   "cue": "typing (phone-tap-640365)",
+   "heard": true,
+   "sounds_like": "phone keyboard taps",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.4",
+   "cue": "message sent (message-sent-760370)",
+   "heard": true,
+   "sounds_like": "phone sent chime",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.5",
+   "cue": "torch off (phone-flashlight-click-704392)",
+   "heard": true,
+   "sounds_like": "mechanical switch click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:56.6",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:57.2",
+   "cue": "tree creak (tree-creak-wind-95263)",
+   "heard": true,
+   "sounds_like": "wood groaning",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.0",
+   "cue": "jacket (rain-jacket-movement-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.5",
+   "cue": "sits on the pack (backpack-drop-ground-494615)",
+   "heard": true,
+   "sounds_like": "heavy fabric thud",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.6",
+   "cue": "leaves (leaves-rustle-178615)",
+   "heard": true,
+   "sounds_like": "leaf crunch",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.4",
+   "cue": "leaf scoop (leaves-pile-106130)",
+   "heard": true,
+   "sounds_like": "handful of leaves",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.6",
+   "cue": "owl (owl-hoot-distant-871240)",
+   "heard": true,
+   "sounds_like": "distant hoot",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.0",
+   "cue": "leaf scoop (leaves-pile-106131)",
+   "heard": true,
+   "sounds_like": "handful of leaves",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.4",
+   "cue": "leaf scoop (leaves-rustle-178615)",
+   "heard": true,
+   "sounds_like": "handful of leaves",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.4",
+   "cue": "bush rustle (bush-rustle-106114)",
+   "heard": true,
+   "sounds_like": "leaves moving",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.5",
+   "cue": "string swell (suspense-drone-400360)",
+   "heard": true,
+   "sounds_like": "rising string tension",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.7",
+   "cue": "twig snap (twig-snap-164472)",
+   "heard": true,
+   "sounds_like": "sharp wood crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:01.2",
+   "cue": "drone (dark-ambient-drone-607205)",
+   "heard": true,
+   "sounds_like": "low drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:02.4",
+   "cue": "leaves (leaves-rustle-178615)",
+   "heard": true,
+   "sounds_like": "soft leaf rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:03.3",
+   "cue": "far-off searcher calling \"Hey!\" (hey-shout-male-345083)",
+   "heard": true,
+   "sounds_like": "distant male shout",
+   "fits": true,
+   "level": "ok",
+   "note": "Sounds distant and believable; does not step on narrator."
+  },
+  {
+   "t": "01:04.6",
+   "cue": "jacket rustle (cloth-rustle-789038)",
+   "heard": true,
+   "sounds_like": "quick fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:05.0",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:05.1",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "digital click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:05.4",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:05.9",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:06.2",
+   "cue": "far-off searcher calling \"Hey!\" (hey-shout-male-345083)",
+   "heard": true,
+   "sounds_like": "distant male shout",
+   "fits": true,
+   "level": "ok",
+   "note": "Sounds distant and believable; does not step on narrator."
+  },
+  {
+   "t": "01:07.4",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:07.9",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.3",
+   "cue": "warm pad (code-made)",
+   "heard": true,
+   "sounds_like": "uplifting synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.4",
+   "cue": "soft swell (whoosh-soft-521044)",
+   "heard": true,
+   "sounds_like": "gentle air swell",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.4",
+   "cue": "whistle blast (whistle-blow-538422)",
+   "heard": true,
+   "sounds_like": "sharp whistle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.6",
+   "cue": "jacket (rain-jacket-movement-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.7",
+   "cue": "recap swish (swish-swoosh-422495)",
+   "heard": true,
+   "sounds_like": "heavy swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:08.9",
+   "cue": "leaves (leaves-pile-106131)",
+   "heard": true,
+   "sounds_like": "leaves sliding",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:09.5",
+   "cue": "recap swish (swish-swoosh-422495)",
+   "heard": true,
+   "sounds_like": "heavy swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:10.4",
+   "cue": "jacket (rain-jacket-movement-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:10.5",
+   "cue": "recap swish (swish-swoosh-422495)",
+   "heard": true,
+   "sounds_like": "heavy swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "Footsteps are well-layered and change texture appropriately between dry leaves and stream-side grit."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The bed provides excellent tension without masking the narrator's lower frequencies."
+ },
+ "forest": {
+  "believable": true,
+  "note": "The forest ambience is immersive, with good use of spatialized owls and tree creaks."
+ },
+ "problems": [],
+ "verdict": "pass",
+ "summary": "The mix is exceptionally clean and well-balanced for mobile playback, with clear spatial separation between the narrator and the environmental effects. The new searcher 'Hey!' calls are perfectly placed in the depth of the mix, sounding distant yet distinct without interfering with the narration. All UI elements and foley cues align precisely with the visual descriptions provided."
+}
