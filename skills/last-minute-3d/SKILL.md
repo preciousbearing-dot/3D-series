@@ -30,7 +30,7 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
   Plant feet with a ground function (`HK.GROUND` in ep05 `hiker5.py`): soles sit on the surface, never in it. Check grips from
   six angles with `tools/handlab.py OUT.png phone|whistle|relaxed` before stills.
 - Sound: plan a cue for every visible action from day one (steps on every heel strike, rustles, water, props). Real Freesound
-  CC0 recordings (fetch with `audio.yml`; read each file's name in `assets/sfx/index.json`, tags lie), each cue with a
+  CC0 recordings (fetch with `audio.yml`; new files are screened by `sfx-screen.yml`; read each file's name in `assets/sfx/index.json`), each cue with a
   visible cause; no synth pops; voice about 15-21 dB over the rest; -15 LUFS, limiter at -1.5 dBFS. The background bed
   (ambience, drones, music or silence) is chosen per episode in PLAN.md. Template: `episodes/ep05-forest/audio5.py`.
 - Length: fit the word count to the delivery before recording (calm Algieba about 2.3 words/s, so about 140 words for 60 s).
@@ -49,8 +49,8 @@ Episode 1 v3 is the floor, not a mould. Keep its DNA (BENCHMARK.md section 1), a
 5. Set, hero, `shots.py` (8-12 shots on `wt()`, plus the `T0` cover), `ui.py`. Stills and contact sheets every 1 s;
    self-review with close crops of hands, feet, faces and props; fix framing.
 6. `audio.py`: cue list with causes (every cue names its file id in brackets), three exports (full, no bed, voice + effects),
-   loudness. Sound check first (PRODUCTION.md rule 15): pick no file from `assets/sfx/quarantine.json` without a listen;
-   `listen.yml` runs `tools/sfx_match.py` on the cues, then Gemini QA on the full mix with the flagged sounds named.
+   loudness. Sound rule (PRODUCTION.md rule 15): use only sounds marked verified or cleared in `assets/sfx/screen.json`;
+   let Gemini pick between versions (`tools/sfx_screen.py pick`); `listen.yml` then checks the mix cue by cue.
 7. Preview gate: send Precious the stills (cover at phone size), the three mixes and the Gemini findings. Wait for his yes.
 8. Full render on Actions: push `render/<id>.json` to main (16 chunks, about 40 min). Fix chunks with `"reuse"` + `"only"`.
 9. QA: `watch.yml` (Gemini watch, contact sheet, loudness, first frame); safe area; captions within 0.12 s of the voice.

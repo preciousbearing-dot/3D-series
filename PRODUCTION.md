@@ -52,21 +52,28 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     tools worth adding.
 14. **Self-review before he sees anything.** Look at every still and crop the hands, feet, faces and new props up close; fix what
     you would flag yourself. Only then build the preview.
-15. **Sound check before every mix (Precious, 16 Dec: "Make it a step").** Before any mix goes to Gemini or Precious,
-    `tools/sfx_match.py` (LAION CLAP) scores every sound file in the episode's cues against its library label.
-    `listen.yml` runs it automatically first and names flagged sounds in Gemini's notes; to run it alone, use
-    `sfx-match.yml` with `items` = the episode's `cues.json`. Tiers: PASS, CHECK (borderline, listen), LIKELY_WRONG
-    (listen, then replace). Files in `assets/sfx/quarantine.json` (66 set aside after the 16 Dec library check, not
-    deleted, about 1 in 3 false alarms) are not used in a mix until someone has listened and taken them off that list.
-    Every cue names its file id in brackets, e.g. `"bush rustle (bushmovement-106114)"`, so nothing goes unchecked.
+15. **Every sound is checked three times before Precious hears it (Precious, 16 and 17 Dec).**
+    (a) *Named truly:* library files are named from their real Freesound title plus id (`tools/audio.mjs`,
+    `tools/sfx_rename.py`); the search word is only kept in `index.json` as `query`. (b) *Screened on arrival:*
+    `sfx-screen.yml` runs by itself after every download: CLAP scores each file against its own title and Gemini hears it
+    (20 clips per call, capped per run) and says what it is. Results in `assets/sfx/screen.json`: **verified** (title,
+    Gemini and CLAP agree), **doubtful** (kept, not used until someone listens), **cleared** (Precious listened: never
+    flagged again; `python3 tools/sfx_screen.py clear <id>`), **unscreened**. Only verified or cleared sounds go in a mix.
+    (c) *Picked by ear:* `python3 tools/sfx_screen.py pick picks.json` has Gemini rank the versions of each sound against
+    the moment. (d) *Checked in the mix:* `listen.yml` runs `tools/sfx_match.py` first (screen status + CLAP fit to each
+    cue), names anything not verified, then Gemini listens at every cue's time. Fix and re-run until it passes; Precious
+    gets the mix plus a short list of anything still uncertain, with times. Every cue names its file id in brackets,
+    e.g. `"bush rustle (bushmovement-106114)"`, so nothing goes unchecked. Gemini listening uses
+    gemini-3-flash-preview, whose free limit is separate from the voice model's.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
-| R&D 16 Dec | A measured check of all 434 library sounds caught 15 of 16 known-wrong files (music box as "deer", hip-hop loops as "search party"). Ep05's red-line strike (0:38 to 0:39) uses a file named "Water Swish". | Rule 15: `tools/sfx_match.py` before every mix, inside `listen.yml`; 66 flagged files set aside in `assets/sfx/quarantine.json`. |
+| R&D 17 Dec | Precious listened to flagged sounds: most matched their Freesound title; the wrong part was our file name (the search word), and CLAP alone gives many false alarms. | Rule 15 rewritten: files named from the Freesound title, every sound screened once by CLAP + Gemini (`screen.json`), his ear marks a sound cleared for good. |
+| R&D 16 Dec | A measured check of all 434 library sounds caught 15 of 16 known-wrong files (music box as "deer", hip-hop loops as "search party"). Ep05's red-line strike (0:38 to 0:39) uses a file named "Water Swish". | Rule 15: `tools/sfx_match.py` before every mix, inside `listen.yml`. |
 | Ep05 | Hands showed the back of the hand, a whistle grip looked upside down, the deer's legs tangled, a wrist seam showed. Precious had to spot them. | Self-review first (rule 14). Next engine task: `tools/contact_check.py` that flags fingers inside a prop's SDF, soles below `GROUND`, and which side of each hand faces the shot camera, run on every shot before stills. Sleeve cuff (sleeve ends in a darker cuff, wrist comes out of it) is in ep05 `hiker5.py`: promote to the shared hero. |
 | Ep05 | Sound was added late; he asked for leaf steps on every step, rustles, water, whistle. | PLAN.md carries a cue for every visible action from day one. `episodes/ep05-forest/audio5.py` is the template: three stems, a footstep on every heel strike of the walk cycle, voice ducking, -15 LUFS, limiter at -1.5 dBFS, three exports, `cues.json` with causes. |
-| Ep05 | Free sound search returns wrong things (a "man calling" hit was a gunshot clip, "search party" hits were hip-hop loops). No CC0 recording of a deer snort or a real search party. | Read each file's real name and description in `assets/sfx/index.json` before using it. Build missing sounds from single recordings (filtered, echoed, placed) and say so in the report. |
+| Ep05 | Free sound search returns wrong things (a "man calling" hit was a gunshot clip, "search party" hits were hip-hop loops). No CC0 recording of a deer snort or a real search party. | Use only sounds marked verified or cleared in `assets/sfx/screen.json` (rule 15); read the real name and description in `assets/sfx/index.json`. Build missing sounds from single recordings (filtered, echoed, placed) and say so in the report. |
 | Ep05 | 176 words ran 76.6 s at the calmer Algieba delivery he asked for (Ep01 ran 59 s). | Fit the word count to the delivery before recording: about 2.3 words a second for calm Algieba, so about 140 words for 60 s. Ep01 Algieba is the voice reference. |
 | Ep05 | The first frame is the Short's cover. Frame 1 had a blink and the title over the head. | Plan the cover in PLAN.md. Pattern: a 0.3 s `T0` cover shot in `shots.py` (`thumb()`, `THUMB_CAM`): clear face, the danger in the same frame, title plus one hook element (red 9 %). Check it at 180 px wide. Ship `thumbnail.jpg`; `watch.yml` saves the real `first-frame.jpg`. |
 | Ep05 | Order that worked: plan > voice takes > stills + three audio mixes (rule 10) > render > QA. | Steps in `skills/last-minute-3d/SKILL.md`. |
@@ -80,7 +87,7 @@ able to run on Actions:
 - **Gemini Pro for the final listen** (Flash for quick checks): stronger reasoning on long audio, same API key.
 - **CLAP audio-text matching** (LAION CLAP, open weights): scores each cue's audio clip against its label ("whistle blast",
   "footsteps on dry leaves"), so a wrong or silent sound is caught by a number, not by ear.
-  Built and tested 16 Dec: `tools/sfx_match.py` + `sfx-match.yml` (see `rnd/2026-12-16.md`). Required step since 16 Dec (rule 15).
+  Built and tested 16 Dec: `tools/sfx_match.py` + `sfx-match.yml` (see `rnd/2026-12-16.md`). Required step since 16 Dec (rule 15); library screen `tools/sfx_screen.py` + `sfx-screen.yml` since 17 Dec.
 - **faster-whisper word timing** (open source) on the final mix: confirms the voice is understood over the sound and that
   captions sit within 0.12 s of each word.
 - **Level checks we already compute** (LUFS, peak, voice-over-stem dB per line) written to the preview report.

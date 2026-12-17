@@ -139,10 +139,20 @@ Return ONLY JSON: {{"clips":[{{"n":1,"heard":"what it is, under 12 words","match
             desc = re.sub(r"\s+", " ", x.get("description", ""))[:160]
             parts.append({"text": f"Clip {n}. Title: {x.get('name', '')} | tags: {', '.join(x.get('tags', [])[:6])} | description: {desc}"})
             parts.append(audio_part(clip_mp3(x["file"], os.path.join(tmp, f"{n}.mp3"))))
-        try:
-            res = ask(parts)
-        except SystemExit as err:  # daily quota or hard error: keep what we have
-            print(f"stopped: {err}"); break
+        res = None
+        for attempt in range(3):            # busy server (503): wait and try the same batch again
+            try:
+                res = ask(parts); break
+            except SystemExit as err:
+                if "quota used up" in str(err):  # daily quota: stop cleanly, the next run carries on
+                    print(f"stopped: {err}"); res = "stop"; break
+                print(f"batch failed ({str(err)[:80]}), waiting 60 s"); calls += 1; time.sleep(60)
+            except (ValueError, KeyError) as err:   # unreadable answer: try again
+                print(f"bad answer ({err}), retrying"); calls += 1
+        if res == "stop":
+            break
+        if res is None:
+            print("skipping this batch for now"); continue
         calls += 1
         got = {int(c.get("n", 0)): c for c in res.get("clips", [])}
         for n, x in enumerate(batch, 1):
