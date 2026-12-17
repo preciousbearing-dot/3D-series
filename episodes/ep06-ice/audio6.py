@@ -181,14 +181,12 @@ put('sfx', wt('held') - .1, clip('whoosh-simple-er-sfx-1-521044', 1.2, fade_out=
 put('sfx', lt(11) + .05, clip('splash-398032'), -12, 0, 'arms flat on the ice (splash-398032)', 'he lays both forearms flat on the edge')
 x = loop('splashes-in-a-bathtub-382649', span(wt('Kick') - .1, wt('Slide') + .2), skip=2.0, fin=.1, fout=.3)
 put('sfx', wt('Kick') - .1, x, -11, 0, 'kicking (splashes-in-a-bathtub-382649)', 'his legs kick up behind him')
-# the slide out (Precious, 17 Dec: the old drag sounded like a floor, not ice): a smooth glassy hiss on hard ice, his wet jacket
-# rubbing over it, and only a little of the heavy body drag underneath for weight. Swells in as he gains speed, eases off as he stops.
+# the slide out (Precious, 17 Dec: the old drag sounded like a floor, not ice): a smooth glide hiss on hard ice and a little nylon
+# from his parka. Gemini v2 heard the floor drag (481863) and the console slide (371022) as indoor, so both are out. Swells in as he gains speed, eases off as he stops.
 ds = span(wt('Slide'), T_OUT) + .35
 x = lowpass(clip('skating-379329', ds, skip=.3, fade_in=.15, fade_out=.45), 3200) * ramp(secs(ds), [(0, -6), (.5, 0), (ds - .5, 0), (ds, -8)])
-put('sfx', wt('Slide') - .05, x, -11, 0, 'glide on ice (skating-379329, low-passed)', 'his body glides over the smooth ice')
-x = lowpass(clip('sliding-against-console-371022', ds, fade_in=.08, fade_out=.4), 7000)
-put('sfx', wt('Slide'), x, -10, .1, 'wet jacket slides (sliding-against-console-371022)', 'his parka rubs over the ice as he slides out on his belly')
-put('sfx', wt('Slide') + .05, clip('r18-35-drag-body-across-floor-481863', ds - .1, fade_in=.1, fade_out=.4), -20, 0, 'body weight (r18-35-drag-body-across-floor-481863, low)', 'the weight of him moving across the ice')
+put('sfx', wt('Slide') - .05, x, -8, 0, 'glide on ice (skating-379329, low-passed)', 'his body glides over the smooth ice')
+put('sfx', wt('Slide') + .1, clip('nylon-jacket-or-raincoat-658410', ds - .2, skip=1.0, fade_in=.15, fade_out=.4), -19, .1, 'wet parka (nylon-jacket-or-raincoat-658410)', 'his parka on the ice as he slides out on his belly')
 put('sfx', wt('Slide') + .25, clip('splash-488507', fade_out=.4), -18, 0, 'water pours off (splash-488507)', 'water streams off him as he slides out')
 for w_, nm in (('flat', 'ARMS FLAT'), ('Kick', 'KICK'), ('Slide', 'SLIDE')):
     click(wt(w_) - .05, f'{nm} step label', -23)

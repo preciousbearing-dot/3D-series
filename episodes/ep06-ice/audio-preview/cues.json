@@ -426,16 +426,10 @@
   "cause": "SLIDE step label"
  },
  {
-  "t": 49.68,
+  "t": 49.81,
   "stem": "sfx",
-  "sound": "wet jacket slides (sliding-against-console-371022)",
-  "cause": "his parka rubs over the ice as he slides out on his belly"
- },
- {
-  "t": 49.74,
-  "stem": "sfx",
-  "sound": "body weight (r18-35-drag-body-across-floor-481863, low)",
-  "cause": "the weight of him moving across the ice"
+  "sound": "wet parka (nylon-jacket-or-raincoat-658410)",
+  "cause": "his parka on the ice as he slides out on his belly"
  },
  {
   "t": 50.0,

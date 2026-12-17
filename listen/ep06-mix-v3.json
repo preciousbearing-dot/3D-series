@@ -1,0 +1,8 @@
+{
+ "cues": "episodes/ep06-ice/audio-preview/cues.json",
+ "scene": "A hiker falls through lake ice in winter, fights the cold-water gasp, turns back to the ice that held him, kicks level, slides out on his belly and rolls away from the hole.",
+ "stems": "Full mix = narrator voice + sound effects + lake/wind ambience + music bed. The voice+SFX file has only narrator and effects.",
+ "script": "episodes/ep06-ice/words_new.json",
+ "audio": "episodes/ep06-ice/audio-preview/ep06-mix-full.mp3",
+ "notes": "v3 of the full mix. The cold wind (low howl plus whistling arctic gusts) blows through every outdoor moment; it is muffled and much quieter while the camera is under the water (about 0.7-1.2 s and 21.9-26.0 s). The slide out of the hole at about 49.6-51.3 s is rebuilt again: a low-passed glide on smooth ice plus a little nylon from his parka; the floor drag and the console slide are gone. Say plainly whether the slide now sounds like a body in a wet jacket sliding on its belly across ice, and whether the wind still feels cold and outdoors."
+}
