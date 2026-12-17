@@ -188,12 +188,12 @@ def draw_cards(L, t, info):
             u = (t - c0) / (c1 - c0); n = 3 - min(2, int(u * 3)); fu = (u * 3) % 1.0
             L.sprite(outlined(str(n), 220, fill=WHT, sw=12), Wd * .80, .30 * Ht, 1.15 - .15 * ease_out(min(1, fu * 4)),
                      alpha=1 - smooth(seg(fu, .8, 1.0)) * (n == 1), name='count')
-    elif sh == 'S8' and t < le(8) - .3:
-        ts = [wt('All'), wt('three'), wt('burn')]
+    elif sh == 'S8' and t < wt('First') - .05:          # cards leave before "First... breathe" so the close-up stays clean
+        ts = [wt('All'), wt('three'), wt('burn')]; ga = 1 - smooth(seg(t, wt('First') - .35, wt('First') - .05))
         for i in range(3):
-            L.sprite(card(i, crossed=ease_out(seg(t, ts[i], ts[i] + .3))), Wd / 2 + (i - 1) * 318 * S, y, pop(t, lt(8) - .1 + i * .06), name=f'xcard{i}')
+            L.sprite(card(i, crossed=ease_out(seg(t, ts[i], ts[i] + .3))), Wd / 2 + (i - 1) * 318 * S, y, pop(t, lt(8) - .1 + i * .06), alpha=ga, name=f'xcard{i}')
         if t > wt('running') - .1:
-            L.sprite(pill('ALL 3 BURN YOUR STRENGTH', 46, fg=WHT, bg=RED + (240,), pad=(28, 14)), Wd / 2, .69 * Ht, pop(t, wt('running') - .1), name='burn')
+            L.sprite(pill('ALL 3 BURN YOUR STRENGTH', 46, fg=WHT, bg=RED + (240,), pad=(28, 14)), Wd / 2, .69 * Ht, pop(t, wt('running') - .1), alpha=ga, name='burn')
 
 # ------------------------------------------------------------------ drawn explainers
 def polyline(L, pts2, k, col=YEL, w=9, closed=False):
@@ -328,9 +328,11 @@ def compose(img, t, sc, info):
     elif sh == 'S7':
         header(L, t, 'C  ·  SWIM FOR SHORE', lt(7) - .1)
         fact(L, t, 'YOUR ARMS QUIT FIRST', wt('quit') - .05, col=RED, name='quit', y=.27)
-    elif sh == 'S8' and t > le(8) - .3:
-        L.sprite(outlined('BREATHE', 150, fill=GRN, sw=12), Wd / 2, .6 * Ht, pop(t, le(8) - .3, .22), name='breathe')
+    elif sh == 'S8' and t > wt('breathe', 2) - .1:
+        L.sprite(outlined('BREATHE', 150, fill=GRN, sw=12), Wd / 2, .67 * Ht, pop(t, wt('breathe', 2) - .1, .22), name='breathe')
     elif sh == 'S9':
+        if t < lt(9) + .9:                    # BREATHE holds a beat into the next line, then fades
+            L.sprite(outlined('BREATHE', 150, fill=GRN, sw=12), Wd / 2, .67 * Ht, 1.0, alpha=1 - smooth(seg(t, lt(9) + .5, lt(9) + .9)), name='breathe')
         fact(L, t, 'THE GASP EASES IN ~1 MIN', wt('gasp') - .05, col=GRN, t1=wt('Ten') - .1, name='gasp', y=.27)
     elif sh == 'S10':
         pr = info['prints']; k = seg(t, wt('Turn') + .2, wt('held') + .2)

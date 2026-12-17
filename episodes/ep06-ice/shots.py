@@ -216,7 +216,7 @@ def s5(t):
         if t > tb - .1: it += LK.edge_chunk(tb, t, at=(0, -.92))
     if t1 + .62 < t: it += splash(t1 + .7, t, (0, -.7), n=18, k=.7, seed=5)
     if t2 + .62 < t: it += splash(t2 + .7, t, (0, -.7), n=18, k=.7, seed=6)
-    c = cam((2.5, .32, -.75), (0, .5, -.55), fov=44)
+    c = cam((2.9, .5, -.4), (0, .5, -.3), fov=50)
     rip = [(0, -.7, t1 + .7, .4), (0, -.7, t2 + .7, .4)]
     return scene(t, handheld(c, t), it, rip=rip), dict(shot='S5', info=info, P=P, c=c, heave=h)
 
@@ -251,19 +251,19 @@ def s7(t):
     ph = (t - lt(7)) * 1.2 * (1 - .5 * u)
     P = chain(T(0, SWIM_Y, -.25), Ry(np.pi), Rx(1.15 - .35 * smooth(u)))
     it, info = hero(P, swim_pose(ph, k=sp), t)
-    c0 = cam((1.2, 1.2, .9), (0, 0, -1.2), fov=44); c1 = cam((1.0, 2.6, 6.5), (0, -.4, -22.0), fov=46)
+    c0 = cam((.25, 1.9, 3.0), (0, -.3, -6.0), fov=44); c1 = cam((.5, 3.4, 8.5), (0, -.3, -22.0), fov=46)
     c = lerpcam(c0, c1, ease_io(u))
     rip = [(0, -.6, t - .3, .2 * sp), (0, -.6, t - .9, .15 * sp)]
     return scene(t, c, it, rip=rip), dict(shot='S7', info=info, P=P, c=c, shore=np.array([0, 0, -52.0]))
 
 # ------------------------------------------------------------------ S8: reset, still, first breathe
 def s8(t):
-    tb = wt('breathe'); calm = smooth(seg(t, tb, tb + 1.2))
+    tb = wt('breathe', 2); calm = smooth(seg(t, tb, tb + 1.2))
     P = water_root(-1, bob=bob(t, 1 - .6 * calm))
     p = dict(IN_WATER, mouth=lerp(.9, .3, calm), brow=lerp(1.0, .55, calm), eyes='wide' if calm < .5 else 'open', head=(0, -.15))
     it, info = hero(P, p, t, breath=.6 + .3 * calm)
-    face = info['face']; u = ease_io(seg(t, lt(8), le(8)))
-    c = lerpcam(cam(face + FS * np.array([.9, .4, -2.4]), face + np.array([0, -.3, 0]), fov=40), cam(face + FS * np.array([.3, .1, -1.3]), face + np.array([0, -.14, 0]), fov=36, ap=.04), u)
+    face = info['face']; u = ease_io(seg(t, wt('First') - .4, le(8) + .3))   # hold wide while the crossed cards show
+    c = lerpcam(cam(face + FS * np.array([.9, .4, -2.4]), face + np.array([0, -.3, 0]), fov=40), cam(face + FS * np.array([.35, .12, -1.6]), face + np.array([0, -.02, 0]), fov=38, ap=.04), u)
     return scene(t, c, it), dict(shot='S8', info=info, P=P, c=c)
 
 # ------------------------------------------------------------------ S9: the gasp eases; then the hands fade
@@ -273,7 +273,7 @@ def s9(t):
     p = dict(IN_WATER, mouth=.3, brow=.5, eyes='open', head=(0, -.15), curlR=lerp(.3, .85, fade), curlL=lerp(.42, .9, fade))
     it, info = hero(P, p, t, breath=.9 if t < tt else .4)
     face = info['face']
-    if t < tt: c = cam(face + FS * np.array([.2, .02, -.95]), face + np.array([0, -.1, 0]), fov=32, ap=.05)
+    if t < tt: c = cam(face + FS * np.array([.3, .1, -1.5]), face + np.array([0, -.02, 0]), fov=36, ap=.05)
     else:
         hR = info['handR']; hp = np.asarray(hR['palm'] if isinstance(hR, dict) and 'palm' in hR else W(P, (.27, .43, .78)))
         c = cam(hp + np.array([.35, .22, -.45]), hp, fov=30, ap=.05)
@@ -304,7 +304,7 @@ def s11(t):
                 footR=(.15, -.82, -.1 - .2 * ka + kick), footL=(-.15, -.82, -.1 - .2 * ka - kick))
     p = HK.pose_mix(base, PRONE, ks) if ks > 0 else base
     it, info = hero(P, p, t)
-    c = cam((2.5, .55, lerp(.5, 1.9, ks)), (0, .05, lerp(.3, 1.5, ks)), fov=44)
+    c = cam((3.4, 1.2, lerp(.2, 1.6, ks)), (0, .1, lerp(.3, 1.5, ks)), fov=46)
     rip = [(0, -.4, t - .2, .2 * ka * (1 - ks))]
     return scene(t, handheld(c, t, .5), it, rip=rip), dict(shot='S11', info=info, P=P, c=c)
 
@@ -346,7 +346,7 @@ def s13(t):
     P = prone_root(x, 1.75); it, info = hero(P, dict(PRONE, head=(0, lerp(-1.15, -1.45, lift)), look=(0, .4), mouth=.3), t)
     it += figure_items(t) + dog_items(SHORE_FIG + np.array([2.2, 0, -1.0]), t)
     u = ease_io(seg(t, lt(13), lt(14)))
-    c = lerpcam(cam((x + .35, .95, -.7), (x, .15, 9), fov=40), cam((x + .6, 2.6, -1.9), (x, 0, 9), fov=40), u)
+    c = lerpcam(cam((x + .35, 1.4, -1.9), (x, .1, 9), fov=40), cam((x + .6, 2.6, -1.9), (x, 0, 5), fov=40), u)
     return scene(t, c, it, env=WARM), dict(shot='S13', info=info, P=P, c=c)
 
 # ------------------------------------------------------------------ S14: hold on the lake, the hole behind him
