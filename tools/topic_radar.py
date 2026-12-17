@@ -4,7 +4,7 @@ and only reports; Claude and Precious choose. Writes results/radar/<date>.md. Ru
 Usage: python3 tools/topic_radar.py --out results/radar/2026-12-17.md [--done "car off a bridge; lost in forest; ..."]"""
 import argparse, datetime, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "studio"))
-from lib import gemini, text_of
+from lib import gemini, text_of, switch_to_backup
 
 MODEL = "gemini-3-flash-preview"
 
@@ -43,7 +43,21 @@ def main():
                                       "earthquake in a tall building; house fire with smoke under the door")
     a = ap.parse_args()
     today = datetime.date.today().strftime("%A %d %B %Y")
-    res = gemini(MODEL, [{"text": PROMPT.format(today=today, done=a.done)}], tools=[{"google_search": {}}])
+    parts = [{"text": PROMPT.format(today=today, done=a.done)}]
+    res = None
+    # Web search is not on every model's free tier: try the newest model, then 2.5 Flash, then the backup key.
+    for model in (MODEL, "gemini-2.5-flash", "__backup__", "gemini-2.5-flash"):
+        if model == "__backup__":
+            if not switch_to_backup():
+                break
+            continue
+        try:
+            res = gemini(model, parts, tools=[{"google_search": {}}], retries=1)
+            print("radar model:", model); break
+        except SystemExit as e:
+            print("radar:", model, "failed:", str(e)[:160])
+    if res is None:
+        raise SystemExit("Topic radar: no model with web search answered (quota). Try again tomorrow.")
     text = text_of(res)
     meta = res["candidates"][0].get("groundingMetadata", {})
     srcs = [c.get("web", {}) for c in meta.get("groundingChunks", [])]

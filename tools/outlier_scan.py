@@ -33,22 +33,27 @@ def search(out, per_query=40, check=60, min_ratio=5.0):
             if v.get("id") and v.get("view_count"):
                 seen.setdefault(v["id"], v)
     top = sorted(seen.values(), key=lambda v: v["view_count"], reverse=True)[:check]
+    subs_of = {}                                    # full video pages hit YouTube's bot check on Actions;
+    for v in top:                                   # a flat channel request still carries the subscriber count
+        cu = v.get("channel_url") or (f"https://www.youtube.com/channel/{v['channel_id']}" if v.get("channel_id") else None)
+        if cu and cu not in subs_of:
+            d = ytdlp(["--flat-playlist", "-J", "--playlist-items", "1", cu.rstrip("/") + "/videos"])
+            subs_of[cu] = (d[0].get("channel_follower_count") if d else None)
+        v["_subs"] = subs_of.get(cu)
     rows = []
-    for v in top:                                   # full extract gives subscriber count and upload date
-        d = ytdlp(["--skip-download", "-j", f"https://www.youtube.com/watch?v={v['id']}"])
-        if not d:
+    for v in top:
+        subs = v.get("_subs")
+        if not subs:
             continue
-        d = d[0]
-        subs = d.get("channel_follower_count") or 0
-        ratio = d["view_count"] / max(subs, 1)
-        rows.append({"title": d.get("title"), "channel": d.get("channel"), "views": d.get("view_count"), "subs": subs,
-                     "ratio": ratio, "date": d.get("upload_date"), "url": d.get("webpage_url"),
-                     "short": (d.get("duration") or 0) <= 180})
+        url = v.get("url") or f"https://www.youtube.com/watch?v={v['id']}"
+        rows.append({"title": v.get("title"), "channel": v.get("channel") or v.get("uploader"), "views": v["view_count"],
+                     "subs": subs, "ratio": v["view_count"] / subs, "date": None, "url": url,
+                     "short": "/shorts/" in url or (v.get("duration") or 999) <= 180})
     rows.sort(key=lambda r: r["ratio"], reverse=True)
     today = datetime.date.today().isoformat()
     with open(out, "w") as f:
         f.write(f"# Outlier scan {today}\n\n{len(seen)} videos found across {len(QUERIES)} searches; the {len(rows)} most viewed "
-                f"were checked. Outlier = views at least {min_ratio:g}x the channel's subscribers.\n"
+                f"have a subscriber count. Outlier = views at least {min_ratio:g}x the channel's subscribers.\n"
                 "Take the danger and the angle, never the title or thumbnail (rule 20).\n\n"
                 "| x subs | Views | Subs | Short | Posted | Title | Channel |\n|---|---|---|---|---|---|---|\n")
         for r in rows:
