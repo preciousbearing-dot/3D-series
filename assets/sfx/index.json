@@ -9894,5 +9894,570 @@
    "outdoor"
   ],
   "description": "Subject : A distant dog bark \nhttps://freesound.org/people/Sadiquecat/sounds/792436/ \nDate YMD : 2025 03 14 00h01\nLocation : Thuir 66300 Southern France\nHardware : Zoom H2n in XY mode. \nWeather : Calm post-rain weather.\nProcessing : Trimmed and Normalized in Audacity.\nNotes :\nTips :\n\n\nAttribution is"
+ },
+ {
+  "id": 52143,
+  "query": "frozen lake",
+  "file": "assets/sfx/imp-01-52143.mp3",
+  "name": "imp_01.wav",
+  "duration": 3.69346,
+  "user": "blaukreuz",
+  "downloads": 2801,
+  "rating": 4.395348837209302,
+  "tags": [
+   "chill",
+   "cold",
+   "crack",
+   "field-recording",
+   "ice",
+   "impact",
+   "lake",
+   "winter"
+  ],
+  "description": "this sample is part of the icefield-library. i used a pair of soundman okm2 mics as contact microphones which i fixed to the surface of a frozen lake, then recorded the sounds made by throwing or skimming several stones and pebbles across the ice. wonderful effects can also be achieved by filtering "
+ },
+ {
+  "id": 52144,
+  "query": "frozen lake",
+  "file": "assets/sfx/imp-02-52144.mp3",
+  "name": "imp_02.wav",
+  "duration": 2.53769,
+  "user": "blaukreuz",
+  "downloads": 1083,
+  "rating": 4.3,
+  "tags": [
+   "chill",
+   "cold",
+   "crack",
+   "field-recording",
+   "ice",
+   "impact",
+   "lake",
+   "winter"
+  ],
+  "description": "this sample is part of the icefield-library. i used a pair of soundman okm2 mics as contact microphones which i fixed to the surface of a frozen lake, then recorded the sounds made by throwing or skimming several stones and pebbles across the ice. wonderful effects can also be achieved by filtering "
+ },
+ {
+  "id": 737896,
+  "query": "frozen lake",
+  "file": "assets/sfx/ice-lake-fractures-737896.mp3",
+  "name": "Ice - Lake fractures",
+  "duration": 58.1428,
+  "user": "Vrymaa",
+  "downloads": 763,
+  "rating": 4.723404255319149,
+  "tags": [
+   "boom",
+   "bouncing",
+   "cold",
+   "crack",
+   "danger",
+   "dangerous",
+   "deflagration",
+   "explode",
+   "explosion",
+   "fissure",
+   "fracture",
+   "freeze"
+  ],
+  "description": "Frozen lake cracks deflagrations. Underwater bouncing explosions with and ice thickness of about 15 centimeters slowly breaking and fracturing.\n* No background noise.\n* No reverb nor echo.\n* Clean sound, close range. Recorded with Iphone 8 or Thomann micro t.bone SC 420."
+ },
+ {
+  "id": 735401,
+  "query": "frozen lake",
+  "file": "assets/sfx/ice-fracture-roots-or-growing-plants-735401.mp3",
+  "name": "Ice - Fracture, roots or growing plants",
+  "duration": 49.2001,
+  "user": "Vrymaa",
+  "downloads": 744,
+  "rating": 4.944444444444445,
+  "tags": [
+   "bark",
+   "crack",
+   "creak",
+   "creaking",
+   "creaks",
+   "creeper",
+   "crevasse",
+   "fracture",
+   "freeze",
+   "freezing",
+   "frozen",
+   "glacier"
+  ],
+  "description": "Sound design of an icy lake creaking or melting. I also used it to simulate vine growing fast, trees moving slowly or bark cracking. Sound realised by pitching down leather sounds.\n* No background noise.\n* No reverb nor echo.\n* Clean sound, close range. Recorded with Iphone 8 or Thomann micro t.bone"
+ },
+ {
+  "id": 342546,
+  "query": "ice crack",
+  "file": "assets/sfx/ice-cracking-342546.mp3",
+  "name": "Ice cracking",
+  "duration": 7.63733,
+  "user": "timbreknight",
+  "downloads": 6057,
+  "rating": 4.833333333333333,
+  "tags": [
+   "break",
+   "cold",
+   "crack",
+   "frozen",
+   "ice"
+  ],
+  "description": "Foley of me cracking some ice.\r\n\r\n"
+ },
+ {
+  "id": 452645,
+  "query": "ice crack",
+  "file": "assets/sfx/ice-grinding-cracking-freezing-designed-452645.mp3",
+  "name": "ice grinding cracking freezing designed.wav",
+  "duration": 7.007,
+  "user": "kyles",
+  "downloads": 5930,
+  "rating": 4.916666666666667,
+  "tags": [
+   "cracking",
+   "freezing",
+   "grinding",
+   "ice"
+  ],
+  "description": "ice grinding cracking freezing designed.wav"
+ },
+ {
+  "id": 380493,
+  "query": "ice breaking",
+  "file": "assets/sfx/sfx-destruction-ice-x04-380493.mp3",
+  "name": "SFX_Destruction_Ice_x04.wav",
+  "duration": 13.6696,
+  "user": "Euphrosyyn",
+  "downloads": 8048,
+  "rating": 4.7734375,
+  "tags": [
+   "break",
+   "breaking",
+   "destruction",
+   "effect",
+   "glass",
+   "ice",
+   "sfx",
+   "smash",
+   "snow",
+   "sound"
+  ],
+  "description": "As titled. Ice smashing, 4 iterations, blank in between."
+ },
+ {
+  "id": 422621,
+  "query": "ice breaking",
+  "file": "assets/sfx/breaking-ice-422621.mp3",
+  "name": "Breaking ice",
+  "duration": 3.41333,
+  "user": "Aurelon",
+  "downloads": 2231,
+  "rating": 4.6923076923076925,
+  "tags": [
+   "break",
+   "eis",
+   "gletscher",
+   "ice",
+   "knacken",
+   "riss",
+   "schnee",
+   "winter"
+  ],
+  "description": "Breaking ice"
+ },
+ {
+  "id": 376191,
+  "query": "ice sheet",
+  "file": "assets/sfx/breaking-ice-376191.mp3",
+  "name": "Breaking Ice.mp3",
+  "duration": 16.5758,
+  "user": "piermic",
+  "downloads": 165,
+  "rating": 5,
+  "tags": [
+   "Breaking",
+   "Cold",
+   "Ice",
+   "frozen",
+   "winter"
+  ],
+  "description": "Ice sheets of a mountain stream while I'm breaking them with my feet on \"Dos del Sabion\", Dolomiti, Northern Italy. Tascam DR-05"
+ },
+ {
+  "id": 347389,
+  "query": "ice sheet",
+  "file": "assets/sfx/ice-sheets-breaking-wet-splashing-st-347389.mp3",
+  "name": "ice_sheets_breaking_wet_splashing_ST.wav",
+  "duration": 34.5049,
+  "user": "wilhelmsqueek",
+  "downloads": 165,
+  "rating": 5,
+  "tags": [
+   "frozen",
+   "h4n",
+   "ice",
+   "ice-sheets",
+   "splashing",
+   "water",
+   "zoom"
+  ],
+  "description": "breaking and trowing thin ice-sheets formed on a pond surface"
+ },
+ {
+  "id": 666475,
+  "query": "ice sheet",
+  "file": "assets/sfx/ice-breaking-4-666475.mp3",
+  "name": "Ice Breaking 4",
+  "duration": 2,
+  "user": "giwake",
+  "downloads": 80,
+  "rating": 5,
+  "tags": [
+   "breaking",
+   "ice",
+   "water"
+  ],
+  "description": "A sheet of ice breaking with a nice, white noise-like tail."
+ },
+ {
+  "id": 173930,
+  "query": "water slosh",
+  "file": "assets/sfx/water-pour-173930.mp3",
+  "name": "Water Pour",
+  "duration": 11.605,
+  "user": "JohnsonBrandEditing",
+  "downloads": 31828,
+  "rating": 4.044776119402985,
+  "tags": [
+   "Pour",
+   "Water",
+   "bucket",
+   "glass",
+   "liquid",
+   "pitcher",
+   "slosh",
+   "splash",
+   "water"
+  ],
+  "description": "Water Pour"
+ },
+ {
+  "id": 382649,
+  "query": "water slosh",
+  "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+  "name": "Splashes In A Bathtub.wav",
+  "duration": 9.52712,
+  "user": "bbrocer",
+  "downloads": 3272,
+  "rating": 4.605263157894737,
+  "tags": [
+   "bath",
+   "bathroom",
+   "bathtub",
+   "liquid",
+   "slosh",
+   "splash",
+   "splashing",
+   "tub",
+   "water"
+  ],
+  "description": "A person splashing water in the bathtub."
+ },
+ {
+  "id": 583348,
+  "query": "water slosh",
+  "file": "assets/sfx/rock-splash-583348.mp3",
+  "name": "Rock Splash",
+  "duration": 3.26078,
+  "user": "Fission9",
+  "downloads": 1974,
+  "rating": 4.901960784313726,
+  "tags": [
+   "rock",
+   "splash",
+   "stone",
+   "water"
+  ],
+  "description": "The splash of a relatively large rock in water (3-5 kg) into a small creek. Drops spattering on the water's surface and waves sloshing are heard after the initial splash.\n\nRecorded with a H4n Pro internal mics\n10/06/2021\n\nEdited in Audacity\n10/06/2021"
+ },
+ {
+  "id": 393494,
+  "query": "water slosh",
+  "file": "assets/sfx/slosh-a-393494.mp3",
+  "name": "Slosh A.wav",
+  "duration": 1.00279,
+  "user": "samuelcable",
+  "downloads": 1071,
+  "rating": 4.75,
+  "tags": [
+   "Slosh",
+   "splash",
+   "splashing",
+   "water"
+  ],
+  "description": "A slosh of water i made by moving a spoon through a bowl of water with thicker broth in it. \r\n\r\nI used this for water footsteps in my game Lilly but i put this up for others to use."
+ },
+ {
+  "id": 434978,
+  "query": "swimming",
+  "file": "assets/sfx/water-splash-434978.mp3",
+  "name": "Water Splash",
+  "duration": 13.4827,
+  "user": "felix.blume",
+  "downloads": 6891,
+  "rating": 4.738095238095238,
+  "tags": [
+   "benesti",
+   "blume",
+   "dive",
+   "diving",
+   "effect",
+   "felix",
+   "felixblume",
+   "field-recording",
+   "pool",
+   "romania",
+   "semisilent",
+   "sound"
+  ],
+  "description": "Diving in a swimming pool, very close recording.\n\nRecorded by Sara Lana during a residency in Romania organized by SemiSilent\nRecorded with an ORTF Setup Schoeps CCM4 on a Cinela suspension\nOn a Sound Devices 633 in Wave 96kHz 24bit\nSound Ref: RO-180711T10"
+ },
+ {
+  "id": 398032,
+  "query": "splashing water hands",
+  "file": "assets/sfx/splash-398032.mp3",
+  "name": "Splash",
+  "duration": 1.33129,
+  "user": "swordofkings128",
+  "downloads": 15978,
+  "rating": 4.727848101265823,
+  "tags": [
+   "Splash",
+   "shallow",
+   "small",
+   "sony-ic-recorder",
+   "water"
+  ],
+  "description": "I can't remember what I used to make this splash sound but I probably just splashed my hand into the water of a pool. Recorded using a Sony IC Recorder and processed in FL Studio's Edison to remove sound."
+ },
+ {
+  "id": 488507,
+  "query": "splashing water hands",
+  "file": "assets/sfx/splash-488507.mp3",
+  "name": "splash.wav",
+  "duration": 0.660125,
+  "user": "03Thib",
+  "downloads": 936,
+  "rating": 4,
+  "tags": [
+   "hand",
+   "splash",
+   "water"
+  ],
+  "description": "water splashed with a hand"
+ },
+ {
+  "id": 615776,
+  "query": "splashing water hands",
+  "file": "assets/sfx/water-615776.mp3",
+  "name": "water.mp3",
+  "duration": 9.13086,
+  "user": "Khaotix523",
+  "downloads": 632,
+  "rating": 4.2727272727272725,
+  "tags": [
+   "drip",
+   "splash",
+   "splashing",
+   "water",
+   "wet"
+  ],
+  "description": "Disappointed at the lack of water splashing sounds so here is one. It was created using a plastic tub and scooping handfuls of water and dropping them to create a large splash - drip effect"
+ },
+ {
+  "id": 514299,
+  "query": "body slide",
+  "file": "assets/sfx/body-falling-on-rug-514299.mp3",
+  "name": "body falling on rug",
+  "duration": 1.47283,
+  "user": "Futuretechman",
+  "downloads": 1955,
+  "rating": 4.521739130434782,
+  "tags": [
+   "body",
+   "collapsing",
+   "falling",
+   "floor"
+  ],
+  "description": "Body collapsing body on rug. You can hear my feet slide off of lament flooring."
+ },
+ {
+  "id": 735421,
+  "query": "body slide",
+  "file": "assets/sfx/bf-slide-the-wall-735421.mp3",
+  "name": "BF_slide the wall",
+  "duration": 1.8625,
+  "user": "maatre",
+  "downloads": 323,
+  "rating": 5,
+  "tags": [
+   "body",
+   "falls-down",
+   "hit",
+   "slide",
+   "wall"
+  ],
+  "description": "Body falls down on the tiled floor slightly sliding the wall (Zoom H5)"
+ },
+ {
+  "id": 383711,
+  "query": "body slide",
+  "file": "assets/sfx/standup-bass-normal-f4-383711.mp3",
+  "name": "Standup_Bass_Normal_F4.wav",
+  "duration": 1.1937,
+  "user": "pjcohen",
+  "downloads": 278,
+  "rating": 3.6666666666666665,
+  "tags": [
+   "Acoustic",
+   "Bass",
+   "Double",
+   "Instrument",
+   "Plucked",
+   "Standup",
+   "Stereo",
+   "Upright"
+  ],
+  "description": "This standup bass was sampled using a direct pickup as well as stereo overhead mics for some room ambience.  Articulations include a normal pizzicato, or finger plucked note; a stopped note as performed with the finger; a stopped note performed Bartok style; and some miscellaneous sound effects: a s"
+ },
+ {
+  "id": 637566,
+  "query": "winter wind",
+  "file": "assets/sfx/forest-light-wind-through-bare-trees-637566.mp3",
+  "name": "forest light wind through bare trees winter GREAT FOR FALLING SNOW.flac",
+  "duration": 55.2103,
+  "user": "kyles",
+  "downloads": 1971,
+  "rating": 4.911111111111111,
+  "tags": [
+   "FALLING",
+   "FOR",
+   "GREAT",
+   "SNOW",
+   "bare",
+   "forest",
+   "light",
+   "through",
+   "trees",
+   "wind",
+   "winter"
+  ],
+  "description": "forest light wind through bare trees winter GREAT FOR FALLING SNOW\n\nrecorded with Sony PCM-D50, Tascam DAP1 DAT with AT835 stereo mic, or Zoom H2"
+ },
+ {
+  "id": 260633,
+  "query": "winter wind",
+  "file": "assets/sfx/outdoor-winter-ambience-birds-light-wind-260633.mp3",
+  "name": "outdoor winter ambience birds light wind.wav",
+  "duration": 43.9467,
+  "user": "lwdickens",
+  "downloads": 1334,
+  "rating": 4.916666666666667,
+  "tags": [
+   "ambient",
+   "birds",
+   "field-recording",
+   "outdoors",
+   "snow",
+   "trees",
+   "wind",
+   "winter"
+  ],
+  "description": "Ambient recording of a semi-residential area in Banff, Alberta.  Recording is quiet. Light wind and birds can be heard. Recorded using the zoom H2N recorder on the MS raw setting. Decoded to stereo.  "
+ },
+ {
+  "id": 478812,
+  "query": "cold wind",
+  "file": "assets/sfx/ambience-4-478812.mp3",
+  "name": "ambience 4.wav",
+  "duration": 59.7423,
+  "user": "IanStarGem",
+  "downloads": 1816,
+  "rating": 4.863636363636363,
+  "tags": [
+   "abstract",
+   "ambience",
+   "ambient",
+   "background",
+   "big",
+   "buzz",
+   "cave",
+   "cold",
+   "damp",
+   "dark",
+   "deep",
+   "empty"
+  ],
+  "description": "cave/underground ambience/wind synthesized using lots of sine waves and reverb"
+ },
+ {
+  "id": 623604,
+  "query": "cold wind",
+  "file": "assets/sfx/strong-winds-inside-house-01-623604.mp3",
+  "name": "Strong Winds inside house 01",
+  "duration": 39.5745,
+  "user": "khenshom",
+  "downloads": 737,
+  "rating": 4.888888888888889,
+  "tags": [
+   "blizzard",
+   "blow",
+   "blowing",
+   "chilly",
+   "cold",
+   "desert",
+   "gusts",
+   "house",
+   "howling",
+   "inside",
+   "interior",
+   "outdoor"
+  ],
+  "description": "Strong winds can be heard outside while indoors. Recorded with my iPhone 11."
+ },
+ {
+  "id": 407011,
+  "query": "cold wind",
+  "file": "assets/sfx/wind-arctic-storm-breeze-003-407011.mp3",
+  "name": "Wind_Arctic_Storm_Breeze-003.wav",
+  "duration": 9.97803,
+  "user": "EricsSoundschmiede",
+  "downloads": 736,
+  "rating": 4.9375,
+  "tags": [
+   "Arctic",
+   "Breeze",
+   "Storm",
+   "Wind",
+   "Windy"
+  ],
+  "description": "Winter is coming and so i created some cold winterbreeze sounds. It's getting cold in here!"
+ },
+ {
+  "id": 390533,
+  "query": "shouting hey",
+  "file": "assets/sfx/trap-hey-390533.mp3",
+  "name": "Trap_Hey",
+  "duration": 0.895714,
+  "user": "SVProducties",
+  "downloads": 3000,
+  "rating": 4.444444444444445,
+  "tags": [
+   "Hey",
+   "Trap",
+   "Voice"
+  ],
+  "description": "Hey, shout used in my own production."
  }
 ]

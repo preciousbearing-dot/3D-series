@@ -457,3 +457,31 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/dogs-barking-in-distance-rural-581478.mp3: "Dogs Barking in Distance_Rural.wav" by rvandemark, Freesound #581478, CC0
 - assets/sfx/distant-dog-bark-813116.mp3: "Distant Dog Bark" by qubodup, Freesound #813116, CC0
 - assets/sfx/thuir-distant-dog-bark-2025-03-792440.mp3: "Thuir Distant dog bark - 2025 03 14 00h01 - XY H2N" by Sadiquecat, Freesound #792440, CC0
+- assets/sfx/imp-01-52143.mp3: "imp_01.wav" by blaukreuz, Freesound #52143, CC0
+- assets/sfx/imp-02-52144.mp3: "imp_02.wav" by blaukreuz, Freesound #52144, CC0
+- assets/sfx/ice-lake-fractures-737896.mp3: "Ice - Lake fractures" by Vrymaa, Freesound #737896, CC0
+- assets/sfx/ice-fracture-roots-or-growing-plants-735401.mp3: "Ice - Fracture, roots or growing plants" by Vrymaa, Freesound #735401, CC0
+- assets/sfx/ice-cracking-342546.mp3: "Ice cracking" by timbreknight, Freesound #342546, CC0
+- assets/sfx/ice-grinding-cracking-freezing-designed-452645.mp3: "ice grinding cracking freezing designed.wav" by kyles, Freesound #452645, CC0
+- assets/sfx/sfx-destruction-ice-x04-380493.mp3: "SFX_Destruction_Ice_x04.wav" by Euphrosyyn, Freesound #380493, CC0
+- assets/sfx/breaking-ice-422621.mp3: "Breaking ice" by Aurelon, Freesound #422621, CC0
+- assets/sfx/breaking-ice-376191.mp3: "Breaking Ice.mp3" by piermic, Freesound #376191, CC0
+- assets/sfx/ice-sheets-breaking-wet-splashing-st-347389.mp3: "ice_sheets_breaking_wet_splashing_ST.wav" by wilhelmsqueek, Freesound #347389, CC0
+- assets/sfx/ice-breaking-4-666475.mp3: "Ice Breaking 4" by giwake, Freesound #666475, CC0
+- assets/sfx/water-pour-173930.mp3: "Water Pour" by JohnsonBrandEditing, Freesound #173930, CC0
+- assets/sfx/splashes-in-a-bathtub-382649.mp3: "Splashes In A Bathtub.wav" by bbrocer, Freesound #382649, CC0
+- assets/sfx/rock-splash-583348.mp3: "Rock Splash" by Fission9, Freesound #583348, CC0
+- assets/sfx/slosh-a-393494.mp3: "Slosh A.wav" by samuelcable, Freesound #393494, CC0
+- assets/sfx/water-splash-434978.mp3: "Water Splash" by felix.blume, Freesound #434978, CC0
+- assets/sfx/splash-398032.mp3: "Splash" by swordofkings128, Freesound #398032, CC0
+- assets/sfx/splash-488507.mp3: "splash.wav" by 03Thib, Freesound #488507, CC0
+- assets/sfx/water-615776.mp3: "water.mp3" by Khaotix523, Freesound #615776, CC0
+- assets/sfx/body-falling-on-rug-514299.mp3: "body falling on rug" by Futuretechman, Freesound #514299, CC0
+- assets/sfx/bf-slide-the-wall-735421.mp3: "BF_slide the wall" by maatre, Freesound #735421, CC0
+- assets/sfx/standup-bass-normal-f4-383711.mp3: "Standup_Bass_Normal_F4.wav" by pjcohen, Freesound #383711, CC0
+- assets/sfx/forest-light-wind-through-bare-trees-637566.mp3: "forest light wind through bare trees winter GREAT FOR FALLING SNOW.flac" by kyles, Freesound #637566, CC0
+- assets/sfx/outdoor-winter-ambience-birds-light-wind-260633.mp3: "outdoor winter ambience birds light wind.wav" by lwdickens, Freesound #260633, CC0
+- assets/sfx/ambience-4-478812.mp3: "ambience 4.wav" by IanStarGem, Freesound #478812, CC0
+- assets/sfx/strong-winds-inside-house-01-623604.mp3: "Strong Winds inside house 01" by khenshom, Freesound #623604, CC0
+- assets/sfx/wind-arctic-storm-breeze-003-407011.mp3: "Wind_Arctic_Storm_Breeze-003.wav" by EricsSoundschmiede, Freesound #407011, CC0
+- assets/sfx/trap-hey-390533.mp3: "Trap_Hey" by SVProducties, Freesound #390533, CC0
