@@ -1,0 +1,836 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone (ooooo-chorus-and-reverb-607205)",
+   "heard": true,
+   "sounds_like": "suspenseful choral drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "airy wind tone (soft-tonal-wind-01-397091)",
+   "heard": true,
+   "sounds_like": "high-pitched tonal wind",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "wind over the open ice (forest-light-wind-through-bare-trees-637566)",
+   "heard": true,
+   "sounds_like": "rustling wind",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "cold wind howl (wind-phonelines-135779) + arctic whistle (wind-arctic-storm-breeze-003-407011)",
+   "heard": true,
+   "sounds_like": "howling and whistling wind",
+   "fits": true,
+   "level": "ok",
+   "note": "Feels very cold and outdoors."
+  },
+  {
+   "t": "00:00.1",
+   "cue": "ice creak (icecrackonpour44-206156)",
+   "heard": true,
+   "sounds_like": "strained ice creaking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.27",
+   "cue": "ice cracking (imp-01-52143)",
+   "heard": true,
+   "sounds_like": "sharp ice cracks",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.46",
+   "cue": "ice snaps (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "snapping ice",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.66",
+   "cue": "ice breaks (ice-breaking-4-666475)",
+   "heard": true,
+   "sounds_like": "heavy ice fracture",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.69",
+   "cue": "low impact (muffled-distant-explosion-149966)",
+   "heard": true,
+   "sounds_like": "muffled thud",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.74",
+   "cue": "ice sheets into water (ice-sheets-breaking-wet-splashing-st-347389)",
+   "heard": true,
+   "sounds_like": "wet ice slabs splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.85",
+   "cue": "plunge (big-water-splash-442773)",
+   "heard": true,
+   "sounds_like": "large splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.93",
+   "cue": "under (dive-mixdown-67882)",
+   "heard": true,
+   "sounds_like": "submerged transition",
+   "fits": true,
+   "level": "ok",
+   "note": "Wind muffling kicks in correctly here."
+  },
+  {
+   "t": "00:01.13",
+   "cue": "water lapping in the hole (water-lapping-on-lake-pukaki-south-528067)",
+   "heard": true,
+   "sounds_like": "gentle water movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.21",
+   "cue": "surfaces (splash-398032)",
+   "heard": true,
+   "sounds_like": "bursting through water",
+   "fits": true,
+   "level": "ok",
+   "note": "Wind opens back up to full volume."
+  },
+  {
+   "t": "00:01.26",
+   "cue": "cold-shock gasp (gasp-inhale-169931)",
+   "heard": true,
+   "sounds_like": "sharp intake of breath",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.31",
+   "cue": "jacket (nylon-jacket-or-raincoat-658410)",
+   "heard": true,
+   "sounds_like": "nylon fabric friction",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.50",
+   "cue": "thrashing (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "water splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:02.22",
+   "cue": "fast breathing (male-breath-scared-frozen-loop-stereo-554906)",
+   "heard": true,
+   "sounds_like": "heavy panicked breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.77",
+   "cue": "string bed (strings-12-400360)",
+   "heard": true,
+   "sounds_like": "tense orchestral strings",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.11",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": true,
+   "sounds_like": "deep resonant ice boom",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.75",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "quick air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.88",
+   "cue": "hands slap the edge (splash-398032)",
+   "heard": true,
+   "sounds_like": "wet slap on hard surface",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: fits well."
+  },
+  {
+   "t": "00:09.96",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "quick air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:10.14",
+   "cue": "zip tug (zippering-a-backpack-469296)",
+   "heard": true,
+   "sounds_like": "short zipper pull",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.63",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "quick air movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.76",
+   "cue": "small splash (splash-488507)",
+   "heard": true,
+   "sounds_like": "light water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.76",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:14.38",
+   "cue": "heartbeat (simple-heartbeat-493132)",
+   "heard": true,
+   "sounds_like": "steady thumping",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:14.38",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.40",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.41",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.47",
+   "cue": "drone (postapocalyptic-drone-452999)",
+   "heard": true,
+   "sounds_like": "dark low drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.47",
+   "cue": "string bed (strings-12-400360)",
+   "heard": true,
+   "sounds_like": "tense strings",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.38",
+   "cue": "water streams off him (splash-488507)",
+   "heard": true,
+   "sounds_like": "pouring water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.68",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.82",
+   "cue": "edge snaps (breaking-ice-422621)",
+   "heard": true,
+   "sounds_like": "ice breaking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.84",
+   "cue": "ice snap (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "sharp snap",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.93",
+   "cue": "drops back (rock-splash-583348)",
+   "heard": true,
+   "sounds_like": "heavy splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.10",
+   "cue": "water streams off him (splash-488507)",
+   "heard": true,
+   "sounds_like": "pouring water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.89",
+   "cue": "edge snaps (breaking-ice-422621)",
+   "heard": true,
+   "sounds_like": "ice breaking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.93",
+   "cue": "ice snap (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "sharp snap",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.15",
+   "cue": "drops back (rock-splash-583348)",
+   "heard": true,
+   "sounds_like": "heavy splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.86",
+   "cue": "underwater hum (underwater-ambience-504641)",
+   "heard": true,
+   "sounds_like": "low muffled hum",
+   "fits": true,
+   "level": "ok",
+   "note": "Wind muffling is delayed; it doesn't kick in until 23.5s."
+  },
+  {
+   "t": "00:22.05",
+   "cue": "jacket (cloth-plastic-jacket-2-478194)",
+   "heard": true,
+   "sounds_like": "plastic fabric rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.25",
+   "cue": "air bubbles (bubbles-001-539823)",
+   "heard": true,
+   "sounds_like": "bubbling water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.98",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.06",
+   "cue": "zip (zippering-a-backpack-469296)",
+   "heard": true,
+   "sounds_like": "zipper pull",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.97",
+   "cue": "swim strokes (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "rhythmic splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:28.78",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": true,
+   "sounds_like": "distant ice boom",
+   "fits": true,
+   "level": "ok",
+   "note": "Wind opens back up to full volume here."
+  },
+  {
+   "t": "00:28.85",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.18",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "liquid swish",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: fits well."
+  },
+  {
+   "t": "00:31.58",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "liquid swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.70",
+   "cue": "riser (cinematic-woosh-sfx-009-648614)",
+   "heard": true,
+   "sounds_like": "ascending whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.97",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "liquid swish",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:35.79",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low heavy whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:36.86",
+   "cue": "slow breath (inhale-exhale-273979)",
+   "heard": true,
+   "sounds_like": "controlled breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:37.45",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.96",
+   "cue": "drone (ooooo-chorus-and-reverb-607205)",
+   "heard": true,
+   "sounds_like": "calmer choral drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.41",
+   "cue": "gloves (fabric-foley-1-789038)",
+   "heard": true,
+   "sounds_like": "stiff fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: fits well."
+  },
+  {
+   "t": "00:41.55",
+   "cue": "heartbeat (heartbeat-1-164648)",
+   "heard": true,
+   "sounds_like": "thumping heart",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:41.62",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.88",
+   "cue": "low pad (code-made)",
+   "heard": true,
+   "sounds_like": "steady synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:44.05",
+   "cue": "water swirls (slosh-a-393494)",
+   "heard": true,
+   "sounds_like": "water sloshing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:44.31",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": true,
+   "sounds_like": "deep ice boom",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:46.32",
+   "cue": "soft whoosh (whoosh-simple-er-sfx-1-521044)",
+   "heard": true,
+   "sounds_like": "light airy whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:47.33",
+   "cue": "arms flat on the ice (splash-398032)",
+   "heard": true,
+   "sounds_like": "wet slap",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:47.62",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.45",
+   "cue": "kicking (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "vigorous splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.48",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.64",
+   "cue": "glide on ice (skating-379329, low-passed)",
+   "heard": true,
+   "sounds_like": "muffled skating scrape",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.64",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.68",
+   "cue": "wet jacket slides (sliding-against-console-371022)",
+   "heard": true,
+   "sounds_like": "plastic sliding on hard surface",
+   "fits": false,
+   "level": "ok",
+   "note": "Verified: Does not sound like ice; sounds too much like an interior console."
+  },
+  {
+   "t": "00:49.74",
+   "cue": "body weight (r18-35-drag-body-across-floor-481863, low)",
+   "heard": true,
+   "sounds_like": "heavy drag on a floor",
+   "fits": false,
+   "level": "ok",
+   "note": "Does not sound like sliding on ice; sounds like a floor drag."
+  },
+  {
+   "t": "00:50.00",
+   "cue": "water pours off (splash-488507)",
+   "heard": true,
+   "sounds_like": "pouring water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:51.19",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:52.32",
+   "cue": "jacket (nylon-jacket-or-raincoat-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:52.71",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.14",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.55",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:54.22",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft fabric movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:54.66",
+   "cue": "winter birds, light wind (outdoor-winter-ambience-birds-light-wind-260633)",
+   "heard": true,
+   "sounds_like": "birds and gentle wind",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.03",
+   "cue": "warm pad (code-made)",
+   "heard": true,
+   "sounds_like": "warm synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.09",
+   "cue": "soft swell (whoosh-simple-er-sfx-1-521044)",
+   "heard": true,
+   "sounds_like": "gentle whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.91",
+   "cue": "dog bark (distant-dog-bark-813116)",
+   "heard": true,
+   "sounds_like": "distant bark",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:56.84",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.16",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.15",
+   "cue": "call from the shore \"Hey!\" (trap-hey-390533)",
+   "heard": true,
+   "sounds_like": "shouted 'Hey!'",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.10",
+   "cue": "dog barks (dogs-barking-in-distance-rural-581478)",
+   "heard": true,
+   "sounds_like": "distant barking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": false,
+  "natural": false,
+  "note": "No footsteps in cue sheet or audio; character is on ice/in water."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": ""
+ },
+ "forest": {
+  "believable": true,
+  "note": "The lake ambience feels appropriately cold and vast."
+ },
+ "pacing": {
+  "ok": true,
+  "note": ""
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [
+  {
+   "t": "00:21.86",
+   "severity": "minor",
+   "what": "Wind muffling is delayed. The underwater hum starts at 21.86s, but the wind remains at full volume until 23.5s."
+  },
+  {
+   "t": "00:49.74",
+   "severity": "major",
+   "what": "The slide-out sequence (49.7s-51.3s) sounds like a heavy object being dragged across a hard floor and a plastic console. It fails the producer's requirement to sound like a body in a wet jacket on smooth ice."
+  }
+ ],
+ "anything_else": [
+  "The 'wet jacket slides' cue (sliding-against-console-371022) has a distinct plastic/metallic resonance that breaks immersion for an outdoor ice scene."
+ ],
+ "verdict": "fail",
+ "summary": "The narration is clear and the cold wind ambience is very effective at establishing the environment. However, the slide-out sequence at 49.7s fails to meet the producer's specific request, sounding like a floor drag rather than a wet jacket on ice. Additionally, there is a synchronization issue where the wind muffling does not align with the underwater transition at 21.8s."
+}
