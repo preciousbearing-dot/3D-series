@@ -194,3 +194,10 @@
 - Ep05: 4 views overnight vs Ep01's 1,201. Precious: "Fix it for Ep06". Ep05 is not re-rendered.
 - Measured (watch.yml look step): Ep05's opening is about a third darker than Ep01 v3's and 43-57% near-black. New rule 16 + `tools/frame_check.py look` + `studio/look_ref.json`.
 - Captions were fixed at the .70 line and covered the face in 59 of 336 checked moments. New rule 17 + `engine3d/frame_rules.py` + `tools/frame_check.py captions`; ep05 `ui.py` (the template) now places captions off the face (0 fails).
+
+## 2026-12-17 10:55 Lagos (Claude Duet): Ep06 claimed, shortlist sent
+- Precious handed over "Plan Episode 6". Board row 06 claimed by Claude Duet (Planning).
+- Shortlist sent for his pick: (1) choking, home alone (bright kitchen, one cheap set), (2) caught in a rip current
+  (sunny beach; water is a known engine weak spot), (3) fell through lake ice (snow glare; 1-10-1 rule as the clock).
+  Recommended: choking alone. All three are daytime/bright so rule 16 passes without fighting the scene.
+- Next: his pick > PLAN.md with sound cues (bed chosen per rule 12, ~140 words for 60 s Algieba) > cover frame (rule 16/17).
