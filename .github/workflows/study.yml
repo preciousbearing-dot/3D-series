@@ -1,0 +1,39 @@
+name: study
+# Gemini watches a public YouTube video Precious sends to learn from (tools/study_video.py), picture and sound.
+# Trigger: push study/<id>.json  {"url": "https://www.youtube.com/watch?v=...", "notes": "what to look for"}
+# Writes results/study-<id>/notes.md (skipped once it exists). Claude weighs the notes; Gemini only reports.
+on:
+  push:
+    branches: [main]
+    paths: ['study/*.json']
+  workflow_dispatch:
+concurrency:
+  group: study
+permissions:
+  contents: write
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Study
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY2 }}
+        run: |
+          for f in study/*.json; do
+            id=$(basename "$f" .json); [ -f "results/study-$id/notes.md" ] && continue
+            u=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['url'])" "$f")
+            n=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('notes',''))" "$f")
+            python3 tools/study_video.py "$u" --notes "$n" --out results/study-$id/notes.md 2>&1 | tail -5 || true
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "Study results"; git pull --rebase origin main; git push origin HEAD:main
