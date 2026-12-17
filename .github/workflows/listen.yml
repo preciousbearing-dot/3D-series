@@ -3,7 +3,8 @@ name: listen
 # Trigger: push listen/<id>.json  {"audio": "path/to/mix.mp3", "cues": "path/to/cues.json", "notes": "...",
 #          "scene": "one line", "stems": "what each stem is", "script": "episodes/<ep>/words_new.json"}  (last three optional)
 # Writes results/listen-<id>/sfx-match.json (measured sound check, rule 15) and results/listen-<id>/qa.json
-# (skipped once qa.json exists). Sounds the check flags are named in Gemini's notes so it listens to them closely.
+# (skipped once qa.json exists). Sounds that are not verified in assets/sfx/screen.json, or that CLAP doubts, are named in
+# Gemini's notes so it listens to them closely at their cue times.
 on:
   push:
     branches: [main]
@@ -43,7 +44,7 @@ jobs:
             c=$(python3 -c "import json;print(json.load(open('$f'))['cues'])")
             n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
             if [ -f results/listen-$id/sfx-match.json ]; then
-              n="$n $(python3 -c "import json;d=json.load(open('results/listen-$id/sfx-match.json'));b=sorted({r['label']+' ('+r['file'].split('/')[-1]+')' for r in d['rows'] if r.get('tier')=='LIKELY_WRONG' or r.get('quarantined')});print('Sound check (CLAP) flagged these as possibly not matching their label; listen closely at their cue times and say whether each fits: '+'; '.join(b) if b else '')")"
+              n="$n $(python3 -c "import json;d=json.load(open('results/listen-$id/sfx-match.json'));b=sorted({r['label']+' ('+r['file'].split('/')[-1]+', '+r.get('screen','unscreened')+')' for r in d['rows'] if r.get('screen') not in ('verified','cleared') or r.get('tier')=='LIKELY_WRONG'});print('Sound check flagged these (not verified in the library, or CLAP doubts they fit the cue); listen closely at their cue times and say whether each fits: '+'; '.join(b) if b else '')")"
             fi
             sc=$(python3 -c "import json;print(json.load(open('$f')).get('scene',''))")
             st=$(python3 -c "import json;print(json.load(open('$f')).get('stems',''))")

@@ -9,11 +9,11 @@ and no red flag beats it. Run it on assets/sfx/index.json, or on an episode's cu
   python3 tools/sfx_match.py episodes/<ep>/cues.json --out results/sfx-match/<ep>.json
 
 Input: a list of {"file": path, "query" or "label": text}, or an episode cues.json whose "sound" ends in the library id,
-e.g. "bush rustle (bushmovement-106114)" (the file is assets/sfx/<id>.mp3, the label is its library query).
+e.g. "bush rustle (bushmovement-106114)" (the file is assets/sfx/<id>.mp3, the label is the cue's own words: what we use it as).
 Cues with no id in brackets are listed as unchecked, so every cue should name its file.
 Tiers: PASS; CHECK (borderline, listen); LIKELY_WRONG (label ranked below 30 or score under 0.10: listen, then replace).
-Files listed in assets/sfx/quarantine.json are marked "quarantined": set aside after the 16 Dec library check, waiting
-for a listen. Do not use one in a mix until someone has listened and taken it off that list.
+Each row also carries the file's library screen status from assets/sfx/screen.json (tools/sfx_screen.py): only
+"verified" or "cleared" sounds belong in a mix; "doubtful" and "unscreened" rows are flagged for Gemini's mix listen.
 Runs on CPU (GitHub Actions: sfx-match.yml, and listen.yml runs it before every Gemini listen).
 Required step (PRODUCTION.md rule 15). --dry lists what would be checked without loading the model.
 """
@@ -25,7 +25,7 @@ RED_FLAGS = ["music", "hip hop beat loop", "a gunshot", "an explosion", "electro
 TOPK = 5
 WRONG_RANK, WRONG_SCORE = 30, 0.10
 SFX = "assets/sfx"
-QUARANTINE = os.path.join(SFX, "quarantine.json")
+SCREEN = os.path.join(SFX, "screen.json")
 
 
 def resolve(items):
@@ -46,14 +46,14 @@ def resolve(items):
                 unchecked.append(it["sound"]); continue
             sid = m.group(1); f = os.path.join(SFX, sid + ".mp3")
             ix = idx.get(sid, {})
-            lab = ix.get("query") or it["sound"][:m.start()].strip()
+            lab = it["sound"][:m.start()].strip() or ix.get("query")
             name = ix.get("name", "")
         if not (f and lab) or not os.path.exists(f):
             unchecked.append(it.get("sound") or f or str(it)); continue
         if (f, lab) in seen:
             continue
         seen.add((f, lab))
-        rows.append({"file": f, "label": lab, "name": name, "id": it.get("id")})
+        rows.append({"file": f, "label": lab, "name": name, "id": idx.get(os.path.basename(f)[:-4], {}).get("id")})
     return rows, sorted(set(unchecked))
 
 
@@ -81,18 +81,17 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--model", default="laion/clap-htsat-unfused")
     ap.add_argument("--dry", action="store_true", help="list what would be checked, no model")
-    ap.add_argument("--write-quarantine", help="write LIKELY_WRONG files to this list (adds, never deletes files)")
     a = ap.parse_args()
     items = json.load(open(a.items))
     if isinstance(items, dict):
         items = items.get("cues") or items.get("items") or list(items.values())
     rows, unchecked = resolve(items)
-    quar = {}
-    if os.path.exists(QUARANTINE):
-        quar = {q["file"]: q for q in json.load(open(QUARANTINE))["files"]}
+    scr = json.load(open(SCREEN))["files"] if os.path.exists(SCREEN) else {}
+    for r in rows:
+        r["screen"] = scr.get(str(r.get("id")), {}).get("status", "unscreened")
     if a.dry:
         for r in rows:
-            print(("QUARANTINED " if r["file"] in quar else "") + f"{r['label']!r:28} {r['file']}")
+            print(f"{r['screen']:10} {r['label']!r:28} {r['file']}")
         print(f"{len(rows)} files to check; unchecked cues (no file id): {unchecked}")
         return 0
     import torch
@@ -128,28 +127,18 @@ def main():
                      top3=[[allt[j], round(float(s[j]), 3)] for j in order[:3]], beaten_by_flags=flags,
                      verdict="PASS" if rank <= TOPK and not flags else "CHECK")
             r["tier"] = ("LIKELY_WRONG" if rank > WRONG_RANK or s[own] < WRONG_SCORE else r["verdict"])
-            if r["file"] in quar:
-                r["quarantined"] = True
             print(f"{i+1}/{len(rows)} {r['tier']:12} rank {rank:3} {r['label']!r:28} {os.path.basename(r['file'])}", flush=True)
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     summary = {"model": a.model, "rule": f"PASS = own label in top {TOPK} of {len(allt)} and no red flag above it",
                "files": len(rows), "pass": sum(r.get("verdict") == "PASS" for r in rows),
                "check": sum(r.get("verdict") == "CHECK" for r in rows),
                "likely_wrong": [r["file"] for r in rows if r.get("tier") == "LIKELY_WRONG"],
-               "quarantined_in_use": [r["file"] for r in rows if r.get("quarantined")],
+               "not_verified_in_use": [r["file"] for r in rows if r.get("screen") not in ("verified", "cleared")],
                "unchecked_cues": unchecked, "rows": rows}
     json.dump(summary, open(a.out, "w"), indent=1)
     print(f"done: {summary['pass']} pass, {summary['check']} check of {summary['files']}; "
-          f"likely wrong {len(summary['likely_wrong'])}; quarantined in use {len(summary['quarantined_in_use'])}; "
+          f"likely wrong {len(summary['likely_wrong'])}; not verified in use {len(summary['not_verified_in_use'])}; "
           f"unchecked cues {len(unchecked)}")
-    if a.write_quarantine:
-        old = json.load(open(a.write_quarantine)) if os.path.exists(a.write_quarantine) else {"files": []}
-        have = {q["file"] for q in old["files"]}
-        for r in rows:
-            if r.get("tier") == "LIKELY_WRONG" and r["file"] not in have:
-                old["files"].append({"file": r["file"], "filed_as": r["label"], "name": r["name"], "score": r["score"],
-                                     "rank": f"{r['rank']}/{r['of']}", "model_heard": r["top3"][0][0]})
-        json.dump(old, open(a.write_quarantine, "w"), indent=1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+name: sfx-screen
+# Library screen (PRODUCTION.md rule 15, tools/sfx_screen.py): every new sound is checked once by CLAP and Gemini
+# against its real Freesound title before any episode may use it. Results: assets/sfx/screen.json.
+# Runs by itself after every audio download job, or by hand (Actions > sfx-screen > Run workflow).
+# Gemini: 20 clips per call, at most max_calls per run (default 25); a daily-quota error stops it cleanly and the
+# next run carries on. Uses the listening model only, so the voice (TTS) allowance is untouched.
+on:
+  workflow_run:
+    workflows: [audio]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      max_calls:
+        description: 'Most Gemini calls this run (20 clips each)'
+        default: '25'
+concurrency:
+  group: sfx-screen
+permissions:
+  contents: write
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet 'transformers>=4.40,<5' librosa soundfile
+      - name: CLAP (free)
+        run: python3 tools/sfx_screen.py clap
+      - name: Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SCREEN_MAX_CALLS: ${{ inputs.max_calls || '25' }}
+        run: python3 tools/sfx_screen.py gemini || true
+      - name: Verdict
+        run: python3 tools/sfx_screen.py verdict | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add assets/sfx/screen.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Library screen results"; git pull --rebase origin main; git push origin HEAD:main
