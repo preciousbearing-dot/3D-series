@@ -1,0 +1,12 @@
+{
+ "duration_seconds": 60,
+ "issues": [],
+ "transcript": "The ice just broke. You're in freezing water and you can't breathe. Your next move decides if you get out. So what's it gonna be? A: Pull straight up. B: Take off your heavy jacket. Or C: Swim for shore. Pick one. Right now. 3. 2. 1. Pulling up? Your weight hits the broken edge. It snaps. Again. The jacket? It's trapping air. It's helping you float. Keep it on. The shore? This cold, your arms quit long before you get there. All three burn the one thing you're running out of. First... breathe. The gasp eases in about a minute. Then your arms fade fast. 10 minutes. Maybe less. Turn back the way you came. That ice already held you. 1: Arms flat on it. 2: Kick until you're level. 3: Slide out on your belly. Don't stand. Roll away from the hole. Then get warm. Breathe. Turn. Roll. Send this to the friend who always steps on the ice first.",
+ "strengths": [
+  "Excellent sound design, particularly the muffled audio during underwater shots and the ice-cracking effects.",
+  "The 0.3s cover frame is a high-contrast, effective scroll-stopper that transitions smoothly into the action.",
+  "Clean character animation with no clipping, specifically regarding the hands on the ice edge and the belly slide."
+ ],
+ "verdict": "pass",
+ "summary": "The video is technically sound with well-synced captions and high-quality audio-visual matching. The survival instructions are clearly presented through both UI elements and character animation without any clipping or posing issues."
+}
