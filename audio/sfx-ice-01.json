@@ -1,0 +1,9 @@
+{"type": "sfx-search", "per": 3, "maxDur": 12, "episode": "ep06-ice", "note": "Written 17 Dec; not run yet. Running it triggers sfx-screen (Gemini quota): ask Precious first.", "queries": [
+ {"q": "frozen lake ice singing", "maxDur": 40, "per": 4}, {"q": "lake ice booming", "maxDur": 40, "per": 4}, {"q": "ice cracking lake", "maxDur": 15, "per": 4},
+ {"q": "thin ice cracking footsteps", "maxDur": 10, "per": 3}, {"q": "ice breaking falling into water", "maxDur": 10, "per": 4},
+ {"q": "ice shards water", "maxDur": 8, "per": 3}, {"q": "water sloshing close", "maxDur": 20, "per": 3}, {"q": "treading water", "maxDur": 20, "per": 3},
+ {"q": "footsteps snow crunch", "maxDur": 15, "per": 3}, {"q": "sliding on ice body", "maxDur": 8, "per": 3}, {"q": "rolling in snow", "maxDur": 8, "per": 3},
+ {"q": "crawling snow", "maxDur": 10, "per": 3}, {"q": "zipper jacket", "maxDur": 6, "per": 3}, {"q": "underwater bubbles", "maxDur": 10, "per": 3},
+ {"q": "wind open field winter", "maxDur": 60, "per": 3}, {"q": "slow exhale breath", "maxDur": 6, "per": 3},
+ {"q": "dog barking distant", "maxDur": 10, "per": 3}, {"q": "man shouting distance outdoors", "maxDur": 10, "per": 3}
+]}

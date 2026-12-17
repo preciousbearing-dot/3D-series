@@ -12,7 +12,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 03 | Lost in the forest at night (old) | Superseded by Ep05. Weak voice (processed Kokoro) | - | `episodes/ep03` | 2026-12-14 |
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
 | 05 | Lost in the forest at night (new) | **Posted 16 Dec. Final: v2 (76.6 s). 4 views overnight vs Ep01's 1,201: dark opening and caption on the face, fixed for Ep06 (rules 16-17)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-17 |
-| 06 | Pick pending: rip current, fell through ice, or choking alone | Planning: shortlist sent, waiting on Precious's pick | Claude Duet | `episodes/ep06-<slug>/` once picked | 2026-12-17 |
+| 06 | The ice just broke (fell through lake ice) | Planning: plan + cover design written, waiting on Precious's OK to start voice takes | Claude Duet | `episodes/ep06-ice/` | 2026-12-17 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 

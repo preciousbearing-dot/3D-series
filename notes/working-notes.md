@@ -201,3 +201,11 @@
   (sunny beach; water is a known engine weak spot), (3) fell through lake ice (snow glare; 1-10-1 rule as the clock).
   Recommended: choking alone. All three are daytime/bright so rule 16 passes without fighting the scene.
 - Next: his pick > PLAN.md with sound cues (bed chosen per rule 12, ~140 words for 60 s Algieba) > cover frame (rule 16/17).
+
+## 2026-12-17 11:40 Lagos (Claude Duet): Ep06 plan written
+- Precious picked "Fell through ice" (17 Dec). `episodes/ep06-ice/PLAN.md`: facts (MN + WI DNR, CSBC 1-10-1, US Army;
+  1-10-1 critique noted, so "ten minutes, maybe less"), DNA checklist, 153-word script (~58-62 s at ~175 wpm),
+  shot list with T0 cover, cover design (section 6, rules 16-17), sound bed + cue list with library file ids.
+- `audio/sfx-ice-01.json` written, NOT run (a download triggers sfx-screen on the Gemini quota; Precious asked to be asked).
+- No daylight snow HDRI in assets yet: pick a CC0 Poly Haven winter sky by test still.
+- Next, on his OK: voice spec `voice-tests/ep06-ice/script.json` + Algieba takes (TTS quota), fetch ice sounds, build lake6.py + cover still.
