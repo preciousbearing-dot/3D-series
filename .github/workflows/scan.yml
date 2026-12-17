@@ -42,7 +42,7 @@ jobs:
         run: |
           c="${{ steps.what.outputs.cfg }}"
           if [ -z "$c" ] || [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('radar',False))" "$c")" = "True" ]; then
-            python3 tools/topic_radar.py --out results/radar/${{ steps.what.outputs.date }}.md 2>&1 | tail -5 || true
+            python3 tools/topic_radar.py --out results/radar/${{ steps.what.outputs.date }}.md 2>&1 | tail -12 || true
           fi
       - name: Outlier scan and channel lists
         run: |

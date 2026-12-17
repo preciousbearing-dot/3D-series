@@ -46,7 +46,7 @@ def main():
     parts = [{"text": PROMPT.format(today=today, done=a.done)}]
     res = None
     # Web search is not on every model's free tier: try the newest model, then 2.5 Flash, then the backup key.
-    for model in (MODEL, "gemini-2.5-flash", "__backup__", "gemini-2.5-flash"):
+    for model in (MODEL, "__backup__", MODEL):
         if model == "__backup__":
             if not switch_to_backup():
                 break
@@ -55,7 +55,7 @@ def main():
             res = gemini(model, parts, tools=[{"google_search": {}}], retries=1)
             print("radar model:", model); break
         except SystemExit as e:
-            print("radar:", model, "failed:", str(e)[:160])
+            print("radar:", model, "failed:", str(e)[:400].replace("\n", " "))
     if res is None:
         raise SystemExit("Topic radar: no model with web search answered (quota). Try again tomorrow.")
     text = text_of(res)

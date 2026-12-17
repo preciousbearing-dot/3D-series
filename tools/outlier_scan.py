@@ -33,29 +33,32 @@ def search(out, per_query=40, check=60, min_ratio=5.0):
             if v.get("id") and v.get("view_count"):
                 seen.setdefault(v["id"], v)
     top = sorted(seen.values(), key=lambda v: v["view_count"], reverse=True)[:check]
-    subs_of = {}                                    # full video pages hit YouTube's bot check on Actions;
-    for v in top:                                   # a flat channel request still carries the subscriber count
+    base_of = {}       # outlier = views far above the channel's usual video (median of its last 30 uploads).
+    for v in top:      # flat channel lists work on Actions; full video pages hit YouTube's bot check.
         cu = v.get("channel_url") or (f"https://www.youtube.com/channel/{v['channel_id']}" if v.get("channel_id") else None)
-        if cu and cu not in subs_of:
-            d = ytdlp(["--flat-playlist", "-J", "--playlist-items", "1", cu.rstrip("/") + "/videos"])
-            subs_of[cu] = (d[0].get("channel_follower_count") if d else None)
-        v["_subs"] = subs_of.get(cu)
+        if cu and cu not in base_of:
+            tab = "/shorts" if "/shorts/" in (v.get("url") or "") else "/videos"
+            views = sorted(x.get("view_count") or 0 for x in ytdlp(["--flat-playlist", "-j", "--playlist-items", "1-30", cu.rstrip("/") + tab]))
+            views = [x for x in views if x]
+            base_of[cu] = views[len(views) // 2] if len(views) >= 5 else None
+        v["_base"] = base_of.get(cu)
+    print("channels with a usual-views figure:", sum(1 for x in base_of.values() if x), "of", len(base_of))
     rows = []
     for v in top:
-        subs = v.get("_subs")
-        if not subs:
+        base = v.get("_base")
+        if not base:
             continue
         url = v.get("url") or f"https://www.youtube.com/watch?v={v['id']}"
         rows.append({"title": v.get("title"), "channel": v.get("channel") or v.get("uploader"), "views": v["view_count"],
-                     "subs": subs, "ratio": v["view_count"] / subs, "date": None, "url": url,
+                     "subs": base, "ratio": v["view_count"] / base, "date": None, "url": url,
                      "short": "/shorts/" in url or (v.get("duration") or 999) <= 180})
     rows.sort(key=lambda r: r["ratio"], reverse=True)
     today = datetime.date.today().isoformat()
     with open(out, "w") as f:
         f.write(f"# Outlier scan {today}\n\n{len(seen)} videos found across {len(QUERIES)} searches; the {len(rows)} most viewed "
-                f"have a subscriber count. Outlier = views at least {min_ratio:g}x the channel's subscribers.\n"
+                f"have a usual-views figure. Outlier = views at least {min_ratio:g}x that channel's usual video (median of its last 30).\n"
                 "Take the danger and the angle, never the title or thumbnail (rule 20).\n\n"
-                "| x subs | Views | Subs | Short | Posted | Title | Channel |\n|---|---|---|---|---|---|---|\n")
+                "| x usual | Views | Usual | Short | Posted | Title | Channel |\n|---|---|---|---|---|---|---|\n")
         for r in rows:
             if r["ratio"] < min_ratio:
                 continue
@@ -63,7 +66,7 @@ def search(out, per_query=40, check=60, min_ratio=5.0):
                     f"{r['date'] or '?'} | [{r['title']}]({r['url']}) | {r['channel']} |\n")
         f.write("\n## Biggest videos regardless of ratio\n\n")
         for r in sorted(rows, key=lambda r: r["views"], reverse=True)[:15]:
-            f.write(f"- {fmt(r['views'])} views, {fmt(r['subs'])} subs: [{r['title']}]({r['url']}) ({r['channel']})\n")
+            f.write(f"- {fmt(r['views'])} views, usual {fmt(r['subs'])}: [{r['title']}]({r['url']}) ({r['channel']})\n")
     print("wrote", out, len(rows), "checked")
 
 
