@@ -223,3 +223,16 @@
   voice clear everywhere, no problems. CLAP flags splash/water-swish/fabric only as near neighbours (plunge vs splash).
 - Stills v1 (16 frames, 1080x1920 + sheet) in `episodes/ep06-ice/stills/v1/`.
 - Next: Precious checks (1) stills, (2) full mix, (3) voice+SFX. Then full render on Actions on his OK.
+
+## 2026-12-17 13:00 Lagos (Claude Duet): Ep06 full mix v3 (Precious's sound notes)
+- Precious listened: going with Take A in the FULL mix. Asked for (1) a cold wind blowing through every outdoor moment,
+  quieter/out under water; (2) a slide-out that sounds like sliding on ice.
+- `audio6.py`: new `wind` stem (wind-phonelines-135779 low howl + wind-arctic-storm-breeze-003-407011 whistle, slow
+  gusts, louder on wide shots), ducked 5 dB under the voice, low-passed 300 Hz and -10 dB under water (plunge + S6).
+  Voice 18 dB over wind in speech, 15.8 dB over everything. WIND_DB env var (default -6) trims it.
+- `audio/sfx-ice-03.json` fetched 18 candidates (screened, all verified). Slide v2 (glide + console jacket + floor drag)
+  failed Gemini (indoor). v3 = skating-379329 low-passed 3.2 kHz (-8) + nylon-jacket-or-raincoat-658410 (-19) + water.
+  Gemini listen v3: PASS ("sounds like a body sliding on ice", wind "howling arctic", muffled under water).
+- Lesson: listen notes must carry exact output times (my v2 note said 23.5 s; the real muffle starts 21.9 s, Gemini
+  then flagged a false delay). Compute times with nt() before writing the note.
+- Next: Precious listens to v3 full mix; on his OK, full render on Actions.
