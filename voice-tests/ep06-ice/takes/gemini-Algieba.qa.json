@@ -1,0 +1,163 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "The ice just broke. You're in freezing water. And you can't breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Your next move... decides if you get out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Pull straight up. Take off your heavy jacket. Or swim for shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pulling up? Your weight hits the broken edge. It snaps. Again.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunking",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The jacket? It's trapping air. It's helping you float. Keep it on.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "The shore? This cold, your arms quit long before you get there.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "serious and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "All three burn the one thing you're running out of. First... breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "The gasp eases in about a minute. Then your arms fade fast. Ten minutes, maybe less.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Turn back the way you came. That ice already held you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Arms flat on it. Kick until you're level. Slide out on your belly.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "practical and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Don't stand. Roll away from the hole. Then get warm.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm warning and relief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Breathe. Turn. Roll.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Send this to the friend who always steps on the ice first.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "personal and dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script lines and director notes perfectly. The pacing and emotional shifts were executed exactly as requested.",
+  "lines_to_retake": []
+ }
+}

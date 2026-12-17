@@ -1,0 +1,179 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep06-ice/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep06-ice/takes
+ok gemini Algieba: 60.11 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep06-ice/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep06-ice/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep06-ice/takes/gemini-Algieba.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "The ice just broke. You're in freezing water. And you can't breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Your next move... decides if you get out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Pull straight up. Take off your heavy jacket. Or swim for shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "deliberate and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pulling up? Your weight hits the broken edge. It snaps. Again.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunking",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "The jacket? It's trapping air. It's helping you float. Keep it on.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "The shore? This cold, your arms quit long before you get there.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "serious and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "All three burn the one thing you're running out of. First... breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and certain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "The gasp eases in about a minute. Then your arms fade fast. Ten minutes, maybe less.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Turn back the way you came. That ice already held you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "warm certainty",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Arms flat on it. Kick until you're level. Slide out on your belly.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "practical and energetic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Don't stand. Roll away from the hole. Then get warm.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm warning and relief",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Breathe. Turn. Roll.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Send this to the friend who always steps on the ice first.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "personal and dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script lines and director notes perfectly. The pacing and emotional shifts were executed exactly as requested.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep06-ice/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep06-ice/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "The ice just broke. You're in freezing water and you can't breathe. Your next move decides if you get out. So what's it going to be? Pull straight up, take off your heavy jacket, or swim for shore? Pick one right now. Pulling up, your weight hits the broken edge. It snaps again. The jacket, it's trapping air. It's helping you float. Keep it on. The shore? This cold, your arms quit long before you get there. All three burn the one thing you're running out of. First, breathe. The gasp eases in about a minute, then your arms fade fast. 10 minutes, maybe less. Turn back the way you came. That ice already held you. Arms flat on it, kick until you're level, slide out on your belly. Don't stand. Roll away from the hole. Then get warm. Breathe. Turn. Roll. Send this to the friend who always steps on the ice first."
+}
+# Voice test: Episode 6: The Ice Just Broke (Algieba, Ep01-style delivery) take A
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 60.1 s | 153 | 15.2 s | 98% | pass | [] | [] | The narrator followed all script lines and director notes perfectly. The pacing and emotional shifts were executed exactly as requested. |
