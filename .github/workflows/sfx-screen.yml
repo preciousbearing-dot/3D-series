@@ -39,10 +39,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SCREEN_MAX_CALLS: ${{ inputs.max_calls || '25' }}
+        timeout-minutes: 55
         run: python3 tools/sfx_screen.py gemini || true
       - name: Verdict
+        if: always()
         run: python3 tools/sfx_screen.py verdict | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit
+        if: always()
         run: |
           git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
           git add assets/sfx/screen.json

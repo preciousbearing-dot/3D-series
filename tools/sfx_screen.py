@@ -113,7 +113,7 @@ def clip_mp3(path, dst):
 
 def ask(parts):
     from lib import gemini, text_of
-    t = text_of(gemini(MODEL, parts, {"responseMimeType": "application/json", "temperature": 0})).strip()
+    t = text_of(gemini(MODEL, parts, {"responseMimeType": "application/json", "temperature": 0}, retries=1)).strip()
     return json.loads(t[t.index("{"): t.rindex("}") + 1])
 
 
@@ -123,8 +123,10 @@ def cmd_gemini(a):
     todo = [x for x in idx if a.all or "gemini" not in sc["files"].get(str(x["id"]), {})]
     calls = 0
     print(f"Gemini: {len(todo)} files to hear, {BATCH} per call, cap {a.max_calls} calls")
-    tmp = tempfile.mkdtemp()
+    tmp, t0 = tempfile.mkdtemp(), time.time()
     for i in range(0, len(todo), BATCH):
+        if time.time() - t0 > a.max_minutes * 60:
+            print(f"time budget reached ({a.max_minutes} min); {len(todo) - i} files wait for the next run"); break
         if calls >= a.max_calls:
             print(f"cap reached ({calls} calls); {len(todo) - i} files wait for the next run"); break
         batch = todo[i:i + BATCH]
@@ -259,6 +261,7 @@ def main():
     p = sub.add_parser("clap"); p.add_argument("--all", action="store_true")
     p = sub.add_parser("gemini"); p.add_argument("--all", action="store_true")
     p.add_argument("--max-calls", type=int, default=int(os.environ.get("SCREEN_MAX_CALLS", 25)))
+    p.add_argument("--max-minutes", type=float, default=50, help="stop starting new calls after this long")
     p.add_argument("--pause", type=float, default=7.0, help="seconds between calls (stays under per-minute limits)")
     sub.add_parser("verdict")
     for k in ("clear", "doubt"):
