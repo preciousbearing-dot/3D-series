@@ -35,6 +35,15 @@ def ice_mesh(nth=180, rmax=90.):
     UV = np.stack([X, Z], -1).reshape(-1, 2) * .5
     return geo._pack(P, N, UV, TR)
 
+def cap_mesh(nth=96):
+    """the intact sheet over the hole (before it gives way): snow surface out to just past the hole outline"""
+    th = np.linspace(0, 2 * np.pi, nth + 1); hr = hole_r(th) + .06
+    k = np.linspace(0, 1, 8)
+    R = hr[None, :] * k[:, None]; X = R * np.cos(th)[None, :]; Z = R * np.sin(th)[None, :]; Y = snow_y(X, Z) + .002
+    P = np.stack([X, Y, Z], -1).reshape(-1, 3); TR = geo.grid_faces(nth, len(k) - 1)[:, [0, 2, 1]]
+    N = np.tile([0, 1., 0], (len(P), 1)); UV = np.stack([X, Z], -1).reshape(-1, 2) * .5
+    return geo._pack(P, N, UV, TR)
+
 def edge_mesh(nth=180):
     """the broken face of the ice: a wall from the lip down under the water, slightly ragged"""
     th = np.linspace(0, 2 * np.pi, nth + 1); hr = hole_r(th)
@@ -76,10 +85,11 @@ M = dict(
     crackHi=Mat((.55, .85, .95), .2, wrap=.3, shadow=False, emis=(.06, .1, .12)),
     shardTop=Mat((.8, .88, .94), .35, wrap=.35),
     pine=Mat((.02, .055, .04), .9, wrap=.3), pineSnow=Mat((.8, .85, .92), .8, wrap=.4),
-    trunk=Mat((.08, .05, .035), .9), bank=Mat((.82, .86, .93), .85, wrap=.4))
+    trunk=Mat((.08, .05, .035), .9), bank=Mat((.82, .86, .93), .85, wrap=.4),
+    print=Mat((.5, .58, .7), .9, wrap=.4, shadow=False))
 
 def register(R):
-    R.mesh('ice6', ice_mesh); R.mesh('iceEdge6', edge_mesh)
+    R.mesh('ice6', ice_mesh); R.mesh('cap6', cap_mesh); R.mesh('iceEdge6', edge_mesh)
     for s in range(6): R.mesh(f'shard{s}', lambda s=s: shard_mesh(100 + s))
     R.mesh('pine6', pine_mesh)
     R.mesh('box', lambda: geo.rounded_box(.5, .5, .5, .001, 1)); R.mesh('sph', lambda: geo.sphere(1, 28, 18))
@@ -111,12 +121,28 @@ def _pines(seed=3):
         out.append((x, z, rng.uniform(5, 12)))
     return out
 PINES = _pines()
+def _pines_near(seed=9):
+    rng = np.random.default_rng(seed); out = []
+    for i in range(160):
+        x = rng.uniform(-80, 80); z = 38 + rng.uniform(0, 20) + 5 * np.sin(x * .07)
+        out.append((x, z, rng.uniform(6, 14)))
+    return out
+PINES_NEAR = _pines_near()
+SHORE_NEAR_Z = 36.0
+def _prints():
+    out = []; z = 1.05; k = 0
+    while z < 14:
+        side = 1 if k % 2 else -1; x = .12 * side + .1 * np.sin(z * .4)
+        out.append((x, z, .05 * np.sin(z))); z += .36; k += 1
+    return out
+PRINTS = _prints()        # his own footprints: from the near shore (+z) to the hole
 
-def static_items(cracks=1.0):
+def static_items(cracks=1.0, grow=1.0, cap=False, prints=True):
     it = [('ice6', np.eye(4), M['snow']), ('iceEdge6', np.eye(4), M['ice'])]
     if cracks > 0:
         for seg in CRACKS:
-            for i, (a, b) in enumerate(seg):
+            nshow = int(np.ceil(grow * len(seg) - 1e-6))
+            for i, (a, b) in enumerate(seg[:nshow]):
                 c = (a + b) / 2; d = b - a; ln = np.linalg.norm(d); ang = np.arctan2(d[0], d[1])
                 y = float(snow_y(c[0], c[1])) + .006; w = .014 * (1 - .06 * i) * cracks
                 if w < .004: continue
@@ -124,13 +150,27 @@ def static_items(cracks=1.0):
                 it.append(('box', chain(T(c[0], y + .002, c[1]), Ry(ang), S(w * .35, .004, ln + .01)), M['crackHi']))
     for x, z, h in PINES:
         it.append(('pine6', chain(T(x, -.1, z), S(h * .42, h, h * .42)), M['pine']))
-    for i in range(40):   # snow bank along the far shore
+    for x, z, h in PINES_NEAR:
+        it.append(('pine6', chain(T(x, -.1, z), S(h * .42, h, h * .42)), M['pine']))
+    if cap:      # the sheet before it gives way: snow over the hole
+        it.append(('cap6', np.eye(4), M['snow']))
+    if prints:
+        for x, z, yaw in PRINTS:
+            it.append(('sph', chain(T(x, float(snow_y(x, z)) + .004, z), Ry(yaw), S(.06, .012, .135)), M['print']))
+    for i in range(40):   # snow banks along both shores
         x = -100 + i * 5.2; z = -52 - 6 * np.sin(x * .05)
         it.append(('sphLo', chain(T(x, 0, z), S(4.5, 1.6, 3.0)), M['bank']))
+        it.append(('sphLo', chain(T(x + 2, 0, SHORE_NEAR_Z + 1 + 4 * np.sin(x * .07)), S(4.5, 1.4, 3.0)), M['bank']))
     return it
 
 SHARDS = [  # (x, z, yaw, size, tilt) floating pieces of the broken sheet
     (-.45, -.35, .3, .2, .1), (.5, -.25, 1.2, .16, -.15), (-.55, .2, 2.1, .13, .2), (.25, -.62, .8, .22, .05), (-.15, -.68, 2.6, .12, -.1)]
+def edge_chunk(t0, t, at=(0, -.82), yaw=0.0):
+    """a piece of the edge that snaps off under his weight at t0 and tips into the water"""
+    u = float(np.clip((t - t0) / .45, 0, 1)); fall = u * u * (3 - 2 * u)
+    x, z = at; Mx = chain(T(x, .0 - .09 * fall, z), Ry(yaw), Rx(-.9 * fall), S(.3, .055, .2))
+    return [('shard3', Mx, M['shardTop'])]
+
 def shard_items(t, slab_tilt=.35):
     it = []
     for i, (x, z, yaw, s, tl) in enumerate(SHARDS):
