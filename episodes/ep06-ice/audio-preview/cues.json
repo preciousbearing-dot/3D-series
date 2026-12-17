@@ -13,6 +13,12 @@
  },
  {
   "t": 0.0,
+  "stem": "wind",
+  "sound": "cold wind howl (wind-phonelines-135779) + arctic whistle (wind-arctic-storm-breeze-003-407011)",
+  "cause": "cold wind blowing across the open ice the whole time he is outside; muffled while the camera is under the water"
+ },
+ {
+  "t": 0.0,
   "stem": "bed",
   "sound": "drone (ooooo-chorus-and-reverb-607205)",
   "cause": "suspense under the hook and the choice"
@@ -410,14 +416,26 @@
  {
   "t": 49.64,
   "stem": "sfx",
+  "sound": "glide on ice (skating-379329, low-passed)",
+  "cause": "his body glides over the smooth ice"
+ },
+ {
+  "t": 49.64,
+  "stem": "sfx",
   "sound": "soft click (soft-ui-button-click-528561)",
   "cause": "SLIDE step label"
  },
  {
   "t": 49.68,
   "stem": "sfx",
-  "sound": "body slides on ice (r18-35-drag-body-across-floor-481863)",
-  "cause": "he slides out on his belly"
+  "sound": "wet jacket slides (sliding-against-console-371022)",
+  "cause": "his parka rubs over the ice as he slides out on his belly"
+ },
+ {
+  "t": 49.74,
+  "stem": "sfx",
+  "sound": "body weight (r18-35-drag-body-across-floor-481863, low)",
+  "cause": "the weight of him moving across the ice"
  },
  {
   "t": 50.0,
