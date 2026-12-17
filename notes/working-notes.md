@@ -171,3 +171,19 @@
 - 66 likely-wrong library files set aside in `assets/sfx/quarantine.json` (not deleted). Listen, then remove an entry if it fits.
 - Correction: Ep05's "Water Swish" is the red-line strike at 0:38 to 0:39, not the choice cards at 0:11 to 0:14 (those pass).
 - Next: tomorrow's R&D run; Ep05's footstep cues ("leaf step") carry no file id, so the next audio script should add it.
+
+## 2026-12-17 10:15 New sound check: true names + CLAP and Gemini screen (Claude Duet)
+- Precious listened to some of the 66 flagged sounds: most matched their Freesound title. The wrong part was our file name
+  (the search word), and CLAP alone over-flags. He approved the new process (17 Dec, "Yes"). Rule 15 rewritten.
+- 424 of 434 library files renamed from the Freesound title + id (`tools/sfx_rename.py`, map in
+  `assets/sfx/renames-2026-12-17.json`); ep05 audio5.py, ep01v2 audio_v3.py, Ep05 cues, CREDITS, index updated and checked:
+  every file they name exists. Dated results/ and rnd/ records keep old names. New downloads use the title (`audio.mjs`).
+- `tools/sfx_screen.py` + `sfx-screen.yml`: CLAP vs own title, Gemini hears 20 clips per call and writes `heard`;
+  `assets/sfx/screen.json` holds verified / doubtful / cleared (Precious) / unscreened. `quarantine.json` removed.
+- Screen so far: 280 verified, 154 unscreened, 0 doubtful. Gemini said "yes" to almost every title, which matches what
+  Precious heard. Its `heard` description is the useful part when picking.
+- Gemini free tier for gemini-3-flash-preview hit 429 after about 20 calls today (shared with listen/watch). Screen now
+  capped at 8 calls a day, scheduled 09:30 Lagos; the rest of the library finishes within a day or two by itself.
+  `studio/lib.py` now spots "PerDay" anywhere in the error.
+- Not yet tested for real: `sfx_screen.py pick` (mock-tested only; quota used up today). Next: run pick on the next
+  episode's cues; a short Gemini mix check on Ep05 if quota allows.

@@ -2,17 +2,19 @@ name: sfx-screen
 # Library screen (PRODUCTION.md rule 15, tools/sfx_screen.py): every new sound is checked once by CLAP and Gemini
 # against its real Freesound title before any episode may use it. Results: assets/sfx/screen.json.
 # Runs by itself after every audio download job, or by hand (Actions > sfx-screen > Run workflow).
-# Gemini: 20 clips per call, at most max_calls per run (default 25); a daily-quota error stops it cleanly and the
-# next run carries on. Uses the listening model only, so the voice (TTS) allowance is untouched.
+# Gemini: 20 clips per call, at most max_calls per run (default 8, leaving most of the ~20 free daily calls for episode
+# checks); a daily-quota error stops it cleanly and the next run carries on. Uses the listening model only, so the voice (TTS) allowance is untouched.
 on:
   workflow_run:
     workflows: [audio]
     types: [completed]
+  schedule:
+    - cron: '30 8 * * *'   # 09:30 Lagos, just after Gemini's daily reset (00:00 Pacific); does nothing if all are screened
   workflow_dispatch:
     inputs:
       max_calls:
         description: 'Most Gemini calls this run (20 clips each)'
-        default: '25'
+        default: '8'
 concurrency:
   group: sfx-screen
 permissions:
@@ -28,21 +30,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Anything to screen?
+        id: todo
+        run: |
+          n=$(python3 -c "import json,os;i=json.load(open('assets/sfx/index.json'));s=json.load(open('assets/sfx/screen.json'))['files'] if os.path.exists('assets/sfx/screen.json') else {};print(sum(1 for x in i if 'gemini' not in s.get(str(x['id']),{}) or 'clap' not in s.get(str(x['id']),{})))")
+          echo "files left to screen: $n"; echo "n=$n" >> "$GITHUB_OUTPUT"
       - name: Install
+        if: steps.todo.outputs.n != '0'
         run: |
           sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet 'transformers>=4.40,<5' librosa soundfile
       - name: CLAP (free)
+        if: steps.todo.outputs.n != '0'
         run: python3 tools/sfx_screen.py clap
       - name: Gemini
+        if: steps.todo.outputs.n != '0'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          SCREEN_MAX_CALLS: ${{ inputs.max_calls || '25' }}
+          SCREEN_MAX_CALLS: ${{ inputs.max_calls || '8' }}
         timeout-minutes: 55
         run: python3 tools/sfx_screen.py gemini || true
       - name: Verdict
-        if: always()
+        if: always() && steps.todo.outputs.n != '0'
         run: python3 tools/sfx_screen.py verdict | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit
         if: always()

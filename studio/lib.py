@@ -27,9 +27,11 @@ def gemini(model, parts, config=None, retries=3):
             with urllib.request.urlopen(req, timeout=600) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            msg = e.read().decode()[:300]
+            full = e.read().decode(); msg = full[:300]
+            if e.code == 429 and "PerDay" in full:    # the metric name can sit past the first 300 characters
+                raise SystemExit("Daily Gemini quota used up (resets 00:00 Pacific): " + msg)
             if e.code in (429, 500, 503) and attempt < retries:
-                if e.code == 429 and "PerDay" in msg:
+                if e.code == 429 and "PerDay" in full:
                     raise SystemExit("Daily Gemini quota used up (resets 00:00 Pacific): " + msg)
                 time.sleep(8 * (attempt + 1)); continue
             raise SystemExit(f"Gemini error {e.code} on {model}: {msg}")

@@ -59,12 +59,13 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     (20 clips per call, capped per run) and says what it is. Results in `assets/sfx/screen.json`: **verified** (title,
     Gemini and CLAP agree), **doubtful** (kept, not used until someone listens), **cleared** (Precious listened: never
     flagged again; `python3 tools/sfx_screen.py clear <id>`), **unscreened**. Only verified or cleared sounds go in a mix.
-    (c) *Picked by ear:* `python3 tools/sfx_screen.py pick picks.json` has Gemini rank the versions of each sound against
-    the moment. (d) *Checked in the mix:* `listen.yml` runs `tools/sfx_match.py` first (screen status + CLAP fit to each
+    (c) *Picked by ear:* choose from Gemini's `heard` description in `screen.json` (what the file really sounds like),
+    then `python3 tools/sfx_screen.py pick picks.json` has Gemini rank the versions of each sound against the moment. (d) *Checked in the mix:* `listen.yml` runs `tools/sfx_match.py` first (screen status + CLAP fit to each
     cue), names anything not verified, then Gemini listens at every cue's time. Fix and re-run until it passes; Precious
     gets the mix plus a short list of anything still uncertain, with times. Every cue names its file id in brackets,
     e.g. `"bush rustle (bushmovement-106114)"`, so nothing goes unchecked. Gemini listening uses
-    gemini-3-flash-preview, whose free limit is separate from the voice model's.
+    gemini-3-flash-preview, whose free limit is separate from the voice model's; on 17 Dec it allowed about 20 calls a day
+    (resets 09:00 Lagos), shared by the library screen (at most 8 a day, daily at 09:30) and episode mix and video checks.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |

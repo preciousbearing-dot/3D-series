@@ -9,7 +9,7 @@ Status: "verified" (they agree), "doubtful" (they disagree: kept, not used until
 (Precious listened and said it is right: never flagged again), "unscreened" (not checked yet: not used).
 
   python3 tools/sfx_screen.py clap                    # CLAP on files with no CLAP score yet (needs torch + transformers)
-  python3 tools/sfx_screen.py gemini [--max-calls 25] # Gemini on files not heard yet, 20 clips per call, stops at the cap
+  python3 tools/sfx_screen.py gemini [--max-calls 8]  # Gemini on files not heard yet, 20 clips per call, stops at the cap
   python3 tools/sfx_screen.py verdict                 # combine into status, print counts
   python3 tools/sfx_screen.py clear <id-or-name> ...  # Precious listened: right as titled
   python3 tools/sfx_screen.py doubt <id-or-name> ...  # Precious listened: wrong
@@ -17,7 +17,9 @@ Status: "verified" (they agree), "doubtful" (they disagree: kept, not used until
         picks.json: [{"cue": "car door opens on a quiet road at night", "candidates": ["car-door-open-...-629322", ...]}]
         Gemini hears every candidate and picks the best fit for each cue (20 clips per call).
 
-Saving quota: each file is screened once and its result saved, so it is never sent again; clips are cut to 10 s mono;
+Saving quota: the free tier of gemini-3-flash-preview gave about 20 calls a day on 17 Dec, shared with the episode
+mix checks (listen.yml, watch.yml), so the screen takes at most 8 a day (sfx-screen.yml runs daily at 09:30 Lagos,
+just after the daily reset) and leaves the rest for episodes. Each file is screened once and its result saved, so it is never sent again; clips are cut to 10 s mono;
 a daily Gemini cap stops the job cleanly (it carries on next run); a "PerDay" quota error stops it at once.
 Listening uses gemini-3-flash-preview, which has its own free limit, separate from the voice model (TTS).
 """
@@ -260,7 +262,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("clap"); p.add_argument("--all", action="store_true")
     p = sub.add_parser("gemini"); p.add_argument("--all", action="store_true")
-    p.add_argument("--max-calls", type=int, default=int(os.environ.get("SCREEN_MAX_CALLS", 25)))
+    p.add_argument("--max-calls", type=int, default=int(os.environ.get("SCREEN_MAX_CALLS", 8)))
     p.add_argument("--max-minutes", type=float, default=50, help="stop starting new calls after this long")
     p.add_argument("--pause", type=float, default=7.0, help="seconds between calls (stays under per-minute limits)")
     sub.add_parser("verdict")
