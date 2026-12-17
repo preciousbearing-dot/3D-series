@@ -209,3 +209,17 @@
 - `audio/sfx-ice-01.json` written, NOT run (a download triggers sfx-screen on the Gemini quota; Precious asked to be asked).
 - No daylight snow HDRI in assets yet: pick a CC0 Poly Haven winter sky by test still.
 - Next, on his OK: voice spec `voice-tests/ep06-ice/script.json` + Algieba takes (TTS quota), fetch ice sounds, build lake6.py + cover still.
+
+## 2026-12-17 13:00 Lagos (Claude Duet): Ep06 Take A built, stills + two mixes ready for Precious
+- Precious picked voice Take A (Algieba). `voice-build/ep06-ice-a.json` on Actions: 153/153 words, voice 64.85 s,
+  `episodes/ep06-ice/voice.wav` + `words_new.json`. Shots stay on animation time; `shots.anim_time` warps to the voice.
+- Overlay `ui6.py` (renamed from ui.py: ep01v2/ui.py shadowed it on sys.path; `tools/frame_check.py captions` now loads
+  ui*.py from the episode dir). Labels and captions avoid the face box (beanie included). Caption check: PASS.
+- Framing fixes after self-review: S5 wider, S7 behind-hero pull-back keeps him centred, S8 holds wide while the crossed
+  cards show and the cards fade before "First... breathe", S9 close-up pulled back (strength bar no longer on the
+  beanie), S11 side camera, S13 recap camera higher. Bug fixed: S8 calm used the first "breathe" (line 1), now the 2nd.
+- `audio6.py --mp3`: full mix, voice+SFX, no-bed; -15 LUFS, peak -1.5 dB, voice 19.1 dB over the rest, 85 cues.
+  Previews in `episodes/ep06-ice/audio-preview/`. Gemini listen (listen/ep06-mix-v1, ep06-voicesfx-v1): both PASS,
+  voice clear everywhere, no problems. CLAP flags splash/water-swish/fabric only as near neighbours (plunge vs splash).
+- Stills v1 (16 frames, 1080x1920 + sheet) in `episodes/ep06-ice/stills/v1/`.
+- Next: Precious checks (1) stills, (2) full mix, (3) voice+SFX. Then full render on Actions on his OK.
