@@ -2,7 +2,7 @@
  {
   "id": 51114,
   "query": "earthquake",
-  "file": "assets/sfx/earthquake-51114.mp3",
+  "file": "assets/sfx/sounds-for-earthquakes-shaking-closets-3-51114.mp3",
   "name": "Sounds For Earthquakes - Shaking Closets 3.wav",
   "duration": 33.2388,
   "user": "RutgerMuller",
@@ -42,7 +42,7 @@
  {
   "id": 93110,
   "query": "sirens distant city",
-  "file": "assets/sfx/sirens-distant-city-93110.mp3",
+  "file": "assets/sfx/city-street-distant-siren-93110.mp3",
   "name": "city_street_distant_siren.wav",
   "duration": 29.031,
   "user": "Tgruber",
@@ -60,7 +60,7 @@
  {
   "id": 106130,
   "query": "leaves pile",
-  "file": "assets/sfx/leaves-pile-106130.mp3",
+  "file": "assets/sfx/leafpilehit-106130.mp3",
   "name": "leafpilehit.wav",
   "duration": 1.16535,
   "user": "j1987",
@@ -81,7 +81,7 @@
  {
   "id": 106131,
   "query": "leaves pile",
-  "file": "assets/sfx/leaves-pile-106131.mp3",
+  "file": "assets/sfx/leafrustle-106131.mp3",
   "name": "leafrustle.wav",
   "duration": 1.34825,
   "user": "j1987",
@@ -103,7 +103,7 @@
  {
   "id": 119782,
   "query": "tremor",
-  "file": "assets/sfx/tremor-119782.mp3",
+  "file": "assets/sfx/cinematic-deep-tremor-119782.mp3",
   "name": "cinematic_deep_tremor.wav",
   "duration": 14.752,
   "user": "swiftoid",
@@ -125,7 +125,7 @@
  {
   "id": 148036,
   "query": "ceramic break",
-  "file": "assets/sfx/ceramic-break-148036.mp3",
+  "file": "assets/sfx/tiles-smashing-148036.mp3",
   "name": "tiles smashing.mp3",
   "duration": 3.1227,
   "user": "ToaTom",
@@ -144,7 +144,7 @@
  {
   "id": 164472,
   "query": "twig snap",
-  "file": "assets/sfx/twig-snap-164472.mp3",
+  "file": "assets/sfx/crack-of-branch-3-164472.mp3",
   "name": "Crack of branch 3.wav",
   "duration": 0.632042,
   "user": "deleted_user_2104797",
@@ -166,7 +166,7 @@
  {
   "id": 164648,
   "query": "heartbeat",
-  "file": "assets/sfx/heartbeat-164648.mp3",
+  "file": "assets/sfx/heartbeat-1-164648.mp3",
   "name": "Heartbeat_1.WAV",
   "duration": 9.46402,
   "user": "deleted_user_2104797",
@@ -182,7 +182,7 @@
  {
   "id": 178734,
   "query": "waterfall",
-  "file": "assets/sfx/waterfall-178734.mp3",
+  "file": "assets/sfx/rushing-river-water-178734.mp3",
   "name": "Rushing River Water.aif",
   "duration": 33.6328,
   "user": "jc144940",
@@ -200,7 +200,7 @@
  {
   "id": 192529,
   "query": "office room tone",
-  "file": "assets/sfx/office-room-tone-192529.mp3",
+  "file": "assets/sfx/room-tone-with-computer-noise-192529.mp3",
   "name": "Room tone with computer noise",
   "duration": 54.5392,
   "user": "stomachache",
@@ -224,7 +224,7 @@
  {
   "id": 216134,
   "query": "rain indoor",
-  "file": "assets/sfx/rain-indoor-216134.mp3",
+  "file": "assets/sfx/int-rainy-ambience-rain-heard-from-216134.mp3",
   "name": "INT Rainy ambience (rain heard from inside a room)",
   "duration": 10.519,
   "user": "Sayuri_Odin",
@@ -248,7 +248,7 @@
  {
   "id": 221528,
   "query": "glass window shatter",
-  "file": "assets/sfx/glass-window-shatter-221528.mp3",
+  "file": "assets/sfx/glass-break-221528.mp3",
   "name": "Glass Break",
   "duration": 1.90508,
   "user": "unfa",
@@ -271,7 +271,7 @@
  {
   "id": 233258,
   "query": "footsteps stairs running",
-  "file": "assets/sfx/footsteps-stairs-running-233258.mp3",
+  "file": "assets/sfx/escaping-downstairs-233258.mp3",
   "name": "Escaping downstairs",
   "duration": 7.23871,
   "user": "xavimuse",
@@ -296,7 +296,7 @@
  {
   "id": 238288,
   "query": "building creak",
-  "file": "assets/sfx/building-creak-238288.mp3",
+  "file": "assets/sfx/quiet-creak-238288.mp3",
   "name": "Quiet Creak",
   "duration": 3.04181,
   "user": "LoafDV",
@@ -317,7 +317,7 @@
  {
   "id": 321294,
   "query": "plastic crash",
-  "file": "assets/sfx/plastic-crash-321294.mp3",
+  "file": "assets/sfx/plastic-boxes-fall-01-321294.mp3",
   "name": "plastic_boxes_fall_01.wav",
   "duration": 2.56125,
   "user": "goldendiaphragm",
@@ -338,7 +338,7 @@
  {
   "id": 321812,
   "query": "deep sub rumble",
-  "file": "assets/sfx/deep-sub-rumble-321812.mp3",
+  "file": "assets/sfx/cinematic-deep-bass-rumble-321812.mp3",
   "name": "Cinematic Deep Bass Rumble",
   "duration": 28.2355,
   "user": "mmasonghi",
@@ -363,7 +363,7 @@
  {
   "id": 323421,
   "query": "drawer",
-  "file": "assets/sfx/drawer-323421.mp3",
+  "file": "assets/sfx/glass-slide-9-323421.mp3",
   "name": "Glass Slide 9",
   "duration": 1.37205,
   "user": "WasabiWielder",
@@ -385,7 +385,7 @@
  {
   "id": 329557,
   "query": "dishes rattle",
-  "file": "assets/sfx/dishes-rattle-329557.mp3",
+  "file": "assets/sfx/fxlm-cups-dishes-kitchen-close-rattling-329557.mp3",
   "name": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav",
   "duration": 6.89862,
   "user": "LudwigMueller",
@@ -410,7 +410,7 @@
  {
   "id": 335241,
   "query": "smartphone click",
-  "file": "assets/sfx/smartphone-click-335241.mp3",
+  "file": "assets/sfx/smartphone-button-click-335241.mp3",
   "name": "Smartphone Button Click.wav",
   "duration": 2.90873,
   "user": "megmcduffee",
@@ -435,7 +435,7 @@
  {
   "id": 338018,
   "query": "mug break",
-  "file": "assets/sfx/mug-break-338018.mp3",
+  "file": "assets/sfx/mug-breaking-338018.mp3",
   "name": "Mug Breaking.wav",
   "duration": 3.42692,
   "user": "m_delaparra",
@@ -452,7 +452,7 @@
  {
   "id": 346692,
   "query": "body fall thud",
-  "file": "assets/sfx/body-fall-thud-346692.mp3",
+  "file": "assets/sfx/body-fall-04-346692.mp3",
   "name": "Body fall_04.wav",
   "duration": 1.37244,
   "user": "deleted_user_2104797",
@@ -477,7 +477,7 @@
  {
   "id": 346695,
   "query": "body fall thud",
-  "file": "assets/sfx/body-fall-thud-346695.mp3",
+  "file": "assets/sfx/body-fall-01-346695.mp3",
   "name": "Body fall_01.wav",
   "duration": 1.56921,
   "user": "deleted_user_2104797",
@@ -502,7 +502,7 @@
  {
   "id": 348826,
   "query": "waterfall",
-  "file": "assets/sfx/waterfall-348826.mp3",
+  "file": "assets/sfx/waterfall-reflected-from-cave-wall-348826.mp3",
   "name": "Waterfall - Reflected from Cave Wall",
   "duration": 27.1523,
   "user": "Yoyodaman234",
@@ -526,7 +526,7 @@
  {
   "id": 349273,
   "query": "impact wood",
-  "file": "assets/sfx/impact-wood-349273.mp3",
+  "file": "assets/sfx/clatter-wood-11-349273.mp3",
   "name": "Clatter wood_11.wav",
   "duration": 2.00285,
   "user": "deleted_user_2104797",
@@ -548,7 +548,7 @@
  {
   "id": 354103,
   "query": "branch snap",
-  "file": "assets/sfx/branch-snap-354103.mp3",
+  "file": "assets/sfx/few-small-branches-snapping-close-up-354103.mp3",
   "name": "few small branches snapping, close up, high frequency,H6.wav",
   "duration": 2.98819,
   "user": "Bini_trns",
@@ -573,7 +573,7 @@
  {
   "id": 378725,
   "query": "wind trees leaves",
-  "file": "assets/sfx/wind-trees-leaves-378725.mp3",
+  "file": "assets/sfx/leaves-rustling-in-wind-zoom-h6-378725.mp3",
   "name": "Leaves Rustling in Wind - Zoom H6.wav",
   "duration": 36.108,
   "user": "lunchmoney",
@@ -592,7 +592,7 @@
  {
   "id": 404049,
   "query": "breaker switch",
-  "file": "assets/sfx/breaker-switch-404049.mp3",
+  "file": "assets/sfx/breaker-1-404049.mp3",
   "name": "Breaker-1.wav",
   "duration": 0.398979,
   "user": "Deathscyp",
@@ -612,7 +612,7 @@
  {
   "id": 405592,
   "query": "fire alarm building",
-  "file": "assets/sfx/fire-alarm-building-405592.mp3",
+  "file": "assets/sfx/siren-carpeted-hallway-direct-405592.mp3",
   "name": "Siren ( Carpeted Hallway Direct ).wav",
   "duration": 14,
   "user": "JohnLaVine333",
@@ -637,7 +637,7 @@
  {
   "id": 407431,
   "query": "glass shards",
-  "file": "assets/sfx/glass-shards-407431.mp3",
+  "file": "assets/sfx/bottle-break-407431.mp3",
   "name": "bottle break.wav",
   "duration": 0.557279,
   "user": "DeezSoundzTho",
@@ -656,7 +656,7 @@
  {
   "id": 410359,
   "query": "flashlight click",
-  "file": "assets/sfx/flashlight-click-410359.mp3",
+  "file": "assets/sfx/torch-click-1-410359.mp3",
   "name": "Torch Click 1",
   "duration": 0.417959,
   "user": "BenjaminNelan",
@@ -677,7 +677,7 @@
  {
   "id": 444134,
   "query": "glass shards",
-  "file": "assets/sfx/glass-shards-444134.mp3",
+  "file": "assets/sfx/glass-shatter-1-444134.mp3",
   "name": "Glass Shatter 1",
   "duration": 1.85146,
   "user": "lurpsis",
@@ -695,7 +695,7 @@
  {
   "id": 448004,
   "query": "glass window shatter",
-  "file": "assets/sfx/glass-window-shatter-448004.mp3",
+  "file": "assets/sfx/break-window-448004.mp3",
   "name": "break-window.mp3",
   "duration": 4.05977,
   "user": "Kneeling",
@@ -716,7 +716,7 @@
  {
   "id": 450214,
   "query": "tawny owl",
-  "file": "assets/sfx/tawny-owl-450214.mp3",
+  "file": "assets/sfx/tawny-owl-in-molkom-sweden-450214.mp3",
   "name": "Tawny Owl in Molkom, Sweden.",
   "duration": 8.80036,
   "user": "Marcuspepsi",
@@ -734,7 +734,7 @@
  {
   "id": 452570,
   "query": "branch snap",
-  "file": "assets/sfx/branch-snap-452570.mp3",
+  "file": "assets/sfx/branch-breaking-forest-twig-snap-crunch-452570.mp3",
   "name": "branch breaking forest twig snap crunch.wav",
   "duration": 0.524542,
   "user": "kyles",
@@ -753,7 +753,7 @@
  {
   "id": 459965,
   "query": "running footsteps fast",
-  "file": "assets/sfx/running-footsteps-fast-459965.mp3",
+  "file": "assets/sfx/footsteps-while-running-on-wood-459965.mp3",
   "name": "Footsteps while running on wood",
   "duration": 4.27209,
   "user": "florianreichelt",
@@ -778,7 +778,7 @@
  {
   "id": 485145,
   "query": "furniture scrape",
-  "file": "assets/sfx/furniture-scrape-485145.mp3",
+  "file": "assets/sfx/wooden-chair-dragged-across-floor-3-485145.mp3",
   "name": "Wooden Chair Dragged Across Floor 3_3",
   "duration": 2.76071,
   "user": "Joao_Janz",
@@ -803,7 +803,7 @@
  {
   "id": 488660,
   "query": "rock fall",
-  "file": "assets/sfx/rock-fall-488660.mp3",
+  "file": "assets/sfx/tumbling-rocks-488660.mp3",
   "name": "Tumbling Rocks",
   "duration": 6.41647,
   "user": "Fission9",
@@ -825,7 +825,7 @@
  {
   "id": 494795,
   "query": "zoom whoosh",
-  "file": "assets/sfx/zoom-whoosh-494795.mp3",
+  "file": "assets/sfx/jacket-cloth-rustle-5-494795.mp3",
   "name": "Jacket/Cloth Rustle 5",
   "duration": 1.10606,
   "user": "brandondelehoy",
@@ -850,7 +850,7 @@
  {
   "id": 504626,
   "query": "body fall thud",
-  "file": "assets/sfx/body-fall-thud-504626.mp3",
+  "file": "assets/sfx/body-fall-v-hvy-dirt-504626.mp3",
   "name": "BODY FALL - V HVY - DIRT",
   "duration": 1.63372,
   "user": "leonelmail",
@@ -875,7 +875,7 @@
  {
   "id": 521955,
   "query": "crumble",
-  "file": "assets/sfx/crumble-521955.mp3",
+  "file": "assets/sfx/stone-crumble-521955.mp3",
   "name": "Stone Crumble",
   "duration": 3.01011,
   "user": "Kastenfrosch",
@@ -894,7 +894,7 @@
  {
   "id": 538422,
   "query": "whistle blow",
-  "file": "assets/sfx/whistle-blow-538422.mp3",
+  "file": "assets/sfx/referee-whistle-sound-538422.mp3",
   "name": "Referee whistle sound.wav",
   "duration": 0.535896,
   "user": "Rosa-Orenes256",
@@ -913,7 +913,7 @@
  {
   "id": 554367,
   "query": "tile drop",
-  "file": "assets/sfx/tile-drop-554367.mp3",
+  "file": "assets/sfx/foley-impact-smash-tiles-stereo-554367.mp3",
   "name": "Foley_Impact_Smash_Tiles_Stereo.wav",
   "duration": 9.70042,
   "user": "Nox_Sound",
@@ -938,7 +938,7 @@
  {
   "id": 554906,
   "query": "breath heavy",
-  "file": "assets/sfx/breath-heavy-554906.mp3",
+  "file": "assets/sfx/male-breath-scared-frozen-loop-stereo-554906.mp3",
   "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
   "duration": 7.04736,
   "user": "Nox_Sound",
@@ -963,7 +963,7 @@
  {
   "id": 566446,
   "query": "glass break",
-  "file": "assets/sfx/glass-break-566446.mp3",
+  "file": "assets/sfx/break03-566446.mp3",
   "name": "break03.wav",
   "duration": 1.54115,
   "user": "Johnny97",
@@ -984,7 +984,7 @@
  {
   "id": 570015,
   "query": "office room tone",
-  "file": "assets/sfx/office-room-tone-570015.mp3",
+  "file": "assets/sfx/ambience-empty-office-hallway-stereo-570015.mp3",
   "name": "Ambience Empty Office Hallway (Stereo)",
   "duration": 50.8959,
   "user": "Sheyvan",
@@ -1004,7 +1004,7 @@
  {
   "id": 583310,
   "query": "mug break",
-  "file": "assets/sfx/mug-break-583310.mp3",
+  "file": "assets/sfx/tile-breaking-583310.mp3",
   "name": "Tile Breaking",
   "duration": 0.737271,
   "user": "Fission9",
@@ -1025,7 +1025,7 @@
  {
   "id": 587911,
   "query": "crickets night",
-  "file": "assets/sfx/crickets-night-587911.mp3",
+  "file": "assets/sfx/country-night-587911.mp3",
   "name": "Country night.wav",
   "duration": 35.0157,
   "user": "Primitv094",
@@ -1046,7 +1046,7 @@
  {
   "id": 588179,
   "query": "stream",
-  "file": "assets/sfx/stream-588179.mp3",
+  "file": "assets/sfx/mountain-river-001-588179.mp3",
   "name": "Mountain River 001.wav",
   "duration": 46.702,
   "user": "Auxide_Audio",
@@ -1071,7 +1071,7 @@
  {
   "id": 636578,
   "query": "power down",
-  "file": "assets/sfx/power-down-636578.mp3",
+  "file": "assets/sfx/cutting-power-636578.mp3",
   "name": "Cutting Power",
   "duration": 3.91882,
   "user": "swag1773",
@@ -1093,7 +1093,7 @@
  {
   "id": 662095,
   "query": "night forest ambience",
-  "file": "assets/sfx/night-forest-ambience-662095.mp3",
+  "file": "assets/sfx/amb-forest-night-662095.mp3",
   "name": "amb_forest_night.wav",
   "duration": 77.9947,
   "user": "Dokuta_Gerovv",
@@ -1118,7 +1118,7 @@
  {
   "id": 680510,
   "query": "earthquake",
-  "file": "assets/sfx/earthquake-680510.mp3",
+  "file": "assets/sfx/earthquake-2023-680510.mp3",
   "name": "earthquake 2023.wav",
   "duration": 32.2325,
   "user": "audiodaprati",
@@ -1143,7 +1143,7 @@
  {
   "id": 683102,
   "query": "water spray",
-  "file": "assets/sfx/water-spray-683102.mp3",
+  "file": "assets/sfx/water-drop-683102.mp3",
   "name": "water drop",
   "duration": 1.66898,
   "user": "florianreichelt",
@@ -1168,7 +1168,7 @@
  {
   "id": 710043,
   "query": "building creak",
-  "file": "assets/sfx/building-creak-710043.mp3",
+  "file": "assets/sfx/creaking-structure-710043.mp3",
   "name": "Creaking-Structure",
   "duration": 10,
   "user": "kletton97",
@@ -1191,7 +1191,7 @@
  {
   "id": 718317,
   "query": "high rise wind window",
-  "file": "assets/sfx/high-rise-wind-window-718317.mp3",
+  "file": "assets/sfx/storm-henk-windows-open-718317.mp3",
   "name": "20240102 - Storm Henk windows open",
   "duration": 55.8294,
   "user": "LG",
@@ -1213,7 +1213,7 @@
  {
   "id": 744710,
   "query": "footsteps leaves",
-  "file": "assets/sfx/footsteps-leaves-744710.mp3",
+  "file": "assets/sfx/forest-footsteps-6x-744710.mp3",
   "name": "Forest_footsteps_6x",
   "duration": 3.66043,
   "user": "Letterborne",
@@ -1234,7 +1234,7 @@
  {
   "id": 749465,
   "query": "cinematic impact boom",
-  "file": "assets/sfx/cinematic-impact-boom-749465.mp3",
+  "file": "assets/sfx/sound-design-elements-impact-sfx-ps-749465.mp3",
   "name": "Sound Design Elements Impact SFX PS 001",
   "duration": 5.08,
   "user": "AudioPapkin",
@@ -1277,7 +1277,7 @@
  {
   "id": 761904,
   "query": "office chair rolling",
-  "file": "assets/sfx/office-chair-rolling-761904.mp3",
+  "file": "assets/sfx/office-chair-short-roll-to-skid-761904.mp3",
   "name": "office chair short roll to skid - 1",
   "duration": 2.96,
   "user": "FOSSarts",
@@ -1296,7 +1296,7 @@
  {
   "id": 789038,
   "query": "cloth rustle",
-  "file": "assets/sfx/cloth-rustle-789038.mp3",
+  "file": "assets/sfx/fabric-foley-1-789038.mp3",
   "name": "Fabric_Foley_1",
   "duration": 0.478625,
   "user": "Mediasaur",
@@ -1318,7 +1318,7 @@
  {
   "id": 825209,
   "query": "animal running forest",
-  "file": "assets/sfx/animal-running-forest-825209.mp3",
+  "file": "assets/sfx/dog-zoomies-runby-in-forest-825209.mp3",
   "name": "Dog Zoomies Runby in Forest",
   "duration": 4.31052,
   "user": "qubodup",
@@ -1343,7 +1343,7 @@
  {
   "id": 832998,
   "query": "furniture scrape",
-  "file": "assets/sfx/furniture-scrape-832998.mp3",
+  "file": "assets/sfx/chair-scrape-832998.mp3",
   "name": "Chair Scrape",
   "duration": 8.50553,
   "user": "bangcorrupt",
@@ -1366,7 +1366,7 @@
  {
   "id": 871017,
   "query": "furniture scrape",
-  "file": "assets/sfx/furniture-scrape-871017.mp3",
+  "file": "assets/sfx/dragging-chair-on-concrete-floor-wide-871017.mp3",
   "name": "dragging chair on concrete floor, wide room 05",
   "duration": 1.63839,
   "user": "funkysandwich",
@@ -1388,7 +1388,7 @@
  {
   "id": 369848,
   "query": "smoke alarm",
-  "file": "assets/sfx/smoke-alarm-369848.mp3",
+  "file": "assets/sfx/smoke-detector-alarm-close-perspective-369848.mp3",
   "name": "Smoke detector alarm, close perspective.wav",
   "duration": 16.0392,
   "user": "SpliceSound",
@@ -1407,7 +1407,7 @@
  {
   "id": 170944,
   "query": "smoke alarm",
-  "file": "assets/sfx/smoke-alarm-170944.mp3",
+  "file": "assets/sfx/smoke-alarm-piep-piep-170944.mp3",
   "name": "smoke_alarm_piep_piep",
   "duration": 7.00005,
   "user": "Jan18101997",
@@ -1427,7 +1427,7 @@
  {
   "id": 530094,
   "query": "smoke alarm",
-  "file": "assets/sfx/smoke-alarm-530094.mp3",
+  "file": "assets/sfx/smoke-detector-fire-alarm-sound-effect-530094.mp3",
   "name": "smoke detector fire alarm sound effect",
   "duration": 19.7888,
   "user": "Garuda1982",
@@ -1452,7 +1452,7 @@
  {
   "id": 369847,
   "query": "smoke alarm",
-  "file": "assets/sfx/smoke-alarm-369847.mp3",
+  "file": "assets/sfx/smoke-detector-alarm-distant-neighboring-room-369847.mp3",
   "name": "Smoke detector alarm, distant neighboring room perspective.wav",
   "duration": 16.0579,
   "user": "SpliceSound",
@@ -1471,7 +1471,7 @@
  {
   "id": 856778,
   "query": "smoke detector beeping",
-  "file": "assets/sfx/smoke-detector-beeping-856778.mp3",
+  "file": "assets/sfx/first-alert-smoke-detector-test-beep-856778.mp3",
   "name": "First Alert Smoke Detector Test Beep 02",
   "duration": 1.20827,
   "user": "loganzsound",
@@ -1494,7 +1494,7 @@
  {
   "id": 856777,
   "query": "smoke detector beeping",
-  "file": "assets/sfx/smoke-detector-beeping-856777.mp3",
+  "file": "assets/sfx/first-alert-smoke-detector-test-beep-856777.mp3",
   "name": "First Alert Smoke Detector Test Beep 01",
   "duration": 0.991062,
   "user": "loganzsound",
@@ -1517,7 +1517,7 @@
  {
   "id": 856776,
   "query": "smoke detector beeping",
-  "file": "assets/sfx/smoke-detector-beeping-856776.mp3",
+  "file": "assets/sfx/first-alert-smoke-detector-1m-away-856776.mp3",
   "name": "First Alert Smoke Detector 1m Away",
   "duration": 11.7085,
   "user": "loganzsound",
@@ -1540,7 +1540,7 @@
  {
   "id": 428175,
   "query": "fire alarm chirp",
-  "file": "assets/sfx/fire-alarm-chirp-428175.mp3",
+  "file": "assets/sfx/takhallouft-farrah-2017-2018-police-siren-428175.mp3",
   "name": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav",
   "duration": 11.9989,
   "user": "iut_Paris8",
@@ -1565,7 +1565,7 @@
  {
   "id": 523249,
   "query": "fire crackling",
-  "file": "assets/sfx/fire-crackling-523249.mp3",
+  "file": "assets/sfx/crackling-523249.mp3",
   "name": "Crackling",
   "duration": 12.3249,
   "user": "Sheyvan",
@@ -1597,7 +1597,7 @@
  {
   "id": 417736,
   "query": "fire crackling",
-  "file": "assets/sfx/fire-crackling-417736.mp3",
+  "file": "assets/sfx/crackling-bacon-417736.mp3",
   "name": "crackling bacon.m4a",
   "duration": 25.3562,
   "user": "TheAcidRomance",
@@ -1620,7 +1620,7 @@
  {
   "id": 718202,
   "query": "fire crackling",
-  "file": "assets/sfx/fire-crackling-718202.mp3",
+  "file": "assets/sfx/fireplace-woodstove-with-the-lid-open-718202.mp3",
   "name": "Fireplace woodstove with the lid open",
   "duration": 51.1,
   "user": "HullMusic",
@@ -1643,7 +1643,7 @@
  {
   "id": 630599,
   "query": "house fire burning",
-  "file": "assets/sfx/house-fire-burning-630599.mp3",
+  "file": "assets/sfx/fireplace-in-a-forest-house-630599.mp3",
   "name": "Fireplace in a forest house",
   "duration": 15.7373,
   "user": "OK_Selekta",
@@ -1661,7 +1661,7 @@
  {
   "id": 571589,
   "query": "house fire burning",
-  "file": "assets/sfx/house-fire-burning-571589.mp3",
+  "file": "assets/sfx/match-striking-571589.mp3",
   "name": "Match Striking",
   "duration": 37.8253,
   "user": "GemstoneProductions99",
@@ -1682,7 +1682,7 @@
  {
   "id": 520912,
   "query": "house fire burning",
-  "file": "assets/sfx/house-fire-burning-520912.mp3",
+  "file": "assets/sfx/fuego-crujiendo-520912.mp3",
   "name": "Fuego crujiendo.m4a",
   "duration": 24.0213,
   "user": "jmarcosfer",
@@ -1701,7 +1701,7 @@
  {
   "id": 186374,
   "query": "fire roar",
-  "file": "assets/sfx/fire-roar-186374.mp3",
+  "file": "assets/sfx/bonfire-being-lit-186374.mp3",
   "name": "Bonfire Being Lit",
   "duration": 7.52299,
   "user": "samararaine",
@@ -1726,7 +1726,7 @@
  {
   "id": 145729,
   "query": "fire roar",
-  "file": "assets/sfx/fire-roar-145729.mp3",
+  "file": "assets/sfx/dragon-roar-145729.mp3",
   "name": "Dragon Roar",
   "duration": 7.14286,
   "user": "frasbr",
@@ -1746,7 +1746,7 @@
  {
   "id": 532156,
   "query": "fire roar",
-  "file": "assets/sfx/fire-roar-532156.mp3",
+  "file": "assets/sfx/dragon-breathe-ire-532156.mp3",
   "name": "dragon breathe ire",
   "duration": 9.21,
   "user": "soundmast123",
@@ -1767,7 +1767,7 @@
  {
   "id": 242721,
   "query": "fire whoosh",
-  "file": "assets/sfx/fire-whoosh-242721.mp3",
+  "file": "assets/sfx/burning-air-242721.mp3",
   "name": "burning air",
   "duration": 8.45469,
   "user": "sergeeo",
@@ -1792,7 +1792,7 @@
  {
   "id": 181577,
   "query": "fire whoosh",
-  "file": "assets/sfx/fire-whoosh-181577.mp3",
+  "file": "assets/sfx/whoosh-181577.mp3",
   "name": "Whoosh.wav",
   "duration": 9.04952,
   "user": "kingsrow",
@@ -1809,7 +1809,7 @@
  {
   "id": 534702,
   "query": "fire whoosh",
-  "file": "assets/sfx/fire-whoosh-534702.mp3",
+  "file": "assets/sfx/lighting-a-fire-534702.mp3",
   "name": "Lighting a Fire",
   "duration": 5.6295,
   "user": "plasterbrain",
@@ -1829,7 +1829,7 @@
  {
   "id": 367454,
   "query": "flashover",
-  "file": "assets/sfx/flashover-367454.mp3",
+  "file": "assets/sfx/flashover-discharge-280kv-367454.mp3",
   "name": "Flashover discharge 280KV.wav",
   "duration": 8.41563,
   "user": "jensfelger",
@@ -1854,7 +1854,7 @@
  {
   "id": 186932,
   "query": "fire burst ignite",
-  "file": "assets/sfx/fire-burst-ignite-186932.mp3",
+  "file": "assets/sfx/fire-explosion-186932.mp3",
   "name": "fire_explosion.wav",
   "duration": 4.27107,
   "user": "ReadeOnly",
@@ -1871,7 +1871,7 @@
  {
   "id": 232841,
   "query": "wood crackle burning",
-  "file": "assets/sfx/wood-crackle-burning-232841.mp3",
+  "file": "assets/sfx/spark-sounds-232841.mp3",
   "name": "Spark sounds",
   "duration": 7.76469,
   "user": "xavimuse",
@@ -1896,7 +1896,7 @@
  {
   "id": 558983,
   "query": "wood crackle burning",
-  "file": "assets/sfx/wood-crackle-burning-558983.mp3",
+  "file": "assets/sfx/fire-crackling-558983.mp3",
   "name": "Fire crackling",
   "duration": 9.63048,
   "user": "cyberthilop",
@@ -1914,7 +1914,7 @@
  {
   "id": 852107,
   "query": "wood crackle burning",
-  "file": "assets/sfx/wood-crackle-burning-852107.mp3",
+  "file": "assets/sfx/fireplace-852107.mp3",
   "name": "Fireplace",
   "duration": 8.5691,
   "user": "myLoop",
@@ -1939,7 +1939,7 @@
  {
   "id": 206156,
   "query": "window glass crack",
-  "file": "assets/sfx/window-glass-crack-206156.mp3",
+  "file": "assets/sfx/icecrackonpour44-206156.mp3",
   "name": "IceCrackonPour44.wav",
   "duration": 6.66302,
   "user": "ahill86",
@@ -1956,7 +1956,7 @@
  {
   "id": 502507,
   "query": "wood creak house",
-  "file": "assets/sfx/wood-creak-house-502507.mp3",
+  "file": "assets/sfx/creaking-wood-4-steps-502507.mp3",
   "name": "Creaking Wood 4 Steps",
   "duration": 5.82587,
   "user": "Rudmer_Rotteveel",
@@ -1981,7 +1981,7 @@
  {
   "id": 502511,
   "query": "wood creak house",
-  "file": "assets/sfx/wood-creak-house-502511.mp3",
+  "file": "assets/sfx/wood-creak-single-v3-502511.mp3",
   "name": "Wood Creak Single V3",
   "duration": 1.18177,
   "user": "Rudmer_Rotteveel",
@@ -2006,7 +2006,7 @@
  {
   "id": 502505,
   "query": "wood creak house",
-  "file": "assets/sfx/wood-creak-house-502505.mp3",
+  "file": "assets/sfx/wood-creak-single-v1-502505.mp3",
   "name": "Wood Creak Single V1",
   "duration": 0.986508,
   "user": "Rudmer_Rotteveel",
@@ -2031,7 +2031,7 @@
  {
   "id": 590169,
   "query": "house settling creak",
-  "file": "assets/sfx/house-settling-creak-590169.mp3",
+  "file": "assets/sfx/creaking-in-room-6-590169.mp3",
   "name": "Creaking in Room 6.wav",
   "duration": 2.41567,
   "user": "Greg_Surr",
@@ -2056,7 +2056,7 @@
  {
   "id": 590161,
   "query": "house settling creak",
-  "file": "assets/sfx/house-settling-creak-590161.mp3",
+  "file": "assets/sfx/creaking-in-room-11-590161.mp3",
   "name": "Creaking in Room 11.wav",
   "duration": 3.20166,
   "user": "Greg_Surr",
@@ -2081,7 +2081,7 @@
  {
   "id": 590160,
   "query": "house settling creak",
-  "file": "assets/sfx/house-settling-creak-590160.mp3",
+  "file": "assets/sfx/creaking-in-room-12-590160.mp3",
   "name": "Creaking in Room 12.wav",
   "duration": 3.7032,
   "user": "Greg_Surr",
@@ -2123,7 +2123,7 @@
  {
   "id": 330828,
   "query": "door handle",
-  "file": "assets/sfx/door-handle-330828.mp3",
+  "file": "assets/sfx/door-handle-click-330828.mp3",
   "name": "Door Handle Click .wav",
   "duration": 5.52907,
   "user": "MarcusGraham325",
@@ -2143,7 +2143,7 @@
  {
   "id": 393797,
   "query": "door handle",
-  "file": "assets/sfx/door-handle-393797.mp3",
+  "file": "assets/sfx/door-creaks-closes-rattles-4-393797.mp3",
   "name": "DOOR CREAKS CLOSES RATTLES 4.wav",
   "duration": 9.97712,
   "user": "HowardV",
@@ -2168,7 +2168,7 @@
  {
   "id": 153558,
   "query": "door knob turn",
-  "file": "assets/sfx/door-knob-turn-153558.mp3",
+  "file": "assets/sfx/light-hollow-wooden-door-open-close-153558.mp3",
   "name": "Light Hollow Wooden Door Open Close.wav",
   "duration": 3.13933,
   "user": "SpliceSound",
@@ -2193,7 +2193,7 @@
  {
   "id": 86130,
   "query": "door knob turn",
-  "file": "assets/sfx/door-knob-turn-86130.mp3",
+  "file": "assets/sfx/door-knob-1-2-86130.mp3",
   "name": "door knob_1-2.aif",
   "duration": 1.03438,
   "user": "acrober",
@@ -2209,7 +2209,7 @@
  {
   "id": 702170,
   "query": "door knob turn",
-  "file": "assets/sfx/door-knob-turn-702170.mp3",
+  "file": "assets/sfx/door-knob-wiggling-702170.mp3",
   "name": "Door Knob Wiggling",
   "duration": 3.15211,
   "user": "Foxfire-",
@@ -2227,7 +2227,7 @@
  {
   "id": 360949,
   "query": "door close bedroom",
-  "file": "assets/sfx/door-close-bedroom-360949.mp3",
+  "file": "assets/sfx/drawer-360949.mp3",
   "name": "Drawer",
   "duration": 0.681338,
   "user": "marcusgar",
@@ -2251,7 +2251,7 @@
  {
   "id": 273466,
   "query": "door close bedroom",
-  "file": "assets/sfx/door-close-bedroom-273466.mp3",
+  "file": "assets/sfx/big-door-creak-273466.mp3",
   "name": "Big door creak.wav",
   "duration": 6.48273,
   "user": "jemburyturner",
@@ -2274,7 +2274,7 @@
  {
   "id": 518738,
   "query": "door close bedroom",
-  "file": "assets/sfx/door-close-bedroom-518738.mp3",
+  "file": "assets/sfx/door-slammed-518738.mp3",
   "name": "Door Slammed",
   "duration": 3,
   "user": "LilMati",
@@ -2299,7 +2299,7 @@
  {
   "id": 268757,
   "query": "door slam",
-  "file": "assets/sfx/door-slam-268757.mp3",
+  "file": "assets/sfx/oven-door-slam-268757.mp3",
   "name": "oven door slam",
   "duration": 1.06941,
   "user": "thebraindrinker",
@@ -2317,7 +2317,7 @@
  {
   "id": 537737,
   "query": "door slam",
-  "file": "assets/sfx/door-slam-537737.mp3",
+  "file": "assets/sfx/closet-door-close-01-537737.mp3",
   "name": "Closet Door Close 01.wav",
   "duration": 1.74515,
   "user": "steeltowngaming",
@@ -2338,7 +2338,7 @@
  {
   "id": 465807,
   "query": "door slam",
-  "file": "assets/sfx/door-slam-465807.mp3",
+  "file": "assets/sfx/big-stone-door-suddenly-slamming-shut-465807.mp3",
   "name": "big stone door suddenly slamming shut",
   "duration": 0.852336,
   "user": "PaceHeart",
@@ -2357,7 +2357,7 @@
  {
   "id": 556709,
   "query": "knock wood door soft",
-  "file": "assets/sfx/knock-wood-door-soft-556709.mp3",
+  "file": "assets/sfx/knock-on-door-556709.mp3",
   "name": "Knock on Door",
   "duration": 3.96442,
   "user": "NachtmahrTV",
@@ -2378,7 +2378,7 @@
  {
   "id": 351144,
   "query": "knock wood door soft",
-  "file": "assets/sfx/knock-wood-door-soft-351144.mp3",
+  "file": "assets/sfx/triple-knock-on-door-351144.mp3",
   "name": "Triple Knock on Door",
   "duration": 1.38617,
   "user": "Tombombadil1988",
@@ -2397,7 +2397,7 @@
  {
   "id": 635282,
   "query": "knock wood door soft",
-  "file": "assets/sfx/knock-wood-door-soft-635282.mp3",
+  "file": "assets/sfx/soft-knocks-on-door-635282.mp3",
   "name": "soft knocks on door",
   "duration": 9.8,
   "user": "DrFahrts",
@@ -2415,7 +2415,7 @@
  {
   "id": 667271,
   "query": "towel cloth",
-  "file": "assets/sfx/towel-cloth-667271.mp3",
+  "file": "assets/sfx/cloth-grab-667271.mp3",
   "name": "Cloth Grab",
   "duration": 1.19351,
   "user": "alegemaate",
@@ -2434,7 +2434,7 @@
  {
   "id": 478194,
   "query": "towel cloth",
-  "file": "assets/sfx/towel-cloth-478194.mp3",
+  "file": "assets/sfx/cloth-plastic-jacket-2-478194.mp3",
   "name": "CLOTH_Plastic_Jacket_2.wav",
   "duration": 6.65575,
   "user": "JonnyRuss01",
@@ -2455,7 +2455,7 @@
  {
   "id": 389999,
   "query": "towel cloth",
-  "file": "assets/sfx/towel-cloth-389999.mp3",
+  "file": "assets/sfx/thump-cloth-389999.mp3",
   "name": "thump- cloth",
   "duration": 2.86218,
   "user": "morganveilleux",
@@ -2471,7 +2471,7 @@
  {
   "id": 481863,
   "query": "fabric drag floor",
-  "file": "assets/sfx/fabric-drag-floor-481863.mp3",
+  "file": "assets/sfx/r18-35-drag-body-across-floor-481863.mp3",
   "name": "R18-35-Drag Body Across Floor.wav",
   "duration": 3.24912,
   "user": "craigsmith",
@@ -2488,7 +2488,7 @@
  {
   "id": 444405,
   "query": "bed sheets rustle",
-  "file": "assets/sfx/bed-sheets-rustle-444405.mp3",
+  "file": "assets/sfx/sheets-rustling-444405.mp3",
   "name": "Sheets Rustling.wav",
   "duration": 6.03333,
   "user": "MootMcnoodles",
@@ -2504,7 +2504,7 @@
  {
   "id": 389417,
   "query": "bed sheets rustle",
-  "file": "assets/sfx/bed-sheets-rustle-389417.mp3",
+  "file": "assets/sfx/comforter-cloth-pass-389417.mp3",
   "name": "Comforter Cloth Pass.wav",
   "duration": 7.93333,
   "user": "RossBell",
@@ -2527,7 +2527,7 @@
  {
   "id": 644490,
   "query": "bed sheets rustle",
-  "file": "assets/sfx/bed-sheets-rustle-644490.mp3",
+  "file": "assets/sfx/rustling-bed-sheets-644490.mp3",
   "name": "Rustling bed sheets",
   "duration": 3.07796,
   "user": "Froey_",
@@ -2545,7 +2545,7 @@
  {
   "id": 320144,
   "query": "blanket rustle",
-  "file": "assets/sfx/blanket-rustle-320144.mp3",
+  "file": "assets/sfx/blanket-movement-6-320144.mp3",
   "name": "Blanket Movement 6",
   "duration": 1.15553,
   "user": "OwlStorm",
@@ -2570,7 +2570,7 @@
  {
   "id": 320141,
   "query": "blanket rustle",
-  "file": "assets/sfx/blanket-rustle-320141.mp3",
+  "file": "assets/sfx/blanket-movement-3-320141.mp3",
   "name": "Blanket Movement 3",
   "duration": 3.16166,
   "user": "OwlStorm",
@@ -2595,7 +2595,7 @@
  {
   "id": 320137,
   "query": "blanket rustle",
-  "file": "assets/sfx/blanket-rustle-320137.mp3",
+  "file": "assets/sfx/blanket-movement-1-320137.mp3",
   "name": "Blanket Movement 1",
   "duration": 9.94576,
   "user": "OwlStorm",
@@ -2620,7 +2620,7 @@
  {
   "id": 51047,
   "query": "window open slide",
-  "file": "assets/sfx/window-open-slide-51047.mp3",
+  "file": "assets/sfx/window-opening-squeaks-slide-51047.mp3",
   "name": "Window Opening Squeaks Slide.wav",
   "duration": 1.3954,
   "user": "RutgerMuller",
@@ -2644,7 +2644,7 @@
  {
   "id": 50890,
   "query": "window open slide",
-  "file": "assets/sfx/window-open-slide-50890.mp3",
+  "file": "assets/sfx/car-electrical-window-1-button-opens-50890.mp3",
   "name": "car electrical window 1 button opens.wav",
   "duration": 4.10789,
   "user": "RutgerMuller",
@@ -2669,7 +2669,7 @@
  {
   "id": 50893,
   "query": "window open slide",
-  "file": "assets/sfx/window-open-slide-50893.mp3",
+  "file": "assets/sfx/car-electrical-window-4-button-opens-50893.mp3",
   "name": "car electrical window 4 button opens or closes .wav",
   "duration": 1.83399,
   "user": "RutgerMuller",
@@ -2694,7 +2694,7 @@
  {
   "id": 448393,
   "query": "window latch",
-  "file": "assets/sfx/window-latch-448393.mp3",
+  "file": "assets/sfx/satisfying-plastic-handle-unlock-448393.mp3",
   "name": "Satisfying Plastic Handle Unlock",
   "duration": 1.33408,
   "user": "LordForklift",
@@ -2719,7 +2719,7 @@
  {
   "id": 669069,
   "query": "window latch",
-  "file": "assets/sfx/window-latch-669069.mp3",
+  "file": "assets/sfx/window-click-and-slide-open-and-669069.mp3",
   "name": "window click and slide open and close.wav",
   "duration": 4.35508,
   "user": "vestibule-door",
@@ -2741,7 +2741,7 @@
  {
   "id": 455806,
   "query": "window latch",
-  "file": "assets/sfx/window-latch-455806.mp3",
+  "file": "assets/sfx/metal-latch-window-or-door-lock-455806.mp3",
   "name": "metal latch window or door lock catcher flip back and forth1.flac",
   "duration": 4.6129,
   "user": "kyles",
@@ -2764,7 +2764,7 @@
  {
   "id": 777709,
   "query": "night outside wind",
-  "file": "assets/sfx/night-outside-wind-777709.mp3",
+  "file": "assets/sfx/synced-applause-edited-1-777709.mp3",
   "name": "Synced applause edited 1",
   "duration": 8.93974,
   "user": "Sadiquecat",
@@ -2789,7 +2789,7 @@
  {
   "id": 587000,
   "query": "night outside wind",
-  "file": "assets/sfx/night-outside-wind-587000.mp3",
+  "file": "assets/sfx/heavy-rain-outside-window-587000.mp3",
   "name": "Heavy rain outside window",
   "duration": 59.8575,
   "user": "FrostCP",
@@ -2814,7 +2814,7 @@
  {
   "id": 427369,
   "query": "night outside wind",
-  "file": "assets/sfx/night-outside-wind-427369.mp3",
+  "file": "assets/sfx/birds-swarm-in-bush-427369.mp3",
   "name": "birds swarm in bush.wav",
   "duration": 29.2571,
   "user": "Douglas711",
@@ -2835,7 +2835,7 @@
  {
   "id": 544371,
   "query": "phone unlock",
-  "file": "assets/sfx/phone-unlock-544371.mp3",
+  "file": "assets/sfx/iphone-unlock-and-lock-544371.mp3",
   "name": "iPhone unlock and lock",
   "duration": 5.30576,
   "user": "Firecat_the_potato_YT",
@@ -2855,7 +2855,7 @@
  {
   "id": 347240,
   "query": "phone unlock",
-  "file": "assets/sfx/phone-unlock-347240.mp3",
+  "file": "assets/sfx/unlock-smarphone-347240.mp3",
   "name": "unlock smarphone.wav",
   "duration": 2.92812,
   "user": "BraveFrog",
@@ -2872,7 +2872,7 @@
  {
   "id": 440919,
   "query": "phone unlock",
-  "file": "assets/sfx/phone-unlock-440919.mp3",
+  "file": "assets/sfx/opening-the-front-door-440919.mp3",
   "name": "Opening The Front Door",
   "duration": 9.472,
   "user": "karinalarasart",
@@ -2889,7 +2889,7 @@
  {
   "id": 704392,
   "query": "phone flashlight click",
-  "file": "assets/sfx/phone-flashlight-click-704392.mp3",
+  "file": "assets/sfx/click-704392.mp3",
   "name": "Click.wav",
   "duration": 0.288209,
   "user": "jgxxx",
@@ -2906,7 +2906,7 @@
  {
   "id": 178817,
   "query": "phone dial",
-  "file": "assets/sfx/phone-dial-178817.mp3",
+  "file": "assets/sfx/dtmf-dial-178817.mp3",
   "name": "DTMF_dial.mp3",
   "duration": 10,
   "user": "Felfa",
@@ -2931,7 +2931,7 @@
  {
   "id": 556499,
   "query": "phone dial",
-  "file": "assets/sfx/phone-dial-556499.mp3",
+  "file": "assets/sfx/rotary-phone-ring-loopable-556499.mp3",
   "name": "Rotary Phone Ring loopable",
   "duration": 5.71874,
   "user": "cookies+policy",
@@ -2951,7 +2951,7 @@
  {
   "id": 178820,
   "query": "phone dial",
-  "file": "assets/sfx/phone-dial-178820.mp3",
+  "file": "assets/sfx/busy-signal-us-178820.mp3",
   "name": "busy signal_us.mp3",
   "duration": 1,
   "user": "Felfa",
@@ -2976,7 +2976,7 @@
  {
   "id": 60901,
   "query": "phone ringing call",
-  "file": "assets/sfx/phone-ringing-call-60901.mp3",
+  "file": "assets/sfx/phone-60901.mp3",
   "name": "phone.wav",
   "duration": 3.14717,
   "user": "Nabito",
@@ -2998,7 +2998,7 @@
  {
   "id": 50699,
   "query": "phone ringing call",
-  "file": "assets/sfx/phone-ringing-call-50699.mp3",
+  "file": "assets/sfx/cell-phone-interference-noise-1-50699.mp3",
   "name": "Cell Phone Interference Noise 1.wav",
   "duration": 3.5,
   "user": "RutgerMuller",
@@ -3023,7 +3023,7 @@
  {
   "id": 164690,
   "query": "phone ringing call",
-  "file": "assets/sfx/phone-ringing-call-164690.mp3",
+  "file": "assets/sfx/phone-ring-164690.mp3",
   "name": "Phone_ring.wav",
   "duration": 9.56033,
   "user": "deleted_user_2104797",
@@ -3041,7 +3041,7 @@
  {
   "id": 640365,
   "query": "phone tap",
-  "file": "assets/sfx/phone-tap-640365.mp3",
+  "file": "assets/sfx/iphone-text-type-keypress-keyboard-640365.mp3",
   "name": "iPhone text type keypress keyboard",
   "duration": 8.52698,
   "user": "jordanielmills",
@@ -3065,7 +3065,7 @@
  {
   "id": 469297,
   "query": "phone tap",
-  "file": "assets/sfx/phone-tap-469297.mp3",
+  "file": "assets/sfx/phonetaps-469297.mp3",
   "name": "PhoneTaps.wav",
   "duration": 8.60783,
   "user": "djf54",
@@ -3081,7 +3081,7 @@
  {
   "id": 444683,
   "query": "phone tap",
-  "file": "assets/sfx/phone-tap-444683.mp3",
+  "file": "assets/sfx/smart-phone-click-444683.mp3",
   "name": "Smart Phone Click",
   "duration": 4.54152,
   "user": "AO-SoundPawz",
@@ -3101,7 +3101,7 @@
  {
   "id": 368380,
   "query": "cough smoke",
-  "file": "assets/sfx/cough-smoke-368380.mp3",
+  "file": "assets/sfx/cigarette-girl-368380.mp3",
   "name": "Cigarette girl",
   "duration": 9.81043,
   "user": "mvVoiceActing",
@@ -3123,7 +3123,7 @@
  {
   "id": 459607,
   "query": "cough smoke",
-  "file": "assets/sfx/cough-smoke-459607.mp3",
+  "file": "assets/sfx/cough-459607.mp3",
   "name": "cough.m4a",
   "duration": 2.83733,
   "user": "CoolBoy00",
@@ -3145,7 +3145,7 @@
  {
   "id": 484026,
   "query": "cough smoke",
-  "file": "assets/sfx/cough-smoke-484026.mp3",
+  "file": "assets/sfx/person-coughing-1-1-484026.mp3",
   "name": "Person Coughing 1_1",
   "duration": 0.697438,
   "user": "Joao_Janz",
@@ -3170,7 +3170,7 @@
  {
   "id": 561013,
   "query": "cough",
-  "file": "assets/sfx/cough-561013.mp3",
+  "file": "assets/sfx/polite-coughing-561013.mp3",
   "name": "Polite coughing",
   "duration": 6.40036,
   "user": "TurboFool",
@@ -3208,7 +3208,7 @@
  {
   "id": 360460,
   "query": "cough",
-  "file": "assets/sfx/cough-360460.mp3",
+  "file": "assets/sfx/coughing-360460.mp3",
   "name": "Coughing.mp3",
   "duration": 4.1676,
   "user": "Topschool",
@@ -3224,7 +3224,7 @@
  {
   "id": 508390,
   "query": "heavy breathing scared",
-  "file": "assets/sfx/heavy-breathing-scared-508390.mp3",
+  "file": "assets/sfx/heavybreathing-508390.mp3",
   "name": "HeavyBreathing.m4a",
   "duration": 3.37067,
   "user": "haydenswift_1030",
@@ -3240,7 +3240,7 @@
  {
   "id": 332819,
   "query": "heartbeat",
-  "file": "assets/sfx/heartbeat-332819.mp3",
+  "file": "assets/sfx/heartbeat-80bpm-limited-332819.mp3",
   "name": "heartbeat-80bpm-limited.wav",
   "duration": 30,
   "user": "loudernoises",
@@ -3259,7 +3259,7 @@
  {
   "id": 493132,
   "query": "heartbeat",
-  "file": "assets/sfx/heartbeat-493132.mp3",
+  "file": "assets/sfx/simple-heartbeat-493132.mp3",
   "name": "Simple heartbeat",
   "duration": 3.75,
   "user": "Bpianoholic",
@@ -3276,7 +3276,7 @@
  {
   "id": 232481,
   "query": "heartbeat",
-  "file": "assets/sfx/heartbeat-232481.mp3",
+  "file": "assets/sfx/rwheart-232481.mp3",
   "name": "RWHeart.wav",
   "duration": 5.6812,
   "user": "bluejello13",
@@ -3294,7 +3294,7 @@
  {
   "id": 658724,
   "query": "fire truck siren",
-  "file": "assets/sfx/fire-truck-siren-658724.mp3",
+  "file": "assets/sfx/sirens-658724.mp3",
   "name": "Sirens.wav",
   "duration": 19.5314,
   "user": "tlabrant1",
@@ -3341,7 +3341,7 @@
  {
   "id": 465700,
   "query": "fire truck siren",
-  "file": "assets/sfx/fire-truck-siren-465700.mp3",
+  "file": "assets/sfx/german-fire-engine-465700.mp3",
   "name": "German fire engine",
   "duration": 3.54649,
   "user": "Breviceps",
@@ -3366,7 +3366,7 @@
  {
   "id": 208714,
   "query": "siren distant",
-  "file": "assets/sfx/siren-distant-208714.mp3",
+  "file": "assets/sfx/ship-horn-208714.mp3",
   "name": "ship horn.wav",
   "duration": 34.3749,
   "user": "monotraum",
@@ -3391,7 +3391,7 @@
  {
   "id": 320789,
   "query": "siren distant",
-  "file": "assets/sfx/siren-distant-320789.mp3",
+  "file": "assets/sfx/horn-01-320789.mp3",
   "name": "horn 01",
   "duration": 28,
   "user": "Kostrava",
@@ -3416,7 +3416,7 @@
  {
   "id": 469363,
   "query": "siren distant",
-  "file": "assets/sfx/siren-distant-469363.mp3",
+  "file": "assets/sfx/distant-ambulance-siren-469363.mp3",
   "name": "Distant Ambulance Siren",
   "duration": 24,
   "user": "brunoboselli",
@@ -3441,7 +3441,7 @@
  {
   "id": 447922,
   "query": "body thud floor",
-  "file": "assets/sfx/body-thud-floor-447922.mp3",
+  "file": "assets/sfx/thud-falling-on-wooden-floor-snapping-447922.mp3",
   "name": "Thud / Falling on wooden floor / Snapping, breaking neck",
   "duration": 0.393946,
   "user": "Breviceps",
@@ -3466,7 +3466,7 @@
  {
   "id": 119871,
   "query": "footsteps wooden floor bare",
-  "file": "assets/sfx/footsteps-wooden-floor-bare-119871.mp3",
+  "file": "assets/sfx/footsteps-wood-119871.mp3",
   "name": "footsteps_wood.aif",
   "duration": 5.77867,
   "user": "kbnevel",
@@ -3481,7 +3481,7 @@
  {
   "id": 864782,
   "query": "footsteps wooden floor bare",
-  "file": "assets/sfx/footsteps-wooden-floor-bare-864782.mp3",
+  "file": "assets/sfx/walking-in-socks-864782.mp3",
   "name": "Walking In Socks",
   "duration": 8.60018,
   "user": "IENBA",
@@ -3506,7 +3506,7 @@
  {
   "id": 754422,
   "query": "cinematic impact",
-  "file": "assets/sfx/cinematic-impact-754422.mp3",
+  "file": "assets/sfx/dsgnimpt-deep-cinematic-impact-3-zazz-754422.mp3",
   "name": "DSGNImpt_Deep Cinematic Impact 3_ZAZZ",
   "duration": 7.9084,
   "user": "zazz.sound.design",
@@ -3525,7 +3525,7 @@
  {
   "id": 511876,
   "query": "cinematic impact",
-  "file": "assets/sfx/cinematic-impact-511876.mp3",
+  "file": "assets/sfx/riser-hit-sfx-024-511876.mp3",
   "name": "Riser Hit sfx 024.wav",
   "duration": 3.99961,
   "user": "AudioPapkin",
@@ -3550,7 +3550,7 @@
  {
   "id": 755054,
   "query": "cinematic impact",
-  "file": "assets/sfx/cinematic-impact-755054.mp3",
+  "file": "assets/sfx/sound-design-elements-impact-sfx-ps-755054.mp3",
   "name": "Sound Design Elements Impact SFX PS 017",
   "duration": 1.73333,
   "user": "AudioPapkin",
@@ -3575,7 +3575,7 @@
  {
   "id": 757897,
   "query": "cinematic boom",
-  "file": "assets/sfx/cinematic-boom-757897.mp3",
+  "file": "assets/sfx/riser-hit-sfx-108-757897.mp3",
   "name": "Riser Hit sfx 108",
   "duration": 3.60532,
   "user": "AudioPapkin",
@@ -3600,7 +3600,7 @@
  {
   "id": 683185,
   "query": "whoosh transition",
-  "file": "assets/sfx/whoosh-transition-683185.mp3",
+  "file": "assets/sfx/power-up-683185.mp3",
   "name": "Power Up",
   "duration": 1.96875,
   "user": "NearTheAtmoshphere",
@@ -3625,7 +3625,7 @@
  {
   "id": 475893,
   "query": "whoosh transition",
-  "file": "assets/sfx/whoosh-transition-475893.mp3",
+  "file": "assets/sfx/ese-whoosh-epic-sword-smith-475893.mp3",
   "name": "ESE - WHOOSH - EPIC - Sword Smith.wav",
   "duration": 4.42998,
   "user": "EpicSoundEffects",
@@ -3643,7 +3643,7 @@
  {
   "id": 648614,
   "query": "riser tension",
-  "file": "assets/sfx/riser-tension-648614.mp3",
+  "file": "assets/sfx/cinematic-woosh-sfx-009-648614.mp3",
   "name": "Cinematic Woosh SFX-009.wav",
   "duration": 4.464,
   "user": "AudioPapkin",
@@ -3668,7 +3668,7 @@
  {
   "id": 822419,
   "query": "riser tension",
-  "file": "assets/sfx/riser-tension-822419.mp3",
+  "file": "assets/sfx/riser-hit-sfx-119-822419.mp3",
   "name": "Riser Hit sfx 119",
   "duration": 10.2791,
   "user": "AudioPapkin",
@@ -3693,7 +3693,7 @@
  {
   "id": 361592,
   "query": "sub drop",
-  "file": "assets/sfx/sub-drop-361592.mp3",
+  "file": "assets/sfx/explosion-drop-361592.mp3",
   "name": "Explosion drop.mp3",
   "duration": 3.18751,
   "user": "Dasgoat",
@@ -3711,7 +3711,7 @@
  {
   "id": 475005,
   "query": "sub drop",
-  "file": "assets/sfx/sub-drop-475005.mp3",
+  "file": "assets/sfx/synth-bass-drop-impact-475005.mp3",
   "name": "Synth Bass Drop Impact",
   "duration": 2.79467,
   "user": "AlexLane",
@@ -3731,7 +3731,7 @@
  {
   "id": 674303,
   "query": "sub drop",
-  "file": "assets/sfx/sub-drop-674303.mp3",
+  "file": "assets/sfx/drop-that-sub-sfx-674303.mp3",
   "name": "Drop That Sub SFX",
   "duration": 5.42134,
   "user": "TheEndOfACycle",
@@ -3755,7 +3755,7 @@
  {
   "id": 656629,
   "query": "room tone night house",
-  "file": "assets/sfx/room-tone-night-house-656629.mp3",
+  "file": "assets/sfx/room-tone-house-night-656629.mp3",
   "name": "Room tone, house, night.",
   "duration": 57.2082,
   "user": "Lublb",
@@ -3793,7 +3793,7 @@
  {
   "id": 321582,
   "query": "clock tick",
-  "file": "assets/sfx/clock-tick-321582.mp3",
+  "file": "assets/sfx/clock-ticking-321582.mp3",
   "name": "clock ticking",
   "duration": 4.85576,
   "user": "seth-m",
@@ -3813,7 +3813,7 @@
  {
   "id": 125320,
   "query": "clock tick",
-  "file": "assets/sfx/clock-tick-125320.mp3",
+  "file": "assets/sfx/clock-wind-125320.mp3",
   "name": "Clock Wind.wav",
   "duration": 3.87052,
   "user": "adeluc4",
@@ -3830,7 +3830,7 @@
  {
   "id": 212181,
   "query": "wall clock ticking",
-  "file": "assets/sfx/wall-clock-ticking-212181.mp3",
+  "file": "assets/sfx/loopable-ticking-clock-212181.mp3",
   "name": "Loopable Ticking Clock",
   "duration": 3.98653,
   "user": "OwlStorm",
@@ -3853,7 +3853,7 @@
  {
   "id": 534094,
   "query": "wall clock ticking",
-  "file": "assets/sfx/wall-clock-ticking-534094.mp3",
+  "file": "assets/sfx/clock-tick-01-534094.mp3",
   "name": "clock-tick-01.flac",
   "duration": 0.47907,
   "user": "pbimal",
@@ -3870,7 +3870,7 @@
  {
   "id": 339069,
   "query": "wall clock ticking",
-  "file": "assets/sfx/wall-clock-ticking-339069.mp3",
+  "file": "assets/sfx/wall-clock-loop-339069.mp3",
   "name": "Wall clock [loop]",
   "duration": 3.96273,
   "user": "cabled_mess",
@@ -3895,7 +3895,7 @@
  {
   "id": 442773,
   "query": "big splash water",
-  "file": "assets/sfx/big-splash-water-442773.mp3",
+  "file": "assets/sfx/big-water-splash-442773.mp3",
   "name": "Big Water Splash",
   "duration": 2.17225,
   "user": "qubodup",
@@ -3915,7 +3915,7 @@
  {
   "id": 469608,
   "query": "big splash water",
-  "file": "assets/sfx/big-splash-water-469608.mp3",
+  "file": "assets/sfx/watersplash-469608.mp3",
   "name": "Watersplash",
   "duration": 2.00033,
   "user": "Sheyvan",
@@ -3931,7 +3931,7 @@
  {
   "id": 316744,
   "query": "big splash water",
-  "file": "assets/sfx/big-splash-water-316744.mp3",
+  "file": "assets/sfx/big-splash-316744.mp3",
   "name": "Big Splash.wav",
   "duration": 1.72642,
   "user": "Bird_man",
@@ -3956,7 +3956,7 @@
  {
   "id": 676380,
   "query": "big splash water",
-  "file": "assets/sfx/big-splash-water-676380.mp3",
+  "file": "assets/sfx/va-ng-nu-o-c-lo-676380.mp3",
   "name": "Văng Nước - Lớn Tiếng - Đơn Kênh",
   "duration": 2,
   "user": "SieuAmThanh",
@@ -3973,7 +3973,7 @@
  {
   "id": 67882,
   "query": "body splash water",
-  "file": "assets/sfx/body-splash-water-67882.mp3",
+  "file": "assets/sfx/dive-mixdown-67882.mp3",
   "name": "dive_mixdown.wav",
   "duration": 9.66429,
   "user": "gyzhor",
@@ -3991,7 +3991,7 @@
  {
   "id": 637823,
   "query": "body splash water",
-  "file": "assets/sfx/body-splash-water-637823.mp3",
+  "file": "assets/sfx/splash-body-dive-into-water-pool-637823.mp3",
   "name": "splash body dive into water pool.flac",
   "duration": 6.006,
   "user": "kyles",
@@ -4010,7 +4010,7 @@
  {
   "id": 482953,
   "query": "body splash water",
-  "file": "assets/sfx/body-splash-water-482953.mp3",
+  "file": "assets/sfx/splash-1-482953.mp3",
   "name": "splash_1.wav",
   "duration": 2.83252,
   "user": "genel",
@@ -4029,7 +4029,7 @@
  {
   "id": 585744,
   "query": "swimming",
-  "file": "assets/sfx/swimming-585744.mp3",
+  "file": "assets/sfx/foley-natural-water-jump-mono-585744.mp3",
   "name": "Foley_Natural_Water_Jump_Mono.wav",
   "duration": 14.4579,
   "user": "Nox_Sound",
@@ -4054,7 +4054,7 @@
  {
   "id": 530150,
   "query": "swimming",
-  "file": "assets/sfx/swimming-530150.mp3",
+  "file": "assets/sfx/pool-splash-2-530150.mp3",
   "name": "POOL SPLASH 2",
   "duration": 9.64533,
   "user": "tbsounddesigns",
@@ -4076,7 +4076,7 @@
  {
   "id": 445353,
   "query": "swimming",
-  "file": "assets/sfx/swimming-445353.mp3",
+  "file": "assets/sfx/vibrations-02-445353.mp3",
   "name": "Vibrations 02",
   "duration": 2,
   "user": "LilMati",
@@ -4101,7 +4101,7 @@
  {
   "id": 445244,
   "query": "swimming",
-  "file": "assets/sfx/swimming-445244.mp3",
+  "file": "assets/sfx/vibrations-01-445244.mp3",
   "name": "Vibrations 01",
   "duration": 2,
   "user": "LilMati",
@@ -4126,7 +4126,7 @@
  {
   "id": 169931,
   "query": "gasp surfacing water",
-  "file": "assets/sfx/gasp-surfacing-water-169931.mp3",
+  "file": "assets/sfx/gasp-inhale-169931.mp3",
   "name": "Gasp Inhale",
   "duration": 3.73841,
   "user": "u3190",
@@ -4148,7 +4148,7 @@
  {
   "id": 530167,
   "query": "water rushing flooding",
-  "file": "assets/sfx/water-rushing-flooding-530167.mp3",
+  "file": "assets/sfx/underwater-beneath-waterfall-or-rain-loopable-530167.mp3",
   "name": "Underwater Beneath Waterfall or Rain (Loopable).wav",
   "duration": 16.1146,
   "user": "Osiruswaltz",
@@ -4173,7 +4173,7 @@
  {
   "id": 661211,
   "query": "water rushing flooding",
-  "file": "assets/sfx/water-rushing-flooding-661211.mp3",
+  "file": "assets/sfx/the-aberfan-nightmare-661211.mp3",
   "name": "THE ABERFAN NIGHTMARE.wav",
   "duration": 29.9369,
   "user": "beautifuldaymonster1968",
@@ -4198,7 +4198,7 @@
  {
   "id": 530168,
   "query": "water rushing flooding",
-  "file": "assets/sfx/water-rushing-flooding-530168.mp3",
+  "file": "assets/sfx/rapidly-flowing-water-loopable-530168.mp3",
   "name": "Rapidly Flowing Water (loopable).wav",
   "duration": 16.1146,
   "user": "Osiruswaltz",
@@ -4268,7 +4268,7 @@
  {
   "id": 673463,
   "query": "underwater ambience",
-  "file": "assets/sfx/underwater-ambience-673463.mp3",
+  "file": "assets/sfx/whale-sound-made-out-of-door-673463.mp3",
   "name": "Whale Sound made out of door creaking",
   "duration": 40.3575,
   "user": "McDrok_the_RhythmDoc",
@@ -4293,7 +4293,7 @@
  {
   "id": 482116,
   "query": "underwater ambience",
-  "file": "assets/sfx/underwater-ambience-482116.mp3",
+  "file": "assets/sfx/ambiance-underwater-stereo-482116.mp3",
   "name": "Ambiance_Underwater_Stereo.wav",
   "duration": 45,
   "user": "Nox_Sound",
@@ -4314,7 +4314,7 @@
  {
   "id": 539823,
   "query": "underwater bubbles",
-  "file": "assets/sfx/underwater-bubbles-539823.mp3",
+  "file": "assets/sfx/bubbles-001-539823.mp3",
   "name": "Bubbles 001.wav",
   "duration": 4.80004,
   "user": "ristooooo1",
@@ -4336,7 +4336,7 @@
  {
   "id": 539819,
   "query": "underwater bubbles",
-  "file": "assets/sfx/underwater-bubbles-539819.mp3",
+  "file": "assets/sfx/bubbles-004-539819.mp3",
   "name": "Bubbles 004.wav",
   "duration": 3.33917,
   "user": "ristooooo1",
@@ -4358,7 +4358,7 @@
  {
   "id": 539822,
   "query": "underwater bubbles",
-  "file": "assets/sfx/underwater-bubbles-539822.mp3",
+  "file": "assets/sfx/bubbles-002-539822.mp3",
   "name": "Bubbles 002.wav",
   "duration": 6.48154,
   "user": "ristooooo1",
@@ -4380,7 +4380,7 @@
  {
   "id": 539820,
   "query": "underwater bubbles",
-  "file": "assets/sfx/underwater-bubbles-539820.mp3",
+  "file": "assets/sfx/bubbles-003-539820.mp3",
   "name": "Bubbles 003.wav",
   "duration": 7.67992,
   "user": "ristooooo1",
@@ -4402,7 +4402,7 @@
  {
   "id": 448460,
   "query": "muffled underwater",
-  "file": "assets/sfx/muffled-underwater-448460.mp3",
+  "file": "assets/sfx/underwater-white-noise-448460.mp3",
   "name": "Underwater White Noise.wav",
   "duration": 7.44179,
   "user": "psiboy123",
@@ -4424,7 +4424,7 @@
  {
   "id": 159402,
   "query": "muffled underwater",
-  "file": "assets/sfx/muffled-underwater-159402.mp3",
+  "file": "assets/sfx/overheadexplosion-159402.mp3",
   "name": "OverheadExplosion.wav",
   "duration": 2.31075,
   "user": "noirenex",
@@ -4446,7 +4446,7 @@
  {
   "id": 575314,
   "query": "muffled underwater",
-  "file": "assets/sfx/muffled-underwater-575314.mp3",
+  "file": "assets/sfx/underwater-roar-575314.mp3",
   "name": "underwater roar.wav",
   "duration": 10.0128,
   "user": "taure",
@@ -4469,7 +4469,7 @@
  {
   "id": 734642,
   "query": "river night ambience",
-  "file": "assets/sfx/river-night-ambience-734642.mp3",
+  "file": "assets/sfx/night-crickets-734642.mp3",
   "name": "Night crickets",
   "duration": 33.6071,
   "user": "Vrymaa",
@@ -4494,7 +4494,7 @@
  {
   "id": 212146,
   "query": "river night ambience",
-  "file": "assets/sfx/river-night-ambience-212146.mp3",
+  "file": "assets/sfx/manhattanwide01-212146.mp3",
   "name": "120307_ManhattanWide01.wav",
   "duration": 27.32,
   "user": "blaukreuz",
@@ -4519,7 +4519,7 @@
  {
   "id": 212145,
   "query": "river night ambience",
-  "file": "assets/sfx/river-night-ambience-212145.mp3",
+  "file": "assets/sfx/manhattanwide02-212145.mp3",
   "name": "120307_ManhattanWide02.wav",
   "duration": 38.36,
   "user": "blaukreuz",
@@ -4544,7 +4544,7 @@
  {
   "id": 212143,
   "query": "water lapping",
-  "file": "assets/sfx/water-lapping-212143.mp3",
+  "file": "assets/sfx/splash-by-blaukreuz-212143.mp3",
   "name": "SPLASH (by blaukreuz)",
   "duration": 2,
   "user": "qubodup",
@@ -4565,7 +4565,7 @@
  {
   "id": 528067,
   "query": "water lapping",
-  "file": "assets/sfx/water-lapping-528067.mp3",
+  "file": "assets/sfx/water-lapping-on-lake-pukaki-south-528067.mp3",
   "name": "Water lapping on lake Pukaki,South Island,New Zealand.mp3",
   "duration": 22.6046,
   "user": "laughatlantic",
@@ -4581,7 +4581,7 @@
  {
   "id": 376796,
   "query": "water lapping",
-  "file": "assets/sfx/water-lapping-376796.mp3",
+  "file": "assets/sfx/gentle-waves-quiet-beach-2-376796.mp3",
   "name": "Gentle Waves - Quiet Beach 2",
   "duration": 27.3715,
   "user": "amholma",
@@ -4606,7 +4606,7 @@
  {
   "id": 761486,
   "query": "city night distant traffic",
-  "file": "assets/sfx/city-night-distant-traffic-761486.mp3",
+  "file": "assets/sfx/background-room-tone-with-muffled-music-761486.mp3",
   "name": "Background room tone with muffled music and bass",
   "duration": 48.9269,
   "user": "Artem_Zaitsev",
@@ -4631,7 +4631,7 @@
  {
   "id": 513527,
   "query": "city night distant traffic",
-  "file": "assets/sfx/city-night-distant-traffic-513527.mp3",
+  "file": "assets/sfx/truck-backing-up-04-14-2020-513527.mp3",
   "name": "TRUCK_BACKING_UP_04_14_2020_010.wav",
   "duration": 22.656,
   "user": "G_M_D_THREE",
@@ -4656,7 +4656,7 @@
  {
   "id": 513530,
   "query": "city night distant traffic",
-  "file": "assets/sfx/city-night-distant-traffic-513530.mp3",
+  "file": "assets/sfx/truck-ramp-04-14-2020-011-513530.mp3",
   "name": "TRUCK_RAMP_04_14_2020_011.wav",
   "duration": 29.952,
   "user": "G_M_D_THREE",
@@ -4681,7 +4681,7 @@
  {
   "id": 242815,
   "query": "car door open",
-  "file": "assets/sfx/car-door-open-242815.mp3",
+  "file": "assets/sfx/car-door-opening-and-closing-002-242815.mp3",
   "name": "car door opening and closing 002.WAV",
   "duration": 5.34846,
   "user": "noellewis700",
@@ -4704,7 +4704,7 @@
  {
   "id": 629322,
   "query": "car door open",
-  "file": "assets/sfx/car-door-open-629322.mp3",
+  "file": "assets/sfx/car-door-open-from-inside-with-629322.mp3",
   "name": "car door open from inside with bell.wav",
   "duration": 5.31367,
   "user": "greatsoundstube",
@@ -4726,7 +4726,7 @@
  {
   "id": 123020,
   "query": "car door open",
-  "file": "assets/sfx/car-door-open-123020.mp3",
+  "file": "assets/sfx/cardooropen-2-123020.mp3",
   "name": "cardooropen_2.wav",
   "duration": 1.33324,
   "user": "j1987",
@@ -4771,7 +4771,7 @@
  {
   "id": 50698,
   "query": "car door handle",
-  "file": "assets/sfx/car-door-handle-50698.mp3",
+  "file": "assets/sfx/car-door-porter-closing-muffled-50698.mp3",
   "name": "Car Door Porter Closing Muffled.wav",
   "duration": 0.884195,
   "user": "RutgerMuller",
@@ -4796,7 +4796,7 @@
  {
   "id": 322922,
   "query": "car door handle",
-  "file": "assets/sfx/car-door-handle-322922.mp3",
+  "file": "assets/sfx/opening-car-hatchback-door-inside-garage-322922.mp3",
   "name": "Opening car hatchback door inside garage (2003 Subaru Forester)",
   "duration": 6.05935,
   "user": "jedspear",
@@ -4821,7 +4821,7 @@
  {
   "id": 86230,
   "query": "car door creak",
-  "file": "assets/sfx/car-door-creak-86230.mp3",
+  "file": "assets/sfx/car-door-shut-creak-plymouthacclaim-bulky-86230.mp3",
   "name": "Car_Door-Shut_Creak_PlymouthAcclaim_Bulky.aif",
   "duration": 2.06217,
   "user": "nmscher",
@@ -4841,7 +4841,7 @@
  {
   "id": 508279,
   "query": "car door creak",
-  "file": "assets/sfx/car-door-creak-508279.mp3",
+  "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508279.mp3",
   "name": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav",
   "duration": 2.64485,
   "user": "dilsun",
@@ -4858,7 +4858,7 @@
  {
   "id": 214872,
   "query": "car door creak",
-  "file": "assets/sfx/car-door-creak-214872.mp3",
+  "file": "assets/sfx/the-big-squeak-2-the-door-214872.mp3",
   "name": "The Big Squeak (2) The Door/open",
   "duration": 4.25499,
   "user": "Fantozzi",
@@ -4881,7 +4881,7 @@
  {
   "id": 384406,
   "query": "seatbelt unbuckle",
-  "file": "assets/sfx/seatbelt-unbuckle-384406.mp3",
+  "file": "assets/sfx/seat-belt-unbuckle-buckling-384406.mp3",
   "name": "Seat belt unbuckle & buckling",
   "duration": 7.47698,
   "user": "Caitlin_100",
@@ -4902,7 +4902,7 @@
  {
   "id": 369057,
   "query": "power window",
-  "file": "assets/sfx/power-window-369057.mp3",
+  "file": "assets/sfx/car-window-open-369057.mp3",
   "name": "car_window_open.wav",
   "duration": 3.98503,
   "user": "AndrewAlexander",
@@ -4918,7 +4918,7 @@
  {
   "id": 127909,
   "query": "power window",
-  "file": "assets/sfx/power-window-127909.mp3",
+  "file": "assets/sfx/hero-of-the-winds-power-scale-127909.mp3",
   "name": "-Hero_of_the_Winds-_Power Scale.wav",
   "duration": 10,
   "user": "-Hero_of_the_Winds-",
@@ -4935,7 +4935,7 @@
  {
   "id": 369060,
   "query": "power window",
-  "file": "assets/sfx/power-window-369060.mp3",
+  "file": "assets/sfx/car-window-close-369060.mp3",
   "name": "car_window_close.wav",
   "duration": 4.31218,
   "user": "AndrewAlexander",
@@ -4951,7 +4951,7 @@
  {
   "id": 50899,
   "query": "car window electric motor",
-  "file": "assets/sfx/car-window-electric-motor-50899.mp3",
+  "file": "assets/sfx/car-keys-electrical-window-opening-switches-50899.mp3",
   "name": "Car Keys Electrical Window Opening Switches.wav",
   "duration": 3.6,
   "user": "RutgerMuller",
@@ -4976,7 +4976,7 @@
  {
   "id": 818301,
   "query": "car window electric motor",
-  "file": "assets/sfx/car-window-electric-motor-818301.mp3",
+  "file": "assets/sfx/car-windows-down-up-818301.mp3",
   "name": "Car Windows Down, Up",
   "duration": 10.5624,
   "user": "microman502",
@@ -4996,7 +4996,7 @@
  {
   "id": 104026,
   "query": "car tire screech",
-  "file": "assets/sfx/car-tire-screech-104026.mp3",
+  "file": "assets/sfx/tires-squeaking-104026.mp3",
   "name": "Tires Squeaking.aif",
   "duration": 2,
   "user": "RutgerMuller",
@@ -5021,7 +5021,7 @@
  {
   "id": 76804,
   "query": "car tire screech",
-  "file": "assets/sfx/car-tire-screech-76804.mp3",
+  "file": "assets/sfx/ae0090-volvo-740-gle-handbrake-turn-76804.mp3",
   "name": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
   "duration": 10.3662,
   "user": "audible-edge",
@@ -5046,7 +5046,7 @@
  {
   "id": 71741,
   "query": "car tire screech",
-  "file": "assets/sfx/car-tire-screech-71741.mp3",
+  "file": "assets/sfx/nissan-maxima-handbrake-turn-04-25-71741.mp3",
   "name": "Nissan Maxima handbrake turn (04-25-2009).wav",
   "duration": 10.3653,
   "user": "audible-edge",
@@ -5067,7 +5067,7 @@
  {
   "id": 726486,
   "query": "car impact metal crunch",
-  "file": "assets/sfx/car-impact-metal-crunch-726486.mp3",
+  "file": "assets/sfx/impact-on-metal-726486.mp3",
   "name": "Impact on metal",
   "duration": 2.159,
   "user": "JoMungus",
@@ -5091,7 +5091,7 @@
  {
   "id": 874341,
   "query": "car impact metal crunch",
-  "file": "assets/sfx/car-impact-metal-crunch-874341.mp3",
+  "file": "assets/sfx/making-fun-of-gen-ai-coding-874341.mp3",
   "name": "Making Fun of Gen AI Coding Sound Effects",
   "duration": 9,
   "user": "qubodup",
@@ -5115,7 +5115,7 @@
  {
   "id": 369054,
   "query": "car engine idle stop",
-  "file": "assets/sfx/car-engine-idle-stop-369054.mp3",
+  "file": "assets/sfx/car-idle-ext-loop-369054.mp3",
   "name": "car_idle_ext_loop.wav",
   "duration": 4.34404,
   "user": "AndrewAlexander",
@@ -5133,7 +5133,7 @@
  {
   "id": 839043,
   "query": "car engine idle stop",
-  "file": "assets/sfx/car-engine-idle-stop-839043.mp3",
+  "file": "assets/sfx/car-idle-engineoff-windy-839043.mp3",
   "name": "car_idle_engineoff_windy",
   "duration": 5.95871,
   "user": "Jupo_22",
@@ -5149,7 +5149,7 @@
  {
   "id": 457425,
   "query": "car horn",
-  "file": "assets/sfx/car-horn-457425.mp3",
+  "file": "assets/sfx/boedie-alfa-romeo-mito-honking-car-457425.mp3",
   "name": "boedie_alfa_romeo_MiTo_honking_car_horn.wav",
   "duration": 6.79184,
   "user": "boedie",
@@ -5167,7 +5167,7 @@
  {
   "id": 569613,
   "query": "car horn",
-  "file": "assets/sfx/car-horn-569613.mp3",
+  "file": "assets/sfx/car-horn-irritated-driver-stuck-in-569613.mp3",
   "name": "Car Horn_Irritated driver stuck in traffic.wav",
   "duration": 8.71596,
   "user": "wanaki",
@@ -5189,7 +5189,7 @@
  {
   "id": 436587,
   "query": "car horn",
-  "file": "assets/sfx/car-horn-436587.mp3",
+  "file": "assets/sfx/jm-transport-ext-horn-01c-car-436587.mp3",
   "name": "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav",
   "duration": 7.02744,
   "user": "Julien_Matthey",
@@ -5208,7 +5208,7 @@
  {
   "id": 212698,
   "query": "glass crack",
-  "file": "assets/sfx/glass-crack-212698.mp3",
+  "file": "assets/sfx/breaking-a-glass-bottle-212698.mp3",
   "name": "Breaking a glass bottle",
   "duration": 2.304,
   "user": "dasebr",
@@ -5228,7 +5228,7 @@
  {
   "id": 418194,
   "query": "glass crack",
-  "file": "assets/sfx/glass-crack-418194.mp3",
+  "file": "assets/sfx/hard-glass-impact-418194.mp3",
   "name": "Hard Glass Impact",
   "duration": 0.65225,
   "user": "deleted_user_3656686",
@@ -5246,7 +5246,7 @@
  {
   "id": 329744,
   "query": "glass crack",
-  "file": "assets/sfx/glass-crack-329744.mp3",
+  "file": "assets/sfx/ice-break-329744.mp3",
   "name": "Ice break",
   "duration": 11.4344,
   "user": "humanoide9000",
@@ -5271,7 +5271,7 @@
  {
   "id": 523230,
   "query": "windshield crack",
-  "file": "assets/sfx/windshield-crack-523230.mp3",
+  "file": "assets/sfx/hard-swing-1-523230.mp3",
   "name": "Hard Swing 1",
   "duration": 0.92275,
   "user": "magnuswaker",
@@ -5294,7 +5294,7 @@
  {
   "id": 806423,
   "query": "windshield crack",
-  "file": "assets/sfx/windshield-crack-806423.mp3",
+  "file": "assets/sfx/car-windshield-crack-806423.mp3",
   "name": "Car windshield crack",
   "duration": 2.49481,
   "user": "Sanderboah",
@@ -5311,7 +5311,7 @@
  {
   "id": 652438,
   "query": "windshield crack",
-  "file": "assets/sfx/windshield-crack-652438.mp3",
+  "file": "assets/sfx/body-cracking-on-wind-sheild-652438.mp3",
   "name": "Body Cracking On Wind Sheild-.mp3",
   "duration": 1.04498,
   "user": "1Josh173",
@@ -5328,7 +5328,7 @@
  {
   "id": 784151,
   "query": "glass hammer hit",
-  "file": "assets/sfx/glass-hammer-hit-784151.mp3",
+  "file": "assets/sfx/glass-break-hammer-784151.mp3",
   "name": "Glass break hammer",
   "duration": 1.25,
   "user": "loganzsound",
@@ -5350,7 +5350,7 @@
  {
   "id": 862565,
   "query": "glass hammer hit",
-  "file": "assets/sfx/glass-hammer-hit-862565.mp3",
+  "file": "assets/sfx/phonk-car-crash-impact-1-862565.mp3",
   "name": "Phonk Car Crash Impact 1",
   "duration": 5.25893,
   "user": "CAT-FOX_ALEX",
@@ -5370,7 +5370,7 @@
  {
   "id": 540450,
   "query": "glass hammer hit",
-  "file": "assets/sfx/glass-hammer-hit-540450.mp3",
+  "file": "assets/sfx/breaking-glass-1-540450.mp3",
   "name": "Breaking Glass 1",
   "duration": 1.34676,
   "user": "Za-Games",
@@ -5395,7 +5395,7 @@
  {
   "id": 172407,
   "query": "metal creak stress",
-  "file": "assets/sfx/metal-creak-stress-172407.mp3",
+  "file": "assets/sfx/creaking-metal-with-metallic-reverb-172407.mp3",
   "name": "Creaking Metal - With Metallic Reverb",
   "duration": 5.73247,
   "user": "EagleStealthTeam",
@@ -5416,7 +5416,7 @@
  {
   "id": 508281,
   "query": "metal creak stress",
-  "file": "assets/sfx/metal-creak-stress-508281.mp3",
+  "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508281.mp3",
   "name": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav",
   "duration": 3.60042,
   "user": "dilsun",
@@ -5436,7 +5436,7 @@
  {
   "id": 556714,
   "query": "metal groan",
-  "file": "assets/sfx/metal-groan-556714.mp3",
+  "file": "assets/sfx/bending-metal-556714.mp3",
   "name": "Bending Metal",
   "duration": 5.85073,
   "user": "NachtmahrTV",
@@ -5460,7 +5460,7 @@
  {
   "id": 496836,
   "query": "metal groan",
-  "file": "assets/sfx/metal-groan-496836.mp3",
+  "file": "assets/sfx/metallic-groan-496836.mp3",
   "name": "Metallic Groan",
   "duration": 9.36338,
   "user": "hinchinbrook",
@@ -5485,7 +5485,7 @@
  {
   "id": 483163,
   "query": "metal groan",
-  "file": "assets/sfx/metal-groan-483163.mp3",
+  "file": "assets/sfx/gate-creak-483163.mp3",
   "name": "Gate Creak.mp3",
   "duration": 6.62498,
   "user": "recklessgoomba",
@@ -5509,7 +5509,7 @@
  {
   "id": 125384,
   "query": "phone unlock",
-  "file": "assets/sfx/phone-unlock-125384.mp3",
+  "file": "assets/sfx/iphone-125384.mp3",
   "name": "Iphone.wav",
   "duration": 10.0534,
   "user": "thegoose09",
@@ -5527,7 +5527,7 @@
  {
   "id": 432313,
   "query": "phone dial tone",
-  "file": "assets/sfx/phone-dial-tone-432313.mp3",
+  "file": "assets/sfx/dialing-numbers-432313.mp3",
   "name": "dialing numbers.wav",
   "duration": 3.74423,
   "user": "1tmsounds",
@@ -5549,7 +5549,7 @@
  {
   "id": 475550,
   "query": "phone dial tone",
-  "file": "assets/sfx/phone-dial-tone-475550.mp3",
+  "file": "assets/sfx/ring-back-tone-475550.mp3",
   "name": "Ring Back Tone",
   "duration": 8.02083,
   "user": "NuclearTape",
@@ -5568,7 +5568,7 @@
  {
   "id": 583554,
   "query": "phone tap screen",
-  "file": "assets/sfx/phone-tap-screen-583554.mp3",
+  "file": "assets/sfx/notification-sound-583554.mp3",
   "name": "Notification Sound",
   "duration": 0.415146,
   "user": "thehorriblejoke",
@@ -5590,7 +5590,7 @@
  {
   "id": 332713,
   "query": "phone tap screen",
-  "file": "assets/sfx/phone-tap-screen-332713.mp3",
+  "file": "assets/sfx/tap-332713.mp3",
   "name": "Tap.flac",
   "duration": 0.105941,
   "user": "vacuumfan7072",
@@ -5607,7 +5607,7 @@
  {
   "id": 844097,
   "query": "breathing panic",
-  "file": "assets/sfx/breathing-panic-844097.mp3",
+  "file": "assets/sfx/heavy-breathing-female-844097.mp3",
   "name": "heavy_breathing_female",
   "duration": 7,
   "user": "perspektywa_tn",
@@ -5629,7 +5629,7 @@
  {
   "id": 447460,
   "query": "gasp",
-  "file": "assets/sfx/gasp-447460.mp3",
+  "file": "assets/sfx/yawning-sound-by-a-man-447460.mp3",
   "name": "yawning sound by a man",
   "duration": 6.93333,
   "user": "florianreichelt",
@@ -5654,7 +5654,7 @@
  {
   "id": 541993,
   "query": "gasp",
-  "file": "assets/sfx/gasp-541993.mp3",
+  "file": "assets/sfx/gasp-ui-pop-1-541993.mp3",
   "name": "GASP_UI_Pop_1.wav",
   "duration": 1.05883,
   "user": "Rob_Marion",
@@ -5670,7 +5670,7 @@
  {
   "id": 542042,
   "query": "gasp",
-  "file": "assets/sfx/gasp-542042.mp3",
+  "file": "assets/sfx/gasp-ui-alert-2-542042.mp3",
   "name": "GASP_UI_Alert_2.wav",
   "duration": 1.05883,
   "user": "Rob_Marion",
@@ -5686,7 +5686,7 @@
  {
   "id": 531510,
   "query": "soft click ui",
-  "file": "assets/sfx/soft-click-ui-531510.mp3",
+  "file": "assets/sfx/correct-blips-531510.mp3",
   "name": "Correct Blips",
   "duration": 4.18325,
   "user": "CogFireStudios",
@@ -5711,7 +5711,7 @@
  {
   "id": 531512,
   "query": "soft click ui",
-  "file": "assets/sfx/soft-click-ui-531512.mp3",
+  "file": "assets/sfx/positive-blip-effect-531512.mp3",
   "name": "Positive Blip Effect",
   "duration": 3.00465,
   "user": "CogFireStudios",
@@ -5736,7 +5736,7 @@
  {
   "id": 528561,
   "query": "soft click ui",
-  "file": "assets/sfx/soft-click-ui-528561.mp3",
+  "file": "assets/sfx/soft-ui-button-click-528561.mp3",
   "name": "Soft UI Button Click",
   "duration": 0.238413,
   "user": "Jummit",
@@ -5761,7 +5761,7 @@
  {
   "id": 171697,
   "query": "subtle tick",
-  "file": "assets/sfx/subtle-tick-171697.mp3",
+  "file": "assets/sfx/menu-selection-click-171697.mp3",
   "name": "Menu Selection Click",
   "duration": 0.227687,
   "user": "NenadSimic",
@@ -5786,7 +5786,7 @@
  {
   "id": 268108,
   "query": "subtle tick",
-  "file": "assets/sfx/subtle-tick-268108.mp3",
+  "file": "assets/sfx/button-tick-268108.mp3",
   "name": "Button Tick",
   "duration": 0.218753,
   "user": "NenadSimic",
@@ -5811,7 +5811,7 @@
  {
   "id": 721514,
   "query": "subtle tick",
-  "file": "assets/sfx/subtle-tick-721514.mp3",
+  "file": "assets/sfx/points-tick2-721514.mp3",
   "name": "Points_Tick2",
   "duration": 0.5,
   "user": "BaggoNotes",
@@ -5836,7 +5836,7 @@
  {
   "id": 511699,
   "query": "paper flip card",
-  "file": "assets/sfx/paper-flip-card-511699.mp3",
+  "file": "assets/sfx/document-folder-open-close-2-511699.mp3",
   "name": "document folder open-close #2.wav",
   "duration": 9.59433,
   "user": "Timbre",
@@ -5861,7 +5861,7 @@
  {
   "id": 651514,
   "query": "paper flip card",
-  "file": "assets/sfx/paper-flip-card-651514.mp3",
+  "file": "assets/sfx/paper-651514.mp3",
   "name": "paper",
   "duration": 0.509342,
   "user": "1bob",
@@ -5880,7 +5880,7 @@
  {
   "id": 511639,
   "query": "paper flip card",
-  "file": "assets/sfx/paper-flip-card-511639.mp3",
+  "file": "assets/sfx/document-folder-open-close-511639.mp3",
   "name": "document folder open-close.flac",
   "duration": 6.89263,
   "user": "Timbre",
@@ -5905,7 +5905,7 @@
  {
   "id": 701104,
   "query": "whoosh soft",
-  "file": "assets/sfx/whoosh-soft-701104.mp3",
+  "file": "assets/sfx/whoosh-stereo-light-transition-701104.mp3",
   "name": "Whoosh stereo light (transition)",
   "duration": 2.31663,
   "user": "xkeril",
@@ -5929,7 +5929,7 @@
  {
   "id": 521044,
   "query": "whoosh soft",
-  "file": "assets/sfx/whoosh-soft-521044.mp3",
+  "file": "assets/sfx/whoosh-simple-er-sfx-1-521044.mp3",
   "name": "Whoosh_Simple_ER_SFX_1.wav",
   "duration": 7.06633,
   "user": "Alex_hears_things",
@@ -5951,7 +5951,7 @@
  {
   "id": 422495,
   "query": "swish swoosh",
-  "file": "assets/sfx/swish-swoosh-422495.mp3",
+  "file": "assets/sfx/swinging-staff-whoosh-low-03-422495.mp3",
   "name": "Swinging staff whoosh (low) 03.wav",
   "duration": 0.292993,
   "user": "Nightflame",
@@ -5976,7 +5976,7 @@
  {
   "id": 321489,
   "query": "swish swoosh",
-  "file": "assets/sfx/swish-swoosh-321489.mp3",
+  "file": "assets/sfx/water-swish-321489.mp3",
   "name": "Water Swish",
   "duration": 0.875,
   "user": "dslrguide",
@@ -5997,7 +5997,7 @@
  {
   "id": 393811,
   "query": "swish swoosh",
-  "file": "assets/sfx/swish-swoosh-393811.mp3",
+  "file": "assets/sfx/swish-single-4-393811.mp3",
   "name": "Swish Single 4",
   "duration": 0.210045,
   "user": "deleted_user_6479820",
@@ -6013,7 +6013,7 @@
  {
   "id": 221083,
   "query": "tape whoosh",
-  "file": "assets/sfx/tape-whoosh-221083.mp3",
+  "file": "assets/sfx/alexthegr81-punchy-snare-evolution-2-221083.mp3",
   "name": "Alexthegr81_Punchy Snare_Evolution_2.wav",
   "duration": 0.811202,
   "user": "alexthegr81",
@@ -6038,7 +6038,7 @@
  {
   "id": 463756,
   "query": "tape whoosh",
-  "file": "assets/sfx/tape-whoosh-463756.mp3",
+  "file": "assets/sfx/v40-001-463756.mp3",
   "name": "V40 001.wav",
   "duration": 1.13342,
   "user": "hz37",
@@ -6062,7 +6062,7 @@
  {
   "id": 238290,
   "query": "light switch click",
-  "file": "assets/sfx/light-switch-click-238290.mp3",
+  "file": "assets/sfx/light-switch-238290.mp3",
   "name": "Light Switch",
   "duration": 0.205896,
   "user": "LoafDV",
@@ -6081,7 +6081,7 @@
  {
   "id": 326465,
   "query": "light switch click",
-  "file": "assets/sfx/light-switch-click-326465.mp3",
+  "file": "assets/sfx/switch-owi-326465.mp3",
   "name": "Switch OWI.wav",
   "duration": 5,
   "user": "miekyj",
@@ -6102,7 +6102,7 @@
  {
   "id": 557509,
   "query": "light switch click",
-  "file": "assets/sfx/light-switch-click-557509.mp3",
+  "file": "assets/sfx/foley-object-flashlight-small-singlebutton-mono-557509.mp3",
   "name": "Foley_Object_Flashlight_Small_SingleButton_Mono.wav",
   "duration": 0.600521,
   "user": "Nox_Sound",
@@ -6127,7 +6127,7 @@
  {
   "id": 759503,
   "query": "clock ticking",
-  "file": "assets/sfx/clock-ticking-759503.mp3",
+  "file": "assets/sfx/tick-tock-echoing-with-quarter-ticks-759503.mp3",
   "name": "Tick Tock Echoing with Quarter Ticks",
   "duration": 11.7084,
   "user": "GammaGool",
@@ -6148,7 +6148,7 @@
  {
   "id": 132340,
   "query": "clock ticking",
-  "file": "assets/sfx/clock-ticking-132340.mp3",
+  "file": "assets/sfx/old-alarm-clock-ticking-and-ringing-132340.mp3",
   "name": "Old alarm clock (ticking and ringing)",
   "duration": 16.4862,
   "user": "PlayPauseAndRewind",
@@ -6168,7 +6168,7 @@
  {
   "id": 149966,
   "query": "low impact boom",
-  "file": "assets/sfx/low-impact-boom-149966.mp3",
+  "file": "assets/sfx/muffled-distant-explosion-149966.mp3",
   "name": "Muffled Distant Explosion",
   "duration": 5.14286,
   "user": "NenadSimic",
@@ -6193,7 +6193,7 @@
  {
   "id": 348243,
   "query": "low impact boom",
-  "file": "assets/sfx/low-impact-boom-348243.mp3",
+  "file": "assets/sfx/punch-boxing-02-348243.mp3",
   "name": "PUNCH-BOXING-02.wav",
   "duration": 1.28033,
   "user": "newagesoup",
@@ -6218,7 +6218,7 @@
  {
   "id": 397596,
   "query": "low impact boom",
-  "file": "assets/sfx/low-impact-boom-397596.mp3",
+  "file": "assets/sfx/heavy-impacts-397596.mp3",
   "name": "Heavy Impacts",
   "duration": 10.99,
   "user": "Nightflame",
@@ -6241,7 +6241,7 @@
  {
   "id": 494615,
   "query": "backpack drop ground",
-  "file": "assets/sfx/backpack-drop-ground-494615.mp3",
+  "file": "assets/sfx/bag-drops-494615.mp3",
   "name": "Bag Drops.aif",
   "duration": 6.69868,
   "user": "Anakronizm",
@@ -6257,7 +6257,7 @@
  {
   "id": 536234,
   "query": "backpack zipper",
-  "file": "assets/sfx/backpack-zipper-536234.mp3",
+  "file": "assets/sfx/zipper-regular-pull-01-536234.mp3",
   "name": "Zipper Regular Pull 01",
   "duration": 0.553537,
   "user": "Rudmer_Rotteveel",
@@ -6282,7 +6282,7 @@
  {
   "id": 519477,
   "query": "backpack zipper",
-  "file": "assets/sfx/backpack-zipper-519477.mp3",
+  "file": "assets/sfx/foley-bag-backpack-zipper-mono-519477.mp3",
   "name": "Foley_Bag_Backpack_Zipper_Mono.wav",
   "duration": 5.5,
   "user": "Nox_Sound",
@@ -6307,7 +6307,7 @@
  {
   "id": 469296,
   "query": "backpack zipper",
-  "file": "assets/sfx/backpack-zipper-469296.mp3",
+  "file": "assets/sfx/zippering-a-backpack-469296.mp3",
   "name": "zippering a backpack.WAV",
   "duration": 6.93733,
   "user": "julietclarke",
@@ -6323,7 +6323,7 @@
  {
   "id": 867127,
   "query": "rustling dry leaves hands",
-  "file": "assets/sfx/rustling-dry-leaves-hands-867127.mp3",
+  "file": "assets/sfx/revolver-hojas-otonales-shuffling-autumn-leaves-867127.mp3",
   "name": "Revolver Hojas Otonales - Shuffling Autumn Leaves",
   "duration": 1.95879,
   "user": "Diim_1",
@@ -6345,7 +6345,7 @@
  {
   "id": 658410,
   "query": "rain jacket movement",
-  "file": "assets/sfx/rain-jacket-movement-658410.mp3",
+  "file": "assets/sfx/nylon-jacket-or-raincoat-658410.mp3",
   "name": "Nylon Jacket or Raincoat",
   "duration": 10.7796,
   "user": "IENBA",
@@ -6370,7 +6370,7 @@
  {
   "id": 245393,
   "query": "katydids night",
-  "file": "assets/sfx/katydids-night-245393.mp3",
+  "file": "assets/sfx/summernighthawkandinsects19august2014-245393.mp3",
   "name": "SummerNighthawkandInsects19August2014.wav",
   "duration": 53.4792,
   "user": "kvgarlic",
@@ -6395,7 +6395,7 @@
  {
   "id": 222640,
   "query": "katydids night",
-  "file": "assets/sfx/katydids-night-222640.mp3",
+  "file": "assets/sfx/bugs-at-night-kauai-222640.mp3",
   "name": "Bugs at night Kauai.wav",
   "duration": 14.3826,
   "user": "tec_studio",
@@ -6418,7 +6418,7 @@
  {
   "id": 829810,
   "query": "katydids night",
-  "file": "assets/sfx/katydids-night-829810.mp3",
+  "file": "assets/sfx/crickets-katydids-cicadas-insect-sound-at-829810.mp3",
   "name": "crickets katydids cicadas insect sound at night",
   "duration": 5.2,
   "user": "Attia.phonatics",
@@ -6443,7 +6443,7 @@
  {
   "id": 387092,
   "query": "night insects forest",
-  "file": "assets/sfx/night-insects-forest-387092.mp3",
+  "file": "assets/sfx/birds-chirping-at-night-387092.mp3",
   "name": "Birds Chirping at Night",
   "duration": 38.0745,
   "user": "ChristianArns",
@@ -6468,7 +6468,7 @@
  {
   "id": 587787,
   "query": "night insects forest",
-  "file": "assets/sfx/night-insects-forest-587787.mp3",
+  "file": "assets/sfx/north-georgia-forest-ambience-at-night-587787.mp3",
   "name": "North Georgia Forest Ambience at Night",
   "duration": 33.1773,
   "user": "sillygrizzlies",
@@ -6491,7 +6491,7 @@
  {
   "id": 268962,
   "query": "night insects forest",
-  "file": "assets/sfx/night-insects-forest-268962.mp3",
+  "file": "assets/sfx/cicada-insects-8-26-13-8-268962.mp3",
   "name": "Cicada Insects 8_26_13 8_06 PM.wav",
   "duration": 41.0746,
   "user": "harryScary",
@@ -6516,7 +6516,7 @@
  {
   "id": 784609,
   "query": "owl hoot distant",
-  "file": "assets/sfx/owl-hoot-distant-784609.mp3",
+  "file": "assets/sfx/birds-of-prey-barred-owl-hooting-784609.mp3",
   "name": "Birds of Prey - Barred Owl Hooting, Distant",
   "duration": 2.85605,
   "user": "TheKingOfGeeks360",
@@ -6536,7 +6536,7 @@
  {
   "id": 871240,
   "query": "owl hoot distant",
-  "file": "assets/sfx/owl-hoot-distant-871240.mp3",
+  "file": "assets/sfx/owl-4-871240.mp3",
   "name": "Owl-4",
   "duration": 5.10009,
   "user": "SyntaxSeed",
@@ -6556,7 +6556,7 @@
  {
   "id": 863463,
   "query": "owl hoot distant",
-  "file": "assets/sfx/owl-hoot-distant-863463.mp3",
+  "file": "assets/sfx/birds-of-prey-great-horned-owl-863463.mp3",
   "name": "Birds of Prey - Great Horned Owl Hooting; Distant, Reverberant",
   "duration": 1.52227,
   "user": "TheKingOfGeeks360",
@@ -6579,7 +6579,7 @@
  {
   "id": 188295,
   "query": "small waterfall",
-  "file": "assets/sfx/small-waterfall-188295.mp3",
+  "file": "assets/sfx/small-waterfall-at-the-mill-188295.mp3",
   "name": "Small Waterfall at the Mill",
   "duration": 28.9952,
   "user": "willstepp",
@@ -6596,7 +6596,7 @@
  {
   "id": 363119,
   "query": "small waterfall",
-  "file": "assets/sfx/small-waterfall-363119.mp3",
+  "file": "assets/sfx/water-pouring-onto-stone-363119.mp3",
   "name": "Water Pouring Onto Stone",
   "duration": 11.6492,
   "user": "TheWoodlandNomad",
@@ -6616,7 +6616,7 @@
  {
   "id": 548373,
   "query": "small waterfall",
-  "file": "assets/sfx/small-waterfall-548373.mp3",
+  "file": "assets/sfx/ambiance-stream-calm-loop-stereo-548373.mp3",
   "name": "Ambiance_Stream_Calm_Loop_Stereo.wav",
   "duration": 29.9281,
   "user": "Nox_Sound",
@@ -6641,7 +6641,7 @@
  {
   "id": 349067,
   "query": "creek stream close",
-  "file": "assets/sfx/creek-stream-close-349067.mp3",
+  "file": "assets/sfx/water-flowing-through-close-rapids-6-349067.mp3",
   "name": "Water Flowing Through Close Rapids 6",
   "duration": 23.0639,
   "user": "Yoyodaman234",
@@ -6666,7 +6666,7 @@
  {
   "id": 349068,
   "query": "creek stream close",
-  "file": "assets/sfx/creek-stream-close-349068.mp3",
+  "file": "assets/sfx/water-flowing-through-close-rapids-5-349068.mp3",
   "name": "Water Flowing Through Close Rapids 5",
   "duration": 27.2537,
   "user": "Yoyodaman234",
@@ -6691,7 +6691,7 @@
  {
   "id": 349063,
   "query": "creek stream close",
-  "file": "assets/sfx/creek-stream-close-349063.mp3",
+  "file": "assets/sfx/water-flowing-through-close-rapids-4-349063.mp3",
   "name": "Water Flowing Through Close Rapids 4",
   "duration": 22.6987,
   "user": "Yoyodaman234",
@@ -6716,7 +6716,7 @@
  {
   "id": 476836,
   "query": "phone vibrate",
-  "file": "assets/sfx/phone-vibrate-476836.mp3",
+  "file": "assets/sfx/phone-short-buzz-476836.mp3",
   "name": "phone short buzz",
   "duration": 0.655813,
   "user": "richwise",
@@ -6738,7 +6738,7 @@
  {
   "id": 369841,
   "query": "phone vibrate",
-  "file": "assets/sfx/phone-vibrate-369841.mp3",
+  "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369841.mp3",
   "name": "Cell phone vibrate, in hand with loose grip.wav",
   "duration": 10.0117,
   "user": "SpliceSound",
@@ -6758,7 +6758,7 @@
  {
   "id": 369840,
   "query": "phone vibrate",
-  "file": "assets/sfx/phone-vibrate-369840.mp3",
+  "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369840.mp3",
   "name": "Cell phone vibrate, in hand with tight grip.wav",
   "duration": 6.00725,
   "user": "SpliceSound",
@@ -6778,7 +6778,7 @@
  {
   "id": 218318,
   "query": "referee whistle",
-  "file": "assets/sfx/referee-whistle-218318.mp3",
+  "file": "assets/sfx/referee-whistle-blow-gymnasium-218318.mp3",
   "name": "Referee whistle blow, gymnasium.wav",
   "duration": 3.32925,
   "user": "SpliceSound",
@@ -6801,7 +6801,7 @@
  {
   "id": 316746,
   "query": "referee whistle",
-  "file": "assets/sfx/referee-whistle-316746.mp3",
+  "file": "assets/sfx/large-creature-or-machinery-sound-316746.mp3",
   "name": "Large Creature or Machinery Sound.wav",
   "duration": 4.14408,
   "user": "Arcadium1",
@@ -6823,7 +6823,7 @@
  {
   "id": 870418,
   "query": "emergency whistle",
-  "file": "assets/sfx/emergency-whistle-870418.mp3",
+  "file": "assets/sfx/rising-slide-whistle-siren-alarm-jwmcopa-870418.mp3",
   "name": "Rising Slide Whistle Siren Alarm [JWmcopa sample]",
   "duration": 6,
   "user": "qubodup",
@@ -6848,7 +6848,7 @@
  {
   "id": 419311,
   "query": "footsteps dry leaves forest walking",
-  "file": "assets/sfx/footsteps-dry-leaves-forest-walking-419311.mp3",
+  "file": "assets/sfx/woodland-footsteps-stereo-419311.mp3",
   "name": "Woodland Footsteps (Stereo)",
   "duration": 17.8773,
   "user": "James.Keeble",
@@ -6873,7 +6873,7 @@
  {
   "id": 419312,
   "query": "footsteps dry leaves forest walking",
-  "file": "assets/sfx/footsteps-dry-leaves-forest-walking-419312.mp3",
+  "file": "assets/sfx/woodland-footsteps-mono-419312.mp3",
   "name": "Woodland Footsteps (Mono).wav",
   "duration": 17.8773,
   "user": "James.Keeble",
@@ -6898,7 +6898,7 @@
  {
   "id": 679104,
   "query": "footsteps dry leaves forest walking",
-  "file": "assets/sfx/footsteps-dry-leaves-forest-walking-679104.mp3",
+  "file": "assets/sfx/walking-on-leaves-brezzo-di-bedero-679104.mp3",
   "name": "Walking on leaves (Brezzo di Bedero- Italy).wav",
   "duration": 17.52,
   "user": "IlMotografo",
@@ -6923,7 +6923,7 @@
  {
   "id": 437360,
   "query": "twig snap forest",
-  "file": "assets/sfx/twig-snap-forest-437360.mp3",
+  "file": "assets/sfx/twigs-snapping-437360.mp3",
   "name": "Twigs snapping",
   "duration": 3.59019,
   "user": "giddster",
@@ -6947,7 +6947,7 @@
  {
   "id": 379176,
   "query": "twig snap forest",
-  "file": "assets/sfx/twig-snap-forest-379176.mp3",
+  "file": "assets/sfx/the-snapping-of-twigs-underfoot-379176.mp3",
   "name": "the snapping of twigs underfoot",
   "duration": 3.46179,
   "user": "13F_Panska_Petruzelova_Anna",
@@ -6964,7 +6964,7 @@
  {
   "id": 369148,
   "query": "deer",
-  "file": "assets/sfx/deer-369148.mp3",
+  "file": "assets/sfx/music-box-the-flea-waltz-369148.mp3",
   "name": "Music Box - The Flea Waltz",
   "duration": 27.7895,
   "user": "Flying_Deer_Fx",
@@ -6989,7 +6989,7 @@
  {
   "id": 351113,
   "query": "deer",
-  "file": "assets/sfx/deer-351113.mp3",
+  "file": "assets/sfx/deer-meewing-01-351113.mp3",
   "name": "Deer Meewing 01.wav",
   "duration": 15.8041,
   "user": "msantoro11",
@@ -7008,7 +7008,7 @@
  {
   "id": 405,
   "query": "deer",
-  "file": "assets/sfx/deer-405.mp3",
+  "file": "assets/sfx/iceloop1-405.mp3",
   "name": "iceloop1.aif",
   "duration": 4.16798,
   "user": "deer",
@@ -7025,7 +7025,7 @@
  {
   "id": 369145,
   "query": "deer",
-  "file": "assets/sfx/deer-369145.mp3",
+  "file": "assets/sfx/glitch-noise-1-electrical-transmission-perturbation-369145.mp3",
   "name": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
   "duration": 1.57082,
   "user": "Flying_Deer_Fx",
@@ -7049,7 +7049,7 @@
  {
   "id": 812538,
   "query": "animal walking leaves",
-  "file": "assets/sfx/animal-walking-leaves-812538.mp3",
+  "file": "assets/sfx/big-monster-stomp-812538.mp3",
   "name": "Big Monster Stomp",
   "duration": 3.37499,
   "user": "Yoyamen1212",
@@ -7068,7 +7068,7 @@
  {
   "id": 118984,
   "query": "footsteps leaves slow",
-  "file": "assets/sfx/footsteps-leaves-slow-118984.mp3",
+  "file": "assets/sfx/female-foot-run-walk-marble-118984.mp3",
   "name": "female-foot-run-walk-marble.wav",
   "duration": 6.74884,
   "user": "ragamuffin",
@@ -7093,7 +7093,7 @@
  {
   "id": 420390,
   "query": "footsteps leaves slow",
-  "file": "assets/sfx/footsteps-leaves-slow-420390.mp3",
+  "file": "assets/sfx/walking-the-leaves-420390.mp3",
   "name": "walking the leaves",
   "duration": 21.4546,
   "user": "Magdaadga",
@@ -7114,7 +7114,7 @@
  {
   "id": 249596,
   "query": "voices distant",
-  "file": "assets/sfx/voices-distant-249596.mp3",
+  "file": "assets/sfx/electricity-249596.mp3",
   "name": "Electricity.wav",
   "duration": 12.7942,
   "user": "staticpony1",
@@ -7139,7 +7139,7 @@
  {
   "id": 168985,
   "query": "voices distant",
-  "file": "assets/sfx/voices-distant-168985.mp3",
+  "file": "assets/sfx/creepy-dream-call-168985.mp3",
   "name": "Creepy dream call",
   "duration": 10.031,
   "user": "lavik89",
@@ -7160,7 +7160,7 @@
  {
   "id": 75402,
   "query": "voices distant",
-  "file": "assets/sfx/voices-distant-75402.mp3",
+  "file": "assets/sfx/voice-horn-75402.mp3",
   "name": "voice horn.wav",
   "duration": 10.8004,
   "user": "hamlett",
@@ -7182,7 +7182,7 @@
  {
   "id": 438801,
   "query": "voices distant",
-  "file": "assets/sfx/voices-distant-438801.mp3",
+  "file": "assets/sfx/g51-02-lady-macbeth-scream-438801.mp3",
   "name": "G51-02-Lady Macbeth Scream.wav",
   "duration": 13.4494,
   "user": "craigsmith",
@@ -7200,7 +7200,7 @@
  {
   "id": 580303,
   "query": "crowd distant shouting",
-  "file": "assets/sfx/crowd-distant-shouting-580303.mp3",
+  "file": "assets/sfx/crowd-celebrates-5-580303.mp3",
   "name": "Crowd celebrates 5",
   "duration": 28.2013,
   "user": "elise_admina",
@@ -7225,7 +7225,7 @@
  {
   "id": 407154,
   "query": "crowd distant shouting",
-  "file": "assets/sfx/crowd-distant-shouting-407154.mp3",
+  "file": "assets/sfx/market-ext-busy-on-big-open-407154.mp3",
   "name": "market ext busy on big open street second hand clothing medium active crowd close and nearby vendors shout in Logandan4 +distant light traffic, female vendor Kampala, Uganda, Africa 2016.wav",
   "duration": 22.3557,
   "user": "kyles",
@@ -7250,7 +7250,7 @@
  {
   "id": 109745,
   "query": "crowd distant shouting",
-  "file": "assets/sfx/crowd-distant-shouting-109745.mp3",
+  "file": "assets/sfx/hit-with-distant-whoa-109745.mp3",
   "name": "hit with distant whoa.aiff",
   "duration": 4.59375,
   "user": "SoundCollectah",
@@ -7275,7 +7275,7 @@
  {
   "id": 718048,
   "query": "shouting hello",
-  "file": "assets/sfx/shouting-hello-718048.mp3",
+  "file": "assets/sfx/d-sseldorf-metro-guard-hallo-718048.mp3",
   "name": "20231228 - Düsseldorf metro guard hallo",
   "duration": 2.27858,
   "user": "LG",
@@ -7292,7 +7292,7 @@
  {
   "id": 33063,
   "query": "calling out name",
-  "file": "assets/sfx/calling-out-name-33063.mp3",
+  "file": "assets/sfx/noise-1-33063.mp3",
   "name": "Noise 1.wav",
   "duration": 1.93887,
   "user": "KatHakaku",
@@ -7313,7 +7313,7 @@
  {
   "id": 33095,
   "query": "calling out name",
-  "file": "assets/sfx/calling-out-name-33095.mp3",
+  "file": "assets/sfx/solve-this-33095.mp3",
   "name": "Solve This.wav",
   "duration": 6.38549,
   "user": "KatHakaku",
@@ -7334,7 +7334,7 @@
  {
   "id": 33045,
   "query": "calling out name",
-  "file": "assets/sfx/calling-out-name-33045.mp3",
+  "file": "assets/sfx/digital-puking-33045.mp3",
   "name": "Digital Puking.wav",
   "duration": 9.6595,
   "user": "KatHakaku",
@@ -7355,7 +7355,7 @@
  {
   "id": 33018,
   "query": "calling out name",
-  "file": "assets/sfx/calling-out-name-33018.mp3",
+  "file": "assets/sfx/1-2-33018.mp3",
   "name": "1 2.wav",
   "duration": 1.06812,
   "user": "KatHakaku",
@@ -7376,7 +7376,7 @@
  {
   "id": 648958,
   "query": "leaves rustle",
-  "file": "assets/sfx/leaves-rustle-648958.mp3",
+  "file": "assets/sfx/plant-growing-648958.mp3",
   "name": "Plant Growing",
   "duration": 11.128,
   "user": "IENBA",
@@ -7401,7 +7401,7 @@
  {
   "id": 347557,
   "query": "leaves rustle",
-  "file": "assets/sfx/leaves-rustle-347557.mp3",
+  "file": "assets/sfx/rustling-leaves-347557.mp3",
   "name": "Rustling leaves",
   "duration": 18.9184,
   "user": "Kinoton",
@@ -7426,7 +7426,7 @@
  {
   "id": 178615,
   "query": "leaves rustle",
-  "file": "assets/sfx/leaves-rustle-178615.mp3",
+  "file": "assets/sfx/the-rustle-of-a-bush-178615.mp3",
   "name": "The Rustle of a Bush",
   "duration": 1.11458,
   "user": "Montacue",
@@ -7450,7 +7450,7 @@
  {
   "id": 445788,
   "query": "leaves rustle",
-  "file": "assets/sfx/leaves-rustle-445788.mp3",
+  "file": "assets/sfx/rustling-foliage-445788.mp3",
   "name": "Rustling foliage.WAV",
   "duration": 19.375,
   "user": "DDT197",
@@ -7475,7 +7475,7 @@
  {
   "id": 106129,
   "query": "leaf pile",
-  "file": "assets/sfx/leaf-pile-106129.mp3",
+  "file": "assets/sfx/leafdigging-106129.mp3",
   "name": "leafdigging.wav",
   "duration": 10.3528,
   "user": "j1987",
@@ -7495,7 +7495,7 @@
  {
   "id": 186437,
   "query": "sit down ground",
-  "file": "assets/sfx/sit-down-ground-186437.mp3",
+  "file": "assets/sfx/chair-dragged-186437.mp3",
   "name": "chair dragged.wav",
   "duration": 2.96798,
   "user": "jar jar vince",
@@ -7514,7 +7514,7 @@
  {
   "id": 325270,
   "query": "body fall ground",
-  "file": "assets/sfx/body-fall-ground-325270.mp3",
+  "file": "assets/sfx/body-fall-1-325270.mp3",
   "name": "Body fall 1.wav",
   "duration": 2.53658,
   "user": "deleted_user_2104797",
@@ -7539,7 +7539,7 @@
  {
   "id": 325269,
   "query": "body fall ground",
-  "file": "assets/sfx/body-fall-ground-325269.mp3",
+  "file": "assets/sfx/body-fall-2-325269.mp3",
   "name": "Body fall 2.wav",
   "duration": 1.8891,
   "user": "deleted_user_2104797",
@@ -7564,7 +7564,7 @@
  {
   "id": 504627,
   "query": "trip fall",
-  "file": "assets/sfx/trip-fall-504627.mp3",
+  "file": "assets/sfx/body-fall-stagger-get-up-504627.mp3",
   "name": "BODY FALL - STAGGER - GET UP",
   "duration": 5.60433,
   "user": "leonelmail",
@@ -7586,7 +7586,7 @@
  {
   "id": 156651,
   "query": "trip fall",
-  "file": "assets/sfx/trip-fall-156651.mp3",
+  "file": "assets/sfx/kitchen-bench-impact-156651.mp3",
   "name": "Kitchen Bench Impact.mp3",
   "duration": 2.18884,
   "user": "theironpaw",
@@ -7611,7 +7611,7 @@
  {
   "id": 853591,
   "query": "fall leaves body",
-  "file": "assets/sfx/fall-leaves-body-853591.mp3",
+  "file": "assets/sfx/a-body-falling-to-the-ground-853591.mp3",
   "name": "A body falling to the ground, with leaf crush",
   "duration": 12.9901,
   "user": "Wigglesworth",
@@ -7633,7 +7633,7 @@
  {
   "id": 852980,
   "query": "fall leaves body",
-  "file": "assets/sfx/fall-leaves-body-852980.mp3",
+  "file": "assets/sfx/civil-war-battle-852980.mp3",
   "name": "Civil War Battle",
   "duration": 29.9399,
   "user": "SoundsCoolio",
@@ -7658,7 +7658,7 @@
  {
   "id": 567249,
   "query": "rocks falling",
-  "file": "assets/sfx/rocks-falling-567249.mp3",
+  "file": "assets/sfx/bricks-stones-rocks-gravel-falling-567249.mp3",
   "name": "Bricks/Stones/Rocks/Gravel Falling",
   "duration": 4.20195,
   "user": "iwanPlays",
@@ -7683,7 +7683,7 @@
  {
   "id": 336023,
   "query": "rocks falling",
-  "file": "assets/sfx/rocks-falling-336023.mp3",
+  "file": "assets/sfx/rocks-336023.mp3",
   "name": "Rocks.wav",
   "duration": 6.69156,
   "user": "adamgryu",
@@ -7706,7 +7706,7 @@
  {
   "id": 567251,
   "query": "rocks falling",
-  "file": "assets/sfx/rocks-falling-567251.mp3",
+  "file": "assets/sfx/stones-falling-567251.mp3",
   "name": "Stones Falling",
   "duration": 4.20195,
   "user": "iwanPlays",
@@ -7731,7 +7731,7 @@
  {
   "id": 398698,
   "query": "rocks falling",
-  "file": "assets/sfx/rocks-falling-398698.mp3",
+  "file": "assets/sfx/slow-pebble-tumble-398698.mp3",
   "name": "Slow Pebble Tumble.wav",
   "duration": 0.999297,
   "user": "bbrocer",
@@ -7756,7 +7756,7 @@
  {
   "id": 426174,
   "query": "gravel slide",
-  "file": "assets/sfx/gravel-slide-426174.mp3",
+  "file": "assets/sfx/soil-slide-426174.mp3",
   "name": "Soil Slide",
   "duration": 11.1533,
   "user": "NeoSpica",
@@ -7781,7 +7781,7 @@
  {
   "id": 536760,
   "query": "gravel slide",
-  "file": "assets/sfx/gravel-slide-536760.mp3",
+  "file": "assets/sfx/gravel-536760.mp3",
   "name": "Gravel.ogg",
   "duration": 1.76808,
   "user": "egomassive",
@@ -7797,7 +7797,7 @@
  {
   "id": 819656,
   "query": "gravel slide",
-  "file": "assets/sfx/gravel-slide-819656.mp3",
+  "file": "assets/sfx/human-jumping-down-to-gravel-w-819656.mp3",
   "name": "Human jumping down to gravel w/ impact",
   "duration": 2.00498,
   "user": "DeqstersLab",
@@ -7822,7 +7822,7 @@
  {
   "id": 184276,
   "query": "wind trees",
-  "file": "assets/sfx/wind-trees-184276.mp3",
+  "file": "assets/sfx/windthroughleavesplusendtrainapril2013-184276.mp3",
   "name": "WindThroughLeavesPlusEndTrainApril2013.wav",
   "duration": 78.556,
   "user": "kvgarlic",
@@ -7842,7 +7842,7 @@
  {
   "id": 726217,
   "query": "wind trees",
-  "file": "assets/sfx/wind-trees-726217.mp3",
+  "file": "assets/sfx/tree-creaks-726217.mp3",
   "name": "Tree creaks",
   "duration": 61.6406,
   "user": "Sacha.Julien",
@@ -7861,7 +7861,7 @@
  {
   "id": 527838,
   "query": "wind trees",
-  "file": "assets/sfx/wind-trees-527838.mp3",
+  "file": "assets/sfx/creaky-tree-in-woodland-527838.mp3",
   "name": "Creaky tree in woodland.WAV",
   "duration": 72.6347,
   "user": "jackmichaelking",
@@ -7886,7 +7886,7 @@
  {
   "id": 523391,
   "query": "wind trees",
-  "file": "assets/sfx/wind-trees-523391.mp3",
+  "file": "assets/sfx/forest-light-rain-523391.mp3",
   "name": "Forest, light rain.wav",
   "duration": 66.8,
   "user": "Anya_Media",
@@ -7907,7 +7907,7 @@
  {
   "id": 459981,
   "query": "wind forest night",
-  "file": "assets/sfx/wind-forest-night-459981.mp3",
+  "file": "assets/sfx/strong-wind-459981.mp3",
   "name": "Strong Wind",
   "duration": 43.5341,
   "user": "florianreichelt",
@@ -7932,7 +7932,7 @@
  {
   "id": 245824,
   "query": "wind forest night",
-  "file": "assets/sfx/wind-forest-night-245824.mp3",
+  "file": "assets/sfx/nightscapes-asplund-ett-min-245824.mp3",
   "name": "Nightscapes Asplund ett min.mp3",
   "duration": 62.7653,
   "user": "1ratatosk1",
@@ -7957,7 +7957,7 @@
  {
   "id": 106134,
   "query": "wind forest night",
-  "file": "assets/sfx/wind-forest-night-106134.mp3",
+  "file": "assets/sfx/windynight-106134.mp3",
   "name": "windynight.wav",
   "duration": 21.9926,
   "user": "j1987",
@@ -7978,7 +7978,7 @@
  {
   "id": 719558,
   "query": "night forest ambience",
-  "file": "assets/sfx/night-forest-ambience-719558.mp3",
+  "file": "assets/sfx/forest-at-night-ambience-719558.mp3",
   "name": "Forest At Night Ambience",
   "duration": 30.5342,
   "user": "fribergmusic2024",
@@ -7997,7 +7997,7 @@
  {
   "id": 587907,
   "query": "night forest ambience",
-  "file": "assets/sfx/night-forest-ambience-587907.mp3",
+  "file": "assets/sfx/forest-at-night-ambience-587907.mp3",
   "name": "Forest at Night Ambience",
   "duration": 129.707,
   "user": "timothyd4y",
@@ -8022,7 +8022,7 @@
  {
   "id": 344975,
   "query": "night forest ambience",
-  "file": "assets/sfx/night-forest-ambience-344975.mp3",
+  "file": "assets/sfx/stormy-night-344975.mp3",
   "name": "Stormy Night",
   "duration": 41.5857,
   "user": "VKProduktion",
@@ -8047,7 +8047,7 @@
  {
   "id": 699141,
   "query": "night forest ambience",
-  "file": "assets/sfx/night-forest-ambience-699141.mp3",
+  "file": "assets/sfx/night-breeze-crickets-kuipto-forrest-adelaide-699141.mp3",
   "name": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav",
   "duration": 82.1537,
   "user": "roisin.gleeson",
@@ -8072,7 +8072,7 @@
  {
   "id": 254270,
   "query": "crickets night",
-  "file": "assets/sfx/crickets-night-254270.mp3",
+  "file": "assets/sfx/midnight-train-horn-with-a-dose-254270.mp3",
   "name": "Midnight train horn, with a dose of crickets. ",
   "duration": 34.8413,
   "user": "PhilllChabbb",
@@ -8090,7 +8090,7 @@
  {
   "id": 405547,
   "query": "whistle",
-  "file": "assets/sfx/whistle-405547.mp3",
+  "file": "assets/sfx/affirmative-decision-chime-405547.mp3",
   "name": "Affirmative decision chime",
   "duration": 0.16907,
   "user": "Raclure",
@@ -8115,7 +8115,7 @@
  {
   "id": 499386,
   "query": "whistle",
-  "file": "assets/sfx/whistle-499386.mp3",
+  "file": "assets/sfx/01-whistle-01-499386.mp3",
   "name": "01_Whistle-01.wav",
   "duration": 3.83565,
   "user": "16GStepankovaS",
@@ -8131,7 +8131,7 @@
  {
   "id": 132328,
   "query": "whistle",
-  "file": "assets/sfx/whistle-132328.mp3",
+  "file": "assets/sfx/long-whistle-2-132328.mp3",
   "name": "Long Whistle #2",
   "duration": 3.50884,
   "user": "J_Bond",
@@ -8149,7 +8149,7 @@
  {
   "id": 395830,
   "query": "whistle",
-  "file": "assets/sfx/whistle-395830.mp3",
+  "file": "assets/sfx/bird-sing-3-395830.mp3",
   "name": "Bird-Sing-3.mp3",
   "duration": 1.34637,
   "user": "Wakerone",
@@ -8174,7 +8174,7 @@
  {
   "id": 109354,
   "query": "whistle",
-  "file": "assets/sfx/whistle-109354.mp3",
+  "file": "assets/sfx/short-whistle-it-tunnel-109354.mp3",
   "name": "short whistle it tunnel.aiff",
   "duration": 4.59375,
   "user": "SoundCollectah",
@@ -8193,7 +8193,7 @@
  {
   "id": 106114,
   "query": "bush rustle",
-  "file": "assets/sfx/bush-rustle-106114.mp3",
+  "file": "assets/sfx/bushmovement-106114.mp3",
   "name": "bushmovement.wav",
   "duration": 2.9149,
   "user": "j1987",
@@ -8216,7 +8216,7 @@
  {
   "id": 106113,
   "query": "bush rustle",
-  "file": "assets/sfx/bush-rustle-106113.mp3",
+  "file": "assets/sfx/bushhit-106113.mp3",
   "name": "bushhit.wav",
   "duration": 1.26431,
   "user": "j1987",
@@ -8237,7 +8237,7 @@
  {
   "id": 327894,
   "query": "bush rustle",
-  "file": "assets/sfx/bush-rustle-327894.mp3",
+  "file": "assets/sfx/bush-cut-327894.mp3",
   "name": "Bush Cut.wav",
   "duration": 0.471723,
   "user": "Kreastricon62",
@@ -8259,7 +8259,7 @@
  {
   "id": 244987,
   "query": "branch rustle",
-  "file": "assets/sfx/branch-rustle-244987.mp3",
+  "file": "assets/sfx/small-bird-244987.mp3",
   "name": "small bird",
   "duration": 3.75,
   "user": "VitaminL",
@@ -8276,7 +8276,7 @@
  {
   "id": 244989,
   "query": "branch rustle",
-  "file": "assets/sfx/branch-rustle-244989.mp3",
+  "file": "assets/sfx/small-bird-3-244989.mp3",
   "name": "small bird 3",
   "duration": 3,
   "user": "VitaminL",
@@ -8294,7 +8294,7 @@
  {
   "id": 244437,
   "query": "phone button click",
-  "file": "assets/sfx/phone-button-click-244437.mp3",
+  "file": "assets/sfx/celular-click-244437.mp3",
   "name": "celular click.WAV",
   "duration": 0.127,
   "user": "milton.",
@@ -8315,7 +8315,7 @@
  {
   "id": 348031,
   "query": "phone button click",
-  "file": "assets/sfx/phone-button-click-348031.mp3",
+  "file": "assets/sfx/crack-348031.mp3",
   "name": "Crack.wav",
   "duration": 0.181791,
   "user": "DeVern",
@@ -8339,7 +8339,7 @@
  {
   "id": 815493,
   "query": "phone button click",
-  "file": "assets/sfx/phone-button-click-815493.mp3",
+  "file": "assets/sfx/mechanical-switch-latch-02-815493.mp3",
   "name": "Mechanical switch (latch) 02",
   "duration": 1.79981,
   "user": "xkeril",
@@ -8364,7 +8364,7 @@
  {
   "id": 187335,
   "query": "flashlight click",
-  "file": "assets/sfx/flashlight-click-187335.mp3",
+  "file": "assets/sfx/flashlight-clicking-on-187335.mp3",
   "name": "Flashlight Clicking On.wav",
   "duration": 0.561667,
   "user": "baidonovan",
@@ -8381,7 +8381,7 @@
  {
   "id": 502506,
   "query": "flashlight click",
-  "file": "assets/sfx/flashlight-click-502506.mp3",
+  "file": "assets/sfx/small-flashlight-click-on-fast-502506.mp3",
   "name": "Small_Flashlight_Click_on_Fast.wav",
   "duration": 0.125805,
   "user": "Rudmer_Rotteveel",
@@ -8400,7 +8400,7 @@
  {
   "id": 770346,
   "query": "flashlight click",
-  "file": "assets/sfx/flashlight-click-770346.mp3",
+  "file": "assets/sfx/flashlightclick-770346.mp3",
   "name": "flashlightClick",
   "duration": 0.386395,
   "user": "quetum",
@@ -8423,7 +8423,7 @@
  {
   "id": 113986,
   "query": "message sent sound",
-  "file": "assets/sfx/message-sent-sound-113986.mp3",
+  "file": "assets/sfx/chatton-113986.mp3",
   "name": "Chatton.mp3",
   "duration": 1.5,
   "user": "Kastenfrosch",
@@ -8439,7 +8439,7 @@
  {
   "id": 592772,
   "query": "message sent sound",
-  "file": "assets/sfx/message-sent-sound-592772.mp3",
+  "file": "assets/sfx/message-sound-592772.mp3",
   "name": "Message sound.wav",
   "duration": 1.5,
   "user": "Sunart1",
@@ -8455,7 +8455,7 @@
  {
   "id": 237363,
   "query": "dark ambient drone",
-  "file": "assets/sfx/dark-ambient-drone-237363.mp3",
+  "file": "assets/sfx/126-the-shimmering-d-polished-237363.mp3",
   "name": "126 The Shimmering D (polished).wav",
   "duration": 22.8572,
   "user": "fran_ky",
@@ -8479,7 +8479,7 @@
  {
   "id": 452999,
   "query": "dark ambient drone",
-  "file": "assets/sfx/dark-ambient-drone-452999.mp3",
+  "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
   "name": "Postapocalyptic Drone",
   "duration": 20.6946,
   "user": "Breviceps",
@@ -8504,7 +8504,7 @@
  {
   "id": 607205,
   "query": "dark ambient drone",
-  "file": "assets/sfx/dark-ambient-drone-607205.mp3",
+  "file": "assets/sfx/ooooo-chorus-and-reverb-607205.mp3",
   "name": "ooooo + Chorus and Reverb",
   "duration": 25.4305,
   "user": "Fupicat",
@@ -8529,7 +8529,7 @@
  {
   "id": 479328,
   "query": "dark ambient drone",
-  "file": "assets/sfx/dark-ambient-drone-479328.mp3",
+  "file": "assets/sfx/sci-fi-drone-2-479328.mp3",
   "name": "Sci-Fi Drone #2",
   "duration": 111.406,
   "user": "Kinoton",
@@ -8552,7 +8552,7 @@
  {
   "id": 714699,
   "query": "suspense drone",
-  "file": "assets/sfx/suspense-drone-714699.mp3",
+  "file": "assets/sfx/enchanted-cave-714699.mp3",
   "name": "Enchanted cave",
   "duration": 38.5568,
   "user": "xkeril",
@@ -8577,7 +8577,7 @@
  {
   "id": 400360,
   "query": "suspense drone",
-  "file": "assets/sfx/suspense-drone-400360.mp3",
+  "file": "assets/sfx/strings-12-400360.mp3",
   "name": "strings 12",
   "duration": 17.8205,
   "user": "phantastonia",
@@ -8602,7 +8602,7 @@
  {
   "id": 253445,
   "query": "suspense drone",
-  "file": "assets/sfx/suspense-drone-253445.mp3",
+  "file": "assets/sfx/scary-halloween-sound-253445.mp3",
   "name": "Scary Halloween sound",
   "duration": 43.5719,
   "user": "jmayoff",
@@ -8627,7 +8627,7 @@
  {
   "id": 397091,
   "query": "cinematic tension drone",
-  "file": "assets/sfx/cinematic-tension-drone-397091.mp3",
+  "file": "assets/sfx/soft-tonal-wind-01-397091.mp3",
   "name": "Soft Tonal Wind_01",
   "duration": 59.7207,
   "user": "janbezouska",
@@ -8652,7 +8652,7 @@
  {
   "id": 261210,
   "query": "cinematic tension drone",
-  "file": "assets/sfx/cinematic-tension-drone-261210.mp3",
+  "file": "assets/sfx/mechanical-synth-swell-261210.mp3",
   "name": "Mechanical Synth Swell.wav",
   "duration": 17.5543,
   "user": "Stereo Surgeon",
@@ -8677,7 +8677,7 @@
  {
   "id": 203119,
   "query": "cinematic tension drone",
-  "file": "assets/sfx/cinematic-tension-drone-203119.mp3",
+  "file": "assets/sfx/tensesurrealdrone-203119.mp3",
   "name": "TenseSurrealDrone.wav",
   "duration": 34.944,
   "user": "Sclolex",
@@ -8702,7 +8702,7 @@
  {
   "id": 686237,
   "query": "eerie atmosphere",
-  "file": "assets/sfx/eerie-atmosphere-686237.mp3",
+  "file": "assets/sfx/space-station-drone-686237.mp3",
   "name": "Space Station Drone",
   "duration": 120,
   "user": "db3005",
@@ -8719,7 +8719,7 @@
  {
   "id": 278132,
   "query": "eerie atmosphere",
-  "file": "assets/sfx/eerie-atmosphere-278132.mp3",
+  "file": "assets/sfx/metalscrape4-278132.mp3",
   "name": "MetalScrape4.wav",
   "duration": 10.1547,
   "user": "warrenXG",
@@ -8744,7 +8744,7 @@
  {
   "id": 223318,
   "query": "low drone pad",
-  "file": "assets/sfx/low-drone-pad-223318.mp3",
+  "file": "assets/sfx/subsonicatmosone-223318.mp3",
   "name": "SubsonicAtmosOne.ogg",
   "duration": 118.327,
   "user": "Diboz",
@@ -8766,7 +8766,7 @@
  {
   "id": 332246,
   "query": "low drone pad",
-  "file": "assets/sfx/low-drone-pad-332246.mp3",
+  "file": "assets/sfx/drone-15-12-2015-332246.mp3",
   "name": "Drone - 15.12.2015",
   "duration": 95.2682,
   "user": "cabled_mess",
@@ -8791,7 +8791,7 @@
  {
   "id": 738827,
   "query": "suspense swell",
-  "file": "assets/sfx/suspense-swell-738827.mp3",
+  "file": "assets/sfx/soft-suspense-738827.mp3",
   "name": "Soft suspense",
   "duration": 7.4244,
   "user": "mariannadeoliveira",
@@ -8807,7 +8807,7 @@
  {
   "id": 578543,
   "query": "cinematic hit dark",
-  "file": "assets/sfx/cinematic-hit-dark-578543.mp3",
+  "file": "assets/sfx/church-bell-1-578543.mp3",
   "name": "Church Bell 1",
   "duration": 3.72351,
   "user": "nomiqbomi",
@@ -8832,7 +8832,7 @@
  {
   "id": 268959,
   "query": "frogs night",
-  "file": "assets/sfx/frogs-night-268959.mp3",
+  "file": "assets/sfx/cicada-insects-8-26-13-7-268959.mp3",
   "name": "Cicada Insects 8_26_13 7_54 AM.wav",
   "duration": 36.4771,
   "user": "harryScary",
@@ -8857,7 +8857,7 @@
  {
   "id": 572768,
   "query": "frogs night",
-  "file": "assets/sfx/frogs-night-572768.mp3",
+  "file": "assets/sfx/whip-poor-wills-at-night-572768.mp3",
   "name": "whip-poor-wills at night",
   "duration": 39.4068,
   "user": "mycompasstv",
@@ -8878,7 +8878,7 @@
  {
   "id": 141143,
   "query": "tree creak wind",
-  "file": "assets/sfx/tree-creak-wind-141143.mp3",
+  "file": "assets/sfx/ambient-winter-141143.mp3",
   "name": "Ambient_Winter.wav",
   "duration": 16.3333,
   "user": "MHCerberus",
@@ -8894,7 +8894,7 @@
  {
   "id": 95263,
   "query": "tree creak wind",
-  "file": "assets/sfx/tree-creak-wind-95263.mp3",
+  "file": "assets/sfx/tree-creak-05-95263.mp3",
   "name": "tree_creak_05.wav",
   "duration": 13.1657,
   "user": "Department64",
@@ -8912,7 +8912,7 @@
  {
   "id": 95261,
   "query": "tree creak wind",
-  "file": "assets/sfx/tree-creak-wind-95261.mp3",
+  "file": "assets/sfx/tree-creak-03-95261.mp3",
   "name": "tree_creak_03.wav",
   "duration": 19.9692,
   "user": "Department64",
@@ -8930,7 +8930,7 @@
  {
   "id": 842187,
   "query": "footstep leaves single",
-  "file": "assets/sfx/footstep-leaves-single-842187.mp3",
+  "file": "assets/sfx/footstep-leaves-2-842187.mp3",
   "name": "Footstep Leaves 2",
   "duration": 0.276854,
   "user": "AardsReal",
@@ -8954,7 +8954,7 @@
  {
   "id": 842188,
   "query": "footstep leaves single",
-  "file": "assets/sfx/footstep-leaves-single-842188.mp3",
+  "file": "assets/sfx/footstep-leaves-842188.mp3",
   "name": "Footstep Leaves",
   "duration": 0.479667,
   "user": "AardsReal",
@@ -8978,7 +8978,7 @@
  {
   "id": 555458,
   "query": "waterfall close",
-  "file": "assets/sfx/waterfall-close-555458.mp3",
+  "file": "assets/sfx/waterfall-555458.mp3",
   "name": "Waterfall",
   "duration": 38.6189,
   "user": "snds_good",
@@ -9001,7 +9001,7 @@
  {
   "id": 184818,
   "query": "waterfall close",
-  "file": "assets/sfx/waterfall-close-184818.mp3",
+  "file": "assets/sfx/nature-river-birds-184818.mp3",
   "name": "nature_river_birds.wav",
   "duration": 50.9772,
   "user": "divaldo11",
@@ -9023,7 +9023,7 @@
  {
   "id": 698306,
   "query": "waterfall close",
-  "file": "assets/sfx/waterfall-close-698306.mp3",
+  "file": "assets/sfx/ambiance-waterfall-small-close-loop-02-698306.mp3",
   "name": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo",
   "duration": 45.0026,
   "user": "Nox_Sound",
@@ -9048,7 +9048,7 @@
  {
   "id": 238334,
   "query": "search party",
-  "file": "assets/sfx/search-party-238334.mp3",
+  "file": "assets/sfx/afro-chords-loop-esg-ufo-with-238334.mp3",
   "name": "Afro chords loop (ESG - UFO) with initial kick - 1 bar - 96 BPM",
   "duration": 2.49995,
   "user": "Bronxio",
@@ -9070,7 +9070,7 @@
  {
   "id": 238672,
   "query": "search party",
-  "file": "assets/sfx/search-party-238672.mp3",
+  "file": "assets/sfx/afro-chords-loop-esg-ufo-2-238672.mp3",
   "name": "Afro chords loop (ESG - UFO) - 2 bar - 100 BPM",
   "duration": 4.79728,
   "user": "Bronxio",
@@ -9092,7 +9092,7 @@
  {
   "id": 238671,
   "query": "search party",
-  "file": "assets/sfx/search-party-238671.mp3",
+  "file": "assets/sfx/afro-chords-loop-esg-ufo-1-238671.mp3",
   "name": "Afro chords loop (ESG - UFO) - 1 bar - 100 BPM",
   "duration": 2.4,
   "user": "Bronxio",
@@ -9114,7 +9114,7 @@
  {
   "id": 422864,
   "query": "whistle blow",
-  "file": "assets/sfx/whistle-blow-422864.mp3",
+  "file": "assets/sfx/windwhistlereverb-422864.mp3",
   "name": "WindWhistleReverb.wav",
   "duration": 5.34592,
   "user": "ciaranm758",
@@ -9130,7 +9130,7 @@
  {
   "id": 137106,
   "query": "whistle blow",
-  "file": "assets/sfx/whistle-blow-137106.mp3",
+  "file": "assets/sfx/whistle-07-137106.mp3",
   "name": "Whistle 07",
   "duration": 0.603719,
   "user": "chaosportal",
@@ -9147,7 +9147,7 @@
  {
   "id": 418564,
   "query": "sports whistle",
-  "file": "assets/sfx/sports-whistle-418564.mp3",
+  "file": "assets/sfx/whistle-418564.mp3",
   "name": "Whistle.WAV",
   "duration": 2.47867,
   "user": "14FPanskaBubik_Lukas",
@@ -9167,7 +9167,7 @@
  {
   "id": 332719,
   "query": "footsteps boots forest",
-  "file": "assets/sfx/footsteps-boots-forest-332719.mp3",
+  "file": "assets/sfx/hiking-332719.mp3",
   "name": "Hiking.wav",
   "duration": 11.8886,
   "user": "sethlind",
@@ -9192,7 +9192,7 @@
  {
   "id": 253093,
   "query": "footsteps boots forest",
-  "file": "assets/sfx/footsteps-boots-forest-253093.mp3",
+  "file": "assets/sfx/multiple-footsteps-over-wooden-bridge-253093.mp3",
   "name": "Multiple Footsteps over Wooden Bridge",
   "duration": 13.9937,
   "user": "OBXJohn",
@@ -9217,7 +9217,7 @@
  {
   "id": 253090,
   "query": "footsteps boots forest",
-  "file": "assets/sfx/footsteps-boots-forest-253090.mp3",
+  "file": "assets/sfx/footsteps-over-wooden-bridge-wav-253090.mp3",
   "name": "Footsteps over Wooden Bridge (WAV)",
   "duration": 10.8147,
   "user": "OBXJohn",
@@ -9242,7 +9242,7 @@
  {
   "id": 59315,
   "query": "bushes rustling",
-  "file": "assets/sfx/bushes-rustling-59315.mp3",
+  "file": "assets/sfx/looking-in-bushes-59315.mp3",
   "name": "looking_in_bushes.wav",
   "duration": 6.37488,
   "user": "vibe_crc",
@@ -9262,7 +9262,7 @@
  {
   "id": 178870,
   "query": "bushes rustling",
-  "file": "assets/sfx/bushes-rustling-178870.mp3",
+  "file": "assets/sfx/rustling-bushes-178870.mp3",
   "name": "Rustling Bushes",
   "duration": 8.97413,
   "user": "nicholasolsen",
@@ -9278,7 +9278,7 @@
  {
   "id": 109740,
   "query": "distant shout",
-  "file": "assets/sfx/distant-shout-109740.mp3",
+  "file": "assets/sfx/hit-loud-with-distant-whoa-109740.mp3",
   "name": "hit loud with distant whoa.aiff",
   "duration": 4.59375,
   "user": "SoundCollectah",
@@ -9303,7 +9303,7 @@
  {
   "id": 844113,
   "query": "distant shout",
-  "file": "assets/sfx/distant-shout-844113.mp3",
+  "file": "assets/sfx/scream-female-muffled-844113.mp3",
   "name": "scream_female_muffled",
   "duration": 2,
   "user": "perspektywa_tn",
@@ -9325,7 +9325,7 @@
  {
   "id": 737957,
   "query": "distant shout",
-  "file": "assets/sfx/distant-shout-737957.mp3",
+  "file": "assets/sfx/yaaaaah-737957.mp3",
   "name": "Yaaaaah",
   "duration": 1.2649,
   "user": "qubodup",
@@ -9350,7 +9350,7 @@
  {
   "id": 245604,
   "query": "man calling",
-  "file": "assets/sfx/man-calling-245604.mp3",
+  "file": "assets/sfx/tf2-demoman-ka-boom-taunt-245604.mp3",
   "name": "TF2 Demoman \"Ka-Boom!\" taunt",
   "duration": 1.98983,
   "user": "unfa",
@@ -9375,7 +9375,7 @@
  {
   "id": 348247,
   "query": "man calling",
-  "file": "assets/sfx/man-calling-348247.mp3",
+  "file": "assets/sfx/dogsled-passes-by-l-r-panning-348247.mp3",
   "name": "dogsled-passes-by-L-R-panning.wav",
   "duration": 16,
   "user": "newagesoup",
@@ -9400,7 +9400,7 @@
  {
   "id": 198121,
   "query": "man calling",
-  "file": "assets/sfx/man-calling-198121.mp3",
+  "file": "assets/sfx/man-getting-shot-198121.mp3",
   "name": "Man Getting Shot.wav",
   "duration": 0.934014,
   "user": "18hiltc",
@@ -9425,7 +9425,7 @@
  {
   "id": 557374,
   "query": "man calling",
-  "file": "assets/sfx/man-calling-557374.mp3",
+  "file": "assets/sfx/voice-man-mmh-calling-closed-mouth-557374.mp3",
   "name": "Voice_Man_mmh_calling_closed-mouth.wav",
   "duration": 11.3389,
   "user": "ValentinPetiteau",
@@ -9450,7 +9450,7 @@
  {
   "id": 57204,
   "query": "hey shout male",
-  "file": "assets/sfx/hey-shout-male-57204.mp3",
+  "file": "assets/sfx/men-shouting-hey-57204.mp3",
   "name": "Men Shouting Hey.wav",
   "duration": 1.29426,
   "user": "Jace",
@@ -9473,7 +9473,7 @@
  {
   "id": 527740,
   "query": "hey shout male",
-  "file": "assets/sfx/hey-shout-male-527740.mp3",
+  "file": "assets/sfx/hey-men-shouting-together-jewish-wedding-527740.mp3",
   "name": "Hey - Men Shouting together - Jewish Wedding",
   "duration": 0.64,
   "user": "khenshom",
@@ -9498,7 +9498,7 @@
  {
   "id": 345083,
   "query": "hey shout male",
-  "file": "assets/sfx/hey-shout-male-345083.mp3",
+  "file": "assets/sfx/hey-very-low-4-345083.mp3",
   "name": "HEY VERY LOW 4.WAV",
   "duration": 0.568662,
   "user": "metrostock99",

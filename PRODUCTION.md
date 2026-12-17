@@ -58,7 +58,7 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     `sfx-match.yml` with `items` = the episode's `cues.json`. Tiers: PASS, CHECK (borderline, listen), LIKELY_WRONG
     (listen, then replace). Files in `assets/sfx/quarantine.json` (66 set aside after the 16 Dec library check, not
     deleted, about 1 in 3 false alarms) are not used in a mix until someone has listened and taken them off that list.
-    Every cue names its file id in brackets, e.g. `"bush rustle (bush-rustle-106114)"`, so nothing goes unchecked.
+    Every cue names its file id in brackets, e.g. `"bush rustle (bushmovement-106114)"`, so nothing goes unchecked.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |

@@ -68,8 +68,8 @@ def put(stem, ta, x, gain_db=0.0, pan=0.0, name=None, cause=None, out_time=False
 
 # ------------------------------------------------------------------ footsteps on dry leaves, one per footfall
 GRAINS = []
-for nm, on in (('footsteps-leaves-744710', (0.05, 0.63, 1.25, 1.87, 2.49, 3.11)), ('footstep-leaves-single-842187', (None,)),
-               ('footstep-leaves-single-842188', (None,)), ('footsteps-dry-leaves-forest-walking-419312', (0.48, 0.83, 1.51, 2.22, 2.86, 3.86, 4.17, 4.82))):
+for nm, on in (('forest-footsteps-6x-744710', (0.05, 0.63, 1.25, 1.87, 2.49, 3.11)), ('footstep-leaves-2-842187', (None,)),
+               ('footstep-leaves-842188', (None,)), ('woodland-footsteps-mono-419312', (0.48, 0.83, 1.51, 2.22, 2.86, 3.86, 4.17, 4.82))):
     x, o = load(nm)
     for s in on:
         i = o if s is None else max(0, secs(s) - secs(.02)); g = x[i:i + secs(.42)].copy()
@@ -95,25 +95,25 @@ def footfalls(t0, t1, rate, ph0=0.0):
     return out
 
 # ================================================================== FOREST: the place (always on)
-put('forest', 0.0, loop('night-forest-ambience-587907', END + .5, fin=1.2, fout=2.5), -22, 0, 'night forest (night-forest-ambience-587907)', 'the forest around him')
-put('forest', 0.0, loop('night-insects-forest-587787', END + .5, fin=1.5, fout=2.5), -28, .25, 'crickets (night-insects-forest-587787)', 'night forest')
-wind = loop('wind-trees-leaves-378725', END + .5, fin=1.5, fout=2.5)
+put('forest', 0.0, loop('forest-at-night-ambience-587907', END + .5, fin=1.2, fout=2.5), -22, 0, 'night forest (forest-at-night-ambience-587907)', 'the forest around him')
+put('forest', 0.0, loop('north-georgia-forest-ambience-at-night-587787', END + .5, fin=1.5, fout=2.5), -28, .25, 'crickets (north-georgia-forest-ambience-at-night-587787)', 'night forest')
+wind = loop('leaves-rustling-in-wind-zoom-h6-378725', END + .5, fin=1.5, fout=2.5)
 wind *= ramp(len(wind), [(0, -2), (nt(lt(2)), -2), (nt(lt(2)) + 1.5, 3), (nt(lt(3)), 0), (nt(lt(9)), 0), (nt(lt(9)) + 1, 2), (nt(lt(10)), -1), (END, -1)])
-put('forest', 0.0, wind, -29, -.2, 'wind in the leaves (wind-trees-leaves-378725)', 'leaves moving overhead; gusts as the camera cranes up')
-for ta, nm, sk, g, pn, why in ((lt(2) + 1.2, 'owl-hoot-distant-784609', 0, -27, -.5, 'wide shot: the forest goes on forever'),
-                                (lt(9) + 1.4, 'tawny-owl-450214', 1.9, -29, .5, 'overhead shot of the clearing'),
-                                (lt(12) - 1.0, 'owl-hoot-distant-871240', 0, -31, -.4, 'sitting still in the dark')):
+put('forest', 0.0, wind, -29, -.2, 'wind in the leaves (leaves-rustling-in-wind-zoom-h6-378725)', 'leaves moving overhead; gusts as the camera cranes up')
+for ta, nm, sk, g, pn, why in ((lt(2) + 1.2, 'birds-of-prey-barred-owl-hooting-784609', 0, -27, -.5, 'wide shot: the forest goes on forever'),
+                                (lt(9) + 1.4, 'tawny-owl-in-molkom-sweden-450214', 1.9, -29, .5, 'overhead shot of the clearing'),
+                                (lt(12) - 1.0, 'owl-4-871240', 0, -31, -.4, 'sitting still in the dark')):
     put('forest', ta, clip(nm, 3.0, skip=sk, fade_out=.8), g, pn, f'owl ({nm})', why)
 for ta, g, pn in ((lt(3) + .8, -30, .4), (lt(8) + 1.0, -31, -.4), (lt(11) + .5, -30, .3)):
-    put('forest', ta, clip('tree-creak-wind-95263', 2.5, fade_out=.8), g, pn, 'tree creak (tree-creak-wind-95263)', 'tall trunks swaying around him')
-put('forest', lt(10), clip('frogs-night-572768', span(lt(10), lt(13)), fade_in=1.5, fade_out=2.0), -33, -.3, 'night birds (frogs-night-572768)', 'he sits still and the forest comes back')
+    put('forest', ta, clip('tree-creak-05-95263', 2.5, fade_out=.8), g, pn, 'tree creak (tree-creak-05-95263)', 'tall trunks swaying around him')
+put('forest', lt(10), clip('whip-poor-wills-at-night-572768', span(lt(10), lt(13)), fade_in=1.5, fade_out=2.0), -33, -.3, 'night birds (whip-poor-wills-at-night-572768)', 'he sits still and the forest comes back')
 # the stream: faint when it is pointed out, close while he follows it
-put('forest', wt('Follow') - .2, clip('creek-stream-close-349063', span(wt('Follow') - .2, wt('climb')), from_onset=False, fade_in=.4, fade_out=.5), -30, -.6, 'stream, far (creek-stream-close-349063)', 'camera turns toward the stream')
-put('forest', lt(6) - .15, clip('creek-stream-close-349067', span(lt(6) - .15, lt(7)) + .1, from_onset=False, fade_in=.15, fade_out=.12), -17, -.45, 'stream close (creek-stream-close-349067)', 'he walks beside the water')
-wf = clip('waterfall-close-698306', span(lt(6) - .15, lt(7)) + .1, from_onset=False, fade_in=.15, fade_out=.12)
+put('forest', wt('Follow') - .2, clip('water-flowing-through-close-rapids-4-349063', span(wt('Follow') - .2, wt('climb')), from_onset=False, fade_in=.4, fade_out=.5), -30, -.6, 'stream, far (water-flowing-through-close-rapids-4-349063)', 'camera turns toward the stream')
+put('forest', lt(6) - .15, clip('water-flowing-through-close-rapids-6-349067', span(lt(6) - .15, lt(7)) + .1, from_onset=False, fade_in=.15, fade_out=.12), -17, -.45, 'stream close (water-flowing-through-close-rapids-6-349067)', 'he walks beside the water')
+wf = clip('ambiance-waterfall-small-close-loop-02-698306', span(lt(6) - .15, lt(7)) + .1, from_onset=False, fade_in=.15, fade_out=.12)
 wf *= ramp(len(wf), [(0, -14), (span(lt(6), wt('Ledges')) - .2, -7), (span(lt(6), wt('Ledges')), 0), (span(lt(6), lt(7)), 2)])
-put('forest', lt(6) - .15, wf, -16, .1, 'waterfall (waterfall-close-698306)', 'the drop ahead; loud once the camera hangs over it')
-put('forest', wt('Ledges') - .05, clip('small-waterfall-363119', span(wt('Ledges'), lt(7)) + .1, from_onset=False, fade_in=.1, fade_out=.12), -21, -.2, 'water on rock (small-waterfall-363119)', 'water pouring over the lip')
+put('forest', lt(6) - .15, wf, -16, .1, 'waterfall (ambiance-waterfall-small-close-loop-02-698306)', 'the drop ahead; loud once the camera hangs over it')
+put('forest', wt('Ledges') - .05, clip('water-pouring-onto-stone-363119', span(wt('Ledges'), lt(7)) + .1, from_onset=False, fade_in=.1, fade_out=.12), -21, -.2, 'water on rock (water-pouring-onto-stone-363119)', 'water pouring over the lip')
 # the freeze: the world holds its breath (forest dips while the 3-2-1 runs)
 f0, f1 = secs(nt(FREEZE[0])), secs(nt(FREEZE[1]))
 dip = np.ones(N); dip[f0:f1] = 10 ** (-9 / 20)
@@ -122,86 +122,86 @@ dip = np.convolve(dip, np.ones(secs(.12)) / secs(.12), 'same'); STEMS['forest'] 
 # ================================================================== SFX: things you see happen
 # S1 hook: something moves in the trees; he snaps his head round
 tm = wt('moved')
-put('sfx', tm - .3, clip('bush-rustle-106114', 1.6, fade_out=.5), -13, .35, 'bush rustle (bush-rustle-106114)', 'something moves in the trees (eyes appear)')
-put('sfx', tm - .1, clip('twig-snap-164472'), -17, .4, 'twig snap (twig-snap-164472)', 'a branch cracks where the eyes are')
-put('sfx', tm - .05, clip('cloth-rustle-789038'), -20, 0, 'jacket rustle (cloth-rustle-789038)', 'he whips his head round')
-put('sfx', 0.0, clip('rain-jacket-movement-658410', 1.3, skip=.1, fade_out=.6), -30, 0, 'jacket (rain-jacket-movement-658410)', 'his jacket as he shifts')
+put('sfx', tm - .3, clip('bushmovement-106114', 1.6, fade_out=.5), -13, .35, 'bush rustle (bushmovement-106114)', 'something moves in the trees (eyes appear)')
+put('sfx', tm - .1, clip('crack-of-branch-3-164472'), -17, .4, 'twig snap (crack-of-branch-3-164472)', 'a branch cracks where the eyes are')
+put('sfx', tm - .05, clip('fabric-foley-1-789038'), -20, 0, 'jacket rustle (fabric-foley-1-789038)', 'he whips his head round')
+put('sfx', 0.0, clip('nylon-jacket-or-raincoat-658410', 1.3, skip=.1, fade_out=.6), -30, 0, 'jacket (nylon-jacket-or-raincoat-658410)', 'his jacket as he shifts')
 # S3 / S4 the choice: cards, label, countdown
 for w_ in ('Walk', 'Follow', 'climb'):
-    put('sfx', wt(w_) - .04, clip('swish-swoosh-393811'), -22, 0, 'card swish (swish-swoosh-393811)', f'choice card for "{w_}" pops in')
-put('sfx', wt('Pick') - .05, clip('soft-click-ui-528561'), -18, 0, 'soft click (soft-click-ui-528561)', 'PICK ONE label')
+    put('sfx', wt(w_) - .04, clip('swish-single-4-393811'), -22, 0, 'card swish (swish-single-4-393811)', f'choice card for "{w_}" pops in')
+put('sfx', wt('Pick') - .05, clip('soft-ui-button-click-528561'), -18, 0, 'soft click (soft-ui-button-click-528561)', 'PICK ONE label')
 for k in range(3):
-    put('sfx', FREEZE[0] + k * (FREEZE[1] - FREEZE[0]) / 3, clip('subtle-tick-171697'), -12, 0, 'count tick (subtle-tick-171697)', f'countdown shows {3 - k}')
+    put('sfx', FREEZE[0] + k * (FREEZE[1] - FREEZE[0]) / 3, clip('menu-selection-click-171697'), -12, 0, 'count tick (menu-selection-click-171697)', f'countdown shows {3 - k}')
 # S5 A: walking blind -> roots -> the bad step
 tt = t_trip(); ff = footfalls(lt(5), tt, 1.2)
 for i, (t_, s_) in enumerate(ff):
     close = t_ < wt('One')
     step(t_, -9 if close else -15, (.15 if s_ == 'R' else -.15), 'his boots in the leaves (low dolly at his feet)' if close else 'his steps (side wide)')
     if close and i in (2, 5):
-        put('sfx', t_ + .03, clip('twig-snap-forest-379176', .35, skip=.4 * i % 1.2), -19, .1, 'twigs underfoot (twig-snap-forest-379176)', 'he steps over roots')
-put('sfx', tt - .02, clip('twig-snap-164472'), -11, 0, 'root snap (twig-snap-164472)', 'his foot catches the root')
-put('sfx', tt + .25, clip('fall-leaves-body-853591', 1.1, skip=.0, fade_out=.4), -6, 0, 'body into leaves (fall-leaves-body-853591)', 'he goes down into the leaves')
-put('sfx', tt + .3, clip('body-fall-thud-346692'), -15, 0, 'thud (body-fall-thud-346692)', 'he hits the ground')
-put('sfx', wt('hurt') - .1, clip('soft-click-ui-528561'), -22, 0, 'soft click', 'LOST AND HURT label')
+        put('sfx', t_ + .03, clip('the-snapping-of-twigs-underfoot-379176', .35, skip=.4 * i % 1.2), -19, .1, 'twigs underfoot (the-snapping-of-twigs-underfoot-379176)', 'he steps over roots')
+put('sfx', tt - .02, clip('crack-of-branch-3-164472'), -11, 0, 'root snap (crack-of-branch-3-164472)', 'his foot catches the root')
+put('sfx', tt + .25, clip('a-body-falling-to-the-ground-853591', 1.1, skip=.0, fade_out=.4), -6, 0, 'body into leaves (a-body-falling-to-the-ground-853591)', 'he goes down into the leaves')
+put('sfx', tt + .3, clip('body-fall-04-346692'), -15, 0, 'thud (body-fall-04-346692)', 'he hits the ground')
+put('sfx', wt('hurt') - .1, clip('soft-ui-button-click-528561'), -22, 0, 'soft click', 'LOST AND HURT label')
 # S6 B: along the stream toward the drop (slower steps, wetter ground)
 z_stop = (-6.5 - (F.CLIFF_Z + 1.6)) / .8
 for t_, s_ in footfalls(lt(6), min(lt(7), lt(6) + z_stop), 1.15):
     far = t_ >= wt('Ledges')
     step(t_, -24 if far else -14, (.1 if s_ == 'R' else -.1), 'his steps beside the stream' + (' (seen from over the drop)' if far else ''), bright=.6 if far else 1)
-put('sfx', wt('Water') - .05, clip('soft-click-ui-528561'), -23, 0, 'soft click', 'WATER FINDS THE STEEPEST WAY label')
-put('sfx', wt('edge') - .1, clip('rocks-falling-398698', .9, fade_out=.3), -21, .15, 'pebbles over the lip (rocks-falling-398698)', 'red line traces the edge he cannot see')
+put('sfx', wt('Water') - .05, clip('soft-ui-button-click-528561'), -23, 0, 'soft click', 'WATER FINDS THE STEEPEST WAY label')
+put('sfx', wt('edge') - .1, clip('slow-pebble-tumble-398698', .9, fade_out=.3), -21, .15, 'pebbles over the lip (slow-pebble-tumble-398698)', 'red line traces the edge he cannot see')
 # S7 C: climbing for signal (uphill, heavier steps, phone held up calling)
 for i, (t_, s_) in enumerate(footfalls(lt(7), lt(8), 1.0)):
     step(t_, -14, (.12 if s_ == 'R' else -.12), 'his steps up the slope', heavy=True)
     if i % 2 == 1:
-        put('sfx', t_ + .02, clip('gravel-slide-536760', .45, fade_out=.25), -24, .1, 'grit slips (gravel-slide-536760)', 'his boot slides on the slope')
-put('sfx', lt(7) + .1, clip('rain-jacket-movement-658410', span(lt(7), lt(8)) - .2, skip=4.4, fade_in=.2, fade_out=.4), -27, 0, 'jacket (rain-jacket-movement-658410)', 'arm up, climbing')
-put('sfx', lt(7) + .2, clip('phone-dial-tone-475550', span(lt(7) + .2, lt(8)) - .1, fade_in=.05, fade_out=.1), -31, .25, 'ring tone (phone-dial-tone-475550)', 'phone shows CALLING, nobody picks up')
-put('sfx', wt('further') - .05, clip('soft-click-ui-528561'), -23, 0, 'soft click', "AWAY FROM WHERE THEY'LL LOOK label")
+        put('sfx', t_ + .02, clip('gravel-536760', .45, fade_out=.25), -24, .1, 'grit slips (gravel-536760)', 'his boot slides on the slope')
+put('sfx', lt(7) + .1, clip('nylon-jacket-or-raincoat-658410', span(lt(7), lt(8)) - .2, skip=4.4, fade_in=.2, fade_out=.4), -27, 0, 'jacket (nylon-jacket-or-raincoat-658410)', 'arm up, climbing')
+put('sfx', lt(7) + .2, clip('ring-back-tone-475550', span(lt(7) + .2, lt(8)) - .1, fade_in=.05, fade_out=.1), -31, .25, 'ring tone (ring-back-tone-475550)', 'phone shows CALLING, nobody picks up')
+put('sfx', wt('further') - .05, clip('soft-ui-button-click-528561'), -23, 0, 'soft click', "AWAY FROM WHERE THEY'LL LOOK label")
 # S8 the twist: all three keep you moving -> he stops
 ts = wt('stop')
 for t_, s_ in footfalls(lt(8), ts - .5, 1.1):
     step(t_, -17, (.1 if s_ == 'R' else -.1), 'his steps (cards crossing out above)')
 step(ts - .3, -13, 0, 'his last step: he plants his feet and stops')
 for i, w_ in enumerate((wt('Every', 2) + .05, wt('those'), wt('keeps'))):
-    put('sfx', w_, clip('swish-swoosh-321489'), -19, (i - 1) * .4, 'strike swish (swish-swoosh-321489)', f'red line crosses card {"ABC"[i]}')
+    put('sfx', w_, clip('water-swish-321489'), -19, (i - 1) * .4, 'strike swish (water-swish-321489)', f'red line crosses card {"ABC"[i]}')
 # S9 searchers start where you were last seen
-put('sfx', wt('Searchers'), clip('whoosh-soft-701104', 1.2, fade_out=.4), -24, 0, 'soft whoosh (whoosh-soft-701104)', 'yellow ring draws around him')
-put('sfx', wt('last') - .05, clip('soft-click-ui-528561'), -18, 0, 'soft click', 'LAST SEEN pin drops')
-put('sfx', wt('findable') - .05, clip('soft-click-ui-528561'), -21, 0, 'soft click', 'STAY FINDABLE label')
+put('sfx', wt('Searchers'), clip('whoosh-stereo-light-transition-701104', 1.2, fade_out=.4), -24, 0, 'soft whoosh (whoosh-stereo-light-transition-701104)', 'yellow ring draws around him')
+put('sfx', wt('last') - .05, clip('soft-ui-button-click-528561'), -18, 0, 'soft click', 'LAST SEEN pin drops')
+put('sfx', wt('findable') - .05, clip('soft-ui-button-click-528561'), -21, 0, 'soft click', 'STAY FINDABLE label')
 # S10 sat with the phone: call, no connection, text, sent, light off
-put('sfx', wt('Call') - .15, clip('phone-tap-screen-332713'), -14, .2, 'screen tap (phone-tap-screen-332713)', 'his thumb taps call')
-put('sfx', wt('Call') + .05, clip('phone-dial-tone-475550', span(wt('Call') + .05, wt("Won't")), fade_out=.05), -24, .2, 'ring tone (phone-dial-tone-475550)', 'phone screen: CALLING')
-put('sfx', wt("Won't"), clip('phone-dial-178820', 1.0, fade_out=.2), -22, .2, 'call fails (phone-dial-178820)', 'NO CONNECTION')
-put('sfx', wt('Text') - .05, clip('phone-tap-640365', span(wt('Text'), wt('slip')) - .1, skip=1.2, fade_out=.1), -20, .2, 'typing (phone-tap-640365)', 'he types his location')
+put('sfx', wt('Call') - .15, clip('tap-332713'), -14, .2, 'screen tap (tap-332713)', 'his thumb taps call')
+put('sfx', wt('Call') + .05, clip('ring-back-tone-475550', span(wt('Call') + .05, wt("Won't")), fade_out=.05), -24, .2, 'ring tone (ring-back-tone-475550)', 'phone screen: CALLING')
+put('sfx', wt("Won't"), clip('busy-signal-us-178820', 1.0, fade_out=.2), -22, .2, 'call fails (busy-signal-us-178820)', 'NO CONNECTION')
+put('sfx', wt('Text') - .05, clip('iphone-text-type-keypress-keyboard-640365', span(wt('Text'), wt('slip')) - .1, skip=1.2, fade_out=.1), -20, .2, 'typing (iphone-text-type-keypress-keyboard-640365)', 'he types his location')
 put('sfx', wt('slip') - .05, clip('message-sent-760370'), -16, .2, 'message sent (message-sent-760370)', 'screen: SENT')
-put('sfx', wt('Light') + .12, clip('phone-flashlight-click-704392'), -12, .2, 'torch off (phone-flashlight-click-704392)', 'the phone light goes out')
-put('sfx', wt('Light') + .35, clip('soft-click-ui-528561'), -21, 0, 'soft click', 'BATTERY SAVED label')
+put('sfx', wt('Light') + .12, clip('click-704392'), -12, .2, 'torch off (click-704392)', 'the phone light goes out')
+put('sfx', wt('Light') + .35, clip('soft-ui-button-click-528561'), -21, 0, 'soft click', 'BATTERY SAVED label')
 # S11 off the cold ground: pack under him, leaves piled on
 tp, tl = wt('Sit'), wt('Pile')
-put('sfx', tp - .15, clip('rain-jacket-movement-658410', 1.1, skip=2.9, fade_out=.4), -18, 0, 'jacket (rain-jacket-movement-658410)', 'he lifts himself')
-put('sfx', tp + .35, clip('backpack-drop-ground-494615', .9, from_onset=False, skip=3.15, fade_out=.4), -9, -.1, 'sits on the pack (backpack-drop-ground-494615)', 'he drops onto his pack')
-put('sfx', tp + .4, clip('leaves-rustle-178615'), -20, .1, 'leaves (leaves-rustle-178615)', 'leaves crunch under the pack')
-put('sfx', wt('Get') - .05, clip('soft-click-ui-528561'), -23, 0, 'soft click', 'OFF THE COLD GROUND label')
+put('sfx', tp - .15, clip('nylon-jacket-or-raincoat-658410', 1.1, skip=2.9, fade_out=.4), -18, 0, 'jacket (nylon-jacket-or-raincoat-658410)', 'he lifts himself')
+put('sfx', tp + .35, clip('bag-drops-494615', .9, from_onset=False, skip=3.15, fade_out=.4), -9, -.1, 'sits on the pack (bag-drops-494615)', 'he drops onto his pack')
+put('sfx', tp + .4, clip('the-rustle-of-a-bush-178615'), -20, .1, 'leaves (the-rustle-of-a-bush-178615)', 'leaves crunch under the pack')
+put('sfx', wt('Get') - .05, clip('soft-ui-button-click-528561'), -23, 0, 'soft click', 'OFF THE COLD GROUND label')
 t_ = tl + .15; k = 0
 while t_ < le(11) + .2:
-    nm = ('leaves-pile-106130', 'leaves-pile-106131', 'leaves-rustle-178615')[k % 3]
+    nm = ('leafpilehit-106130', 'leafrustle-106131', 'the-rustle-of-a-bush-178615')[k % 3]
     put('sfx', t_, clip(nm, .7, fade_out=.3), -15 + rng.uniform(-2, 1), (.25 if k % 2 else -.25), f'leaf scoop ({nm})', 'his hands scoop leaves onto his legs')
     t_ += np.pi / 7.0; k += 1
 # S12 that rustle? just a deer
 tr = wt('rustle')
-put('sfx', tr - .45, clip('bush-rustle-106114', 2.0, fade_out=.6), -12, -.35, 'bush rustle (bush-rustle-106114)', 'the deer moves through the brush')
-put('sfx', tr - .2, clip('twig-snap-164472'), -20, -.35, 'twig snap (twig-snap-164472)', 'a twig breaks under the deer')
+put('sfx', tr - .45, clip('bushmovement-106114', 2.0, fade_out=.6), -12, -.35, 'bush rustle (bushmovement-106114)', 'the deer moves through the brush')
+put('sfx', tr - .2, clip('crack-of-branch-3-164472'), -20, -.35, 'twig snap (crack-of-branch-3-164472)', 'a twig breaks under the deer')
 for t_, _ in footfalls(lt(12), lt(13), .9) + [(a + .06, 0) for a, _ in footfalls(lt(12), lt(13), .9)]:
     step(t_, -27, -.3, 'deer hooves in the leaves', bright=.5)
-put('sfx', wt('deer') + .2, clip('leaves-rustle-178615', fade_out=.4), -25, -.3, 'leaves (leaves-rustle-178615)', 'the deer lowers its head to graze')
+put('sfx', wt('deer') + .2, clip('the-rustle-of-a-bush-178615', fade_out=.4), -25, -.3, 'leaves (the-rustle-of-a-bush-178615)', 'the deer lowers its head to graze')
 # S13 hear voices: three blasts, pause, three; searchers walking in from far off
 for b in blasts(0):
-    bl = clip('whistle-blow-538422', .34, fade_out=.06)
-    put('sfx', b, bl, -8, 0, 'whistle blast (whistle-blow-538422)', 'he blows the whistle (blast dot lights)')
+    bl = clip('referee-whistle-sound-538422', .34, fade_out=.06)
+    put('sfx', b, bl, -8, 0, 'whistle blast (referee-whistle-sound-538422)', 'he blows the whistle (blast dot lights)')
     put('sfx', b + .19, lowpass(bl, 2500), -19, -.5, None); put('sfx', b + .43, lowpass(bl, 1600), -25, .5, None)   # echo off the trees
-put('sfx', blasts(0)[0] - .35, clip('cloth-rustle-789038'), -20, 0, 'jacket rustle (cloth-rustle-789038)', 'he brings the whistle to his mouth')
-put('sfx', wt('Three') + .2, clip('soft-click-ui-528561'), -22, 0, 'soft click', '3 BLASTS = HELP label')
+put('sfx', blasts(0)[0] - .35, clip('fabric-foley-1-789038'), -20, 0, 'jacket rustle (fabric-foley-1-789038)', 'he brings the whistle to his mouth')
+put('sfx', wt('Three') + .2, clip('soft-ui-button-click-528561'), -22, 0, 'soft click', '3 BLASTS = HELP label')
 t0s = lt(13) - 2.5
 for i, (x0, z0) in enumerate(SEARCH0):
     zs = 4.2 + .35 * i; dist = z0 - zs; v = dist / (lt(14) + .6 - t0s)
@@ -211,15 +211,15 @@ for i, (x0, z0) in enumerate(SEARCH0):
         step(t_, -22 - 14 * np.log10(d), (-.35 if i == 0 else .35), f'searcher {i + 1} walking in through the leaves', bright=.35)
 # far-off searchers calling: one call just before "Hear voices?", one answering the first three blasts
 for to_, g_, pn in ((63.32, -9, -.45), (66.22, -7, .4)):
-    hc = lowpass(clip('hey-shout-male-345083', fade_out=.12), 1700)
-    put('sfx', to_, hc, g_, pn, 'far-off searcher calling "Hey!" (hey-shout-male-345083)', 'searchers calling from the trees (beams off screen)', out_time=True)
+    hc = lowpass(clip('hey-very-low-4-345083', fade_out=.12), 1700)
+    put('sfx', to_, hc, g_, pn, 'far-off searcher calling "Hey!" (hey-very-low-4-345083)', 'searchers calling from the trees (beams off screen)', out_time=True)
     put('sfx', to_ + .23, lowpass(hc, 1100), g_ - 9, -pn, None, out_time=True); put('sfx', to_ + .52, lowpass(hc, 800), g_ - 15, pn * .5, None, out_time=True)
 # S14 the beams find him: he stands and waves
-put('sfx', lt(14) - .1, clip('rain-jacket-movement-658410', 1.4, skip=6.2, fade_out=.5), -16, 0, 'jacket (rain-jacket-movement-658410)', 'he stands up off the pack')
-put('sfx', lt(14) + .1, clip('leaves-pile-106131', fade_out=.4), -17, 0, 'leaves (leaves-pile-106131)', 'leaves slide off his legs as he stands')
-put('sfx', lt(14) + .9, clip('rain-jacket-movement-658410', 2.2, skip=1.0, fade_out=.8), -22, 0, 'jacket (rain-jacket-movement-658410)', 'he waves his arm')
+put('sfx', lt(14) - .1, clip('nylon-jacket-or-raincoat-658410', 1.4, skip=6.2, fade_out=.5), -16, 0, 'jacket (nylon-jacket-or-raincoat-658410)', 'he stands up off the pack')
+put('sfx', lt(14) + .1, clip('leafrustle-106131', fade_out=.4), -17, 0, 'leaves (leafrustle-106131)', 'leaves slide off his legs as he stands')
+put('sfx', lt(14) + .9, clip('nylon-jacket-or-raincoat-658410', 2.2, skip=1.0, fade_out=.8), -22, 0, 'jacket (nylon-jacket-or-raincoat-658410)', 'he waves his arm')
 for k, w_ in enumerate((wt('Stop', 2), wt('Stay', 4), wt('Signal', 2))):
-    put('sfx', w_ - .03, clip('swish-swoosh-422495'), -18, 0, 'recap swish (swish-swoosh-422495)', 'recap word lands')
+    put('sfx', w_ - .03, clip('swinging-staff-whoosh-low-03-422495'), -18, 0, 'recap swish (swinging-staff-whoosh-low-03-422495)', 'recap word lands')
 
 # ================================================================== BED: cinematic suspense (no music)
 def drone(name, ta, tb, gain, fin=1.0, fout=1.0, lp=None, skip=0.0, pan=0.0, why=''):
@@ -228,31 +228,31 @@ def drone(name, ta, tb, gain, fin=1.0, fout=1.0, lp=None, skip=0.0, pan=0.0, why
     put('bed', ta, x, gain, pan, f'drone ({name})', why)
     return x
 # hook to the choice: a low, uneasy tone; tightens into the countdown
-x = loop('dark-ambient-drone-607205', span(0, lt(5)), fin=1.5, fout=.3)
+x = loop('ooooo-chorus-and-reverb-607205', span(0, lt(5)), fin=1.5, fout=.3)
 x *= ramp(len(x), [(0, -4), (nt(wt('moved')), -1), (nt(lt(3)), -3), (nt(FREEZE[0]), 1), (nt(FREEZE[1]), 2)])
-put('bed', 0.0, lowpass(x, 900), -27, 0, 'drone (dark-ambient-drone-607205)', 'suspense under the hook and the choice')
+put('bed', 0.0, lowpass(x, 900), -27, 0, 'drone (ooooo-chorus-and-reverb-607205)', 'suspense under the hook and the choice')
 # a mid-register string bed so the suspense carries on phone speakers too (the drones sit very low)
 for ta, tb, g in ((wt('moved') - .3, FREEZE[1], -31), (lt(5) - .2, wt('stop'), -29)):
-    x = highpass(loop('suspense-drone-400360', span(ta, tb), skip=1.0, fin=1.2, fout=.15), 150)
-    put('bed', ta, x, g, 0, 'string bed (suspense-drone-400360)', 'tension under the hook and the bad choices')
-put('bed', wt('moved') - .35, clip('suspense-drone-400360', 4.0, skip=.4, fade_out=2.0), -26, .2, 'string swell (suspense-drone-400360)', 'eyes in the dark')
-put('bed', FREEZE[0], clip('heartbeat-493132', span(*FREEZE) + .25, fade_out=.15), -11, 0, 'heartbeat (heartbeat-493132)', 'everything freezes on the choice')
+    x = highpass(loop('strings-12-400360', span(ta, tb), skip=1.0, fin=1.2, fout=.15), 150)
+    put('bed', ta, x, g, 0, 'string bed (strings-12-400360)', 'tension under the hook and the bad choices')
+put('bed', wt('moved') - .35, clip('strings-12-400360', 4.0, skip=.4, fade_out=2.0), -26, .2, 'string swell (strings-12-400360)', 'eyes in the dark')
+put('bed', FREEZE[0], clip('simple-heartbeat-493132', span(*FREEZE) + .25, fade_out=.15), -11, 0, 'heartbeat (simple-heartbeat-493132)', 'everything freezes on the choice')
 # the three wrong ways: darker, heavier
-x = loop('dark-ambient-drone-452999', span(lt(5) - .2, wt('stop')), fin=.6, fout=.05)
+x = loop('postapocalyptic-drone-452999', span(lt(5) - .2, wt('stop')), fin=.6, fout=.05)
 x *= ramp(len(x), [(0, -3), (span(lt(5), lt(6)), 0), (span(lt(5), wt('Ledges')), 2), (span(lt(5), lt(8)), 1), (span(lt(5), wt('stop')), 3)])
-put('bed', lt(5) - .2, lowpass(x, 1200), -27, 0, 'drone (dark-ambient-drone-452999)', 'the bad choices play out, the moon dims')
-put('bed', lt(5) - .2, lowpass(loop('dark-ambient-drone-607205', span(lt(5) - .2, wt('stop')), skip=3.0, fin=.6, fout=.05), 700), -30, 0, None)
-put('bed', tt + .25, clip('low-impact-boom-149966', 2.5, fade_out=1.2), -15, 0, 'low impact (low-impact-boom-149966)', 'he falls')
-put('bed', wt('edge') - .2, clip('suspense-drone-400360', 3.0, skip=6.0, fade_in=.3, fade_out=1.2), -25, -.2, 'string swell (suspense-drone-400360)', 'the edge he cannot see')
-put('bed', wt('stop') - 1.9, clip('riser-tension-648614', 2.0, fade_out=.05), -21, 0, 'riser (riser-tension-648614)', 'his steps slow before he stops')
-put('bed', wt('stop') - .05, clip('cinematic-impact-755054'), -13, 0, 'stop hit (cinematic-impact-755054)', 'STOP lands, he plants his feet')
+put('bed', lt(5) - .2, lowpass(x, 1200), -27, 0, 'drone (postapocalyptic-drone-452999)', 'the bad choices play out, the moon dims')
+put('bed', lt(5) - .2, lowpass(loop('ooooo-chorus-and-reverb-607205', span(lt(5) - .2, wt('stop')), skip=3.0, fin=.6, fout=.05), 700), -30, 0, None)
+put('bed', tt + .25, clip('muffled-distant-explosion-149966', 2.5, fade_out=1.2), -15, 0, 'low impact (muffled-distant-explosion-149966)', 'he falls')
+put('bed', wt('edge') - .2, clip('strings-12-400360', 3.0, skip=6.0, fade_in=.3, fade_out=1.2), -25, -.2, 'string swell (strings-12-400360)', 'the edge he cannot see')
+put('bed', wt('stop') - 1.9, clip('cinematic-woosh-sfx-009-648614', 2.0, fade_out=.05), -21, 0, 'riser (cinematic-woosh-sfx-009-648614)', 'his steps slow before he stops')
+put('bed', wt('stop') - .05, clip('sound-design-elements-impact-sfx-ps-755054'), -13, 0, 'stop hit (sound-design-elements-impact-sfx-ps-755054)', 'STOP lands, he plants his feet')
 # the way out: lighter, still suspended, low under the steps
-x = loop('dark-ambient-drone-607205', span(wt('stop') + .4, lt(12)), skip=8.0, fin=2.5, fout=.6)
-put('bed', wt('stop') + .4, lowpass(x, 500), -32, 0, 'drone (dark-ambient-drone-607205)', 'calm, but still alone in the dark')
-put('bed', tr - .4, clip('suspense-drone-400360', span(tr - .4, wt('deer') + 1.2), skip=2.0, fade_in=.25, fade_out=1.0), -24, -.2, 'string swell (suspense-drone-400360)', 'that rustle?')
-x = loop('dark-ambient-drone-607205', span(lt(12) + .5, lt(14)), skip=14.0, fin=1.5, fout=.4)
+x = loop('ooooo-chorus-and-reverb-607205', span(wt('stop') + .4, lt(12)), skip=8.0, fin=2.5, fout=.6)
+put('bed', wt('stop') + .4, lowpass(x, 500), -32, 0, 'drone (ooooo-chorus-and-reverb-607205)', 'calm, but still alone in the dark')
+put('bed', tr - .4, clip('strings-12-400360', span(tr - .4, wt('deer') + 1.2), skip=2.0, fade_in=.25, fade_out=1.0), -24, -.2, 'string swell (strings-12-400360)', 'that rustle?')
+x = loop('ooooo-chorus-and-reverb-607205', span(lt(12) + .5, lt(14)), skip=14.0, fin=1.5, fout=.4)
 x *= ramp(len(x), [(0, -4), (span(lt(12), lt(13)), -2), (span(lt(12), lt(14)), 1)])
-put('bed', lt(12) + .5, lowpass(x, 800), -29, 0, 'drone (dark-ambient-drone-607205)', 'waiting; headlamps far off')
+put('bed', lt(12) + .5, lowpass(x, 800), -29, 0, 'drone (ooooo-chorus-and-reverb-607205)', 'waiting; headlamps far off')
 # found: the tension lets go into a soft, open chord (code-made pad, quiet)
 def pad(d, freqs, cutoff=1200):
     t = np.arange(secs(d)) / SR
@@ -261,7 +261,7 @@ def pad(d, freqs, cutoff=1200):
 d = END - nt(lt(14) - .3); x = pad(d, (110, 164.8, 220, 277.2), 1400)
 x *= ramp(len(x), [(0, -40), (1.6, -3), (d - 3.0, 0), (d, -40)])
 put('bed', lt(14) - .3, x, -27, 0, 'warm pad (code-made)', 'the beams find him; he stands and waves')
-put('bed', lt(14) - .25, clip('whoosh-soft-521044', 2.5, fade_out=1.0), -24, 0, 'soft swell (whoosh-soft-521044)', 'he stands into the light')
+put('bed', lt(14) - .25, clip('whoosh-simple-er-sfx-1-521044', 2.5, fade_out=1.0), -24, 0, 'soft swell (whoosh-simple-er-sfx-1-521044)', 'he stands into the light')
 
 # ================================================================== voice, duck, mix
 v, vsr = sf.read(os.path.join(HERE, 'voice.wav'), always_2d=True); v = v.mean(1)

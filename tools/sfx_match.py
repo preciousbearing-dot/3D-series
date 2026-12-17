@@ -9,7 +9,7 @@ and no red flag beats it. Run it on assets/sfx/index.json, or on an episode's cu
   python3 tools/sfx_match.py episodes/<ep>/cues.json --out results/sfx-match/<ep>.json
 
 Input: a list of {"file": path, "query" or "label": text}, or an episode cues.json whose "sound" ends in the library id,
-e.g. "bush rustle (bush-rustle-106114)" (the file is assets/sfx/<id>.mp3, the label is its library query).
+e.g. "bush rustle (bushmovement-106114)" (the file is assets/sfx/<id>.mp3, the label is its library query).
 Cues with no id in brackets are listed as unchecked, so every cue should name its file.
 Tiers: PASS; CHECK (borderline, listen); LIKELY_WRONG (label ranked below 30 or score under 0.10: listen, then replace).
 Files listed in assets/sfx/quarantine.json are marked "quarantined": set aside after the 16 Dec library check, waiting

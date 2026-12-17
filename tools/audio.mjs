@@ -1,13 +1,16 @@
 // Audio jobs on GitHub Actions (the sandbox can't reach Freesound or incompetech). usage: node tools/audio.mjs <id>
-//  type "sfx-search": {queries:[ "text" | {q, maxDur, per} ], per:4, maxDur:8} -> assets/sfx/<slug>-<id>.mp3 + index.json (CC0 only) + CREDITS.md
+//  type "sfx-search": {queries:[ "text" | {q, maxDur, per} ], per:4, maxDur:8} -> assets/sfx/<title-slug>-<id>.mp3 + index.json (CC0 only) + CREDITS.md
 //  type "fetch": {items:[{url, file, credit}]} -> downloads files (e.g. Kevin MacLeod music) to the given paths
-// File names come from the SEARCH WORDS, not from what the sound is: always check index.json (real name, tags, description) before use.
+// File names come from the real Freesound TITLE (since 17 Dec; same rule as tools/sfx_rename.py). The search word is kept in index.json as "query".
+// New files are unscreened until tools/sfx_screen.py (sfx-screen.yml) has listened to them: use only "verified" or "cleared" sounds.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, appendFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 const id = process.argv[2]; const job = JSON.parse(readFileSync(`audio/${id}.json`, 'utf8'));
 const res = join('results', id); mkdirSync(res, { recursive: true });
 const log = []; const say = (s) => { log.push(s); console.log(s); };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Same rule as tools/sfx_rename.py: title without extension, lowercase, date stamps dropped, at most 6 words.
+const titleSlug = (t) => { const w0 = (t || '').trim().replace(/\.(wav|mp3|aiff?|flac|ogg|m4a)$/i, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); const w = w0.filter((x) => !/^\d{6,}$/.test(x)); return ((w.length ? w : w0).slice(0, 6).join('-')) || 'sound'; };
 
 async function sfx() {
   const key = process.env.FREESOUND_API_KEY || process.env.FREESOUND; if (!key) throw new Error('FREESOUND_API_KEY secret missing');
@@ -21,7 +24,7 @@ async function sfx() {
     say(`"${q}": ${j.count} CC0 hits, taking ${picks.length}`);
     for (const p of picks) {
       if (have.has(p.id)) continue; const b = await fetch(p.previews['preview-hq-mp3']); if (!b.ok) continue;
-      const slug = q.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); const file = `assets/sfx/${slug}-${p.id}.mp3`; writeFileSync(file, Buffer.from(await b.arrayBuffer()));
+      const file = `assets/sfx/${titleSlug(p.name)}-${p.id}.mp3`; writeFileSync(file, Buffer.from(await b.arrayBuffer()));
       idx.push({ id: p.id, query: q, file, name: p.name, duration: p.duration, user: p.username, downloads: p.num_downloads, rating: p.avg_rating, tags: (p.tags || []).slice(0, 12), description: (p.description || '').replace(/<[^>]+>/g, '').slice(0, 300) });
       have.add(p.id); added++; appendFileSync('assets/CREDITS.md', `- ${file}: "${p.name}" by ${p.username}, Freesound #${p.id}, CC0\n`);
     }
