@@ -9883,6 +9883,370 @@
    "searched_for": "shouting hey",
    "status": "verified",
    "why": ""
+  },
+  "274542": {
+   "clap": {
+    "score": 0.425,
+    "rank": 9,
+    "of": 498,
+    "closest_title": "Creaking Metal - With Metallic Reverb"
+   },
+   "gemini": {
+    "heard": "shimmering metallic sound with a reversed quality",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Tonal and processed"
+   },
+   "file": "assets/sfx/low-ice-shimmer-fx-274542.mp3",
+   "title": "Low Ice shimmer FX.wav",
+   "searched_for": "ice scrape",
+   "status": "verified",
+   "why": ""
+  },
+  "380247": {
+   "clap": {
+    "score": 0.767,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "Freezer Ice Scrape Knife 10.wav"
+   },
+   "gemini": {
+    "heard": "scraping ice with a metal blade",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/freezer-ice-scrape-knife-10-380247.mp3",
+   "title": "Freezer Ice Scrape Knife 10.wav",
+   "searched_for": "ice scrape",
+   "status": "verified",
+   "why": ""
+  },
+  "380272": {
+   "clap": {
+    "score": 0.562,
+    "rank": 3,
+    "of": 498,
+    "closest_title": "Freezer Ice Scrape Knife 10.wav"
+   },
+   "gemini": {
+    "heard": "stabbing and chipping ice with a knife",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/freezer-ice-stab-knife-05-380272.mp3",
+   "title": "Freezer Ice Stab Knife 05.wav",
+   "searched_for": "ice scrape",
+   "status": "verified",
+   "why": ""
+  },
+  "380267": {
+   "clap": {
+    "score": 0.613,
+    "rank": 2,
+    "of": 498,
+    "closest_title": "Freezer Ice Scrape Knife 10.wav"
+   },
+   "gemini": {
+    "heard": "stabbing and chipping ice with a knife",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/freezer-ice-stab-knife-04-380267.mp3",
+   "title": "Freezer Ice Stab Knife 04.wav",
+   "searched_for": "ice scrape",
+   "status": "verified",
+   "why": ""
+  },
+  "751705": {
+   "clap": {
+    "score": 0.458,
+    "rank": 18,
+    "of": 498,
+    "closest_title": "tree_creak_03.wav"
+   },
+   "gemini": {
+    "heard": "slow rhythmic crunching of snow or ice",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/snow-crunching-ball-on-snow-pt-751705.mp3",
+   "title": "Snow Crunching - Ball on Snow - (Pt 3 - Slow Speed)",
+   "searched_for": "slide snow",
+   "status": "verified",
+   "why": ""
+  },
+  "751704": {
+   "clap": {
+    "score": 0.339,
+    "rank": 39,
+    "of": 498,
+    "closest_title": "Quiet Creak"
+   },
+   "gemini": {
+    "heard": "fast rhythmic crunching of snow or ice",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/snow-crunching-ball-on-snow-pt-751704.mp3",
+   "title": "Snow Crunching - Ball on Snow - (Pt 2 - Fast Speed)",
+   "searched_for": "slide snow",
+   "status": "verified",
+   "why": ""
+  },
+  "379329": {
+   "clap": {
+    "score": 0.65,
+    "rank": 2,
+    "of": 498,
+    "closest_title": "Ice Skating.wav"
+   },
+   "gemini": {
+    "heard": "continuous sound of ice skates gliding",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/skating-379329.mp3",
+   "title": "Skating.wav",
+   "searched_for": "skating ice",
+   "status": "verified",
+   "why": ""
+  },
+  "593623": {
+   "clap": {
+    "score": 0.467,
+    "rank": 8,
+    "of": 498,
+    "closest_title": "Skating.wav"
+   },
+   "gemini": {
+    "heard": "short sharp scrapes of skates on ice",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/skates-on-ice-593623.mp3",
+   "title": "Skates on Ice.wav",
+   "searched_for": "skating ice",
+   "status": "verified",
+   "why": ""
+  },
+  "655958": {
+   "clap": {
+    "score": 0.522,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "Ice Skating.wav"
+   },
+   "gemini": {
+    "heard": "rhythmic strokes of ice skates",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/ice-skating-655958.mp3",
+   "title": "Ice Skating.wav",
+   "searched_for": "skating ice",
+   "status": "verified",
+   "why": ""
+  },
+  "371022": {
+   "clap": {
+    "score": 0.493,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "Sliding against console.wav"
+   },
+   "gemini": {
+    "heard": "fabric rubbing against a hard surface",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/sliding-against-console-371022.mp3",
+   "title": "Sliding against console.wav",
+   "searched_for": "jacket slide",
+   "status": "verified",
+   "why": ""
+  },
+  "500030": {
+   "clap": {
+    "score": 0.585,
+    "rank": 4,
+    "of": 498,
+    "closest_title": "zippering a backpack.WAV"
+   },
+   "gemini": {
+    "heard": "short fast sound of a zipper",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/wallet-zipper-500030.mp3",
+   "title": "Wallet Zipper",
+   "searched_for": "jacket slide",
+   "status": "verified",
+   "why": ""
+  },
+  "849310": {
+   "clap": {
+    "score": 0.649,
+    "rank": 8,
+    "of": 498,
+    "closest_title": "Zipper Unzip 3 (Slow) .wav"
+   },
+   "gemini": {
+    "heard": "zipper opening and closing with fabric rustle",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/sweatshirt-closure-849310.mp3",
+   "title": "sweatshirt closure",
+   "searched_for": "jacket slide",
+   "status": "verified",
+   "why": ""
+  },
+  "117136": {
+   "clap": {
+    "score": 0.671,
+    "rank": 2,
+    "of": 498,
+    "closest_title": "Rolling Wind - looping"
+   },
+   "gemini": {
+    "heard": "deep roaring wind noise",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Synthesized noise"
+   },
+   "file": "assets/sfx/wind-artic-cold-117136.mp3",
+   "title": "Wind__Artic__Cold.wav",
+   "searched_for": "blizzard wind",
+   "status": "verified",
+   "why": ""
+  },
+  "331527": {
+   "clap": {
+    "score": 0.651,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "Wind Howling thru window crack.mp3"
+   },
+   "gemini": {
+    "heard": "high pitched whistling wind",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/wind-howling-thru-window-crack-331527.mp3",
+   "title": "Wind Howling thru window crack.mp3",
+   "searched_for": "blizzard wind",
+   "status": "verified",
+   "why": ""
+  },
+  "262243": {
+   "clap": {
+    "score": 0.367,
+    "rank": 12,
+    "of": 498,
+    "closest_title": "Rolling Wind - looping"
+   },
+   "gemini": {
+    "heard": "synthesized sweeping wind noise",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Obvious synthesizer filter sweep"
+   },
+   "file": "assets/sfx/windstorm-262243.mp3",
+   "title": "Windstorm.wav",
+   "searched_for": "blizzard wind",
+   "status": "verified",
+   "why": ""
+  },
+  "256862": {
+   "clap": {
+    "score": 0.45,
+    "rank": 5,
+    "of": 498,
+    "closest_title": "Wind__Artic__Cold.wav"
+   },
+   "gemini": {
+    "heard": "deep wind roar with interior thumping sounds",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Contains loud interior thumping noises"
+   },
+   "file": "assets/sfx/howling-wind-256862.mp3",
+   "title": "Howling Wind",
+   "searched_for": "howling wind winter",
+   "status": "verified",
+   "why": ""
+  },
+  "546871": {
+   "clap": {
+    "score": 0.746,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "ATM INT Wind Howl Cold Winter 09 (stereo).wav"
+   },
+   "gemini": {
+    "heard": "high pitched tonal whistling wind",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/atm-int-wind-howl-cold-winter-546871.mp3",
+   "title": "ATM INT Wind Howl Cold Winter 09 (stereo).wav",
+   "searched_for": "howling wind winter",
+   "status": "verified",
+   "why": ""
+  },
+  "210220": {
+   "clap": {
+    "score": 0.779,
+    "rank": 1,
+    "of": 498,
+    "closest_title": "Rolling Wind - looping"
+   },
+   "gemini": {
+    "heard": "low frequency rolling wind noise",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/rolling-wind-looping-210220.mp3",
+   "title": "Rolling Wind - looping",
+   "searched_for": "howling wind winter",
+   "status": "verified",
+   "why": ""
   }
  }
 }
