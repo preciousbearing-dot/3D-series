@@ -1,0 +1,21 @@
+{
+ "mix": {
+  "lufs": -15.0,
+  "peak_db": -1.5
+ },
+ "mix_nobed": {
+  "lufs": -14.9,
+  "peak_db": -1.5
+ },
+ "mix_voice_sfx": {
+  "lufs": -14.9,
+  "peak_db": -1.5
+ },
+ "voice_over_rest_db": 15.8,
+ "voice_over_sfx_db": 22.0,
+ "voice_over_lake_db": 29.3,
+ "voice_over_wind_db": 18.2,
+ "voice_over_bed_db": 25.1,
+ "dur": 64.85,
+ "cues": 87
+}
