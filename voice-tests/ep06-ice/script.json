@@ -1,0 +1,80 @@
+{
+ "id": "ep06-ice",
+ "title": "Episode 6: The Ice Just Broke (Algieba, Ep01-style delivery) take A",
+ "qa_context": "a 60-second second-person survival YouTube Short: you fell through lake ice into freezing water, narrated by one mature male voice with energy, smoothness and firmness, like a confident expert talking you through it",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Energetic, smooth and firm: a confident expert talking the listener through danger, engaged and driving forward. Serious, immersive, intelligent, composed under pressure, naturally expressive. Fully projected voice, never hushed, never whispered. Not cheerful, not bossy or shouting, not robotic, not theatrical, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, fully voiced and projected (never hushed or whispered), smooth flowing delivery with steady energy and firmness, controlled intensity, crisp articulation, cinematic suspense; never cheerful, never bossy, never theatrical; brisk pace about 175 words per minute, pauses short",
+ "engines": [
+  "gemini"
+ ],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algieba"
+  ]
+ },
+ "facts": [
+  "Minnesota and Wisconsin DNR: don't remove winter clothes (they trap air); turn back toward where you came, the strongest ice; arms on the ice, kick, lie flat, roll away from the hole; get warm right away.",
+  "Canadian Safe Boating Council 1-10-1: cold shock passes in about a minute; about 10 minutes of useful movement; swim failure.",
+  "US Army: less than 10 minutes of useful movement; wet clothes are only heavy out of the water."
+ ],
+ "lines": [
+  {
+   "text": "The ice just broke. You're in freezing water. And you can't breathe.",
+   "style": "immediate danger, as if it is happening to the listener this second; energetic and firm; 'You're in freezing water' fast, a short beat, then 'And you can't breathe' lands tight and heavy"
+  },
+  {
+   "text": "Your next move... decides if you get out.",
+   "style": "firm certainty; a short loaded pause after 'Your next move', then lean in with weight on 'decides if you get out'"
+  },
+  {
+   "text": "So what's it gonna be? Pull straight up. Take off your heavy jacket. Or swim for shore.",
+   "style": "tension tightening, driving forward; put the three options evenly and deliberately, one small beat each, slightly faster at the end"
+  },
+  {
+   "text": "Pick one. Right now.",
+   "style": "short and pressing, firm, not whispered: 'Pick one.' then a beat, 'Right now.'"
+  },
+  {
+   "text": "Pulling up? Your weight hits the broken edge. It snaps. Again.",
+   "style": "quick, confident debunk; 'It snaps.' sharp; a beat, then 'Again.' heavy and final"
+  },
+  {
+   "text": "The jacket? It's trapping air. It's helping you float. Keep it on.",
+   "style": "quick turn of surprise on 'The jacket?', then plain and sure; 'Keep it on.' firm, almost an order but not bossy"
+  },
+  {
+   "text": "The shore? This cold, your arms quit long before you get there.",
+   "style": "serious and a touch slower; grave weight on 'long before you get there', not theatrical"
+  },
+  {
+   "text": "All three burn the one thing you're running out of. First... breathe.",
+   "style": "the reveal: lower and slower; weight on 'running out of'; a real pause before 'breathe', which lands calm, low and certain"
+  },
+  {
+   "text": "The gasp eases in about a minute. Then your arms fade fast. Ten minutes, maybe less.",
+   "style": "steady authority, controlled; brisk on 'Then your arms fade fast'; 'Ten minutes, maybe less.' sober and clear"
+  },
+  {
+   "text": "Turn back the way you came. That ice already held you.",
+   "style": "decisive instruction; 'That ice already held you' warm certainty, a small lift of hope"
+  },
+  {
+   "text": "Arms flat on it. Kick until you're level. Slide out on your belly.",
+   "style": "practical, firm, quick instructions, three clear beats with energy, like a coach talking someone through it"
+  },
+  {
+   "text": "Don't stand. Roll away from the hole. Then get warm.",
+   "style": "firm warning on 'Don't stand.', steady on 'Roll away from the hole', relief settling in on 'Then get warm'"
+  },
+  {
+   "text": "Breathe. Turn. Roll.",
+   "style": "recap: three firm separate beats, slower, memorable"
+  },
+  {
+   "text": "Send this to the friend who always steps on the ice first.",
+   "style": "memorable payoff: a little lower and personal, a hint of dry warmth, land the last words"
+  }
+ ]
+}

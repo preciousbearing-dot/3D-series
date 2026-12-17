@@ -5,13 +5,30 @@ TOOLS = os.environ.get("STUDIO_TOOLS", "/opt/studio-tools")
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 
+_BACKUP = {"on": False}
+
+
 def api_key():
     """Gemini key from the environment. GEMINI_API_KEY2 wins (the key reserved for Claude's sandbox);
-    GEMINI_API_KEY is the fallback (GitHub Actions, laptop). Never commit a key."""
+    GEMINI_API_KEY is the fallback (GitHub Actions, laptop). Never commit a key.
+    After switch_to_backup(), GEMINI_API_KEY_BACKUP is used (Actions maps the GEMINI_API_KEY2 secret to it, 17 Dec)."""
+    if _BACKUP["on"]:
+        return os.environ["GEMINI_API_KEY_BACKUP"]
     k = os.environ.get("GEMINI_API_KEY2") or os.environ.get("GEMINI_API_KEY")
     if not k:
         raise SystemExit("No Gemini key: set GEMINI_API_KEY2 (sandbox) or GEMINI_API_KEY (Actions, laptop).")
     return k
+
+
+def switch_to_backup():
+    """On a daily-quota error: move to the backup key once, if one is set and differs. True if switched.
+    Note: Gemini free limits are per Google Cloud project, so a backup key from the same project adds nothing."""
+    b = os.environ.get("GEMINI_API_KEY_BACKUP", "").strip()
+    if _BACKUP["on"] or not b or b == (os.environ.get("GEMINI_API_KEY2") or os.environ.get("GEMINI_API_KEY")):
+        return False
+    _BACKUP["on"] = True
+    print("Daily Gemini quota used up on the first key: switching to the backup key (GEMINI_API_KEY2 secret).", flush=True)
+    return True
 
 
 def gemini(model, parts, config=None, retries=3):
@@ -20,7 +37,8 @@ def gemini(model, parts, config=None, retries=3):
     if config:
         body["generationConfig"] = config
     data = json.dumps(body).encode()
-    for attempt in range(retries + 1):
+    attempt = 0
+    while attempt <= retries:
         req = urllib.request.Request(API.format(m=model), data=data,
                                      headers={"Content-Type": "application/json", "x-goog-api-key": api_key()})
         try:
@@ -29,15 +47,17 @@ def gemini(model, parts, config=None, retries=3):
         except urllib.error.HTTPError as e:
             full = e.read().decode(); msg = full[:300]
             if e.code == 429 and "PerDay" in full:    # the metric name can sit past the first 300 characters
+                if switch_to_backup():
+                    continue
                 raise SystemExit("Daily Gemini quota used up (resets 00:00 Pacific): " + msg)
             if e.code in (429, 500, 503) and attempt < retries:
                 if e.code == 429 and "PerDay" in full:
                     raise SystemExit("Daily Gemini quota used up (resets 00:00 Pacific): " + msg)
-                time.sleep(8 * (attempt + 1)); continue
+                time.sleep(8 * (attempt + 1)); attempt += 1; continue
             raise SystemExit(f"Gemini error {e.code} on {model}: {msg}")
         except (TimeoutError, urllib.error.URLError) as e:   # slow upload or read: try again
             if attempt < retries:
-                time.sleep(10 * (attempt + 1)); continue
+                time.sleep(10 * (attempt + 1)); attempt += 1; continue
             raise SystemExit(f"Gemini timed out on {model}: {e}")
 
 

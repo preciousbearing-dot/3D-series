@@ -47,6 +47,7 @@ jobs:
         if: steps.todo.outputs.n != '0'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY2 }}
           SCREEN_MAX_CALLS: ${{ inputs.max_calls || '8' }}
         timeout-minutes: 55
         run: python3 tools/sfx_screen.py gemini || true

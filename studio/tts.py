@@ -16,7 +16,7 @@ import argparse, base64, io, json, os, re, sys, time, urllib.error, urllib.reque
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import api_key
+from lib import api_key, switch_to_backup
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 SPEECHIFY_HOSTS = ["https://api.speechify.ai", "https://api.sws.speechify.com"]
@@ -78,10 +78,13 @@ def gemini_bodies(spec, voice):
 def gemini_take(spec, voice, out):
     errors = []
     for model, body in gemini_bodies(spec, voice):
-        for attempt in range(3):
+        attempt = 0
+        while True:
             code, res = post(GEMINI_URL.format(m=model), body, {"x-goog-api-key": api_key()})
+            if code == 429 and "PerDay" in str(res) and switch_to_backup():
+                continue
             if code in (429, 500, 503) and attempt < 2 and "PerDay" not in str(res):
-                time.sleep(10 * (attempt + 1)); continue
+                time.sleep(10 * (attempt + 1)); attempt += 1; continue
             break
         if code == 200:
             for p in res["candidates"][0]["content"]["parts"]:

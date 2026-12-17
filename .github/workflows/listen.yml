@@ -36,6 +36,7 @@ jobs:
       - name: Listen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY2 }}
         run: |
           for f in listen/*.json; do
             id=$(basename "$f" .json); [ -f "results/listen-$id/qa.json" ] && continue

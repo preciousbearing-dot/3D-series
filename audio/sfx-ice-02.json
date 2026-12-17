@@ -1,0 +1,8 @@
+{"type": "sfx-search", "per": 3, "maxDur": 15, "episode": "ep06-ice", "queries": [
+ {"q": "frozen lake", "maxDur": 60, "per": 4}, {"q": "lake ice", "maxDur": 60, "per": 4}, {"q": "ice crack", "maxDur": 15, "per": 4},
+ {"q": "ice breaking", "maxDur": 15, "per": 4}, {"q": "ice sheet", "maxDur": 40, "per": 3}, {"q": "ice plunge", "maxDur": 10, "per": 3},
+ {"q": "water slosh", "maxDur": 15, "per": 4}, {"q": "swimming", "maxDur": 20, "per": 3}, {"q": "splashing water hands", "maxDur": 10, "per": 3},
+ {"q": "body slide", "maxDur": 8, "per": 3}, {"q": "snow crawl", "maxDur": 10, "per": 3}, {"q": "snow body fall", "maxDur": 6, "per": 3},
+ {"q": "winter wind", "maxDur": 60, "per": 3}, {"q": "cold wind", "maxDur": 60, "per": 3},
+ {"q": "shouting hey", "maxDur": 6, "per": 3}, {"q": "male panting cold", "maxDur": 10, "per": 3}
+]}
