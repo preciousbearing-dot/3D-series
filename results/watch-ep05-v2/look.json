@@ -1,0 +1,67 @@
+{
+ "ref": "pending: measured from videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4, first 3 s (watch/ep01-v3-look.json)",
+ "floor": {},
+ "frames": [
+  {
+   "file": "t0.5.jpg",
+   "mean": 0.1468,
+   "mid_mean": 0.2137,
+   "p95": 0.4251,
+   "contrast": 0.1707,
+   "colourful": 53.03,
+   "dark_share": 0.4568,
+   "problems": []
+  },
+  {
+   "file": "t0.jpg",
+   "mean": 0.1394,
+   "mid_mean": 0.1484,
+   "p95": 0.4447,
+   "contrast": 0.1853,
+   "colourful": 42.34,
+   "dark_share": 0.572,
+   "problems": []
+  },
+  {
+   "file": "t1.5.jpg",
+   "mean": 0.1403,
+   "mid_mean": 0.2094,
+   "p95": 0.3608,
+   "contrast": 0.1297,
+   "colourful": 48.65,
+   "dark_share": 0.4323,
+   "problems": []
+  },
+  {
+   "file": "t1.jpg",
+   "mean": 0.1513,
+   "mid_mean": 0.2194,
+   "p95": 0.4332,
+   "contrast": 0.1727,
+   "colourful": 53.82,
+   "dark_share": 0.4437,
+   "problems": []
+  },
+  {
+   "file": "t2.jpg",
+   "mean": 0.1425,
+   "mid_mean": 0.2274,
+   "p95": 0.3949,
+   "contrast": 0.1556,
+   "colourful": 47.53,
+   "dark_share": 0.4458,
+   "problems": []
+  },
+  {
+   "file": "t3.jpg",
+   "mean": 0.1456,
+   "mid_mean": 0.2296,
+   "p95": 0.3944,
+   "contrast": 0.1571,
+   "colourful": 46.88,
+   "dark_share": 0.4378,
+   "problems": []
+  }
+ ],
+ "passed": true
+}
