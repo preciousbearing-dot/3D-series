@@ -1271,8 +1271,15 @@
    "file": "assets/sfx/dog-zoomies-runby-in-forest-825209.mp3",
    "title": "Dog Zoomies Runby in Forest",
    "searched_for": "animal running forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Dog running on leaves and breathing heavily.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "832998": {
    "clap": {
@@ -1284,8 +1291,15 @@
    "file": "assets/sfx/chair-scrape-832998.mp3",
    "title": "Chair Scrape",
    "searched_for": "furniture scrape",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud scraping of a chair on a hard floor.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "871017": {
    "clap": {
@@ -1297,8 +1311,15 @@
    "file": "assets/sfx/dragging-chair-on-concrete-floor-wide-871017.mp3",
    "title": "dragging chair on concrete floor, wide room 05",
    "searched_for": "furniture scrape",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Short scrape of a chair on concrete.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "369848": {
    "clap": {
@@ -1310,8 +1331,15 @@
    "file": "assets/sfx/smoke-detector-alarm-close-perspective-369848.mp3",
    "title": "Smoke detector alarm, close perspective.wav",
    "searched_for": "smoke alarm",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic high-pitched beeps of a smoke alarm.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "170944": {
    "clap": {
@@ -1323,8 +1351,15 @@
    "file": "assets/sfx/smoke-alarm-piep-piep-170944.mp3",
    "title": "smoke_alarm_piep_piep",
    "searched_for": "smoke alarm",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rapid, piercing beeps from a smoke detector.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "530094": {
    "clap": {
@@ -1336,8 +1371,15 @@
    "file": "assets/sfx/smoke-detector-fire-alarm-sound-effect-530094.mp3",
    "title": "smoke detector fire alarm sound effect",
    "searched_for": "smoke alarm",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Steady, rhythmic beeping of a fire alarm.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "369847": {
    "clap": {
@@ -1349,8 +1391,15 @@
    "file": "assets/sfx/smoke-detector-alarm-distant-neighboring-room-369847.mp3",
    "title": "Smoke detector alarm, distant neighboring room perspective.wav",
    "searched_for": "smoke alarm",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled, distant beeping of a smoke alarm.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "856778": {
    "clap": {
@@ -1362,8 +1411,15 @@
    "file": "assets/sfx/first-alert-smoke-detector-test-beep-856778.mp3",
    "title": "First Alert Smoke Detector Test Beep 02",
    "searched_for": "smoke detector beeping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, loud, high-pitched beep.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "856777": {
    "clap": {
@@ -1375,8 +1431,15 @@
    "file": "assets/sfx/first-alert-smoke-detector-test-beep-856777.mp3",
    "title": "First Alert Smoke Detector Test Beep 01",
    "searched_for": "smoke detector beeping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, loud, high-pitched beep.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "856776": {
    "clap": {
@@ -1388,8 +1451,15 @@
    "file": "assets/sfx/first-alert-smoke-detector-1m-away-856776.mp3",
    "title": "First Alert Smoke Detector 1m Away",
    "searched_for": "smoke detector beeping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A series of loud, rhythmic smoke alarm beeps.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "428175": {
    "clap": {
@@ -1401,8 +1471,15 @@
    "file": "assets/sfx/takhallouft-farrah-2017-2018-police-siren-428175.mp3",
    "title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav",
    "searched_for": "fire alarm chirp",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Synthesized rising and falling siren tone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "523249": {
    "clap": {
@@ -1414,8 +1491,16 @@
    "file": "assets/sfx/crackling-523249.mp3",
    "title": "Crackling",
    "searched_for": "fire crackling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Crinkling and crackling of a plastic bag.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Sound is produced by a plastic bag."
+   }
   },
   "676385": {
    "clap": {
@@ -1427,8 +1512,15 @@
    "file": "assets/sfx/fire-crackling-676385.mp3",
    "title": "Fire Crackling",
    "searched_for": "fire crackling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Popping and crackling of a wood fire.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "417736": {
    "clap": {
@@ -1440,8 +1532,15 @@
    "file": "assets/sfx/crackling-bacon-417736.mp3",
    "title": "crackling bacon.m4a",
    "searched_for": "fire crackling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sizzling and popping of bacon frying.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "718202": {
    "clap": {
@@ -1453,8 +1552,15 @@
    "file": "assets/sfx/fireplace-woodstove-with-the-lid-open-718202.mp3",
    "title": "Fireplace woodstove with the lid open",
    "searched_for": "fire crackling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Gentle crackling and hissing of a fireplace.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "630599": {
    "clap": {
@@ -1466,8 +1572,15 @@
    "file": "assets/sfx/fireplace-in-a-forest-house-630599.mp3",
    "title": "Fireplace in a forest house",
    "searched_for": "house fire burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud wood pops and crackling from a fire.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "571589": {
    "clap": {
@@ -1479,8 +1592,15 @@
    "file": "assets/sfx/match-striking-571589.mp3",
    "title": "Match Striking",
    "searched_for": "house fire burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sound of a matchbox opening and a match striking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "520912": {
    "clap": {
@@ -1492,8 +1612,15 @@
    "file": "assets/sfx/fuego-crujiendo-520912.mp3",
    "title": "Fuego crujiendo.m4a",
    "searched_for": "house fire burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Intense hissing and crackling of a large fire.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "186374": {
    "clap": {
@@ -1505,8 +1632,15 @@
    "file": "assets/sfx/bonfire-being-lit-186374.mp3",
    "title": "Bonfire Being Lit",
    "searched_for": "fire roar",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Match strike followed by a fire igniting and crackling.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "145729": {
    "clap": {
@@ -1518,8 +1652,15 @@
    "file": "assets/sfx/dragon-roar-145729.mp3",
    "title": "Dragon Roar",
    "searched_for": "fire roar",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, guttural roar of a large creature.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "532156": {
    "clap": {
@@ -1531,8 +1672,15 @@
    "file": "assets/sfx/dragon-breathe-ire-532156.mp3",
    "title": "dragon breathe ire",
    "searched_for": "fire roar",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Dragon roar followed by fire breathing",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "242721": {
    "clap": {
@@ -1544,8 +1692,15 @@
    "file": "assets/sfx/burning-air-242721.mp3",
    "title": "burning air",
    "searched_for": "fire whoosh",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low, steady rumble of fire",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "181577": {
    "clap": {
@@ -1557,8 +1712,15 @@
    "file": "assets/sfx/whoosh-181577.mp3",
    "title": "Whoosh.wav",
    "searched_for": "fire whoosh",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Match strike followed by a fire whoosh",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "534702": {
    "clap": {
@@ -1570,8 +1732,15 @@
    "file": "assets/sfx/lighting-a-fire-534702.mp3",
    "title": "Lighting a Fire",
    "searched_for": "fire whoosh",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Match strike, explosion, and fire roar",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "367454": {
    "clap": {
@@ -1583,8 +1752,15 @@
    "file": "assets/sfx/flashover-discharge-280kv-367454.mp3",
    "title": "Flashover discharge 280KV.wav",
    "searched_for": "flashover",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-voltage electric buzzing and arcing",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "186932": {
    "clap": {
@@ -1596,8 +1772,15 @@
    "file": "assets/sfx/fire-explosion-186932.mp3",
    "title": "fire_explosion.wav",
    "searched_for": "fire burst ignite",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Large explosion followed by fire roar",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "232841": {
    "clap": {
@@ -1609,8 +1792,16 @@
    "file": "assets/sfx/spark-sounds-232841.mp3",
    "title": "Spark sounds",
    "searched_for": "wood crackle burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong",
+   "gemini": {
+    "heard": "Rhythmic scratching or rubbing on a surface",
+    "matches_title": "partly",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Sounds more like rubbing than sparks"
+   }
   },
   "558983": {
    "clap": {
@@ -1622,8 +1813,15 @@
    "file": "assets/sfx/fire-crackling-558983.mp3",
    "title": "Fire crackling",
    "searched_for": "wood crackle burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Steady crackling of a wood fire",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "852107": {
    "clap": {
@@ -1635,8 +1833,15 @@
    "file": "assets/sfx/fireplace-852107.mp3",
    "title": "Fireplace",
    "searched_for": "wood crackle burning",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Crackling campfire with low rumble",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "206156": {
    "clap": {
@@ -1648,8 +1853,15 @@
    "file": "assets/sfx/icecrackonpour44-206156.mp3",
    "title": "IceCrackonPour44.wav",
    "searched_for": "window glass crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Ice cracking as liquid is poured",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "502507": {
    "clap": {
@@ -1661,8 +1873,15 @@
    "file": "assets/sfx/creaking-wood-4-steps-502507.mp3",
    "title": "Creaking Wood 4 Steps",
    "searched_for": "wood creak house",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Four distinct wooden floorboard creaks",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "502511": {
    "clap": {
@@ -1674,8 +1893,15 @@
    "file": "assets/sfx/wood-creak-single-v3-502511.mp3",
    "title": "Wood Creak Single V3",
    "searched_for": "wood creak house",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single wooden floorboard creak",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "502505": {
    "clap": {
@@ -1687,8 +1913,15 @@
    "file": "assets/sfx/wood-creak-single-v1-502505.mp3",
    "title": "Wood Creak Single V1",
    "searched_for": "wood creak house",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single wooden floorboard creak",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "590169": {
    "clap": {
@@ -1700,8 +1933,15 @@
    "file": "assets/sfx/creaking-in-room-6-590169.mp3",
    "title": "Creaking in Room 6.wav",
    "searched_for": "house settling creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A long, slow wooden creak",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "590161": {
    "clap": {
@@ -1713,8 +1953,15 @@
    "file": "assets/sfx/creaking-in-room-11-590161.mp3",
    "title": "Creaking in Room 11.wav",
    "searched_for": "house settling creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A long, slow wooden creak",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "590160": {
    "clap": {
@@ -1726,8 +1973,15 @@
    "file": "assets/sfx/creaking-in-room-12-590160.mp3",
    "title": "Creaking in Room 12.wav",
    "searched_for": "house settling creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A long, slow wooden creak",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "335748": {
    "clap": {
@@ -1739,8 +1993,15 @@
    "file": "assets/sfx/door-handle-335748.mp3",
    "title": "door_handle.wav",
    "searched_for": "door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Door handle turning and clicking",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "330828": {
    "clap": {
@@ -1752,8 +2013,15 @@
    "file": "assets/sfx/door-handle-click-330828.mp3",
    "title": "Door Handle Click .wav",
    "searched_for": "door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Door handle click and door closing",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "393797": {
    "clap": {
@@ -1765,8 +2033,15 @@
    "file": "assets/sfx/door-creaks-closes-rattles-4-393797.mp3",
    "title": "DOOR CREAKS CLOSES RATTLES 4.wav",
    "searched_for": "door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Long door creak, handle rattle, and slam",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "153558": {
    "clap": {
@@ -1778,8 +2053,15 @@
    "file": "assets/sfx/light-hollow-wooden-door-open-close-153558.mp3",
    "title": "Light Hollow Wooden Door Open Close.wav",
    "searched_for": "door knob turn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Hollow wooden door opening and closing",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "86130": {
    "clap": {
@@ -1791,8 +2073,15 @@
    "file": "assets/sfx/door-knob-1-2-86130.mp3",
    "title": "door knob_1-2.aif",
    "searched_for": "door knob turn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A door knob being turned and released.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "702170": {
    "clap": {
@@ -1804,8 +2093,15 @@
    "file": "assets/sfx/door-knob-wiggling-702170.mp3",
    "title": "Door Knob Wiggling",
    "searched_for": "door knob turn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A door knob being jiggled rapidly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "360949": {
    "clap": {
@@ -1817,8 +2113,15 @@
    "file": "assets/sfx/drawer-360949.mp3",
    "title": "Drawer",
    "searched_for": "door close bedroom",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A wooden drawer being pulled open.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "273466": {
    "clap": {
@@ -1830,8 +2133,15 @@
    "file": "assets/sfx/big-door-creak-273466.mp3",
    "title": "Big door creak.wav",
    "searched_for": "door close bedroom",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A long, high-pitched creak of a door opening.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "518738": {
    "clap": {
@@ -1843,8 +2153,15 @@
    "file": "assets/sfx/door-slammed-518738.mp3",
    "title": "Door Slammed",
    "searched_for": "door close bedroom",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy door slamming shut with a loud thud.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "268757": {
    "clap": {
@@ -1856,8 +2173,15 @@
    "file": "assets/sfx/oven-door-slam-268757.mp3",
    "title": "oven door slam",
    "searched_for": "door slam",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A metallic door slamming shut.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "537737": {
    "clap": {
@@ -1869,8 +2193,15 @@
    "file": "assets/sfx/closet-door-close-01-537737.mp3",
    "title": "Closet Door Close 01.wav",
    "searched_for": "door slam",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A wooden door being closed firmly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "465807": {
    "clap": {
@@ -1882,8 +2213,15 @@
    "file": "assets/sfx/big-stone-door-suddenly-slamming-shut-465807.mp3",
    "title": "big stone door suddenly slamming shut",
    "searched_for": "door slam",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A deep, heavy impact with significant reverb.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "556709": {
    "clap": {
@@ -1895,8 +2233,15 @@
    "file": "assets/sfx/knock-on-door-556709.mp3",
    "title": "Knock on Door",
    "searched_for": "knock wood door soft",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Two sets of three knocks on a wooden door.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "351144": {
    "clap": {
@@ -1908,8 +2253,15 @@
    "file": "assets/sfx/triple-knock-on-door-351144.mp3",
    "title": "Triple Knock on Door",
    "searched_for": "knock wood door soft",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Three quick, light knocks on wood.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "635282": {
    "clap": {
@@ -1921,8 +2273,15 @@
    "file": "assets/sfx/soft-knocks-on-door-635282.mp3",
    "title": "soft knocks on door",
    "searched_for": "knock wood door soft",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Several sequences of soft knocks on a wooden surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "667271": {
    "clap": {
@@ -1934,8 +2293,15 @@
    "file": "assets/sfx/cloth-grab-667271.mp3",
    "title": "Cloth Grab",
    "searched_for": "towel cloth",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Fabric being rustled and pulled quickly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "478194": {
    "clap": {
@@ -1947,8 +2313,15 @@
    "file": "assets/sfx/cloth-plastic-jacket-2-478194.mp3",
    "title": "CLOTH_Plastic_Jacket_2.wav",
    "searched_for": "towel cloth",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A synthetic jacket being shaken and rustled.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "389999": {
    "clap": {
@@ -1960,8 +2333,15 @@
    "file": "assets/sfx/thump-cloth-389999.mp3",
    "title": "thump- cloth",
    "searched_for": "towel cloth",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy fabric object hitting a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "481863": {
    "clap": {
@@ -1973,8 +2353,16 @@
    "file": "assets/sfx/r18-35-drag-body-across-floor-481863.mp3",
    "title": "R18-35-Drag Body Across Floor.wav",
    "searched_for": "fabric drag floor",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Heavy fabric dragging across a floor with friction.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Contains vintage optical film noise/hiss."
+   }
   },
   "444405": {
    "clap": {
@@ -1986,8 +2374,15 @@
    "file": "assets/sfx/sheets-rustling-444405.mp3",
    "title": "Sheets Rustling.wav",
    "searched_for": "bed sheets rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Light fabric sheets being moved and rustled.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "389417": {
    "clap": {
@@ -1999,8 +2394,15 @@
    "file": "assets/sfx/comforter-cloth-pass-389417.mp3",
    "title": "Comforter Cloth Pass.wav",
    "searched_for": "bed sheets rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Heavy fabric being flapped and moved around.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "644490": {
    "clap": {
@@ -2012,8 +2414,15 @@
    "file": "assets/sfx/rustling-bed-sheets-644490.mp3",
    "title": "Rustling bed sheets",
    "searched_for": "bed sheets rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Fabric sheets being rustled by a hand.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "320144": {
    "clap": {
@@ -2025,8 +2434,15 @@
    "file": "assets/sfx/blanket-movement-6-320144.mp3",
    "title": "Blanket Movement 6",
    "searched_for": "blanket rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A thick blanket or duvet being rustled.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "320141": {
    "clap": {
@@ -2038,8 +2454,15 @@
    "file": "assets/sfx/blanket-movement-3-320141.mp3",
    "title": "Blanket Movement 3",
    "searched_for": "blanket rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A thick blanket or duvet being rustled.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "320137": {
    "clap": {
@@ -2051,8 +2474,15 @@
    "file": "assets/sfx/blanket-movement-1-320137.mp3",
    "title": "Blanket Movement 1",
    "searched_for": "blanket rustle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rustling of heavy fabric or a thick blanket.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "51047": {
    "clap": {
@@ -2064,8 +2494,15 @@
    "file": "assets/sfx/window-opening-squeaks-slide-51047.mp3",
    "title": "Window Opening Squeaks Slide.wav",
    "searched_for": "window open slide",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Squeaky sliding sound of a window or door.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "50890": {
    "clap": {
@@ -2077,8 +2514,15 @@
    "file": "assets/sfx/car-electrical-window-1-button-opens-50890.mp3",
    "title": "car electrical window 1 button opens.wav",
    "searched_for": "window open slide",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electric motor whirring followed by a click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "50893": {
    "clap": {
@@ -2090,8 +2534,15 @@
    "file": "assets/sfx/car-electrical-window-4-button-opens-50893.mp3",
    "title": "car electrical window 4 button opens or closes .wav",
    "searched_for": "window open slide",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electric motor whirring followed by a click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "448393": {
    "clap": {
@@ -2103,8 +2554,15 @@
    "file": "assets/sfx/satisfying-plastic-handle-unlock-448393.mp3",
    "title": "Satisfying Plastic Handle Unlock",
    "searched_for": "window latch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sharp plastic click of a latch or handle.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "669069": {
    "clap": {
@@ -2116,8 +2574,15 @@
    "file": "assets/sfx/window-click-and-slide-open-and-669069.mp3",
    "title": "window click and slide open and close.wav",
    "searched_for": "window latch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Click followed by a sliding sound and closing click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "455806": {
    "clap": {
@@ -2129,8 +2594,15 @@
    "file": "assets/sfx/metal-latch-window-or-door-lock-455806.mp3",
    "title": "metal latch window or door lock catcher flip back and forth1.flac",
    "searched_for": "window latch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Metallic flipping or clicking of a latch.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "777709": {
    "clap": {
@@ -2142,8 +2614,15 @@
    "file": "assets/sfx/synced-applause-edited-1-777709.mp3",
    "title": "Synced applause edited 1",
    "searched_for": "night outside wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic clapping from a large group of people.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "587000": {
    "clap": {
@@ -2155,8 +2634,15 @@
    "file": "assets/sfx/heavy-rain-outside-window-587000.mp3",
    "title": "Heavy rain outside window",
    "searched_for": "night outside wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Constant sound of heavy rain falling outdoors.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "427369": {
    "clap": {
@@ -2168,8 +2654,15 @@
    "file": "assets/sfx/birds-swarm-in-bush-427369.mp3",
    "title": "birds swarm in bush.wav",
    "searched_for": "night outside wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Intense chirping and twittering of many birds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "544371": {
    "clap": {
@@ -2181,8 +2674,16 @@
    "file": "assets/sfx/iphone-unlock-and-lock-544371.mp3",
    "title": "iPhone unlock and lock",
    "searched_for": "phone unlock",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electronic beeps and clicks from a smartphone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Audible background hiss and low volume."
+   }
   },
   "347240": {
    "clap": {
@@ -2194,8 +2695,15 @@
    "file": "assets/sfx/unlock-smarphone-347240.mp3",
    "title": "unlock smarphone.wav",
    "searched_for": "phone unlock",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Short electronic chime or notification sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "440919": {
    "clap": {
@@ -2207,8 +2715,16 @@
    "file": "assets/sfx/opening-the-front-door-440919.mp3",
    "title": "Opening The Front Door",
    "searched_for": "phone unlock",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Key turning, door opening, and distant traffic noise.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Significant background traffic noise."
+   }
   },
   "704392": {
    "clap": {
@@ -2220,8 +2736,15 @@
    "file": "assets/sfx/click-704392.mp3",
    "title": "Click.wav",
    "searched_for": "phone flashlight click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Single sharp mechanical click of a button.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "178817": {
    "clap": {
@@ -2233,8 +2756,15 @@
    "file": "assets/sfx/dtmf-dial-178817.mp3",
    "title": "DTMF_dial.mp3",
    "searched_for": "phone dial",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Series of telephone touch-tone dialing sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "556499": {
    "clap": {
@@ -2246,8 +2776,15 @@
    "file": "assets/sfx/rotary-phone-ring-loopable-556499.mp3",
    "title": "Rotary Phone Ring loopable",
    "searched_for": "phone dial",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Mechanical bell ringing of a vintage telephone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "178820": {
    "clap": {
@@ -2259,8 +2796,15 @@
    "file": "assets/sfx/busy-signal-us-178820.mp3",
    "title": "busy signal_us.mp3",
    "searched_for": "phone dial",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Repetitive electronic tone of a telephone busy signal.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "60901": {
    "clap": {
@@ -2272,8 +2816,15 @@
    "file": "assets/sfx/phone-60901.mp3",
    "title": "phone.wav",
    "searched_for": "phone ringing call",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electronic trilling sound of a modern phone ring.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "50699": {
    "clap": {
@@ -2285,8 +2836,15 @@
    "file": "assets/sfx/cell-phone-interference-noise-1-50699.mp3",
    "title": "Cell Phone Interference Noise 1.wav",
    "searched_for": "phone ringing call",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic buzzing and clicking of electronic interference.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "164690": {
    "clap": {
@@ -2298,8 +2856,15 @@
    "file": "assets/sfx/phone-ring-164690.mp3",
    "title": "Phone_ring.wav",
    "searched_for": "phone ringing call",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electronic bell ringing sound of a telephone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "640365": {
    "clap": {
@@ -2311,8 +2876,15 @@
    "file": "assets/sfx/iphone-text-type-keypress-keyboard-640365.mp3",
    "title": "iPhone text type keypress keyboard",
    "searched_for": "phone tap",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic clicking sounds like phone typing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "469297": {
    "clap": {
@@ -2324,8 +2896,15 @@
    "file": "assets/sfx/phonetaps-469297.mp3",
    "title": "PhoneTaps.wav",
    "searched_for": "phone tap",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Soft tapping on a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "444683": {
    "clap": {
@@ -2337,8 +2916,15 @@
    "file": "assets/sfx/smart-phone-click-444683.mp3",
    "title": "Smart Phone Click",
    "searched_for": "phone tap",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sharp mechanical click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "368380": {
    "clap": {
@@ -2350,8 +2936,15 @@
    "file": "assets/sfx/cigarette-girl-368380.mp3",
    "title": "Cigarette girl",
    "searched_for": "cough smoke",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Woman speaking and coughing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "459607": {
    "clap": {
@@ -2363,8 +2956,15 @@
    "file": "assets/sfx/cough-459607.mp3",
    "title": "cough.m4a",
    "searched_for": "cough smoke",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Person coughing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "484026": {
    "clap": {
@@ -2376,8 +2976,15 @@
    "file": "assets/sfx/person-coughing-1-1-484026.mp3",
    "title": "Person Coughing 1_1",
    "searched_for": "cough smoke",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Single sharp cough.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "561013": {
    "clap": {
@@ -2389,8 +2996,15 @@
    "file": "assets/sfx/polite-coughing-561013.mp3",
    "title": "Polite coughing",
    "searched_for": "cough",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Small, polite coughs.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "566006": {
    "clap": {
@@ -2402,8 +3016,15 @@
    "file": "assets/sfx/cough-566006.mp3",
    "title": "cough.mp3",
    "searched_for": "cough",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Repeated coughing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "360460": {
    "clap": {
@@ -2415,8 +3036,15 @@
    "file": "assets/sfx/coughing-360460.mp3",
    "title": "Coughing.mp3",
    "searched_for": "cough",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Child coughing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "508390": {
    "clap": {
@@ -2428,8 +3056,15 @@
    "file": "assets/sfx/heavybreathing-508390.mp3",
    "title": "HeavyBreathing.m4a",
    "searched_for": "heavy breathing scared",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Fast, heavy breathing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "332819": {
    "clap": {
@@ -2441,8 +3076,15 @@
    "file": "assets/sfx/heartbeat-80bpm-limited-332819.mp3",
    "title": "heartbeat-80bpm-limited.wav",
    "searched_for": "heartbeat",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic thumping.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "493132": {
    "clap": {
@@ -2454,8 +3096,15 @@
    "file": "assets/sfx/simple-heartbeat-493132.mp3",
    "title": "Simple heartbeat",
    "searched_for": "heartbeat",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic thumping.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "232481": {
    "clap": {
@@ -2467,8 +3116,15 @@
    "file": "assets/sfx/rwheart-232481.mp3",
    "title": "RWHeart.wav",
    "searched_for": "heartbeat",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Mechanical rhythmic thumping.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "658724": {
    "clap": {
@@ -2480,8 +3136,16 @@
    "file": "assets/sfx/sirens-658724.mp3",
    "title": "Sirens.wav",
    "searched_for": "fire truck siren",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud wailing siren.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "street noise"
+   }
   },
   "315758": {
    "clap": {
@@ -2493,8 +3157,16 @@
    "file": "assets/sfx/fire-truck-siren-315758.mp3",
    "title": "Fire Truck Siren",
    "searched_for": "fire truck siren",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud wailing siren.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "city noise"
+   }
   },
   "465700": {
    "clap": {
@@ -2506,8 +3178,16 @@
    "file": "assets/sfx/german-fire-engine-465700.mp3",
    "title": "German fire engine",
    "searched_for": "fire truck siren",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Two-tone siren.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "street noise"
+   }
   },
   "208714": {
    "clap": {
@@ -2519,8 +3199,16 @@
    "file": "assets/sfx/ship-horn-208714.mp3",
    "title": "ship horn.wav",
    "searched_for": "siren distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep horn blast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "harbor noise"
+   }
   },
   "320789": {
    "clap": {
@@ -2532,8 +3220,15 @@
    "file": "assets/sfx/horn-01-320789.mp3",
    "title": "horn 01",
    "searched_for": "siren distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Synthesized horn blast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "469363": {
    "clap": {
@@ -2545,8 +3240,16 @@
    "file": "assets/sfx/distant-ambulance-siren-469363.mp3",
    "title": "Distant Ambulance Siren",
    "searched_for": "siren distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Wailing siren passing by.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "traffic noise"
+   }
   },
   "447922": {
    "clap": {
@@ -2558,8 +3261,15 @@
    "file": "assets/sfx/thud-falling-on-wooden-floor-snapping-447922.mp3",
    "title": "Thud / Falling on wooden floor / Snapping, breaking neck",
    "searched_for": "body thud floor",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Heavy thud and snap.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "119871": {
    "clap": {
@@ -2571,8 +3281,16 @@
    "file": "assets/sfx/footsteps-wood-119871.mp3",
    "title": "footsteps_wood.aif",
    "searched_for": "footsteps wooden floor bare",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Bare feet walking on a wooden floor",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "864782": {
    "clap": {
@@ -2584,8 +3302,16 @@
    "file": "assets/sfx/walking-in-socks-864782.mp3",
    "title": "Walking In Socks",
    "searched_for": "footsteps wooden floor bare",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled footsteps on a wooden surface",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Simulated footsteps using fabric on wood"
+   }
   },
   "754422": {
    "clap": {
@@ -2597,8 +3323,16 @@
    "file": "assets/sfx/dsgnimpt-deep-cinematic-impact-3-zazz-754422.mp3",
    "title": "DSGNImpt_Deep Cinematic Impact 3_ZAZZ",
    "searched_for": "cinematic impact",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, reverberant cinematic impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "511876": {
    "clap": {
@@ -2610,8 +3344,16 @@
    "file": "assets/sfx/riser-hit-sfx-024-511876.mp3",
    "title": "Riser Hit sfx 024.wav",
    "searched_for": "cinematic impact",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rising sound ending in a heavy impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "755054": {
    "clap": {
@@ -2623,8 +3365,16 @@
    "file": "assets/sfx/sound-design-elements-impact-sfx-ps-755054.mp3",
    "title": "Sound Design Elements Impact SFX PS 017",
    "searched_for": "cinematic impact",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sharp, heavy cinematic impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "757897": {
    "clap": {
@@ -2636,8 +3386,16 @@
    "file": "assets/sfx/riser-hit-sfx-108-757897.mp3",
    "title": "Riser Hit sfx 108",
    "searched_for": "cinematic boom",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rising whoosh followed by a deep hit",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "683185": {
    "clap": {
@@ -2649,8 +3407,16 @@
    "file": "assets/sfx/power-up-683185.mp3",
    "title": "Power Up",
    "searched_for": "whoosh transition",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electronic 8-bit ascending melody",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "475893": {
    "clap": {
@@ -2662,8 +3428,16 @@
    "file": "assets/sfx/ese-whoosh-epic-sword-smith-475893.mp3",
    "title": "ESE - WHOOSH - EPIC - Sword Smith.wav",
    "searched_for": "whoosh transition",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Fast cinematic whoosh and impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "648614": {
    "clap": {
@@ -2675,8 +3449,16 @@
    "file": "assets/sfx/cinematic-woosh-sfx-009-648614.mp3",
    "title": "Cinematic Woosh SFX-009.wav",
    "searched_for": "riser tension",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep cinematic whoosh sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "822419": {
    "clap": {
@@ -2688,8 +3470,16 @@
    "file": "assets/sfx/riser-hit-sfx-119-822419.mp3",
    "title": "Riser Hit sfx 119",
    "searched_for": "riser tension",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Long riser leading to a powerful impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "361592": {
    "clap": {
@@ -2701,8 +3491,16 @@
    "file": "assets/sfx/explosion-drop-361592.mp3",
    "title": "Explosion drop.mp3",
    "searched_for": "sub drop",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled explosion with a low bass drop",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "475005": {
    "clap": {
@@ -2714,8 +3512,16 @@
    "file": "assets/sfx/synth-bass-drop-impact-475005.mp3",
    "title": "Synth Bass Drop Impact",
    "searched_for": "sub drop",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Synthesized bass drop with a heavy impact",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "674303": {
    "clap": {
@@ -2727,8 +3533,16 @@
    "file": "assets/sfx/drop-that-sub-sfx-674303.mp3",
    "title": "Drop That Sub SFX",
    "searched_for": "sub drop",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Descending sub-bass frequency sweep",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "656629": {
    "clap": {
@@ -2740,8 +3554,16 @@
    "file": "assets/sfx/room-tone-house-night-656629.mp3",
    "title": "Room tone, house, night.",
    "searched_for": "room tone night house",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong",
+   "gemini": {
+    "heard": "Quiet room tone with a spoken introduction",
+    "matches_title": "partly",
+    "music": false,
+    "speech": true,
+    "quality": "clean",
+    "note": "Contains spoken introduction"
+   }
   },
   "398275": {
    "clap": {
@@ -2753,8 +3575,16 @@
    "file": "assets/sfx/clock-tick-398275.mp3",
    "title": "Clock Tick",
    "searched_for": "clock tick",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Fast, mechanical clock ticking",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "321582": {
    "clap": {
@@ -2766,8 +3596,16 @@
    "file": "assets/sfx/clock-ticking-321582.mp3",
    "title": "clock ticking",
    "searched_for": "clock tick",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Steady, rhythmic clock ticking",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "125320": {
    "clap": {
@@ -2779,8 +3617,16 @@
    "file": "assets/sfx/clock-wind-125320.mp3",
    "title": "Clock Wind.wav",
    "searched_for": "clock tick",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Mechanical winding of a clock spring",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "212181": {
    "clap": {
@@ -2792,8 +3638,16 @@
    "file": "assets/sfx/loopable-ticking-clock-212181.mp3",
    "title": "Loopable Ticking Clock",
    "searched_for": "wall clock ticking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Slow, hollow clock ticking",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "534094": {
    "clap": {
@@ -2805,8 +3659,16 @@
    "file": "assets/sfx/clock-tick-01-534094.mp3",
    "title": "clock-tick-01.flac",
    "searched_for": "wall clock ticking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, sharp clock tick",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "339069": {
    "clap": {
@@ -2818,8 +3680,16 @@
    "file": "assets/sfx/wall-clock-loop-339069.mp3",
    "title": "Wall clock [loop]",
    "searched_for": "wall clock ticking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, mechanical clock ticking",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "442773": {
    "clap": {
@@ -2831,8 +3701,16 @@
    "file": "assets/sfx/big-water-splash-442773.mp3",
    "title": "Big Water Splash",
    "searched_for": "big splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A large, heavy splash in water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "469608": {
    "clap": {
@@ -2844,8 +3722,16 @@
    "file": "assets/sfx/watersplash-469608.mp3",
    "title": "Watersplash",
    "searched_for": "big splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, clear water splash.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "316744": {
    "clap": {
@@ -2857,8 +3743,16 @@
    "file": "assets/sfx/big-splash-316744.mp3",
    "title": "Big Splash.wav",
    "searched_for": "big splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A splash followed by some ripples.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "676380": {
    "clap": {
@@ -2870,8 +3764,16 @@
    "file": "assets/sfx/va-ng-nu-o-c-lo-676380.mp3",
    "title": "Văng Nước - Lớn Tiếng - Đơn Kênh",
    "searched_for": "big splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A loud, sudden splash.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "67882": {
    "clap": {
@@ -2883,8 +3785,16 @@
    "file": "assets/sfx/dive-mixdown-67882.mp3",
    "title": "dive_mixdown.wav",
    "searched_for": "body splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled underwater splash and bubbling.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "637823": {
    "clap": {
@@ -2896,8 +3806,16 @@
    "file": "assets/sfx/splash-body-dive-into-water-pool-637823.mp3",
    "title": "splash body dive into water pool.flac",
    "searched_for": "body splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A splash followed by swimming sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "482953": {
    "clap": {
@@ -2909,8 +3827,16 @@
    "file": "assets/sfx/splash-1-482953.mp3",
    "title": "splash_1.wav",
    "searched_for": "body splash water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy splash in a pool.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "585744": {
    "clap": {
@@ -2922,8 +3848,16 @@
    "file": "assets/sfx/foley-natural-water-jump-mono-585744.mp3",
    "title": "Foley_Natural_Water_Jump_Mono.wav",
    "searched_for": "swimming",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Three consecutive jumps into water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "530150": {
    "clap": {
@@ -2935,8 +3869,16 @@
    "file": "assets/sfx/pool-splash-2-530150.mp3",
    "title": "POOL SPLASH 2",
    "searched_for": "swimming",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A splash and some water movement.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "445353": {
    "clap": {
@@ -2948,8 +3890,16 @@
    "file": "assets/sfx/vibrations-02-445353.mp3",
    "title": "Vibrations 02",
    "searched_for": "swimming",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A low-frequency vibrating hum.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "445244": {
    "clap": {
@@ -2961,8 +3911,16 @@
    "file": "assets/sfx/vibrations-01-445244.mp3",
    "title": "Vibrations 01",
    "searched_for": "swimming",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A low-frequency vibrating hum.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "169931": {
    "clap": {
@@ -2974,8 +3932,16 @@
    "file": "assets/sfx/gasp-inhale-169931.mp3",
    "title": "Gasp Inhale",
    "searched_for": "gasp surfacing water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A person gasping for air.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "530167": {
    "clap": {
@@ -2987,8 +3953,16 @@
    "file": "assets/sfx/underwater-beneath-waterfall-or-rain-loopable-530167.mp3",
    "title": "Underwater Beneath Waterfall or Rain (Loopable).wav",
    "searched_for": "water rushing flooding",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, continuous rushing water sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "661211": {
    "clap": {
@@ -3000,8 +3974,16 @@
    "file": "assets/sfx/the-aberfan-nightmare-661211.mp3",
    "title": "THE ABERFAN NIGHTMARE.wav",
    "searched_for": "water rushing flooding",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic ticking followed by a heavy crash.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Abstract soundscape representing a nightmare."
+   }
   },
   "530168": {
    "clap": {
@@ -3013,8 +3995,16 @@
    "file": "assets/sfx/rapidly-flowing-water-loopable-530168.mp3",
    "title": "Rapidly Flowing Water (loopable).wav",
    "searched_for": "water rushing flooding",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, continuous rushing water sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "504641": {
    "clap": {
@@ -3026,8 +4016,16 @@
    "file": "assets/sfx/underwater-ambience-504641.mp3",
    "title": "Underwater Ambience",
    "searched_for": "underwater ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low underwater rumble with occasional bubbles.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "567347": {
    "clap": {
@@ -3039,8 +4037,16 @@
    "file": "assets/sfx/underwater-ambience-567347.mp3",
    "title": "Underwater ambience.wav",
    "searched_for": "underwater ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, quiet underwater ambient hum.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "673463": {
    "clap": {
@@ -3052,8 +4058,16 @@
    "file": "assets/sfx/whale-sound-made-out-of-door-673463.mp3",
    "title": "Whale Sound made out of door creaking",
    "searched_for": "underwater ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched modulated sound resembling a whale.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Foley sound designed to mimic a whale."
+   }
   },
   "482116": {
    "clap": {
@@ -3065,8 +4079,16 @@
    "file": "assets/sfx/ambiance-underwater-stereo-482116.mp3",
    "title": "Ambiance_Underwater_Stereo.wav",
    "searched_for": "underwater ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Very low-frequency underwater ambient hum.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "539823": {
    "clap": {
@@ -3078,8 +4100,16 @@
    "file": "assets/sfx/bubbles-001-539823.mp3",
    "title": "Bubbles 001.wav",
    "searched_for": "underwater bubbles",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rapid bubbling sounds in water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "539819": {
    "clap": {
@@ -3091,8 +4121,16 @@
    "file": "assets/sfx/bubbles-004-539819.mp3",
    "title": "Bubbles 004.wav",
    "searched_for": "underwater bubbles",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Bubbling liquid, consistent and rhythmic.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "539822": {
    "clap": {
@@ -3104,8 +4142,16 @@
    "file": "assets/sfx/bubbles-002-539822.mp3",
    "title": "Bubbles 002.wav",
    "searched_for": "underwater bubbles",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Bubbling liquid, slightly faster and more chaotic.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "539820": {
    "clap": {
@@ -3117,8 +4163,16 @@
    "file": "assets/sfx/bubbles-003-539820.mp3",
    "title": "Bubbles 003.wav",
    "searched_for": "underwater bubbles",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Bubbling liquid, similar to previous clips.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "448460": {
    "clap": {
@@ -3130,8 +4184,16 @@
    "file": "assets/sfx/underwater-white-noise-448460.mp3",
    "title": "Underwater White Noise.wav",
    "searched_for": "muffled underwater",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low-frequency muffled rumble, like being submerged.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "159402": {
    "clap": {
@@ -3143,8 +4205,16 @@
    "file": "assets/sfx/overheadexplosion-159402.mp3",
    "title": "OverheadExplosion.wav",
    "searched_for": "muffled underwater",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distant, muffled explosion or heavy thud.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "575314": {
    "clap": {
@@ -3156,8 +4226,16 @@
    "file": "assets/sfx/underwater-roar-575314.mp3",
    "title": "underwater roar.wav",
    "searched_for": "muffled underwater",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled rushing water or low-frequency roar.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "734642": {
    "clap": {
@@ -3169,8 +4247,16 @@
    "file": "assets/sfx/night-crickets-734642.mp3",
    "title": "Night crickets",
    "searched_for": "river night ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic chirping of crickets at night.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "212146": {
    "clap": {
@@ -3182,8 +4268,16 @@
    "file": "assets/sfx/manhattanwide01-212146.mp3",
    "title": "120307_ManhattanWide01.wav",
    "searched_for": "river night ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distant city traffic and water lapping.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "212145": {
    "clap": {
@@ -3195,8 +4289,16 @@
    "file": "assets/sfx/manhattanwide02-212145.mp3",
    "title": "120307_ManhattanWide02.wav",
    "searched_for": "river night ambience",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distant city ambiance with traffic and water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "212143": {
    "clap": {
@@ -3208,8 +4310,16 @@
    "file": "assets/sfx/splash-by-blaukreuz-212143.mp3",
    "title": "SPLASH (by blaukreuz)",
    "searched_for": "water lapping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, clear water splash.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "528067": {
    "clap": {
@@ -3221,8 +4331,16 @@
    "file": "assets/sfx/water-lapping-on-lake-pukaki-south-528067.mp3",
    "title": "Water lapping on lake Pukaki,South Island,New Zealand.mp3",
    "searched_for": "water lapping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Gentle water lapping against a shore.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "376796": {
    "clap": {
@@ -3234,8 +4352,16 @@
    "file": "assets/sfx/gentle-waves-quiet-beach-2-376796.mp3",
    "title": "Gentle Waves - Quiet Beach 2",
    "searched_for": "water lapping",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Soft waves washing up on a beach.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "761486": {
    "clap": {
@@ -3247,8 +4373,16 @@
    "file": "assets/sfx/background-room-tone-with-muffled-music-761486.mp3",
    "title": "Background room tone with muffled music and bass",
    "searched_for": "city night distant traffic",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low room tone with muffled rhythmic bass music.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "513527": {
    "clap": {
@@ -3260,8 +4394,16 @@
    "file": "assets/sfx/truck-backing-up-04-14-2020-513527.mp3",
    "title": "TRUCK_BACKING_UP_04_14_2020_010.wav",
    "searched_for": "city night distant traffic",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Truck engine idling with rhythmic backup beeper.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "513530": {
    "clap": {
@@ -3273,8 +4415,16 @@
    "file": "assets/sfx/truck-ramp-04-14-2020-011-513530.mp3",
    "title": "TRUCK_RAMP_04_14_2020_011.wav",
    "searched_for": "city night distant traffic",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Mechanical clanking and whirring of a truck ramp.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "242815": {
    "clap": {
@@ -3286,8 +4436,16 @@
    "file": "assets/sfx/car-door-opening-and-closing-002-242815.mp3",
    "title": "car door opening and closing 002.WAV",
    "searched_for": "car door open",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car door opening and then slamming shut.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "629322": {
    "clap": {
@@ -3299,8 +4457,16 @@
    "file": "assets/sfx/car-door-open-from-inside-with-629322.mp3",
    "title": "car door open from inside with bell.wav",
    "searched_for": "car door open",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car door opening followed by a warning chime.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "123020": {
    "clap": {
@@ -3312,8 +4478,16 @@
    "file": "assets/sfx/cardooropen-2-123020.mp3",
    "title": "cardooropen_2.wav",
    "searched_for": "car door open",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car door latch clicking and door opening.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "50697": {
    "clap": {
@@ -3325,8 +4499,16 @@
    "file": "assets/sfx/car-door-handle-50697.mp3",
    "title": "Car Door Handle.wav",
    "searched_for": "car door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car door handle being pulled and released.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "50698": {
    "clap": {
@@ -3338,8 +4520,16 @@
    "file": "assets/sfx/car-door-porter-closing-muffled-50698.mp3",
    "title": "Car Door Porter Closing Muffled.wav",
    "searched_for": "car door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled, heavy thud of a car door closing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "322922": {
    "clap": {
@@ -3351,8 +4541,16 @@
    "file": "assets/sfx/opening-car-hatchback-door-inside-garage-322922.mp3",
    "title": "Opening car hatchback door inside garage (2003 Subaru Forester)",
    "searched_for": "car door handle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car hatchback opening with hydraulic hiss and closing firmly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "86230": {
    "clap": {
@@ -3364,8 +4562,16 @@
    "file": "assets/sfx/car-door-shut-creak-plymouthacclaim-bulky-86230.mp3",
    "title": "Car_Door-Shut_Creak_PlymouthAcclaim_Bulky.aif",
    "searched_for": "car door creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car door creaking loudly and then shutting.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "508279": {
    "clap": {
@@ -3377,8 +4583,16 @@
    "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508279.mp3",
    "title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav",
    "searched_for": "car door creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched metallic squeaking and creaking of a door.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "214872": {
    "clap": {
@@ -3390,8 +4604,16 @@
    "file": "assets/sfx/the-big-squeak-2-the-door-214872.mp3",
    "title": "The Big Squeak (2) The Door/open",
    "searched_for": "car door creak",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Long, loud, high-pitched door creak.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "384406": {
    "clap": {
@@ -3403,8 +4625,16 @@
    "file": "assets/sfx/seat-belt-unbuckle-buckling-384406.mp3",
    "title": "Seat belt unbuckle & buckling",
    "searched_for": "seatbelt unbuckle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Seat belt clicking in and out of a buckle.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "369057": {
    "clap": {
@@ -3416,8 +4646,16 @@
    "file": "assets/sfx/car-window-open-369057.mp3",
    "title": "car_window_open.wav",
    "searched_for": "power window",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electric car window motor whirring as it opens.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "127909": {
    "clap": {
@@ -3429,8 +4667,16 @@
    "file": "assets/sfx/hero-of-the-winds-power-scale-127909.mp3",
    "title": "-Hero_of_the_Winds-_Power Scale.wav",
    "searched_for": "power window",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Piano scale followed by a final chord.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "369060": {
    "clap": {
@@ -3442,8 +4688,16 @@
    "file": "assets/sfx/car-window-close-369060.mp3",
    "title": "car_window_close.wav",
    "searched_for": "power window",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Electric car window motor whirring as it closes.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "50899": {
    "clap": {
@@ -3455,8 +4709,16 @@
    "file": "assets/sfx/car-keys-electrical-window-opening-switches-50899.mp3",
    "title": "Car Keys Electrical Window Opening Switches.wav",
    "searched_for": "car window electric motor",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Key turning, button clicks, and window motor whirring.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "818301": {
    "clap": {
@@ -3468,8 +4730,16 @@
    "file": "assets/sfx/car-windows-down-up-818301.mp3",
    "title": "Car Windows Down, Up",
    "searched_for": "car window electric motor",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car window opening and closing with motor sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "104026": {
    "clap": {
@@ -3481,8 +4751,16 @@
    "file": "assets/sfx/tires-squeaking-104026.mp3",
    "title": "Tires Squeaking.aif",
    "searched_for": "car tire screech",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched tire screeching on pavement.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "76804": {
    "clap": {
@@ -3494,8 +4772,16 @@
    "file": "assets/sfx/ae0090-volvo-740-gle-handbrake-turn-76804.mp3",
    "title": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
    "searched_for": "car tire screech",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car driving past, then tires screeching during a turn.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "71741": {
    "clap": {
@@ -3507,8 +4793,16 @@
    "file": "assets/sfx/nissan-maxima-handbrake-turn-04-25-71741.mp3",
    "title": "Nissan Maxima handbrake turn (04-25-2009).wav",
    "searched_for": "car tire screech",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car approaching and tires screeching loudly during a turn.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "726486": {
    "clap": {
@@ -3520,8 +4814,16 @@
    "file": "assets/sfx/impact-on-metal-726486.mp3",
    "title": "Impact on metal",
    "searched_for": "car impact metal crunch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, resonant metallic bang or impact.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "874341": {
    "clap": {
@@ -3533,8 +4835,16 @@
    "file": "assets/sfx/making-fun-of-gen-ai-coding-874341.mp3",
    "title": "Making Fun of Gen AI Coding Sound Effects",
    "searched_for": "car impact metal crunch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distorted engine noise, a human moan, and a metallic hit.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "distorted",
+    "note": "Intentionally weird AI-generated sounds."
+   }
   },
   "369054": {
    "clap": {
@@ -3546,8 +4856,16 @@
    "file": "assets/sfx/car-idle-ext-loop-369054.mp3",
    "title": "car_idle_ext_loop.wav",
    "searched_for": "car engine idle stop",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Steady hum of a car engine idling from outside.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "839043": {
    "clap": {
@@ -3559,8 +4877,16 @@
    "file": "assets/sfx/car-idle-engineoff-windy-839043.mp3",
    "title": "car_idle_engineoff_windy",
    "searched_for": "car engine idle stop",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Car rolling to a stop on gravel, engine stops.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Significant wind noise."
+   }
   },
   "457425": {
    "clap": {
@@ -3572,8 +4898,16 @@
    "file": "assets/sfx/boedie-alfa-romeo-mito-honking-car-457425.mp3",
    "title": "boedie_alfa_romeo_MiTo_honking_car_horn.wav",
    "searched_for": "car horn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Two short, bright car horn honks.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "569613": {
    "clap": {
@@ -3585,8 +4919,16 @@
    "file": "assets/sfx/car-horn-irritated-driver-stuck-in-569613.mp3",
    "title": "Car Horn_Irritated driver stuck in traffic.wav",
    "searched_for": "car horn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Several impatient, rhythmic car horn honks.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "436587": {
    "clap": {
@@ -3598,8 +4940,16 @@
    "file": "assets/sfx/jm-transport-ext-horn-01c-car-436587.mp3",
    "title": "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav",
    "searched_for": "car horn",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "One very long, continuous car horn blast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "212698": {
    "clap": {
@@ -3611,8 +4961,16 @@
    "file": "assets/sfx/breaking-a-glass-bottle-212698.mp3",
    "title": "Breaking a glass bottle",
    "searched_for": "glass crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single sharp hit followed by glass shattering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "418194": {
    "clap": {
@@ -3624,8 +4982,16 @@
    "file": "assets/sfx/hard-glass-impact-418194.mp3",
    "title": "Hard Glass Impact",
    "searched_for": "glass crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy impact followed by glass cracking sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "329744": {
    "clap": {
@@ -3637,8 +5003,16 @@
    "file": "assets/sfx/ice-break-329744.mp3",
    "title": "Ice break",
    "searched_for": "glass crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Plastic twisting and ice cubes cracking in a tray.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "523230": {
    "clap": {
@@ -3650,8 +5024,16 @@
    "file": "assets/sfx/hard-swing-1-523230.mp3",
    "title": "Hard Swing 1",
    "searched_for": "windshield crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A quick, sharp whoosh of air.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "806423": {
    "clap": {
@@ -3663,8 +5045,16 @@
    "file": "assets/sfx/car-windshield-crack-806423.mp3",
    "title": "Car windshield crack",
    "searched_for": "windshield crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A large pane of glass shattering into many pieces.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "652438": {
    "clap": {
@@ -3676,8 +5066,16 @@
    "file": "assets/sfx/body-cracking-on-wind-sheild-652438.mp3",
    "title": "Body Cracking On Wind Sheild-.mp3",
    "searched_for": "windshield crack",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy thud followed by glass breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "784151": {
    "clap": {
@@ -3689,8 +5087,16 @@
    "file": "assets/sfx/glass-break-hammer-784151.mp3",
    "title": "Glass break hammer",
    "searched_for": "glass hammer hit",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A metallic strike followed by glass shattering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "862565": {
    "clap": {
@@ -3702,8 +5108,16 @@
    "file": "assets/sfx/phonk-car-crash-impact-1-862565.mp3",
    "title": "Phonk Car Crash Impact 1",
    "searched_for": "glass hammer hit",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A loud, complex car crash sound with glass and metal.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "540450": {
    "clap": {
@@ -3715,8 +5129,16 @@
    "file": "assets/sfx/breaking-glass-1-540450.mp3",
    "title": "Breaking Glass 1",
    "searched_for": "glass hammer hit",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A metallic hit followed by glass breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "172407": {
    "clap": {
@@ -3728,8 +5150,16 @@
    "file": "assets/sfx/creaking-metal-with-metallic-reverb-172407.mp3",
    "title": "Creaking Metal - With Metallic Reverb",
    "searched_for": "metal creak stress",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A high-pitched, eerie, synthesized metallic squeal.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "508281": {
    "clap": {
@@ -3741,8 +5171,16 @@
    "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508281.mp3",
    "title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav",
    "searched_for": "metal creak stress",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A metallic door hinge creaking open and shut.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "556714": {
    "clap": {
@@ -3754,8 +5192,16 @@
    "file": "assets/sfx/bending-metal-556714.mp3",
    "title": "Bending Metal",
    "searched_for": "metal groan",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A deep, resonant metallic groaning or bending sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "496836": {
    "clap": {
@@ -3767,8 +5213,16 @@
    "file": "assets/sfx/metallic-groan-496836.mp3",
    "title": "Metallic Groan",
    "searched_for": "metal groan",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy metal door creaking with a low groan.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "483163": {
    "clap": {
@@ -3780,8 +5234,16 @@
    "file": "assets/sfx/gate-creak-483163.mp3",
    "title": "Gate Creak.mp3",
    "searched_for": "metal groan",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A high-pitched metallic squeak of a gate.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "125384": {
    "clap": {
@@ -3793,8 +5255,16 @@
    "file": "assets/sfx/iphone-125384.mp3",
    "title": "Iphone.wav",
    "searched_for": "phone unlock",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A short, digital click sound from a phone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "432313": {
    "clap": {
@@ -3806,8 +5276,16 @@
    "file": "assets/sfx/dialing-numbers-432313.mp3",
    "title": "dialing numbers.wav",
    "searched_for": "phone dial tone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A sequence of telephone keypad dialing tones.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "475550": {
    "clap": {
@@ -3819,8 +5297,16 @@
    "file": "assets/sfx/ring-back-tone-475550.mp3",
    "title": "Ring Back Tone",
    "searched_for": "phone dial tone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A repeating telephone ringback tone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "583554": {
    "clap": {
@@ -3832,8 +5318,16 @@
    "file": "assets/sfx/notification-sound-583554.mp3",
    "title": "Notification Sound",
    "searched_for": "phone tap screen",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A short, bright digital notification ping.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "332713": {
    "clap": {
@@ -3845,8 +5339,16 @@
    "file": "assets/sfx/tap-332713.mp3",
    "title": "Tap.flac",
    "searched_for": "phone tap screen",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A very brief, subtle digital tap sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "844097": {
    "clap": {
@@ -3858,8 +5360,16 @@
    "file": "assets/sfx/heavy-breathing-female-844097.mp3",
    "title": "heavy_breathing_female",
    "searched_for": "breathing panic",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rapid, heavy, and panicked breathing from a woman.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "447460": {
    "clap": {
@@ -4391,8 +5901,16 @@
    "file": "assets/sfx/owl-4-871240.mp3",
    "title": "Owl-4",
    "searched_for": "owl hoot distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Soft owl hoots with distant crickets.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "863463": {
    "clap": {
@@ -4404,8 +5922,16 @@
    "file": "assets/sfx/birds-of-prey-great-horned-owl-863463.mp3",
    "title": "Birds of Prey - Great Horned Owl Hooting; Distant, Reverberant",
    "searched_for": "owl hoot distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, echoing owl hoots in a large space.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "188295": {
    "clap": {
@@ -4417,8 +5943,16 @@
    "file": "assets/sfx/small-waterfall-at-the-mill-188295.mp3",
    "title": "Small Waterfall at the Mill",
    "searched_for": "small waterfall",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Constant rushing water of a small waterfall.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "363119": {
    "clap": {
@@ -4430,8 +5964,16 @@
    "file": "assets/sfx/water-pouring-onto-stone-363119.mp3",
    "title": "Water Pouring Onto Stone",
    "searched_for": "small waterfall",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Water splashing and pouring onto a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "548373": {
    "clap": {
@@ -4443,8 +5985,16 @@
    "file": "assets/sfx/ambiance-stream-calm-loop-stereo-548373.mp3",
    "title": "Ambiance_Stream_Calm_Loop_Stereo.wav",
    "searched_for": "small waterfall",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Gentle, bubbling sound of a small stream.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "349067": {
    "clap": {
@@ -4456,8 +6006,16 @@
    "file": "assets/sfx/water-flowing-through-close-rapids-6-349067.mp3",
    "title": "Water Flowing Through Close Rapids 6",
    "searched_for": "creek stream close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, turbulent rushing water of rapids.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "349068": {
    "clap": {
@@ -4469,8 +6027,16 @@
    "file": "assets/sfx/water-flowing-through-close-rapids-5-349068.mp3",
    "title": "Water Flowing Through Close Rapids 5",
    "searched_for": "creek stream close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Intense rushing water sound from a close distance.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "349063": {
    "clap": {
@@ -4482,8 +6048,16 @@
    "file": "assets/sfx/water-flowing-through-close-rapids-4-349063.mp3",
    "title": "Water Flowing Through Close Rapids 4",
    "searched_for": "creek stream close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Continuous sound of water flowing over rocks.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "476836": {
    "clap": {
@@ -4495,8 +6069,16 @@
    "file": "assets/sfx/phone-short-buzz-476836.mp3",
    "title": "phone short buzz",
    "searched_for": "phone vibrate",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, very short vibration of a phone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "369841": {
    "clap": {
@@ -4508,8 +6090,16 @@
    "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369841.mp3",
    "title": "Cell phone vibrate, in hand with loose grip.wav",
    "searched_for": "phone vibrate",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Repeated phone vibrations with a slight rattle.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "369840": {
    "clap": {
@@ -4521,8 +6111,16 @@
    "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369840.mp3",
    "title": "Cell phone vibrate, in hand with tight grip.wav",
    "searched_for": "phone vibrate",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Muffled, repeated phone vibrations.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "218318": {
    "clap": {
@@ -4534,8 +6132,16 @@
    "file": "assets/sfx/referee-whistle-blow-gymnasium-218318.mp3",
    "title": "Referee whistle blow, gymnasium.wav",
    "searched_for": "referee whistle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A sharp, loud blast from a whistle.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "316746": {
    "clap": {
@@ -4547,8 +6153,16 @@
    "file": "assets/sfx/large-creature-or-machinery-sound-316746.mp3",
    "title": "Large Creature or Machinery Sound.wav",
    "searched_for": "referee whistle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A low, guttural growl of a large beast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "870418": {
    "clap": {
@@ -4560,8 +6174,16 @@
    "file": "assets/sfx/rising-slide-whistle-siren-alarm-jwmcopa-870418.mp3",
    "title": "Rising Slide Whistle Siren Alarm [JWmcopa sample]",
    "searched_for": "emergency whistle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A rhythmic, two-tone siren alarm.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "419311": {
    "clap": {
@@ -4573,8 +6195,16 @@
    "file": "assets/sfx/woodland-footsteps-stereo-419311.mp3",
    "title": "Woodland Footsteps (Stereo)",
    "searched_for": "footsteps dry leaves forest walking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic crunching of footsteps on dry leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "419312": {
    "clap": {
@@ -4586,8 +6216,16 @@
    "file": "assets/sfx/woodland-footsteps-mono-419312.mp3",
    "title": "Woodland Footsteps (Mono).wav",
    "searched_for": "footsteps dry leaves forest walking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Mono recording of footsteps on crunchy leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "679104": {
    "clap": {
@@ -4599,8 +6237,16 @@
    "file": "assets/sfx/walking-on-leaves-brezzo-di-bedero-679104.mp3",
    "title": "Walking on leaves (Brezzo di Bedero- Italy).wav",
    "searched_for": "footsteps dry leaves forest walking",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Heavy, slow footsteps on thick dry leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "437360": {
    "clap": {
@@ -4612,8 +6258,16 @@
    "file": "assets/sfx/twigs-snapping-437360.mp3",
    "title": "Twigs snapping",
    "searched_for": "twig snap forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Several distinct snaps of dry wooden twigs.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "379176": {
    "clap": {
@@ -4625,8 +6279,16 @@
    "file": "assets/sfx/the-snapping-of-twigs-underfoot-379176.mp3",
    "title": "the snapping of twigs underfoot",
    "searched_for": "twig snap forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Footsteps breaking twigs and leaves on the ground.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "369148": {
    "clap": {
@@ -4638,8 +6300,16 @@
    "file": "assets/sfx/music-box-the-flea-waltz-369148.mp3",
    "title": "Music Box - The Flea Waltz",
    "searched_for": "deer",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A simple, tinkling melody from a music box.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "351113": {
    "clap": {
