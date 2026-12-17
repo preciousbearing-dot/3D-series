@@ -1,7 +1,9 @@
 name: watch
 # Gemini watches a finished video (studio/qa.py video) and ffmpeg makes a contact sheet (one frame every 2 s).
 # Trigger: push watch/<id>.json  {"video": "videos/<file>.mp4", "notes": "what to check"}
-# Writes results/watch-<id>/qa.json, contact.jpg (frames at 1, 3, 5 ... s) and first-frame.jpg (the Short's default cover). QA is skipped once qa.json exists.
+# Writes results/watch-<id>/qa.json, contact.jpg (frames at 1, 3, 5 ... s), first-frame.jpg (the Short's default cover)
+# and look.json (brightness, contrast and colour of the first 3 s against Ep01 v3, tools/frame_check.py look).
+# QA is skipped once qa.json exists, or when the JSON has "skip_qa": true.
 on:
   push:
     branches: [main]
@@ -29,7 +31,14 @@ jobs:
             id=$(basename "$f" .json); mkdir -p results/watch-$id
             v=$(python3 -c "import json;print(json.load(open('$f'))['video'])")
             [ -f "results/watch-$id/first-frame.jpg" ] || ffmpeg -y -loglevel error -i "$v" -frames:v 1 -q:v 2 results/watch-$id/first-frame.jpg || true
+            if [ ! -f "results/watch-$id/look.json" ]; then
+              mkdir -p results/watch-$id/look
+              for ss in 0 0.5 1 1.5 2 3; do ffmpeg -y -loglevel error -ss $ss -i "$v" -frames:v 1 -q:v 2 results/watch-$id/look/t$ss.jpg || true; done
+              pip install -q numpy pillow
+              python3 tools/frame_check.py look results/watch-$id/look/*.jpg --json results/watch-$id/look.json || true
+            fi
             [ -f "results/watch-$id/qa.json" ] && continue
+            [ "$(python3 -c "import json;print(json.load(open('$f')).get('skip_qa', False))")" = "True" ] && continue
             n=$(python3 -c "import json;print(json.load(open('$f')).get('notes',''))")
             ffmpeg -y -loglevel error -i "$v" -vf "fps=1/2,scale=216:384,tile=8x5" -frames:v 1 -q:v 3 results/watch-$id/contact.jpg || true
             ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate,sample_rate,channels -of compact "$v" > results/watch-$id/probe.txt || true
