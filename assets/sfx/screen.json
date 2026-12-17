@@ -1,0 +1,6127 @@
+{
+ "note": "One entry per library sound (key = Freesound id). status: verified = title, Gemini and CLAP agree; doubtful = they disagree, do not use until someone listens; cleared = Precious listened, it is right; unscreened = not checked yet. Written by tools/sfx_screen.py.",
+ "files": {
+  "51114": {
+   "clap": {
+    "score": 0.659,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Sounds For Earthquakes - Shaking Closets 3.wav"
+   },
+   "gemini": {
+    "heard": "Rhythmic rattling of a wooden closet and its contents.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/sounds-for-earthquakes-shaking-closets-3-51114.mp3",
+   "title": "Sounds For Earthquakes - Shaking Closets 3.wav",
+   "searched_for": "earthquake",
+   "status": "verified",
+   "why": ""
+  },
+  "62403": {
+   "clap": {
+    "score": 0.58,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Sprinkler.wav"
+   },
+   "gemini": {
+    "heard": "Rhythmic, percussive pulses of water spraying from a sprinkler.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/sprinkler-62403.mp3",
+   "title": "Sprinkler.wav",
+   "searched_for": "sprinkler",
+   "status": "verified",
+   "why": ""
+  },
+  "93110": {
+   "clap": {
+    "score": 0.574,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Fire Truck Siren"
+   },
+   "gemini": {
+    "heard": "Distant siren wailing over the sound of city traffic.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/city-street-distant-siren-93110.mp3",
+   "title": "city_street_distant_siren.wav",
+   "searched_for": "sirens distant city",
+   "status": "verified",
+   "why": ""
+  },
+  "106130": {
+   "clap": {
+    "score": 0.414,
+    "rank": 21,
+    "of": 434,
+    "closest_title": "The Rustle of a Bush"
+   },
+   "gemini": {
+    "heard": "A single, sharp crunch of dry leaves being stepped on.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/leafpilehit-106130.mp3",
+   "title": "leafpilehit.wav",
+   "searched_for": "leaves pile",
+   "status": "verified",
+   "why": ""
+  },
+  "106131": {
+   "clap": {
+    "score": 0.451,
+    "rank": 17,
+    "of": 434,
+    "closest_title": "Walking on leaves (Brezzo di Bedero- Italy).wav"
+   },
+   "gemini": {
+    "heard": "Continuous rustling and crunching of a pile of dry leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/leafrustle-106131.mp3",
+   "title": "leafrustle.wav",
+   "searched_for": "leaves pile",
+   "status": "verified",
+   "why": ""
+  },
+  "119782": {
+   "clap": {
+    "score": 0.528,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "gemini": {
+    "heard": "A deep, vibrating low-frequency rumble with a cinematic feel.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cinematic-deep-tremor-119782.mp3",
+   "title": "cinematic_deep_tremor.wav",
+   "searched_for": "tremor",
+   "status": "verified",
+   "why": ""
+  },
+  "148036": {
+   "clap": {
+    "score": 0.544,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "break-window.mp3"
+   },
+   "gemini": {
+    "heard": "Ceramic tiles or dishes crashing and shattering on a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/tiles-smashing-148036.mp3",
+   "title": "tiles smashing.mp3",
+   "searched_for": "ceramic break",
+   "status": "verified",
+   "why": ""
+  },
+  "164472": {
+   "clap": {
+    "score": 0.701,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "branch breaking forest twig snap crunch.wav"
+   },
+   "gemini": {
+    "heard": "A loud, sharp snap of a thick wooden branch breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/crack-of-branch-3-164472.mp3",
+   "title": "Crack of branch 3.wav",
+   "searched_for": "twig snap",
+   "status": "verified",
+   "why": ""
+  },
+  "164648": {
+   "clap": {
+    "score": 0.679,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Simple heartbeat"
+   },
+   "gemini": {
+    "heard": "Rhythmic, muffled thumping sound of a human heartbeat.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/heartbeat-1-164648.mp3",
+   "title": "Heartbeat_1.WAV",
+   "searched_for": "heartbeat",
+   "status": "verified",
+   "why": ""
+  },
+  "178734": {
+   "clap": {
+    "score": 0.512,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Mountain River 001.wav"
+   },
+   "gemini": {
+    "heard": "Constant, loud rushing sound of a large body of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/rushing-river-water-178734.mp3",
+   "title": "Rushing River Water.aif",
+   "searched_for": "waterfall",
+   "status": "verified",
+   "why": ""
+  },
+  "192529": {
+   "clap": {
+    "score": 0.607,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Room tone with computer noise"
+   },
+   "gemini": {
+    "heard": "Steady, low-frequency hum of a computer fan in a room.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/room-tone-with-computer-noise-192529.mp3",
+   "title": "Room tone with computer noise",
+   "searched_for": "office room tone",
+   "status": "verified",
+   "why": ""
+  },
+  "216134": {
+   "clap": {
+    "score": 0.319,
+    "rank": 22,
+    "of": 434,
+    "closest_title": "Rocks.wav"
+   },
+   "gemini": {
+    "heard": "Muffled sound of rain falling, heard from an indoor perspective.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/int-rainy-ambience-rain-heard-from-216134.mp3",
+   "title": "INT Rainy ambience (rain heard from inside a room)",
+   "searched_for": "rain indoor",
+   "status": "verified",
+   "why": ""
+  },
+  "221528": {
+   "clap": {
+    "score": 0.647,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Breaking a glass bottle"
+   },
+   "gemini": {
+    "heard": "Sharp impact followed by the sound of glass shattering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/glass-break-221528.mp3",
+   "title": "Glass Break",
+   "searched_for": "glass window shatter",
+   "status": "verified",
+   "why": ""
+  },
+  "233258": {
+   "clap": {
+    "score": 0.544,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Escaping downstairs"
+   },
+   "gemini": {
+    "heard": "Rapid, heavy footsteps of someone running down a flight of stairs.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/escaping-downstairs-233258.mp3",
+   "title": "Escaping downstairs",
+   "searched_for": "footsteps stairs running",
+   "status": "verified",
+   "why": ""
+  },
+  "238288": {
+   "clap": {
+    "score": 0.584,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Creaking Wood 4 Steps"
+   },
+   "gemini": {
+    "heard": "High-pitched, rhythmic squeaking of a door or floorboard.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/quiet-creak-238288.mp3",
+   "title": "Quiet Creak",
+   "searched_for": "building creak",
+   "status": "verified",
+   "why": ""
+  },
+  "321294": {
+   "clap": {
+    "score": 0.528,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Sounds For Earthquakes - Shaking Closets 3.wav"
+   },
+   "gemini": {
+    "heard": "Loud, clattering impact of multiple plastic boxes falling.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/plastic-boxes-fall-01-321294.mp3",
+   "title": "plastic_boxes_fall_01.wav",
+   "searched_for": "plastic crash",
+   "status": "verified",
+   "why": ""
+  },
+  "321812": {
+   "clap": {
+    "score": 0.609,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "gemini": {
+    "heard": "Sustained, very low-frequency vibrating rumble.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cinematic-deep-bass-rumble-321812.mp3",
+   "title": "Cinematic Deep Bass Rumble",
+   "searched_for": "deep sub rumble",
+   "status": "verified",
+   "why": ""
+  },
+  "323421": {
+   "clap": {
+    "score": 0.587,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Glass Slide 9"
+   },
+   "gemini": {
+    "heard": "Smooth, resonant scraping sound of glass sliding on wood.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/glass-slide-9-323421.mp3",
+   "title": "Glass Slide 9",
+   "searched_for": "drawer",
+   "status": "verified",
+   "why": ""
+  },
+  "329557": {
+   "clap": {
+    "score": 0.685,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav"
+   },
+   "gemini": {
+    "heard": "High-pitched rattling and clinking of ceramic and metal kitchenware.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/fxlm-cups-dishes-kitchen-close-rattling-329557.mp3",
+   "title": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav",
+   "searched_for": "dishes rattle",
+   "status": "verified",
+   "why": ""
+  },
+  "335241": {
+   "clap": {
+    "score": 0.579,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Smart Phone Click"
+   },
+   "gemini": {
+    "heard": "Three distinct, sharp mechanical clicks of a smartphone button.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/smartphone-button-click-335241.mp3",
+   "title": "Smartphone Button Click.wav",
+   "searched_for": "smartphone click",
+   "status": "verified",
+   "why": ""
+  },
+  "338018": {
+   "clap": {
+    "score": 0.508,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Breaking a glass bottle"
+   },
+   "gemini": {
+    "heard": "Ceramic mug hitting floor and shattering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/mug-breaking-338018.mp3",
+   "title": "Mug Breaking.wav",
+   "searched_for": "mug break",
+   "status": "verified",
+   "why": ""
+  },
+  "346692": {
+   "clap": {
+    "score": 0.619,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "gemini": {
+    "heard": "Heavy thud of a body hitting the floor.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/body-fall-04-346692.mp3",
+   "title": "Body fall_04.wav",
+   "searched_for": "body fall thud",
+   "status": "verified",
+   "why": ""
+  },
+  "346695": {
+   "clap": {
+    "score": 0.499,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "thump- cloth"
+   },
+   "gemini": {
+    "heard": "Heavy thud of a body hitting the floor.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/body-fall-01-346695.mp3",
+   "title": "Body fall_01.wav",
+   "searched_for": "body fall thud",
+   "status": "verified",
+   "why": ""
+  },
+  "348826": {
+   "clap": {
+    "score": 0.589,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Waterfall"
+   },
+   "gemini": {
+    "heard": "Loud rushing water sound of a waterfall.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/waterfall-reflected-from-cave-wall-348826.mp3",
+   "title": "Waterfall - Reflected from Cave Wall",
+   "searched_for": "waterfall",
+   "status": "verified",
+   "why": ""
+  },
+  "349273": {
+   "clap": {
+    "score": 0.497,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Kitchen Bench Impact.mp3"
+   },
+   "gemini": {
+    "heard": "Several wooden planks falling and clattering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/clatter-wood-11-349273.mp3",
+   "title": "Clatter wood_11.wav",
+   "searched_for": "impact wood",
+   "status": "verified",
+   "why": ""
+  },
+  "354103": {
+   "clap": {
+    "score": 0.606,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Bush Cut.wav"
+   },
+   "gemini": {
+    "heard": "Multiple small dry twigs being snapped.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/few-small-branches-snapping-close-up-354103.mp3",
+   "title": "few small branches snapping, close up, high frequency,H6.wav",
+   "searched_for": "branch snap",
+   "status": "verified",
+   "why": ""
+  },
+  "378725": {
+   "clap": {
+    "score": 0.704,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Rustling foliage.WAV"
+   },
+   "gemini": {
+    "heard": "Soft rustling of dry leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/leaves-rustling-in-wind-zoom-h6-378725.mp3",
+   "title": "Leaves Rustling in Wind - Zoom H6.wav",
+   "searched_for": "wind trees leaves",
+   "status": "verified",
+   "why": ""
+  },
+  "404049": {
+   "clap": {
+    "score": 0.468,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Breaker-1.wav"
+   },
+   "gemini": {
+    "heard": "Loud mechanical click of a large switch.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/breaker-1-404049.mp3",
+   "title": "Breaker-1.wav",
+   "searched_for": "breaker switch",
+   "status": "verified",
+   "why": ""
+  },
+  "405592": {
+   "clap": {
+    "score": 0.53,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav"
+   },
+   "gemini": {
+    "heard": "High-pitched oscillating emergency siren.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/siren-carpeted-hallway-direct-405592.mp3",
+   "title": "Siren ( Carpeted Hallway Direct ).wav",
+   "searched_for": "fire alarm building",
+   "status": "verified",
+   "why": ""
+  },
+  "407431": {
+   "clap": {
+    "score": 0.654,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "break-window.mp3"
+   },
+   "gemini": {
+    "heard": "Glass bottle hitting a surface and breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/bottle-break-407431.mp3",
+   "title": "bottle break.wav",
+   "searched_for": "glass shards",
+   "status": "verified",
+   "why": ""
+  },
+  "410359": {
+   "clap": {
+    "score": 0.475,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Small_Flashlight_Click_on_Fast.wav"
+   },
+   "gemini": {
+    "heard": "Small, sharp click of a plastic button.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/torch-click-1-410359.mp3",
+   "title": "Torch Click 1",
+   "searched_for": "flashlight click",
+   "status": "verified",
+   "why": ""
+  },
+  "444134": {
+   "clap": {
+    "score": 0.574,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Breaking a glass bottle"
+   },
+   "gemini": {
+    "heard": "Glass shattering into many small pieces.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/glass-shatter-1-444134.mp3",
+   "title": "Glass Shatter 1",
+   "searched_for": "glass shards",
+   "status": "verified",
+   "why": ""
+  },
+  "448004": {
+   "clap": {
+    "score": 0.728,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "break-window.mp3"
+   },
+   "gemini": {
+    "heard": "Large pane of glass crashing and breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/break-window-448004.mp3",
+   "title": "break-window.mp3",
+   "searched_for": "glass window shatter",
+   "status": "verified",
+   "why": ""
+  },
+  "450214": {
+   "clap": {
+    "score": 0.704,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Owl-4"
+   },
+   "gemini": {
+    "heard": "Distant hooting of an owl.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/tawny-owl-in-molkom-sweden-450214.mp3",
+   "title": "Tawny Owl in Molkom, Sweden.",
+   "searched_for": "tawny owl",
+   "status": "verified",
+   "why": ""
+  },
+  "452570": {
+   "clap": {
+    "score": 0.694,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Crack of branch 3.wav"
+   },
+   "gemini": {
+    "heard": "Single sharp snap of a dry branch.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/branch-breaking-forest-twig-snap-crunch-452570.mp3",
+   "title": "branch breaking forest twig snap crunch.wav",
+   "searched_for": "branch snap",
+   "status": "verified",
+   "why": ""
+  },
+  "459965": {
+   "clap": {
+    "score": 0.695,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Footsteps while running on wood"
+   },
+   "gemini": {
+    "heard": "Rapid rhythmic thumping on a wooden floor.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/footsteps-while-running-on-wood-459965.mp3",
+   "title": "Footsteps while running on wood",
+   "searched_for": "running footsteps fast",
+   "status": "verified",
+   "why": ""
+  },
+  "485145": {
+   "clap": {
+    "score": 0.603,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Wooden Chair Dragged Across Floor 3_3"
+   },
+   "gemini": {
+    "heard": "Loud screeching sound of wood dragging on tile.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Very harsh resonant screech."
+   },
+   "file": "assets/sfx/wooden-chair-dragged-across-floor-3-485145.mp3",
+   "title": "Wooden Chair Dragged Across Floor 3_3",
+   "searched_for": "furniture scrape",
+   "status": "verified",
+   "why": ""
+  },
+  "488660": {
+   "clap": {
+    "score": 0.749,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Tumbling Rocks"
+   },
+   "gemini": {
+    "heard": "Small rocks bouncing and rolling.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/tumbling-rocks-488660.mp3",
+   "title": "Tumbling Rocks",
+   "searched_for": "rock fall",
+   "status": "verified",
+   "why": ""
+  },
+  "494795": {
+   "clap": {
+    "score": 0.625,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "Body fall_04.wav"
+   },
+   "gemini": {
+    "heard": "Fabric swishing and rustling as it moves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/jacket-cloth-rustle-5-494795.mp3",
+   "title": "Jacket/Cloth Rustle 5",
+   "searched_for": "zoom whoosh",
+   "status": "verified",
+   "why": ""
+  },
+  "504626": {
+   "clap": {
+    "score": 0.74,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "BODY FALL - V HVY - DIRT"
+   },
+   "gemini": {
+    "heard": "Heavy thud on dirt followed by footsteps.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/body-fall-v-hvy-dirt-504626.mp3",
+   "title": "BODY FALL - V HVY - DIRT",
+   "searched_for": "body fall thud",
+   "status": "verified",
+   "why": ""
+  },
+  "521955": {
+   "clap": {
+    "score": 0.492,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Stones Falling"
+   },
+   "gemini": {
+    "heard": "Small stones or gravel falling and trickling.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/stone-crumble-521955.mp3",
+   "title": "Stone Crumble",
+   "searched_for": "crumble",
+   "status": "verified",
+   "why": ""
+  },
+  "538422": {
+   "clap": {
+    "score": 0.501,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Referee whistle sound.wav"
+   },
+   "gemini": {
+    "heard": "A single sharp, loud whistle blast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/referee-whistle-sound-538422.mp3",
+   "title": "Referee whistle sound.wav",
+   "searched_for": "whistle blow",
+   "status": "verified",
+   "why": ""
+  },
+  "554367": {
+   "clap": {
+    "score": 0.663,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "bottle break.wav"
+   },
+   "gemini": {
+    "heard": "Multiple instances of ceramic tiles being smashed.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/foley-impact-smash-tiles-stereo-554367.mp3",
+   "title": "Foley_Impact_Smash_Tiles_Stereo.wav",
+   "searched_for": "tile drop",
+   "status": "verified",
+   "why": ""
+  },
+  "554906": {
+   "clap": {
+    "score": 0.59,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Male_Breath_Scared_Frozen_Loop_Stereo.wav"
+   },
+   "gemini": {
+    "heard": "Heavy, rapid breathing from a person.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/male-breath-scared-frozen-loop-stereo-554906.mp3",
+   "title": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+   "searched_for": "breath heavy",
+   "status": "verified",
+   "why": ""
+  },
+  "566446": {
+   "clap": {
+    "score": 0.331,
+    "rank": 22,
+    "of": 434,
+    "closest_title": "Tile Breaking"
+   },
+   "gemini": {
+    "heard": "Glass or ceramic objects shattering on the floor.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/break03-566446.mp3",
+   "title": "break03.wav",
+   "searched_for": "glass break",
+   "status": "verified",
+   "why": ""
+  },
+  "570015": {
+   "clap": {
+    "score": 0.632,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Ambience Empty Office Hallway (Stereo)"
+   },
+   "gemini": {
+    "heard": "Quiet indoor ambience with distant footsteps.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ambience-empty-office-hallway-stereo-570015.mp3",
+   "title": "Ambience Empty Office Hallway (Stereo)",
+   "searched_for": "office room tone",
+   "status": "verified",
+   "why": ""
+  },
+  "583310": {
+   "clap": {
+    "score": 0.69,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Hard Glass Impact"
+   },
+   "gemini": {
+    "heard": "A single sharp sound of ceramic breaking.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/tile-breaking-583310.mp3",
+   "title": "Tile Breaking",
+   "searched_for": "mug break",
+   "status": "verified",
+   "why": ""
+  },
+  "587911": {
+   "clap": {
+    "score": 0.583,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "gemini": {
+    "heard": "Continuous chirping of crickets in the night.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/country-night-587911.mp3",
+   "title": "Country night.wav",
+   "searched_for": "crickets night",
+   "status": "verified",
+   "why": ""
+  },
+  "588179": {
+   "clap": {
+    "score": 0.742,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Mountain River 001.wav"
+   },
+   "gemini": {
+    "heard": "Constant sound of a rushing river or stream.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/mountain-river-001-588179.mp3",
+   "title": "Mountain River 001.wav",
+   "searched_for": "stream",
+   "status": "verified",
+   "why": ""
+  },
+  "636578": {
+   "clap": {
+    "score": 0.366,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Large Creature or Machinery Sound.wav"
+   },
+   "gemini": {
+    "heard": "A synthesized sound of a machine powering down.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cutting-power-636578.mp3",
+   "title": "Cutting Power",
+   "searched_for": "power down",
+   "status": "verified",
+   "why": ""
+  },
+  "662095": {
+   "clap": {
+    "score": 0.514,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "gemini": {
+    "heard": "Nighttime forest ambience with insects and wind.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/amb-forest-night-662095.mp3",
+   "title": "amb_forest_night.wav",
+   "searched_for": "night forest ambience",
+   "status": "verified",
+   "why": ""
+  },
+  "680510": {
+   "clap": {
+    "score": 0.566,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Creaking-Structure"
+   },
+   "gemini": {
+    "heard": "Deep, low-frequency rumbling and vibrating sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/earthquake-2023-680510.mp3",
+   "title": "earthquake 2023.wav",
+   "searched_for": "earthquake",
+   "status": "verified",
+   "why": ""
+  },
+  "683102": {
+   "clap": {
+    "score": 0.648,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "water drop"
+   },
+   "gemini": {
+    "heard": "A single short water droplet sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/water-drop-683102.mp3",
+   "title": "water drop",
+   "searched_for": "water spray",
+   "status": "verified",
+   "why": ""
+  },
+  "710043": {
+   "clap": {
+    "score": 0.631,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Creaking-Structure"
+   },
+   "gemini": {
+    "heard": "Rhythmic creaking and groaning of a structure.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/creaking-structure-710043.mp3",
+   "title": "Creaking-Structure",
+   "searched_for": "building creak",
+   "status": "verified",
+   "why": ""
+  },
+  "718317": {
+   "clap": {
+    "score": 0.648,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "20240102 - Storm Henk windows open"
+   },
+   "gemini": {
+    "heard": "A window opening followed by loud wind.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/storm-henk-windows-open-718317.mp3",
+   "title": "20240102 - Storm Henk windows open",
+   "searched_for": "high rise wind window",
+   "status": "verified",
+   "why": ""
+  },
+  "744710": {
+   "clap": {
+    "score": 0.582,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Woodland Footsteps (Mono).wav"
+   },
+   "gemini": {
+    "heard": "Six distinct footsteps on dry, crunchy leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/forest-footsteps-6x-744710.mp3",
+   "title": "Forest_footsteps_6x",
+   "searched_for": "footsteps leaves",
+   "status": "verified",
+   "why": ""
+  },
+  "749465": {
+   "clap": {
+    "score": 0.505,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "Heavy Impacts"
+   },
+   "gemini": {
+    "heard": "A heavy, cinematic impact with a deep boom.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/sound-design-elements-impact-sfx-ps-749465.mp3",
+   "title": "Sound Design Elements Impact SFX PS 001",
+   "searched_for": "cinematic impact boom",
+   "status": "verified",
+   "why": ""
+  },
+  "760370": {
+   "clap": {
+    "score": 0.086,
+    "rank": 135,
+    "of": 434,
+    "closest_title": "water drop"
+   },
+   "gemini": {
+    "heard": "A short, high-pitched digital notification blip.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/message-sent-760370.mp3",
+   "title": "Message Sent",
+   "searched_for": "message sent",
+   "status": "verified",
+   "why": ""
+  },
+  "761904": {
+   "clap": {
+    "score": 0.701,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "office chair short roll to skid - 1"
+   },
+   "gemini": {
+    "heard": "Wheels rolling on a floor then skidding.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/office-chair-short-roll-to-skid-761904.mp3",
+   "title": "office chair short roll to skid - 1",
+   "searched_for": "office chair rolling",
+   "status": "verified",
+   "why": ""
+  },
+  "789038": {
+   "clap": {
+    "score": 0.496,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Blanket Movement 6"
+   },
+   "gemini": {
+    "heard": "Rustling and grabbing sounds of fabric.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/fabric-foley-1-789038.mp3",
+   "title": "Fabric_Foley_1",
+   "searched_for": "cloth rustle",
+   "status": "verified",
+   "why": ""
+  },
+  "825209": {
+   "clap": {
+    "score": 0.374,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Footsteps over Wooden Bridge (WAV)"
+   },
+   "file": "assets/sfx/dog-zoomies-runby-in-forest-825209.mp3",
+   "title": "Dog Zoomies Runby in Forest",
+   "searched_for": "animal running forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "832998": {
+   "clap": {
+    "score": 0.618,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "dragging chair on concrete floor, wide room 05"
+   },
+   "file": "assets/sfx/chair-scrape-832998.mp3",
+   "title": "Chair Scrape",
+   "searched_for": "furniture scrape",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "871017": {
+   "clap": {
+    "score": 0.687,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Chair Scrape"
+   },
+   "file": "assets/sfx/dragging-chair-on-concrete-floor-wide-871017.mp3",
+   "title": "dragging chair on concrete floor, wide room 05",
+   "searched_for": "furniture scrape",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369848": {
+   "clap": {
+    "score": 0.663,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "First Alert Smoke Detector Test Beep 01"
+   },
+   "file": "assets/sfx/smoke-detector-alarm-close-perspective-369848.mp3",
+   "title": "Smoke detector alarm, close perspective.wav",
+   "searched_for": "smoke alarm",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "170944": {
+   "clap": {
+    "score": 0.595,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Smoke detector alarm, distant neighboring room perspective.wav"
+   },
+   "file": "assets/sfx/smoke-alarm-piep-piep-170944.mp3",
+   "title": "smoke_alarm_piep_piep",
+   "searched_for": "smoke alarm",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "530094": {
+   "clap": {
+    "score": 0.69,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "First Alert Smoke Detector Test Beep 01"
+   },
+   "file": "assets/sfx/smoke-detector-fire-alarm-sound-effect-530094.mp3",
+   "title": "smoke detector fire alarm sound effect",
+   "searched_for": "smoke alarm",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369847": {
+   "clap": {
+    "score": 0.724,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Smoke detector alarm, distant neighboring room perspective.wav"
+   },
+   "file": "assets/sfx/smoke-detector-alarm-distant-neighboring-room-369847.mp3",
+   "title": "Smoke detector alarm, distant neighboring room perspective.wav",
+   "searched_for": "smoke alarm",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "856778": {
+   "clap": {
+    "score": 0.688,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "First Alert Smoke Detector Test Beep 02"
+   },
+   "file": "assets/sfx/first-alert-smoke-detector-test-beep-856778.mp3",
+   "title": "First Alert Smoke Detector Test Beep 02",
+   "searched_for": "smoke detector beeping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "856777": {
+   "clap": {
+    "score": 0.591,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "First Alert Smoke Detector Test Beep 01"
+   },
+   "file": "assets/sfx/first-alert-smoke-detector-test-beep-856777.mp3",
+   "title": "First Alert Smoke Detector Test Beep 01",
+   "searched_for": "smoke detector beeping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "856776": {
+   "clap": {
+    "score": 0.689,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "First Alert Smoke Detector Test Beep 01"
+   },
+   "file": "assets/sfx/first-alert-smoke-detector-1m-away-856776.mp3",
+   "title": "First Alert Smoke Detector 1m Away",
+   "searched_for": "smoke detector beeping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "428175": {
+   "clap": {
+    "score": 0.689,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav"
+   },
+   "file": "assets/sfx/takhallouft-farrah-2017-2018-police-siren-428175.mp3",
+   "title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav",
+   "searched_for": "fire alarm chirp",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "523249": {
+   "clap": {
+    "score": 0.335,
+    "rank": 32,
+    "of": 434,
+    "closest_title": "Smart Phone Click"
+   },
+   "file": "assets/sfx/crackling-523249.mp3",
+   "title": "Crackling",
+   "searched_for": "fire crackling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "676385": {
+   "clap": {
+    "score": 0.736,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Fireplace in a forest house"
+   },
+   "file": "assets/sfx/fire-crackling-676385.mp3",
+   "title": "Fire Crackling",
+   "searched_for": "fire crackling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "417736": {
+   "clap": {
+    "score": 0.636,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Crackling"
+   },
+   "file": "assets/sfx/crackling-bacon-417736.mp3",
+   "title": "crackling bacon.m4a",
+   "searched_for": "fire crackling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "718202": {
+   "clap": {
+    "score": 0.698,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Fireplace in a forest house"
+   },
+   "file": "assets/sfx/fireplace-woodstove-with-the-lid-open-718202.mp3",
+   "title": "Fireplace woodstove with the lid open",
+   "searched_for": "fire crackling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "630599": {
+   "clap": {
+    "score": 0.707,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Fireplace woodstove with the lid open"
+   },
+   "file": "assets/sfx/fireplace-in-a-forest-house-630599.mp3",
+   "title": "Fireplace in a forest house",
+   "searched_for": "house fire burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "571589": {
+   "clap": {
+    "score": 0.358,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "window click and slide open and close.wav"
+   },
+   "file": "assets/sfx/match-striking-571589.mp3",
+   "title": "Match Striking",
+   "searched_for": "house fire burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "520912": {
+   "clap": {
+    "score": 0.585,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Fireplace woodstove with the lid open"
+   },
+   "file": "assets/sfx/fuego-crujiendo-520912.mp3",
+   "title": "Fuego crujiendo.m4a",
+   "searched_for": "house fire burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "186374": {
+   "clap": {
+    "score": 0.584,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Lighting a Fire"
+   },
+   "file": "assets/sfx/bonfire-being-lit-186374.mp3",
+   "title": "Bonfire Being Lit",
+   "searched_for": "fire roar",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "145729": {
+   "clap": {
+    "score": 0.593,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Dragon Roar"
+   },
+   "file": "assets/sfx/dragon-roar-145729.mp3",
+   "title": "Dragon Roar",
+   "searched_for": "fire roar",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "532156": {
+   "clap": {
+    "score": 0.592,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Dragon Roar"
+   },
+   "file": "assets/sfx/dragon-breathe-ire-532156.mp3",
+   "title": "dragon breathe ire",
+   "searched_for": "fire roar",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "242721": {
+   "clap": {
+    "score": 0.34,
+    "rank": 20,
+    "of": 434,
+    "closest_title": "Soil Slide"
+   },
+   "file": "assets/sfx/burning-air-242721.mp3",
+   "title": "burning air",
+   "searched_for": "fire whoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "181577": {
+   "clap": {
+    "score": 0.279,
+    "rank": 27,
+    "of": 434,
+    "closest_title": "Lighting a Fire"
+   },
+   "file": "assets/sfx/whoosh-181577.mp3",
+   "title": "Whoosh.wav",
+   "searched_for": "fire whoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "534702": {
+   "clap": {
+    "score": 0.546,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Rocks.wav"
+   },
+   "file": "assets/sfx/lighting-a-fire-534702.mp3",
+   "title": "Lighting a Fire",
+   "searched_for": "fire whoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "367454": {
+   "clap": {
+    "score": 0.409,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Gravel.ogg"
+   },
+   "file": "assets/sfx/flashover-discharge-280kv-367454.mp3",
+   "title": "Flashover discharge 280KV.wav",
+   "searched_for": "flashover",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "186932": {
+   "clap": {
+    "score": 0.649,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Dragon Roar"
+   },
+   "file": "assets/sfx/fire-explosion-186932.mp3",
+   "title": "fire_explosion.wav",
+   "searched_for": "fire burst ignite",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "232841": {
+   "clap": {
+    "score": 0.41,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Fuego crujiendo.m4a"
+   },
+   "file": "assets/sfx/spark-sounds-232841.mp3",
+   "title": "Spark sounds",
+   "searched_for": "wood crackle burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "558983": {
+   "clap": {
+    "score": 0.692,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Fire crackling"
+   },
+   "file": "assets/sfx/fire-crackling-558983.mp3",
+   "title": "Fire crackling",
+   "searched_for": "wood crackle burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "852107": {
+   "clap": {
+    "score": 0.607,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Fire Crackling"
+   },
+   "file": "assets/sfx/fireplace-852107.mp3",
+   "title": "Fireplace",
+   "searched_for": "wood crackle burning",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "206156": {
+   "clap": {
+    "score": 0.417,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "FXLM cups dishes kitchen close rattling shaking tinkling earthquake vari M.wav"
+   },
+   "file": "assets/sfx/icecrackonpour44-206156.mp3",
+   "title": "IceCrackonPour44.wav",
+   "searched_for": "window glass crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "502507": {
+   "clap": {
+    "score": 0.764,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Creaking Wood 4 Steps"
+   },
+   "file": "assets/sfx/creaking-wood-4-steps-502507.mp3",
+   "title": "Creaking Wood 4 Steps",
+   "searched_for": "wood creak house",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "502511": {
+   "clap": {
+    "score": 0.645,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Creaking Wood 4 Steps"
+   },
+   "file": "assets/sfx/wood-creak-single-v3-502511.mp3",
+   "title": "Wood Creak Single V3",
+   "searched_for": "wood creak house",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "502505": {
+   "clap": {
+    "score": 0.709,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Wood Creak Single V1"
+   },
+   "file": "assets/sfx/wood-creak-single-v1-502505.mp3",
+   "title": "Wood Creak Single V1",
+   "searched_for": "wood creak house",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "590169": {
+   "clap": {
+    "score": 0.693,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Gate Creak.mp3"
+   },
+   "file": "assets/sfx/creaking-in-room-6-590169.mp3",
+   "title": "Creaking in Room 6.wav",
+   "searched_for": "house settling creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "590161": {
+   "clap": {
+    "score": 0.704,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "DOOR CREAKS CLOSES RATTLES 4.wav"
+   },
+   "file": "assets/sfx/creaking-in-room-11-590161.mp3",
+   "title": "Creaking in Room 11.wav",
+   "searched_for": "house settling creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "590160": {
+   "clap": {
+    "score": 0.773,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Creaking in Room 11.wav"
+   },
+   "file": "assets/sfx/creaking-in-room-12-590160.mp3",
+   "title": "Creaking in Room 12.wav",
+   "searched_for": "house settling creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "335748": {
+   "clap": {
+    "score": 0.441,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Door Handle Click .wav"
+   },
+   "file": "assets/sfx/door-handle-335748.mp3",
+   "title": "door_handle.wav",
+   "searched_for": "door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "330828": {
+   "clap": {
+    "score": 0.344,
+    "rank": 17,
+    "of": 434,
+    "closest_title": "Door Slammed"
+   },
+   "file": "assets/sfx/door-handle-click-330828.mp3",
+   "title": "Door Handle Click .wav",
+   "searched_for": "door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "393797": {
+   "clap": {
+    "score": 0.557,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Big door creak.wav"
+   },
+   "file": "assets/sfx/door-creaks-closes-rattles-4-393797.mp3",
+   "title": "DOOR CREAKS CLOSES RATTLES 4.wav",
+   "searched_for": "door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "153558": {
+   "clap": {
+    "score": 0.578,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Door Slammed"
+   },
+   "file": "assets/sfx/light-hollow-wooden-door-open-close-153558.mp3",
+   "title": "Light Hollow Wooden Door Open Close.wav",
+   "searched_for": "door knob turn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "86130": {
+   "clap": {
+    "score": 0.468,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Door Knob Wiggling"
+   },
+   "file": "assets/sfx/door-knob-1-2-86130.mp3",
+   "title": "door knob_1-2.aif",
+   "searched_for": "door knob turn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "702170": {
+   "clap": {
+    "score": 0.488,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "door_handle.wav"
+   },
+   "file": "assets/sfx/door-knob-wiggling-702170.mp3",
+   "title": "Door Knob Wiggling",
+   "searched_for": "door knob turn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "360949": {
+   "clap": {
+    "score": 0.25,
+    "rank": 36,
+    "of": 434,
+    "closest_title": "chair dragged.wav"
+   },
+   "file": "assets/sfx/drawer-360949.mp3",
+   "title": "Drawer",
+   "searched_for": "door close bedroom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "273466": {
+   "clap": {
+    "score": 0.612,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Big door creak.wav"
+   },
+   "file": "assets/sfx/big-door-creak-273466.mp3",
+   "title": "Big door creak.wav",
+   "searched_for": "door close bedroom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "518738": {
+   "clap": {
+    "score": 0.429,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Whoosh.wav"
+   },
+   "file": "assets/sfx/door-slammed-518738.mp3",
+   "title": "Door Slammed",
+   "searched_for": "door close bedroom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "268757": {
+   "clap": {
+    "score": 0.469,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Door Slammed"
+   },
+   "file": "assets/sfx/oven-door-slam-268757.mp3",
+   "title": "oven door slam",
+   "searched_for": "door slam",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "537737": {
+   "clap": {
+    "score": 0.54,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Door Slammed"
+   },
+   "file": "assets/sfx/closet-door-close-01-537737.mp3",
+   "title": "Closet Door Close 01.wav",
+   "searched_for": "door slam",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "465807": {
+   "clap": {
+    "score": 0.575,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "big stone door suddenly slamming shut"
+   },
+   "file": "assets/sfx/big-stone-door-suddenly-slamming-shut-465807.mp3",
+   "title": "big stone door suddenly slamming shut",
+   "searched_for": "door slam",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "556709": {
+   "clap": {
+    "score": 0.733,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Knock on Door"
+   },
+   "file": "assets/sfx/knock-on-door-556709.mp3",
+   "title": "Knock on Door",
+   "searched_for": "knock wood door soft",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "351144": {
+   "clap": {
+    "score": 0.673,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Knock on Door"
+   },
+   "file": "assets/sfx/triple-knock-on-door-351144.mp3",
+   "title": "Triple Knock on Door",
+   "searched_for": "knock wood door soft",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "635282": {
+   "clap": {
+    "score": 0.678,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Knock on Door"
+   },
+   "file": "assets/sfx/soft-knocks-on-door-635282.mp3",
+   "title": "soft knocks on door",
+   "searched_for": "knock wood door soft",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "667271": {
+   "clap": {
+    "score": 0.584,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Blanket Movement 6"
+   },
+   "file": "assets/sfx/cloth-grab-667271.mp3",
+   "title": "Cloth Grab",
+   "searched_for": "towel cloth",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "478194": {
+   "clap": {
+    "score": 0.628,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "file": "assets/sfx/cloth-plastic-jacket-2-478194.mp3",
+   "title": "CLOTH_Plastic_Jacket_2.wav",
+   "searched_for": "towel cloth",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "389999": {
+   "clap": {
+    "score": 0.522,
+    "rank": 10,
+    "of": 434,
+    "closest_title": "Kitchen Bench Impact.mp3"
+   },
+   "file": "assets/sfx/thump-cloth-389999.mp3",
+   "title": "thump- cloth",
+   "searched_for": "towel cloth",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "481863": {
+   "clap": {
+    "score": 0.346,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Soil Slide"
+   },
+   "file": "assets/sfx/r18-35-drag-body-across-floor-481863.mp3",
+   "title": "R18-35-Drag Body Across Floor.wav",
+   "searched_for": "fabric drag floor",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "444405": {
+   "clap": {
+    "score": 0.696,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "CLOTH_Plastic_Jacket_2.wav"
+   },
+   "file": "assets/sfx/sheets-rustling-444405.mp3",
+   "title": "Sheets Rustling.wav",
+   "searched_for": "bed sheets rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "389417": {
+   "clap": {
+    "score": 0.601,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "CLOTH_Plastic_Jacket_2.wav"
+   },
+   "file": "assets/sfx/comforter-cloth-pass-389417.mp3",
+   "title": "Comforter Cloth Pass.wav",
+   "searched_for": "bed sheets rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "644490": {
+   "clap": {
+    "score": 0.631,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Sheets Rustling.wav"
+   },
+   "file": "assets/sfx/rustling-bed-sheets-644490.mp3",
+   "title": "Rustling bed sheets",
+   "searched_for": "bed sheets rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "320144": {
+   "clap": {
+    "score": 0.73,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Blanket Movement 3"
+   },
+   "file": "assets/sfx/blanket-movement-6-320144.mp3",
+   "title": "Blanket Movement 6",
+   "searched_for": "blanket rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "320141": {
+   "clap": {
+    "score": 0.612,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Rustling bed sheets"
+   },
+   "file": "assets/sfx/blanket-movement-3-320141.mp3",
+   "title": "Blanket Movement 3",
+   "searched_for": "blanket rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "320137": {
+   "clap": {
+    "score": 0.703,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Rustling bed sheets"
+   },
+   "file": "assets/sfx/blanket-movement-1-320137.mp3",
+   "title": "Blanket Movement 1",
+   "searched_for": "blanket rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "51047": {
+   "clap": {
+    "score": 0.49,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Opening car hatchback door inside garage (2003 Subaru Forester)"
+   },
+   "file": "assets/sfx/window-opening-squeaks-slide-51047.mp3",
+   "title": "Window Opening Squeaks Slide.wav",
+   "searched_for": "window open slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50890": {
+   "clap": {
+    "score": 0.572,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "car_window_open.wav"
+   },
+   "file": "assets/sfx/car-electrical-window-1-button-opens-50890.mp3",
+   "title": "car electrical window 1 button opens.wav",
+   "searched_for": "window open slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50893": {
+   "clap": {
+    "score": 0.623,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "car_window_open.wav"
+   },
+   "file": "assets/sfx/car-electrical-window-4-button-opens-50893.mp3",
+   "title": "car electrical window 4 button opens or closes .wav",
+   "searched_for": "window open slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "448393": {
+   "clap": {
+    "score": 0.441,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "Door Handle Click .wav"
+   },
+   "file": "assets/sfx/satisfying-plastic-handle-unlock-448393.mp3",
+   "title": "Satisfying Plastic Handle Unlock",
+   "searched_for": "window latch",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "669069": {
+   "clap": {
+    "score": 0.189,
+    "rank": 42,
+    "of": 434,
+    "closest_title": "Seat belt unbuckle & buckling"
+   },
+   "file": "assets/sfx/window-click-and-slide-open-and-669069.mp3",
+   "title": "window click and slide open and close.wav",
+   "searched_for": "window latch",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "455806": {
+   "clap": {
+    "score": 0.591,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "metal latch window or door lock catcher flip back and forth1.flac"
+   },
+   "file": "assets/sfx/metal-latch-window-or-door-lock-455806.mp3",
+   "title": "metal latch window or door lock catcher flip back and forth1.flac",
+   "searched_for": "window latch",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "777709": {
+   "clap": {
+    "score": 0.263,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Hey - Men Shouting together - Jewish Wedding"
+   },
+   "file": "assets/sfx/synced-applause-edited-1-777709.mp3",
+   "title": "Synced applause edited 1",
+   "searched_for": "night outside wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "587000": {
+   "clap": {
+    "score": 0.608,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Heavy rain outside window"
+   },
+   "file": "assets/sfx/heavy-rain-outside-window-587000.mp3",
+   "title": "Heavy rain outside window",
+   "searched_for": "night outside wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "427369": {
+   "clap": {
+    "score": 0.484,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "birds swarm in bush.wav"
+   },
+   "file": "assets/sfx/birds-swarm-in-bush-427369.mp3",
+   "title": "birds swarm in bush.wav",
+   "searched_for": "night outside wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "544371": {
+   "clap": {
+    "score": 0.325,
+    "rank": 14,
+    "of": 434,
+    "closest_title": "Crack.wav"
+   },
+   "file": "assets/sfx/iphone-unlock-and-lock-544371.mp3",
+   "title": "iPhone unlock and lock",
+   "searched_for": "phone unlock",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "347240": {
+   "clap": {
+    "score": 0.429,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "unlock smarphone.wav"
+   },
+   "file": "assets/sfx/unlock-smarphone-347240.mp3",
+   "title": "unlock smarphone.wav",
+   "searched_for": "phone unlock",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "440919": {
+   "clap": {
+    "score": 0.631,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Opening The Front Door"
+   },
+   "file": "assets/sfx/opening-the-front-door-440919.mp3",
+   "title": "Opening The Front Door",
+   "searched_for": "phone unlock",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "704392": {
+   "clap": {
+    "score": 0.612,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Small_Flashlight_Click_on_Fast.wav"
+   },
+   "file": "assets/sfx/click-704392.mp3",
+   "title": "Click.wav",
+   "searched_for": "phone flashlight click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "178817": {
+   "clap": {
+    "score": 0.592,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "busy signal_us.mp3"
+   },
+   "file": "assets/sfx/dtmf-dial-178817.mp3",
+   "title": "DTMF_dial.mp3",
+   "searched_for": "phone dial",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "556499": {
+   "clap": {
+    "score": 0.722,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Phone_ring.wav"
+   },
+   "file": "assets/sfx/rotary-phone-ring-loopable-556499.mp3",
+   "title": "Rotary Phone Ring loopable",
+   "searched_for": "phone dial",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "178820": {
+   "clap": {
+    "score": 0.552,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "celular click.WAV"
+   },
+   "file": "assets/sfx/busy-signal-us-178820.mp3",
+   "title": "busy signal_us.mp3",
+   "searched_for": "phone dial",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "60901": {
+   "clap": {
+    "score": 0.569,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Phone_ring.wav"
+   },
+   "file": "assets/sfx/phone-60901.mp3",
+   "title": "phone.wav",
+   "searched_for": "phone ringing call",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50699": {
+   "clap": {
+    "score": 0.536,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Cell Phone Interference Noise 1.wav"
+   },
+   "file": "assets/sfx/cell-phone-interference-noise-1-50699.mp3",
+   "title": "Cell Phone Interference Noise 1.wav",
+   "searched_for": "phone ringing call",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "164690": {
+   "clap": {
+    "score": 0.746,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Phone_ring.wav"
+   },
+   "file": "assets/sfx/phone-ring-164690.mp3",
+   "title": "Phone_ring.wav",
+   "searched_for": "phone ringing call",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "640365": {
+   "clap": {
+    "score": 0.456,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "Clock Tick"
+   },
+   "file": "assets/sfx/iphone-text-type-keypress-keyboard-640365.mp3",
+   "title": "iPhone text type keypress keyboard",
+   "searched_for": "phone tap",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "469297": {
+   "clap": {
+    "score": 0.614,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "PhoneTaps.wav"
+   },
+   "file": "assets/sfx/phonetaps-469297.mp3",
+   "title": "PhoneTaps.wav",
+   "searched_for": "phone tap",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "444683": {
+   "clap": {
+    "score": 0.554,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Mechanical switch (latch) 02"
+   },
+   "file": "assets/sfx/smart-phone-click-444683.mp3",
+   "title": "Smart Phone Click",
+   "searched_for": "phone tap",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "368380": {
+   "clap": {
+    "score": 0.642,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Cigarette girl"
+   },
+   "file": "assets/sfx/cigarette-girl-368380.mp3",
+   "title": "Cigarette girl",
+   "searched_for": "cough smoke",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "459607": {
+   "clap": {
+    "score": 0.547,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Coughing.mp3"
+   },
+   "file": "assets/sfx/cough-459607.mp3",
+   "title": "cough.m4a",
+   "searched_for": "cough smoke",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "484026": {
+   "clap": {
+    "score": 0.561,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "cough.mp3"
+   },
+   "file": "assets/sfx/person-coughing-1-1-484026.mp3",
+   "title": "Person Coughing 1_1",
+   "searched_for": "cough smoke",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "561013": {
+   "clap": {
+    "score": 0.704,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Polite coughing"
+   },
+   "file": "assets/sfx/polite-coughing-561013.mp3",
+   "title": "Polite coughing",
+   "searched_for": "cough",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "566006": {
+   "clap": {
+    "score": 0.674,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Coughing.mp3"
+   },
+   "file": "assets/sfx/cough-566006.mp3",
+   "title": "cough.mp3",
+   "searched_for": "cough",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "360460": {
+   "clap": {
+    "score": 0.742,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Coughing.mp3"
+   },
+   "file": "assets/sfx/coughing-360460.mp3",
+   "title": "Coughing.mp3",
+   "searched_for": "cough",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "508390": {
+   "clap": {
+    "score": 0.481,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "HeavyBreathing.m4a"
+   },
+   "file": "assets/sfx/heavybreathing-508390.mp3",
+   "title": "HeavyBreathing.m4a",
+   "searched_for": "heavy breathing scared",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "332819": {
+   "clap": {
+    "score": 0.72,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "heartbeat-80bpm-limited.wav"
+   },
+   "file": "assets/sfx/heartbeat-80bpm-limited-332819.mp3",
+   "title": "heartbeat-80bpm-limited.wav",
+   "searched_for": "heartbeat",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "493132": {
+   "clap": {
+    "score": 0.736,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Simple heartbeat"
+   },
+   "file": "assets/sfx/simple-heartbeat-493132.mp3",
+   "title": "Simple heartbeat",
+   "searched_for": "heartbeat",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "232481": {
+   "clap": {
+    "score": 0.495,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "RWHeart.wav"
+   },
+   "file": "assets/sfx/rwheart-232481.mp3",
+   "title": "RWHeart.wav",
+   "searched_for": "heartbeat",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "658724": {
+   "clap": {
+    "score": 0.545,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav"
+   },
+   "file": "assets/sfx/sirens-658724.mp3",
+   "title": "Sirens.wav",
+   "searched_for": "fire truck siren",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "315758": {
+   "clap": {
+    "score": 0.669,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Fire Truck Siren"
+   },
+   "file": "assets/sfx/fire-truck-siren-315758.mp3",
+   "title": "Fire Truck Siren",
+   "searched_for": "fire truck siren",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "465700": {
+   "clap": {
+    "score": 0.546,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav"
+   },
+   "file": "assets/sfx/german-fire-engine-465700.mp3",
+   "title": "German fire engine",
+   "searched_for": "fire truck siren",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "208714": {
+   "clap": {
+    "score": 0.382,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide01.wav"
+   },
+   "file": "assets/sfx/ship-horn-208714.mp3",
+   "title": "ship horn.wav",
+   "searched_for": "siren distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "320789": {
+   "clap": {
+    "score": 0.481,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Mechanical Synth Swell.wav"
+   },
+   "file": "assets/sfx/horn-01-320789.mp3",
+   "title": "horn 01",
+   "searched_for": "siren distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "469363": {
+   "clap": {
+    "score": 0.659,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Distant Ambulance Siren"
+   },
+   "file": "assets/sfx/distant-ambulance-siren-469363.mp3",
+   "title": "Distant Ambulance Siren",
+   "searched_for": "siren distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "447922": {
+   "clap": {
+    "score": 0.394,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "Body fall 2.wav"
+   },
+   "file": "assets/sfx/thud-falling-on-wooden-floor-snapping-447922.mp3",
+   "title": "Thud / Falling on wooden floor / Snapping, breaking neck",
+   "searched_for": "body thud floor",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "119871": {
+   "clap": {
+    "score": 0.361,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Creaking Wood 4 Steps"
+   },
+   "file": "assets/sfx/footsteps-wood-119871.mp3",
+   "title": "footsteps_wood.aif",
+   "searched_for": "footsteps wooden floor bare",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "864782": {
+   "clap": {
+    "score": 0.32,
+    "rank": 22,
+    "of": 434,
+    "closest_title": "footsteps_wood.aif"
+   },
+   "file": "assets/sfx/walking-in-socks-864782.mp3",
+   "title": "Walking In Socks",
+   "searched_for": "footsteps wooden floor bare",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "754422": {
+   "clap": {
+    "score": 0.533,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Heavy Impacts"
+   },
+   "file": "assets/sfx/dsgnimpt-deep-cinematic-impact-3-zazz-754422.mp3",
+   "title": "DSGNImpt_Deep Cinematic Impact 3_ZAZZ",
+   "searched_for": "cinematic impact",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "511876": {
+   "clap": {
+    "score": 0.479,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Riser Hit sfx 108"
+   },
+   "file": "assets/sfx/riser-hit-sfx-024-511876.mp3",
+   "title": "Riser Hit sfx 024.wav",
+   "searched_for": "cinematic impact",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "755054": {
+   "clap": {
+    "score": 0.379,
+    "rank": 57,
+    "of": 434,
+    "closest_title": "Big Monster Stomp"
+   },
+   "file": "assets/sfx/sound-design-elements-impact-sfx-ps-755054.mp3",
+   "title": "Sound Design Elements Impact SFX PS 017",
+   "searched_for": "cinematic impact",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "757897": {
+   "clap": {
+    "score": 0.519,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "Heavy Impacts"
+   },
+   "file": "assets/sfx/riser-hit-sfx-108-757897.mp3",
+   "title": "Riser Hit sfx 108",
+   "searched_for": "cinematic boom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "683185": {
+   "clap": {
+    "score": 0.257,
+    "rank": 12,
+    "of": 434,
+    "closest_title": "Chatton.mp3"
+   },
+   "file": "assets/sfx/power-up-683185.mp3",
+   "title": "Power Up",
+   "searched_for": "whoosh transition",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "475893": {
+   "clap": {
+    "score": 0.535,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Riser Hit sfx 108"
+   },
+   "file": "assets/sfx/ese-whoosh-epic-sword-smith-475893.mp3",
+   "title": "ESE - WHOOSH - EPIC - Sword Smith.wav",
+   "searched_for": "whoosh transition",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "648614": {
+   "clap": {
+    "score": 0.539,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Riser Hit sfx 024.wav"
+   },
+   "file": "assets/sfx/cinematic-woosh-sfx-009-648614.mp3",
+   "title": "Cinematic Woosh SFX-009.wav",
+   "searched_for": "riser tension",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "822419": {
+   "clap": {
+    "score": 0.48,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Riser Hit sfx 024.wav"
+   },
+   "file": "assets/sfx/riser-hit-sfx-119-822419.mp3",
+   "title": "Riser Hit sfx 119",
+   "searched_for": "riser tension",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "361592": {
+   "clap": {
+    "score": 0.617,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Explosion drop.mp3"
+   },
+   "file": "assets/sfx/explosion-drop-361592.mp3",
+   "title": "Explosion drop.mp3",
+   "searched_for": "sub drop",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "475005": {
+   "clap": {
+    "score": 0.658,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Synth Bass Drop Impact"
+   },
+   "file": "assets/sfx/synth-bass-drop-impact-475005.mp3",
+   "title": "Synth Bass Drop Impact",
+   "searched_for": "sub drop",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "674303": {
+   "clap": {
+    "score": 0.398,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "file": "assets/sfx/drop-that-sub-sfx-674303.mp3",
+   "title": "Drop That Sub SFX",
+   "searched_for": "sub drop",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "656629": {
+   "clap": {
+    "score": 0.627,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Room tone, house, night."
+   },
+   "file": "assets/sfx/room-tone-house-night-656629.mp3",
+   "title": "Room tone, house, night.",
+   "searched_for": "room tone night house",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "398275": {
+   "clap": {
+    "score": 0.477,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Loopable Ticking Clock"
+   },
+   "file": "assets/sfx/clock-tick-398275.mp3",
+   "title": "Clock Tick",
+   "searched_for": "clock tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "321582": {
+   "clap": {
+    "score": 0.507,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "clock ticking"
+   },
+   "file": "assets/sfx/clock-ticking-321582.mp3",
+   "title": "clock ticking",
+   "searched_for": "clock tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "125320": {
+   "clap": {
+    "score": 0.596,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Clock Wind.wav"
+   },
+   "file": "assets/sfx/clock-wind-125320.mp3",
+   "title": "Clock Wind.wav",
+   "searched_for": "clock tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "212181": {
+   "clap": {
+    "score": 0.498,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Clock Wind.wav"
+   },
+   "file": "assets/sfx/loopable-ticking-clock-212181.mp3",
+   "title": "Loopable Ticking Clock",
+   "searched_for": "wall clock ticking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "534094": {
+   "clap": {
+    "score": 0.579,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "clock ticking"
+   },
+   "file": "assets/sfx/clock-tick-01-534094.mp3",
+   "title": "clock-tick-01.flac",
+   "searched_for": "wall clock ticking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "339069": {
+   "clap": {
+    "score": 0.324,
+    "rank": 33,
+    "of": 434,
+    "closest_title": "clock-tick-01.flac"
+   },
+   "file": "assets/sfx/wall-clock-loop-339069.mp3",
+   "title": "Wall clock [loop]",
+   "searched_for": "wall clock ticking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "442773": {
+   "clap": {
+    "score": 0.76,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "splash body dive into water pool.flac"
+   },
+   "file": "assets/sfx/big-water-splash-442773.mp3",
+   "title": "Big Water Splash",
+   "searched_for": "big splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "469608": {
+   "clap": {
+    "score": 0.759,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Big Water Splash"
+   },
+   "file": "assets/sfx/watersplash-469608.mp3",
+   "title": "Watersplash",
+   "searched_for": "big splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "316744": {
+   "clap": {
+    "score": 0.562,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "splash body dive into water pool.flac"
+   },
+   "file": "assets/sfx/big-splash-316744.mp3",
+   "title": "Big Splash.wav",
+   "searched_for": "big splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "676380": {
+   "clap": {
+    "score": 0.637,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "splash body dive into water pool.flac"
+   },
+   "file": "assets/sfx/va-ng-nu-o-c-lo-676380.mp3",
+   "title": "Văng Nước - Lớn Tiếng - Đơn Kênh",
+   "searched_for": "big splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "67882": {
+   "clap": {
+    "score": 0.628,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "dive_mixdown.wav"
+   },
+   "file": "assets/sfx/dive-mixdown-67882.mp3",
+   "title": "dive_mixdown.wav",
+   "searched_for": "body splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "637823": {
+   "clap": {
+    "score": 0.709,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Watersplash"
+   },
+   "file": "assets/sfx/splash-body-dive-into-water-pool-637823.mp3",
+   "title": "splash body dive into water pool.flac",
+   "searched_for": "body splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "482953": {
+   "clap": {
+    "score": 0.659,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Watersplash"
+   },
+   "file": "assets/sfx/splash-1-482953.mp3",
+   "title": "splash_1.wav",
+   "searched_for": "body splash water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "585744": {
+   "clap": {
+    "score": 0.762,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "splash body dive into water pool.flac"
+   },
+   "file": "assets/sfx/foley-natural-water-jump-mono-585744.mp3",
+   "title": "Foley_Natural_Water_Jump_Mono.wav",
+   "searched_for": "swimming",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "530150": {
+   "clap": {
+    "score": 0.676,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Watersplash"
+   },
+   "file": "assets/sfx/pool-splash-2-530150.mp3",
+   "title": "POOL SPLASH 2",
+   "searched_for": "swimming",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "445353": {
+   "clap": {
+    "score": 0.453,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "file": "assets/sfx/vibrations-02-445353.mp3",
+   "title": "Vibrations 02",
+   "searched_for": "swimming",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "445244": {
+   "clap": {
+    "score": 0.397,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "file": "assets/sfx/vibrations-01-445244.mp3",
+   "title": "Vibrations 01",
+   "searched_for": "swimming",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "169931": {
+   "clap": {
+    "score": 0.618,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "HeavyBreathing.m4a"
+   },
+   "file": "assets/sfx/gasp-inhale-169931.mp3",
+   "title": "Gasp Inhale",
+   "searched_for": "gasp surfacing water",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "530167": {
+   "clap": {
+    "score": 0.564,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Underwater White Noise.wav"
+   },
+   "file": "assets/sfx/underwater-beneath-waterfall-or-rain-loopable-530167.mp3",
+   "title": "Underwater Beneath Waterfall or Rain (Loopable).wav",
+   "searched_for": "water rushing flooding",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "661211": {
+   "clap": {
+    "score": 0.241,
+    "rank": 35,
+    "of": 434,
+    "closest_title": "Sounds For Earthquakes - Shaking Closets 3.wav"
+   },
+   "file": "assets/sfx/the-aberfan-nightmare-661211.mp3",
+   "title": "THE ABERFAN NIGHTMARE.wav",
+   "searched_for": "water rushing flooding",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "530168": {
+   "clap": {
+    "score": 0.605,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Mountain River 001.wav"
+   },
+   "file": "assets/sfx/rapidly-flowing-water-loopable-530168.mp3",
+   "title": "Rapidly Flowing Water (loopable).wav",
+   "searched_for": "water rushing flooding",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "504641": {
+   "clap": {
+    "score": 0.736,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Underwater Ambience"
+   },
+   "file": "assets/sfx/underwater-ambience-504641.mp3",
+   "title": "Underwater Ambience",
+   "searched_for": "underwater ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "567347": {
+   "clap": {
+    "score": 0.696,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Underwater Ambience"
+   },
+   "file": "assets/sfx/underwater-ambience-567347.mp3",
+   "title": "Underwater ambience.wav",
+   "searched_for": "underwater ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "673463": {
+   "clap": {
+    "score": 0.514,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Creepy dream call"
+   },
+   "file": "assets/sfx/whale-sound-made-out-of-door-673463.mp3",
+   "title": "Whale Sound made out of door creaking",
+   "searched_for": "underwater ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "482116": {
+   "clap": {
+    "score": 0.632,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Underwater White Noise.wav"
+   },
+   "file": "assets/sfx/ambiance-underwater-stereo-482116.mp3",
+   "title": "Ambiance_Underwater_Stereo.wav",
+   "searched_for": "underwater ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "539823": {
+   "clap": {
+    "score": 0.656,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Bubbles 004.wav"
+   },
+   "file": "assets/sfx/bubbles-001-539823.mp3",
+   "title": "Bubbles 001.wav",
+   "searched_for": "underwater bubbles",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "539819": {
+   "clap": {
+    "score": 0.754,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Bubbles 004.wav"
+   },
+   "file": "assets/sfx/bubbles-004-539819.mp3",
+   "title": "Bubbles 004.wav",
+   "searched_for": "underwater bubbles",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "539822": {
+   "clap": {
+    "score": 0.707,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Bubbles 004.wav"
+   },
+   "file": "assets/sfx/bubbles-002-539822.mp3",
+   "title": "Bubbles 002.wav",
+   "searched_for": "underwater bubbles",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "539820": {
+   "clap": {
+    "score": 0.69,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Bubbles 004.wav"
+   },
+   "file": "assets/sfx/bubbles-003-539820.mp3",
+   "title": "Bubbles 003.wav",
+   "searched_for": "underwater bubbles",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "448460": {
+   "clap": {
+    "score": 0.376,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Large Creature or Machinery Sound.wav"
+   },
+   "file": "assets/sfx/underwater-white-noise-448460.mp3",
+   "title": "Underwater White Noise.wav",
+   "searched_for": "muffled underwater",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "159402": {
+   "clap": {
+    "score": 0.195,
+    "rank": 45,
+    "of": 434,
+    "closest_title": "Drop That Sub SFX"
+   },
+   "file": "assets/sfx/overheadexplosion-159402.mp3",
+   "title": "OverheadExplosion.wav",
+   "searched_for": "muffled underwater",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "575314": {
+   "clap": {
+    "score": 0.261,
+    "rank": 21,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "file": "assets/sfx/underwater-roar-575314.mp3",
+   "title": "underwater roar.wav",
+   "searched_for": "muffled underwater",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "734642": {
+   "clap": {
+    "score": 0.553,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "file": "assets/sfx/night-crickets-734642.mp3",
+   "title": "Night crickets",
+   "searched_for": "river night ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "212146": {
+   "clap": {
+    "score": 0.539,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide02.wav"
+   },
+   "file": "assets/sfx/manhattanwide01-212146.mp3",
+   "title": "120307_ManhattanWide01.wav",
+   "searched_for": "river night ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "212145": {
+   "clap": {
+    "score": 0.549,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide02.wav"
+   },
+   "file": "assets/sfx/manhattanwide02-212145.mp3",
+   "title": "120307_ManhattanWide02.wav",
+   "searched_for": "river night ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "212143": {
+   "clap": {
+    "score": 0.582,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Big Water Splash"
+   },
+   "file": "assets/sfx/splash-by-blaukreuz-212143.mp3",
+   "title": "SPLASH (by blaukreuz)",
+   "searched_for": "water lapping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "528067": {
+   "clap": {
+    "score": 0.692,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Water lapping on lake Pukaki,South Island,New Zealand.mp3"
+   },
+   "file": "assets/sfx/water-lapping-on-lake-pukaki-south-528067.mp3",
+   "title": "Water lapping on lake Pukaki,South Island,New Zealand.mp3",
+   "searched_for": "water lapping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "376796": {
+   "clap": {
+    "score": 0.718,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Gentle Waves - Quiet Beach 2"
+   },
+   "file": "assets/sfx/gentle-waves-quiet-beach-2-376796.mp3",
+   "title": "Gentle Waves - Quiet Beach 2",
+   "searched_for": "water lapping",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "761486": {
+   "clap": {
+    "score": 0.561,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Ambience Empty Office Hallway (Stereo)"
+   },
+   "file": "assets/sfx/background-room-tone-with-muffled-music-761486.mp3",
+   "title": "Background room tone with muffled music and bass",
+   "searched_for": "city night distant traffic",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "513527": {
+   "clap": {
+    "score": 0.462,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide02.wav"
+   },
+   "file": "assets/sfx/truck-backing-up-04-14-2020-513527.mp3",
+   "title": "TRUCK_BACKING_UP_04_14_2020_010.wav",
+   "searched_for": "city night distant traffic",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "513530": {
+   "clap": {
+    "score": 0.42,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide02.wav"
+   },
+   "file": "assets/sfx/truck-ramp-04-14-2020-011-513530.mp3",
+   "title": "TRUCK_RAMP_04_14_2020_011.wav",
+   "searched_for": "city night distant traffic",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "242815": {
+   "clap": {
+    "score": 0.692,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "car door opening and closing 002.WAV"
+   },
+   "file": "assets/sfx/car-door-opening-and-closing-002-242815.mp3",
+   "title": "car door opening and closing 002.WAV",
+   "searched_for": "car door open",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "629322": {
+   "clap": {
+    "score": 0.658,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "car door open from inside with bell.wav"
+   },
+   "file": "assets/sfx/car-door-open-from-inside-with-629322.mp3",
+   "title": "car door open from inside with bell.wav",
+   "searched_for": "car door open",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "123020": {
+   "clap": {
+    "score": 0.632,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "cardooropen_2.wav"
+   },
+   "file": "assets/sfx/cardooropen-2-123020.mp3",
+   "title": "cardooropen_2.wav",
+   "searched_for": "car door open",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50697": {
+   "clap": {
+    "score": 0.469,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Door Knob Wiggling"
+   },
+   "file": "assets/sfx/car-door-handle-50697.mp3",
+   "title": "Car Door Handle.wav",
+   "searched_for": "car door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50698": {
+   "clap": {
+    "score": 0.589,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Car Door Porter Closing Muffled.wav"
+   },
+   "file": "assets/sfx/car-door-porter-closing-muffled-50698.mp3",
+   "title": "Car Door Porter Closing Muffled.wav",
+   "searched_for": "car door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "322922": {
+   "clap": {
+    "score": 0.54,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Opening car hatchback door inside garage (2003 Subaru Forester)"
+   },
+   "file": "assets/sfx/opening-car-hatchback-door-inside-garage-322922.mp3",
+   "title": "Opening car hatchback door inside garage (2003 Subaru Forester)",
+   "searched_for": "car door handle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "86230": {
+   "clap": {
+    "score": 0.586,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "car door opening and closing 002.WAV"
+   },
+   "file": "assets/sfx/car-door-shut-creak-plymouthacclaim-bulky-86230.mp3",
+   "title": "Car_Door-Shut_Creak_PlymouthAcclaim_Bulky.aif",
+   "searched_for": "car door creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "508279": {
+   "clap": {
+    "score": 0.722,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav"
+   },
+   "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508279.mp3",
+   "title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav",
+   "searched_for": "car door creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "214872": {
+   "clap": {
+    "score": 0.552,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Big door creak.wav"
+   },
+   "file": "assets/sfx/the-big-squeak-2-the-door-214872.mp3",
+   "title": "The Big Squeak (2) The Door/open",
+   "searched_for": "car door creak",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "384406": {
+   "clap": {
+    "score": 0.491,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "cardooropen_2.wav"
+   },
+   "file": "assets/sfx/seat-belt-unbuckle-buckling-384406.mp3",
+   "title": "Seat belt unbuckle & buckling",
+   "searched_for": "seatbelt unbuckle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369057": {
+   "clap": {
+    "score": 0.588,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Car Keys Electrical Window Opening Switches.wav"
+   },
+   "file": "assets/sfx/car-window-open-369057.mp3",
+   "title": "car_window_open.wav",
+   "searched_for": "power window",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "127909": {
+   "clap": {
+    "score": 0.467,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "-Hero_of_the_Winds-_Power Scale.wav"
+   },
+   "file": "assets/sfx/hero-of-the-winds-power-scale-127909.mp3",
+   "title": "-Hero_of_the_Winds-_Power Scale.wav",
+   "searched_for": "power window",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369060": {
+   "clap": {
+    "score": 0.547,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "car_window_open.wav"
+   },
+   "file": "assets/sfx/car-window-close-369060.mp3",
+   "title": "car_window_close.wav",
+   "searched_for": "power window",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "50899": {
+   "clap": {
+    "score": 0.516,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "cardooropen_2.wav"
+   },
+   "file": "assets/sfx/car-keys-electrical-window-opening-switches-50899.mp3",
+   "title": "Car Keys Electrical Window Opening Switches.wav",
+   "searched_for": "car window electric motor",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "818301": {
+   "clap": {
+    "score": 0.669,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "car electrical window 4 button opens or closes .wav"
+   },
+   "file": "assets/sfx/car-windows-down-up-818301.mp3",
+   "title": "Car Windows Down, Up",
+   "searched_for": "car window electric motor",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "104026": {
+   "clap": {
+    "score": 0.673,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Tires Squeaking.aif"
+   },
+   "file": "assets/sfx/tires-squeaking-104026.mp3",
+   "title": "Tires Squeaking.aif",
+   "searched_for": "car tire screech",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "76804": {
+   "clap": {
+    "score": 0.384,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Tires Squeaking.aif"
+   },
+   "file": "assets/sfx/ae0090-volvo-740-gle-handbrake-turn-76804.mp3",
+   "title": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
+   "searched_for": "car tire screech",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "71741": {
+   "clap": {
+    "score": 0.507,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Tires Squeaking.aif"
+   },
+   "file": "assets/sfx/nissan-maxima-handbrake-turn-04-25-71741.mp3",
+   "title": "Nissan Maxima handbrake turn (04-25-2009).wav",
+   "searched_for": "car tire screech",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "726486": {
+   "clap": {
+    "score": 0.397,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Vibrations 01"
+   },
+   "file": "assets/sfx/impact-on-metal-726486.mp3",
+   "title": "Impact on metal",
+   "searched_for": "car impact metal crunch",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "874341": {
+   "clap": {
+    "score": 0.193,
+    "rank": 27,
+    "of": 434,
+    "closest_title": "Riser Hit sfx 024.wav"
+   },
+   "file": "assets/sfx/making-fun-of-gen-ai-coding-874341.mp3",
+   "title": "Making Fun of Gen AI Coding Sound Effects",
+   "searched_for": "car impact metal crunch",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369054": {
+   "clap": {
+    "score": 0.394,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "car_idle_ext_loop.wav"
+   },
+   "file": "assets/sfx/car-idle-ext-loop-369054.mp3",
+   "title": "car_idle_ext_loop.wav",
+   "searched_for": "car engine idle stop",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "839043": {
+   "clap": {
+    "score": 0.276,
+    "rank": 49,
+    "of": 434,
+    "closest_title": "Rocks.wav"
+   },
+   "file": "assets/sfx/car-idle-engineoff-windy-839043.mp3",
+   "title": "car_idle_engineoff_windy",
+   "searched_for": "car engine idle stop",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "457425": {
+   "clap": {
+    "score": 0.709,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "boedie_alfa_romeo_MiTo_honking_car_horn.wav"
+   },
+   "file": "assets/sfx/boedie-alfa-romeo-mito-honking-car-457425.mp3",
+   "title": "boedie_alfa_romeo_MiTo_honking_car_horn.wav",
+   "searched_for": "car horn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "569613": {
+   "clap": {
+    "score": 0.613,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "boedie_alfa_romeo_MiTo_honking_car_horn.wav"
+   },
+   "file": "assets/sfx/car-horn-irritated-driver-stuck-in-569613.mp3",
+   "title": "Car Horn_Irritated driver stuck in traffic.wav",
+   "searched_for": "car horn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "436587": {
+   "clap": {
+    "score": 0.701,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav"
+   },
+   "file": "assets/sfx/jm-transport-ext-horn-01c-car-436587.mp3",
+   "title": "JM_TRANSPORT_EXT_Horn 01c - Car_Very long_Mini Countryman.wav",
+   "searched_for": "car horn",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "212698": {
+   "clap": {
+    "score": 0.612,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Bag Drops.aif"
+   },
+   "file": "assets/sfx/breaking-a-glass-bottle-212698.mp3",
+   "title": "Breaking a glass bottle",
+   "searched_for": "glass crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "418194": {
+   "clap": {
+    "score": 0.532,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "bottle break.wav"
+   },
+   "file": "assets/sfx/hard-glass-impact-418194.mp3",
+   "title": "Hard Glass Impact",
+   "searched_for": "glass crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "329744": {
+   "clap": {
+    "score": 0.507,
+    "rank": 12,
+    "of": 434,
+    "closest_title": "Fire crackling"
+   },
+   "file": "assets/sfx/ice-break-329744.mp3",
+   "title": "Ice break",
+   "searched_for": "glass crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "523230": {
+   "clap": {
+    "score": 0.713,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Whoosh stereo light (transition)"
+   },
+   "file": "assets/sfx/hard-swing-1-523230.mp3",
+   "title": "Hard Swing 1",
+   "searched_for": "windshield crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "806423": {
+   "clap": {
+    "score": 0.615,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "break-window.mp3"
+   },
+   "file": "assets/sfx/car-windshield-crack-806423.mp3",
+   "title": "Car windshield crack",
+   "searched_for": "windshield crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "652438": {
+   "clap": {
+    "score": 0.301,
+    "rank": 53,
+    "of": 434,
+    "closest_title": "Foley_Impact_Smash_Tiles_Stereo.wav"
+   },
+   "file": "assets/sfx/body-cracking-on-wind-sheild-652438.mp3",
+   "title": "Body Cracking On Wind Sheild-.mp3",
+   "searched_for": "windshield crack",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "784151": {
+   "clap": {
+    "score": 0.621,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Breaking a glass bottle"
+   },
+   "file": "assets/sfx/glass-break-hammer-784151.mp3",
+   "title": "Glass break hammer",
+   "searched_for": "glass hammer hit",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "862565": {
+   "clap": {
+    "score": 0.671,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "tiles smashing.mp3"
+   },
+   "file": "assets/sfx/phonk-car-crash-impact-1-862565.mp3",
+   "title": "Phonk Car Crash Impact 1",
+   "searched_for": "glass hammer hit",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "540450": {
+   "clap": {
+    "score": 0.584,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Breaking a glass bottle"
+   },
+   "file": "assets/sfx/breaking-glass-1-540450.mp3",
+   "title": "Breaking Glass 1",
+   "searched_for": "glass hammer hit",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "172407": {
+   "clap": {
+    "score": 0.435,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Creepy dream call"
+   },
+   "file": "assets/sfx/creaking-metal-with-metallic-reverb-172407.mp3",
+   "title": "Creaking Metal - With Metallic Reverb",
+   "searched_for": "metal creak stress",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "508281": {
+   "clap": {
+    "score": 0.647,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav"
+   },
+   "file": "assets/sfx/old-truck-metal-squeaks-creaks-rattle-508281.mp3",
+   "title": "Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav",
+   "searched_for": "metal creak stress",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "556714": {
+   "clap": {
+    "score": 0.465,
+    "rank": 14,
+    "of": 434,
+    "closest_title": "Vibrations 02"
+   },
+   "file": "assets/sfx/bending-metal-556714.mp3",
+   "title": "Bending Metal",
+   "searched_for": "metal groan",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "496836": {
+   "clap": {
+    "score": 0.476,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Creaking Metal - With Metallic Reverb"
+   },
+   "file": "assets/sfx/metallic-groan-496836.mp3",
+   "title": "Metallic Groan",
+   "searched_for": "metal groan",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "483163": {
+   "clap": {
+    "score": 0.579,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Gate Creak.mp3"
+   },
+   "file": "assets/sfx/gate-creak-483163.mp3",
+   "title": "Gate Creak.mp3",
+   "searched_for": "metal groan",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "125384": {
+   "clap": {
+    "score": 0.164,
+    "rank": 55,
+    "of": 434,
+    "closest_title": "Flashlight Clicking On.wav"
+   },
+   "file": "assets/sfx/iphone-125384.mp3",
+   "title": "Iphone.wav",
+   "searched_for": "phone unlock",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "432313": {
+   "clap": {
+    "score": 0.737,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "dialing numbers.wav"
+   },
+   "file": "assets/sfx/dialing-numbers-432313.mp3",
+   "title": "dialing numbers.wav",
+   "searched_for": "phone dial tone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "475550": {
+   "clap": {
+    "score": 0.665,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Ring Back Tone"
+   },
+   "file": "assets/sfx/ring-back-tone-475550.mp3",
+   "title": "Ring Back Tone",
+   "searched_for": "phone dial tone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "583554": {
+   "clap": {
+    "score": 0.473,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Soft UI Button Click"
+   },
+   "file": "assets/sfx/notification-sound-583554.mp3",
+   "title": "Notification Sound",
+   "searched_for": "phone tap screen",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "332713": {
+   "clap": {
+    "score": 0.319,
+    "rank": 14,
+    "of": 434,
+    "closest_title": "Soft UI Button Click"
+   },
+   "file": "assets/sfx/tap-332713.mp3",
+   "title": "Tap.flac",
+   "searched_for": "phone tap screen",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "844097": {
+   "clap": {
+    "score": 0.637,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "HeavyBreathing.m4a"
+   },
+   "file": "assets/sfx/heavy-breathing-female-844097.mp3",
+   "title": "heavy_breathing_female",
+   "searched_for": "breathing panic",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "447460": {
+   "clap": {
+    "score": 0.73,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "yawning sound by a man"
+   },
+   "file": "assets/sfx/yawning-sound-by-a-man-447460.mp3",
+   "title": "yawning sound by a man",
+   "searched_for": "gasp",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "541993": {
+   "clap": {
+    "score": 0.68,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "GASP_UI_Pop_1.wav"
+   },
+   "file": "assets/sfx/gasp-ui-pop-1-541993.mp3",
+   "title": "GASP_UI_Pop_1.wav",
+   "searched_for": "gasp",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "542042": {
+   "clap": {
+    "score": 0.706,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "GASP_UI_Alert_2.wav"
+   },
+   "file": "assets/sfx/gasp-ui-alert-2-542042.mp3",
+   "title": "GASP_UI_Alert_2.wav",
+   "searched_for": "gasp",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "531510": {
+   "clap": {
+    "score": 0.473,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Positive Blip Effect"
+   },
+   "file": "assets/sfx/correct-blips-531510.mp3",
+   "title": "Correct Blips",
+   "searched_for": "soft click ui",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "531512": {
+   "clap": {
+    "score": 0.594,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Positive Blip Effect"
+   },
+   "file": "assets/sfx/positive-blip-effect-531512.mp3",
+   "title": "Positive Blip Effect",
+   "searched_for": "soft click ui",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "528561": {
+   "clap": {
+    "score": 0.582,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Soft UI Button Click"
+   },
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "title": "Soft UI Button Click",
+   "searched_for": "soft click ui",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "171697": {
+   "clap": {
+    "score": 0.288,
+    "rank": 22,
+    "of": 434,
+    "closest_title": "Points_Tick2"
+   },
+   "file": "assets/sfx/menu-selection-click-171697.mp3",
+   "title": "Menu Selection Click",
+   "searched_for": "subtle tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "268108": {
+   "clap": {
+    "score": 0.585,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Points_Tick2"
+   },
+   "file": "assets/sfx/button-tick-268108.mp3",
+   "title": "Button Tick",
+   "searched_for": "subtle tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "721514": {
+   "clap": {
+    "score": 0.585,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Soft UI Button Click"
+   },
+   "file": "assets/sfx/points-tick2-721514.mp3",
+   "title": "Points_Tick2",
+   "searched_for": "subtle tick",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "511699": {
+   "clap": {
+    "score": 0.686,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "document folder open-close #2.wav"
+   },
+   "file": "assets/sfx/document-folder-open-close-2-511699.mp3",
+   "title": "document folder open-close #2.wav",
+   "searched_for": "paper flip card",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "651514": {
+   "clap": {
+    "score": 0.172,
+    "rank": 52,
+    "of": 434,
+    "closest_title": "Cloth Grab"
+   },
+   "file": "assets/sfx/paper-651514.mp3",
+   "title": "paper",
+   "searched_for": "paper flip card",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "511639": {
+   "clap": {
+    "score": 0.709,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "document folder open-close #2.wav"
+   },
+   "file": "assets/sfx/document-folder-open-close-511639.mp3",
+   "title": "document folder open-close.flac",
+   "searched_for": "paper flip card",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "701104": {
+   "clap": {
+    "score": 0.537,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Whoosh stereo light (transition)"
+   },
+   "file": "assets/sfx/whoosh-stereo-light-transition-701104.mp3",
+   "title": "Whoosh stereo light (transition)",
+   "searched_for": "whoosh soft",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "521044": {
+   "clap": {
+    "score": 0.576,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Whoosh_Simple_ER_SFX_1.wav"
+   },
+   "file": "assets/sfx/whoosh-simple-er-sfx-1-521044.mp3",
+   "title": "Whoosh_Simple_ER_SFX_1.wav",
+   "searched_for": "whoosh soft",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "422495": {
+   "clap": {
+    "score": 0.62,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Swish Single 4"
+   },
+   "file": "assets/sfx/swinging-staff-whoosh-low-03-422495.mp3",
+   "title": "Swinging staff whoosh (low) 03.wav",
+   "searched_for": "swish swoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "321489": {
+   "clap": {
+    "score": 0.522,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Water Swish"
+   },
+   "file": "assets/sfx/water-swish-321489.mp3",
+   "title": "Water Swish",
+   "searched_for": "swish swoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "393811": {
+   "clap": {
+    "score": 0.606,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Swinging staff whoosh (low) 03.wav"
+   },
+   "file": "assets/sfx/swish-single-4-393811.mp3",
+   "title": "Swish Single 4",
+   "searched_for": "swish swoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "221083": {
+   "clap": {
+    "score": 0.404,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Alexthegr81_Punchy Snare_Evolution_2.wav"
+   },
+   "file": "assets/sfx/alexthegr81-punchy-snare-evolution-2-221083.mp3",
+   "title": "Alexthegr81_Punchy Snare_Evolution_2.wav",
+   "searched_for": "tape whoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "463756": {
+   "clap": {
+    "score": 0.264,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "iceloop1.aif"
+   },
+   "file": "assets/sfx/v40-001-463756.mp3",
+   "title": "V40 001.wav",
+   "searched_for": "tape whoosh",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "238290": {
+   "clap": {
+    "score": 0.341,
+    "rank": 10,
+    "of": 434,
+    "closest_title": "Click.wav"
+   },
+   "file": "assets/sfx/light-switch-238290.mp3",
+   "title": "Light Switch",
+   "searched_for": "light switch click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "326465": {
+   "clap": {
+    "score": 0.541,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Switch OWI.wav"
+   },
+   "file": "assets/sfx/switch-owi-326465.mp3",
+   "title": "Switch OWI.wav",
+   "searched_for": "light switch click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "557509": {
+   "clap": {
+    "score": 0.777,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Foley_Object_Flashlight_Small_SingleButton_Mono.wav"
+   },
+   "file": "assets/sfx/foley-object-flashlight-small-singlebutton-mono-557509.mp3",
+   "title": "Foley_Object_Flashlight_Small_SingleButton_Mono.wav",
+   "searched_for": "light switch click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "759503": {
+   "clap": {
+    "score": 0.491,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Tick Tock Echoing with Quarter Ticks"
+   },
+   "file": "assets/sfx/tick-tock-echoing-with-quarter-ticks-759503.mp3",
+   "title": "Tick Tock Echoing with Quarter Ticks",
+   "searched_for": "clock ticking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "132340": {
+   "clap": {
+    "score": 0.639,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Old alarm clock (ticking and ringing)"
+   },
+   "file": "assets/sfx/old-alarm-clock-ticking-and-ringing-132340.mp3",
+   "title": "Old alarm clock (ticking and ringing)",
+   "searched_for": "clock ticking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "149966": {
+   "clap": {
+    "score": 0.567,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Explosion drop.mp3"
+   },
+   "file": "assets/sfx/muffled-distant-explosion-149966.mp3",
+   "title": "Muffled Distant Explosion",
+   "searched_for": "low impact boom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "348243": {
+   "clap": {
+    "score": 0.612,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "PUNCH-BOXING-02.wav"
+   },
+   "file": "assets/sfx/punch-boxing-02-348243.mp3",
+   "title": "PUNCH-BOXING-02.wav",
+   "searched_for": "low impact boom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "397596": {
+   "clap": {
+    "score": 0.351,
+    "rank": 18,
+    "of": 434,
+    "closest_title": "Footsteps over Wooden Bridge (WAV)"
+   },
+   "file": "assets/sfx/heavy-impacts-397596.mp3",
+   "title": "Heavy Impacts",
+   "searched_for": "low impact boom",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "494615": {
+   "clap": {
+    "score": 0.549,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Kitchen Bench Impact.mp3"
+   },
+   "file": "assets/sfx/bag-drops-494615.mp3",
+   "title": "Bag Drops.aif",
+   "searched_for": "backpack drop ground",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "536234": {
+   "clap": {
+    "score": 0.65,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "zippering a backpack.WAV"
+   },
+   "file": "assets/sfx/zipper-regular-pull-01-536234.mp3",
+   "title": "Zipper Regular Pull 01",
+   "searched_for": "backpack zipper",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "519477": {
+   "clap": {
+    "score": 0.769,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Zipper Regular Pull 01"
+   },
+   "file": "assets/sfx/foley-bag-backpack-zipper-mono-519477.mp3",
+   "title": "Foley_Bag_Backpack_Zipper_Mono.wav",
+   "searched_for": "backpack zipper",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "469296": {
+   "clap": {
+    "score": 0.662,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Foley_Bag_Backpack_Zipper_Mono.wav"
+   },
+   "file": "assets/sfx/zippering-a-backpack-469296.mp3",
+   "title": "zippering a backpack.WAV",
+   "searched_for": "backpack zipper",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "867127": {
+   "clap": {
+    "score": 0.466,
+    "rank": 16,
+    "of": 434,
+    "closest_title": "bushmovement.wav"
+   },
+   "file": "assets/sfx/revolver-hojas-otonales-shuffling-autumn-leaves-867127.mp3",
+   "title": "Revolver Hojas Otonales - Shuffling Autumn Leaves",
+   "searched_for": "rustling dry leaves hands",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "658410": {
+   "clap": {
+    "score": 0.653,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Sheets Rustling.wav"
+   },
+   "file": "assets/sfx/nylon-jacket-or-raincoat-658410.mp3",
+   "title": "Nylon Jacket or Raincoat",
+   "searched_for": "rain jacket movement",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "245393": {
+   "clap": {
+    "score": 0.553,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "file": "assets/sfx/summernighthawkandinsects19august2014-245393.mp3",
+   "title": "SummerNighthawkandInsects19August2014.wav",
+   "searched_for": "katydids night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "222640": {
+   "clap": {
+    "score": 0.684,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Bugs at night Kauai.wav"
+   },
+   "file": "assets/sfx/bugs-at-night-kauai-222640.mp3",
+   "title": "Bugs at night Kauai.wav",
+   "searched_for": "katydids night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "829810": {
+   "clap": {
+    "score": 0.481,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Bugs at night Kauai.wav"
+   },
+   "file": "assets/sfx/crickets-katydids-cicadas-insect-sound-at-829810.mp3",
+   "title": "crickets katydids cicadas insect sound at night",
+   "searched_for": "katydids night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "387092": {
+   "clap": {
+    "score": 0.548,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "amb_forest_night.wav"
+   },
+   "file": "assets/sfx/birds-chirping-at-night-387092.mp3",
+   "title": "Birds Chirping at Night",
+   "searched_for": "night insects forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "587787": {
+   "clap": {
+    "score": 0.656,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "file": "assets/sfx/north-georgia-forest-ambience-at-night-587787.mp3",
+   "title": "North Georgia Forest Ambience at Night",
+   "searched_for": "night insects forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "268962": {
+   "clap": {
+    "score": 0.576,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Bugs at night Kauai.wav"
+   },
+   "file": "assets/sfx/cicada-insects-8-26-13-8-268962.mp3",
+   "title": "Cicada Insects 8_26_13 8_06 PM.wav",
+   "searched_for": "night insects forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "784609": {
+   "clap": {
+    "score": 0.608,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Owl-4"
+   },
+   "file": "assets/sfx/birds-of-prey-barred-owl-hooting-784609.mp3",
+   "title": "Birds of Prey - Barred Owl Hooting, Distant",
+   "searched_for": "owl hoot distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "871240": {
+   "clap": {
+    "score": 0.685,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Owl-4"
+   },
+   "file": "assets/sfx/owl-4-871240.mp3",
+   "title": "Owl-4",
+   "searched_for": "owl hoot distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "863463": {
+   "clap": {
+    "score": 0.304,
+    "rank": 19,
+    "of": 434,
+    "closest_title": "WindWhistleReverb.wav"
+   },
+   "file": "assets/sfx/birds-of-prey-great-horned-owl-863463.mp3",
+   "title": "Birds of Prey - Great Horned Owl Hooting; Distant, Reverberant",
+   "searched_for": "owl hoot distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "188295": {
+   "clap": {
+    "score": 0.643,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo"
+   },
+   "file": "assets/sfx/small-waterfall-at-the-mill-188295.mp3",
+   "title": "Small Waterfall at the Mill",
+   "searched_for": "small waterfall",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "363119": {
+   "clap": {
+    "score": 0.57,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Water Pouring Onto Stone"
+   },
+   "file": "assets/sfx/water-pouring-onto-stone-363119.mp3",
+   "title": "Water Pouring Onto Stone",
+   "searched_for": "small waterfall",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "548373": {
+   "clap": {
+    "score": 0.694,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Ambiance_Stream_Calm_Loop_Stereo.wav"
+   },
+   "file": "assets/sfx/ambiance-stream-calm-loop-stereo-548373.mp3",
+   "title": "Ambiance_Stream_Calm_Loop_Stereo.wav",
+   "searched_for": "small waterfall",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "349067": {
+   "clap": {
+    "score": 0.569,
+    "rank": 8,
+    "of": 434,
+    "closest_title": "Rapidly Flowing Water (loopable).wav"
+   },
+   "file": "assets/sfx/water-flowing-through-close-rapids-6-349067.mp3",
+   "title": "Water Flowing Through Close Rapids 6",
+   "searched_for": "creek stream close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "349068": {
+   "clap": {
+    "score": 0.559,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "Waterfall"
+   },
+   "file": "assets/sfx/water-flowing-through-close-rapids-5-349068.mp3",
+   "title": "Water Flowing Through Close Rapids 5",
+   "searched_for": "creek stream close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "349063": {
+   "clap": {
+    "score": 0.629,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Mountain River 001.wav"
+   },
+   "file": "assets/sfx/water-flowing-through-close-rapids-4-349063.mp3",
+   "title": "Water Flowing Through Close Rapids 4",
+   "searched_for": "creek stream close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "476836": {
+   "clap": {
+    "score": 0.66,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "phone short buzz"
+   },
+   "file": "assets/sfx/phone-short-buzz-476836.mp3",
+   "title": "phone short buzz",
+   "searched_for": "phone vibrate",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369841": {
+   "clap": {
+    "score": 0.783,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Cell phone vibrate, in hand with loose grip.wav"
+   },
+   "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369841.mp3",
+   "title": "Cell phone vibrate, in hand with loose grip.wav",
+   "searched_for": "phone vibrate",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369840": {
+   "clap": {
+    "score": 0.756,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Cell phone vibrate, in hand with loose grip.wav"
+   },
+   "file": "assets/sfx/cell-phone-vibrate-in-hand-with-369840.mp3",
+   "title": "Cell phone vibrate, in hand with tight grip.wav",
+   "searched_for": "phone vibrate",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "218318": {
+   "clap": {
+    "score": 0.674,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "01_Whistle-01.wav"
+   },
+   "file": "assets/sfx/referee-whistle-blow-gymnasium-218318.mp3",
+   "title": "Referee whistle blow, gymnasium.wav",
+   "searched_for": "referee whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "316746": {
+   "clap": {
+    "score": 0.516,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Vibrations 02"
+   },
+   "file": "assets/sfx/large-creature-or-machinery-sound-316746.mp3",
+   "title": "Large Creature or Machinery Sound.wav",
+   "searched_for": "referee whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "870418": {
+   "clap": {
+    "score": 0.658,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Sirens.wav"
+   },
+   "file": "assets/sfx/rising-slide-whistle-siren-alarm-jwmcopa-870418.mp3",
+   "title": "Rising Slide Whistle Siren Alarm [JWmcopa sample]",
+   "searched_for": "emergency whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "419311": {
+   "clap": {
+    "score": 0.65,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Walking on leaves (Brezzo di Bedero- Italy).wav"
+   },
+   "file": "assets/sfx/woodland-footsteps-stereo-419311.mp3",
+   "title": "Woodland Footsteps (Stereo)",
+   "searched_for": "footsteps dry leaves forest walking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "419312": {
+   "clap": {
+    "score": 0.658,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Walking on leaves (Brezzo di Bedero- Italy).wav"
+   },
+   "file": "assets/sfx/woodland-footsteps-mono-419312.mp3",
+   "title": "Woodland Footsteps (Mono).wav",
+   "searched_for": "footsteps dry leaves forest walking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "679104": {
+   "clap": {
+    "score": 0.65,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Walking on leaves (Brezzo di Bedero- Italy).wav"
+   },
+   "file": "assets/sfx/walking-on-leaves-brezzo-di-bedero-679104.mp3",
+   "title": "Walking on leaves (Brezzo di Bedero- Italy).wav",
+   "searched_for": "footsteps dry leaves forest walking",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "437360": {
+   "clap": {
+    "score": 0.662,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Crack of branch 3.wav"
+   },
+   "file": "assets/sfx/twigs-snapping-437360.mp3",
+   "title": "Twigs snapping",
+   "searched_for": "twig snap forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "379176": {
+   "clap": {
+    "score": 0.494,
+    "rank": 20,
+    "of": 434,
+    "closest_title": "Bush Cut.wav"
+   },
+   "file": "assets/sfx/the-snapping-of-twigs-underfoot-379176.mp3",
+   "title": "the snapping of twigs underfoot",
+   "searched_for": "twig snap forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369148": {
+   "clap": {
+    "score": 0.688,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Music Box - The Flea Waltz"
+   },
+   "file": "assets/sfx/music-box-the-flea-waltz-369148.mp3",
+   "title": "Music Box - The Flea Waltz",
+   "searched_for": "deer",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "351113": {
+   "clap": {
+    "score": 0.584,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Deer Meewing 01.wav"
+   },
+   "file": "assets/sfx/deer-meewing-01-351113.mp3",
+   "title": "Deer Meewing 01.wav",
+   "searched_for": "deer",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "405": {
+   "clap": {
+    "score": 0.396,
+    "rank": 26,
+    "of": 434,
+    "closest_title": "Ice break"
+   },
+   "file": "assets/sfx/iceloop1-405.mp3",
+   "title": "iceloop1.aif",
+   "searched_for": "deer",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "369145": {
+   "clap": {
+    "score": 0.592,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Noise 1.wav"
+   },
+   "file": "assets/sfx/glitch-noise-1-electrical-transmission-perturbation-369145.mp3",
+   "title": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
+   "searched_for": "deer",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "812538": {
+   "clap": {
+    "score": 0.65,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "PUNCH-BOXING-02.wav"
+   },
+   "file": "assets/sfx/big-monster-stomp-812538.mp3",
+   "title": "Big Monster Stomp",
+   "searched_for": "animal walking leaves",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "118984": {
+   "clap": {
+    "score": 0.454,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Multiple Footsteps over Wooden Bridge"
+   },
+   "file": "assets/sfx/female-foot-run-walk-marble-118984.mp3",
+   "title": "female-foot-run-walk-marble.wav",
+   "searched_for": "footsteps leaves slow",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "420390": {
+   "clap": {
+    "score": 0.641,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "looking_in_bushes.wav"
+   },
+   "file": "assets/sfx/walking-the-leaves-420390.mp3",
+   "title": "walking the leaves",
+   "searched_for": "footsteps leaves slow",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "249596": {
+   "clap": {
+    "score": 0.187,
+    "rank": 58,
+    "of": 434,
+    "closest_title": "Cinematic Woosh SFX-009.wav"
+   },
+   "file": "assets/sfx/electricity-249596.mp3",
+   "title": "Electricity.wav",
+   "searched_for": "voices distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "168985": {
+   "clap": {
+    "score": 0.537,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Creepy dream call"
+   },
+   "file": "assets/sfx/creepy-dream-call-168985.mp3",
+   "title": "Creepy dream call",
+   "searched_for": "voices distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "75402": {
+   "clap": {
+    "score": 0.448,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "ooooo + Chorus and Reverb"
+   },
+   "file": "assets/sfx/voice-horn-75402.mp3",
+   "title": "voice horn.wav",
+   "searched_for": "voices distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "438801": {
+   "clap": {
+    "score": 0.656,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "G51-02-Lady Macbeth Scream.wav"
+   },
+   "file": "assets/sfx/g51-02-lady-macbeth-scream-438801.mp3",
+   "title": "G51-02-Lady Macbeth Scream.wav",
+   "searched_for": "voices distant",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "580303": {
+   "clap": {
+    "score": 0.33,
+    "rank": 17,
+    "of": 434,
+    "closest_title": "120307_ManhattanWide01.wav"
+   },
+   "file": "assets/sfx/crowd-celebrates-5-580303.mp3",
+   "title": "Crowd celebrates 5",
+   "searched_for": "crowd distant shouting",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "407154": {
+   "clap": {
+    "score": 0.598,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Hey - Men Shouting together - Jewish Wedding"
+   },
+   "file": "assets/sfx/market-ext-busy-on-big-open-407154.mp3",
+   "title": "market ext busy on big open street second hand clothing medium active crowd close and nearby vendors shout in Logandan4 +distant light traffic, female vendor Kampala, Uganda, Africa 2016.wav",
+   "searched_for": "crowd distant shouting",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "109745": {
+   "clap": {
+    "score": 0.376,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Civil War Battle"
+   },
+   "file": "assets/sfx/hit-with-distant-whoa-109745.mp3",
+   "title": "hit with distant whoa.aiff",
+   "searched_for": "crowd distant shouting",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "718048": {
+   "clap": {
+    "score": 0.108,
+    "rank": 33,
+    "of": 434,
+    "closest_title": "Men Shouting Hey.wav"
+   },
+   "file": "assets/sfx/d-sseldorf-metro-guard-hallo-718048.mp3",
+   "title": "20231228 - Düsseldorf metro guard hallo",
+   "searched_for": "shouting hello",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "33063": {
+   "clap": {
+    "score": 0.329,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Cell Phone Interference Noise 1.wav"
+   },
+   "file": "assets/sfx/noise-1-33063.mp3",
+   "title": "Noise 1.wav",
+   "searched_for": "calling out name",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "33095": {
+   "clap": {
+    "score": 0.358,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "1 2.wav"
+   },
+   "file": "assets/sfx/solve-this-33095.mp3",
+   "title": "Solve This.wav",
+   "searched_for": "calling out name",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "33045": {
+   "clap": {
+    "score": 0.332,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "DTMF_dial.mp3"
+   },
+   "file": "assets/sfx/digital-puking-33045.mp3",
+   "title": "Digital Puking.wav",
+   "searched_for": "calling out name",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "33018": {
+   "clap": {
+    "score": 0.123,
+    "rank": 41,
+    "of": 434,
+    "closest_title": "DTMF_dial.mp3"
+   },
+   "file": "assets/sfx/1-2-33018.mp3",
+   "title": "1 2.wav",
+   "searched_for": "calling out name",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "648958": {
+   "clap": {
+    "score": 0.404,
+    "rank": 19,
+    "of": 434,
+    "closest_title": "Stone Crumble"
+   },
+   "file": "assets/sfx/plant-growing-648958.mp3",
+   "title": "Plant Growing",
+   "searched_for": "leaves rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "347557": {
+   "clap": {
+    "score": 0.723,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Rustling leaves"
+   },
+   "file": "assets/sfx/rustling-leaves-347557.mp3",
+   "title": "Rustling leaves",
+   "searched_for": "leaves rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "178615": {
+   "clap": {
+    "score": 0.601,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "The Rustle of a Bush"
+   },
+   "file": "assets/sfx/the-rustle-of-a-bush-178615.mp3",
+   "title": "The Rustle of a Bush",
+   "searched_for": "leaves rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "445788": {
+   "clap": {
+    "score": 0.702,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Rustling Bushes"
+   },
+   "file": "assets/sfx/rustling-foliage-445788.mp3",
+   "title": "Rustling foliage.WAV",
+   "searched_for": "leaves rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "106129": {
+   "clap": {
+    "score": 0.548,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "The Rustle of a Bush"
+   },
+   "file": "assets/sfx/leafdigging-106129.mp3",
+   "title": "leafdigging.wav",
+   "searched_for": "leaf pile",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "186437": {
+   "clap": {
+    "score": 0.549,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Chair Scrape"
+   },
+   "file": "assets/sfx/chair-dragged-186437.mp3",
+   "title": "chair dragged.wav",
+   "searched_for": "sit down ground",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "325270": {
+   "clap": {
+    "score": 0.698,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "file": "assets/sfx/body-fall-1-325270.mp3",
+   "title": "Body fall 1.wav",
+   "searched_for": "body fall ground",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "325269": {
+   "clap": {
+    "score": 0.555,
+    "rank": 17,
+    "of": 434,
+    "closest_title": "Body fall_01.wav"
+   },
+   "file": "assets/sfx/body-fall-2-325269.mp3",
+   "title": "Body fall 2.wav",
+   "searched_for": "body fall ground",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "504627": {
+   "clap": {
+    "score": 0.642,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "file": "assets/sfx/body-fall-stagger-get-up-504627.mp3",
+   "title": "BODY FALL - STAGGER - GET UP",
+   "searched_for": "trip fall",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "156651": {
+   "clap": {
+    "score": 0.382,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "file": "assets/sfx/kitchen-bench-impact-156651.mp3",
+   "title": "Kitchen Bench Impact.mp3",
+   "searched_for": "trip fall",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "853591": {
+   "clap": {
+    "score": 0.418,
+    "rank": 22,
+    "of": 434,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "file": "assets/sfx/a-body-falling-to-the-ground-853591.mp3",
+   "title": "A body falling to the ground, with leaf crush",
+   "searched_for": "fall leaves body",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "852980": {
+   "clap": {
+    "score": 0.696,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Civil War Battle"
+   },
+   "file": "assets/sfx/civil-war-battle-852980.mp3",
+   "title": "Civil War Battle",
+   "searched_for": "fall leaves body",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "567249": {
+   "clap": {
+    "score": 0.756,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Tumbling Rocks"
+   },
+   "file": "assets/sfx/bricks-stones-rocks-gravel-falling-567249.mp3",
+   "title": "Bricks/Stones/Rocks/Gravel Falling",
+   "searched_for": "rocks falling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "336023": {
+   "clap": {
+    "score": 0.588,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Tumbling Rocks"
+   },
+   "file": "assets/sfx/rocks-336023.mp3",
+   "title": "Rocks.wav",
+   "searched_for": "rocks falling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "567251": {
+   "clap": {
+    "score": 0.733,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Tumbling Rocks"
+   },
+   "file": "assets/sfx/stones-falling-567251.mp3",
+   "title": "Stones Falling",
+   "searched_for": "rocks falling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "398698": {
+   "clap": {
+    "score": 0.581,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Slow Pebble Tumble.wav"
+   },
+   "file": "assets/sfx/slow-pebble-tumble-398698.mp3",
+   "title": "Slow Pebble Tumble.wav",
+   "searched_for": "rocks falling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "426174": {
+   "clap": {
+    "score": 0.254,
+    "rank": 45,
+    "of": 434,
+    "closest_title": "Rustling foliage.WAV"
+   },
+   "file": "assets/sfx/soil-slide-426174.mp3",
+   "title": "Soil Slide",
+   "searched_for": "gravel slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "536760": {
+   "clap": {
+    "score": 0.445,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Sounds For Earthquakes - Shaking Closets 3.wav"
+   },
+   "file": "assets/sfx/gravel-536760.mp3",
+   "title": "Gravel.ogg",
+   "searched_for": "gravel slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "819656": {
+   "clap": {
+    "score": 0.562,
+    "rank": 7,
+    "of": 434,
+    "closest_title": "plastic_boxes_fall_01.wav"
+   },
+   "file": "assets/sfx/human-jumping-down-to-gravel-w-819656.mp3",
+   "title": "Human jumping down to gravel w/ impact",
+   "searched_for": "gravel slide",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "184276": {
+   "clap": {
+    "score": 0.446,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "20240102 - Storm Henk windows open"
+   },
+   "file": "assets/sfx/windthroughleavesplusendtrainapril2013-184276.mp3",
+   "title": "WindThroughLeavesPlusEndTrainApril2013.wav",
+   "searched_for": "wind trees",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "726217": {
+   "clap": {
+    "score": 0.693,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Tree creaks"
+   },
+   "file": "assets/sfx/tree-creaks-726217.mp3",
+   "title": "Tree creaks",
+   "searched_for": "wind trees",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "527838": {
+   "clap": {
+    "score": 0.355,
+    "rank": 10,
+    "of": 434,
+    "closest_title": "Forest, light rain.wav"
+   },
+   "file": "assets/sfx/creaky-tree-in-woodland-527838.mp3",
+   "title": "Creaky tree in woodland.WAV",
+   "searched_for": "wind trees",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "523391": {
+   "clap": {
+    "score": 0.623,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "WindThroughLeavesPlusEndTrainApril2013.wav"
+   },
+   "file": "assets/sfx/forest-light-rain-523391.mp3",
+   "title": "Forest, light rain.wav",
+   "searched_for": "wind trees",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "459981": {
+   "clap": {
+    "score": 0.332,
+    "rank": 17,
+    "of": 434,
+    "closest_title": "Whoosh.wav"
+   },
+   "file": "assets/sfx/strong-wind-459981.mp3",
+   "title": "Strong Wind",
+   "searched_for": "wind forest night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "245824": {
+   "clap": {
+    "score": 0.419,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "Forest, light rain.wav"
+   },
+   "file": "assets/sfx/nightscapes-asplund-ett-min-245824.mp3",
+   "title": "Nightscapes Asplund ett min.mp3",
+   "searched_for": "wind forest night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "106134": {
+   "clap": {
+    "score": 0.387,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Strong Wind"
+   },
+   "file": "assets/sfx/windynight-106134.mp3",
+   "title": "windynight.wav",
+   "searched_for": "wind forest night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "719558": {
+   "clap": {
+    "score": 0.465,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "Owl-4"
+   },
+   "file": "assets/sfx/forest-at-night-ambience-719558.mp3",
+   "title": "Forest At Night Ambience",
+   "searched_for": "night forest ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "587907": {
+   "clap": {
+    "score": 0.536,
+    "rank": 12,
+    "of": 434,
+    "closest_title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav"
+   },
+   "file": "assets/sfx/forest-at-night-ambience-587907.mp3",
+   "title": "Forest at Night Ambience",
+   "searched_for": "night forest ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "344975": {
+   "clap": {
+    "score": 0.51,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Strong Wind"
+   },
+   "file": "assets/sfx/stormy-night-344975.mp3",
+   "title": "Stormy Night",
+   "searched_for": "night forest ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "699141": {
+   "clap": {
+    "score": 0.64,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Forest at Night Ambience"
+   },
+   "file": "assets/sfx/night-breeze-crickets-kuipto-forrest-adelaide-699141.mp3",
+   "title": "Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav",
+   "searched_for": "night forest ambience",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "254270": {
+   "clap": {
+    "score": 0.757,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Midnight train horn, with a dose of crickets. "
+   },
+   "file": "assets/sfx/midnight-train-horn-with-a-dose-254270.mp3",
+   "title": "Midnight train horn, with a dose of crickets. ",
+   "searched_for": "crickets night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "405547": {
+   "clap": {
+    "score": 0.174,
+    "rank": 90,
+    "of": 434,
+    "closest_title": "Car Horn_Irritated driver stuck in traffic.wav"
+   },
+   "file": "assets/sfx/affirmative-decision-chime-405547.mp3",
+   "title": "Affirmative decision chime",
+   "searched_for": "whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "499386": {
+   "clap": {
+    "score": 0.777,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "01_Whistle-01.wav"
+   },
+   "file": "assets/sfx/01-whistle-01-499386.mp3",
+   "title": "01_Whistle-01.wav",
+   "searched_for": "whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "132328": {
+   "clap": {
+    "score": 0.611,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Whistle.WAV"
+   },
+   "file": "assets/sfx/long-whistle-2-132328.mp3",
+   "title": "Long Whistle #2",
+   "searched_for": "whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "395830": {
+   "clap": {
+    "score": 0.491,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Bird-Sing-3.mp3"
+   },
+   "file": "assets/sfx/bird-sing-3-395830.mp3",
+   "title": "Bird-Sing-3.mp3",
+   "searched_for": "whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "109354": {
+   "clap": {
+    "score": 0.336,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "01_Whistle-01.wav"
+   },
+   "file": "assets/sfx/short-whistle-it-tunnel-109354.mp3",
+   "title": "short whistle it tunnel.aiff",
+   "searched_for": "whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "106114": {
+   "clap": {
+    "score": 0.591,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "The Rustle of a Bush"
+   },
+   "file": "assets/sfx/bushmovement-106114.mp3",
+   "title": "bushmovement.wav",
+   "searched_for": "bush rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "106113": {
+   "clap": {
+    "score": 0.688,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "bushmovement.wav"
+   },
+   "file": "assets/sfx/bushhit-106113.mp3",
+   "title": "bushhit.wav",
+   "searched_for": "bush rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "327894": {
+   "clap": {
+    "score": 0.422,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "Hard Swing 1"
+   },
+   "file": "assets/sfx/bush-cut-327894.mp3",
+   "title": "Bush Cut.wav",
+   "searched_for": "bush rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "244987": {
+   "clap": {
+    "score": 0.326,
+    "rank": 25,
+    "of": 434,
+    "closest_title": "Comforter Cloth Pass.wav"
+   },
+   "file": "assets/sfx/small-bird-244987.mp3",
+   "title": "small bird",
+   "searched_for": "branch rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "244989": {
+   "clap": {
+    "score": 0.151,
+    "rank": 81,
+    "of": 434,
+    "closest_title": "Comforter Cloth Pass.wav"
+   },
+   "file": "assets/sfx/small-bird-3-244989.mp3",
+   "title": "small bird 3",
+   "searched_for": "branch rustle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "244437": {
+   "clap": {
+    "score": 0.51,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "unlock smarphone.wav"
+   },
+   "file": "assets/sfx/celular-click-244437.mp3",
+   "title": "celular click.WAV",
+   "searched_for": "phone button click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "348031": {
+   "clap": {
+    "score": 0.469,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "Points_Tick2"
+   },
+   "file": "assets/sfx/crack-348031.mp3",
+   "title": "Crack.wav",
+   "searched_for": "phone button click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "815493": {
+   "clap": {
+    "score": 0.664,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Mechanical switch (latch) 02"
+   },
+   "file": "assets/sfx/mechanical-switch-latch-02-815493.mp3",
+   "title": "Mechanical switch (latch) 02",
+   "searched_for": "phone button click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "187335": {
+   "clap": {
+    "score": 0.475,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Crack.wav"
+   },
+   "file": "assets/sfx/flashlight-clicking-on-187335.mp3",
+   "title": "Flashlight Clicking On.wav",
+   "searched_for": "flashlight click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "502506": {
+   "clap": {
+    "score": 0.636,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Foley_Object_Flashlight_Small_SingleButton_Mono.wav"
+   },
+   "file": "assets/sfx/small-flashlight-click-on-fast-502506.mp3",
+   "title": "Small_Flashlight_Click_on_Fast.wav",
+   "searched_for": "flashlight click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "770346": {
+   "clap": {
+    "score": 0.431,
+    "rank": 9,
+    "of": 434,
+    "closest_title": "Click.wav"
+   },
+   "file": "assets/sfx/flashlightclick-770346.mp3",
+   "title": "flashlightClick",
+   "searched_for": "flashlight click",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "113986": {
+   "clap": {
+    "score": 0.427,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "GASP_UI_Alert_2.wav"
+   },
+   "file": "assets/sfx/chatton-113986.mp3",
+   "title": "Chatton.mp3",
+   "searched_for": "message sent sound",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "592772": {
+   "clap": {
+    "score": 0.398,
+    "rank": 15,
+    "of": 434,
+    "closest_title": "Tap.flac"
+   },
+   "file": "assets/sfx/message-sound-592772.mp3",
+   "title": "Message sound.wav",
+   "searched_for": "message sent sound",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "237363": {
+   "clap": {
+    "score": 0.228,
+    "rank": 42,
+    "of": 434,
+    "closest_title": "Scary Halloween sound"
+   },
+   "file": "assets/sfx/126-the-shimmering-d-polished-237363.mp3",
+   "title": "126 The Shimmering D (polished).wav",
+   "searched_for": "dark ambient drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "452999": {
+   "clap": {
+    "score": 0.297,
+    "rank": 12,
+    "of": 434,
+    "closest_title": "Mechanical Synth Swell.wav"
+   },
+   "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
+   "title": "Postapocalyptic Drone",
+   "searched_for": "dark ambient drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "607205": {
+   "clap": {
+    "score": 0.251,
+    "rank": 13,
+    "of": 434,
+    "closest_title": "SubsonicAtmosOne.ogg"
+   },
+   "file": "assets/sfx/ooooo-chorus-and-reverb-607205.mp3",
+   "title": "ooooo + Chorus and Reverb",
+   "searched_for": "dark ambient drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "479328": {
+   "clap": {
+    "score": 0.437,
+    "rank": 11,
+    "of": 434,
+    "closest_title": "SubsonicAtmosOne.ogg"
+   },
+   "file": "assets/sfx/sci-fi-drone-2-479328.mp3",
+   "title": "Sci-Fi Drone #2",
+   "searched_for": "dark ambient drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "714699": {
+   "clap": {
+    "score": 0.428,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "126 The Shimmering D (polished).wav"
+   },
+   "file": "assets/sfx/enchanted-cave-714699.mp3",
+   "title": "Enchanted cave",
+   "searched_for": "suspense drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "400360": {
+   "clap": {
+    "score": 0.565,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "strings 12"
+   },
+   "file": "assets/sfx/strings-12-400360.mp3",
+   "title": "strings 12",
+   "searched_for": "suspense drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "253445": {
+   "clap": {
+    "score": 0.428,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Large Creature or Machinery Sound.wav"
+   },
+   "file": "assets/sfx/scary-halloween-sound-253445.mp3",
+   "title": "Scary Halloween sound",
+   "searched_for": "suspense drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "397091": {
+   "clap": {
+    "score": 0.61,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Soft Tonal Wind_01"
+   },
+   "file": "assets/sfx/soft-tonal-wind-01-397091.mp3",
+   "title": "Soft Tonal Wind_01",
+   "searched_for": "cinematic tension drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "261210": {
+   "clap": {
+    "score": 0.606,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Mechanical Synth Swell.wav"
+   },
+   "file": "assets/sfx/mechanical-synth-swell-261210.mp3",
+   "title": "Mechanical Synth Swell.wav",
+   "searched_for": "cinematic tension drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "203119": {
+   "clap": {
+    "score": 0.306,
+    "rank": 20,
+    "of": 434,
+    "closest_title": "Enchanted cave"
+   },
+   "file": "assets/sfx/tensesurrealdrone-203119.mp3",
+   "title": "TenseSurrealDrone.wav",
+   "searched_for": "cinematic tension drone",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "686237": {
+   "clap": {
+    "score": 0.542,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Postapocalyptic Drone"
+   },
+   "file": "assets/sfx/space-station-drone-686237.mp3",
+   "title": "Space Station Drone",
+   "searched_for": "eerie atmosphere",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "278132": {
+   "clap": {
+    "score": 0.518,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Scary Halloween sound"
+   },
+   "file": "assets/sfx/metalscrape4-278132.mp3",
+   "title": "MetalScrape4.wav",
+   "searched_for": "eerie atmosphere",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "223318": {
+   "clap": {
+    "score": 0.555,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Cinematic Deep Bass Rumble"
+   },
+   "file": "assets/sfx/subsonicatmosone-223318.mp3",
+   "title": "SubsonicAtmosOne.ogg",
+   "searched_for": "low drone pad",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "332246": {
+   "clap": {
+    "score": 0.153,
+    "rank": 21,
+    "of": 434,
+    "closest_title": "Mechanical Synth Swell.wav"
+   },
+   "file": "assets/sfx/drone-15-12-2015-332246.mp3",
+   "title": "Drone - 15.12.2015",
+   "searched_for": "low drone pad",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "738827": {
+   "clap": {
+    "score": 0.605,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Church Bell 1"
+   },
+   "file": "assets/sfx/soft-suspense-738827.mp3",
+   "title": "Soft suspense",
+   "searched_for": "suspense swell",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "578543": {
+   "clap": {
+    "score": 0.453,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Church Bell 1"
+   },
+   "file": "assets/sfx/church-bell-1-578543.mp3",
+   "title": "Church Bell 1",
+   "searched_for": "cinematic hit dark",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "268959": {
+   "clap": {
+    "score": 0.394,
+    "rank": 12,
+    "of": 434,
+    "closest_title": "SummerNighthawkandInsects19August2014.wav"
+   },
+   "file": "assets/sfx/cicada-insects-8-26-13-7-268959.mp3",
+   "title": "Cicada Insects 8_26_13 7_54 AM.wav",
+   "searched_for": "frogs night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "572768": {
+   "clap": {
+    "score": 0.482,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Birds Chirping at Night"
+   },
+   "file": "assets/sfx/whip-poor-wills-at-night-572768.mp3",
+   "title": "whip-poor-wills at night",
+   "searched_for": "frogs night",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "141143": {
+   "clap": {
+    "score": 0.689,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Ambient_Winter.wav"
+   },
+   "file": "assets/sfx/ambient-winter-141143.mp3",
+   "title": "Ambient_Winter.wav",
+   "searched_for": "tree creak wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "95263": {
+   "clap": {
+    "score": 0.341,
+    "rank": 26,
+    "of": 434,
+    "closest_title": "Tree creaks"
+   },
+   "file": "assets/sfx/tree-creak-05-95263.mp3",
+   "title": "tree_creak_05.wav",
+   "searched_for": "tree creak wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "95261": {
+   "clap": {
+    "score": 0.307,
+    "rank": 28,
+    "of": 434,
+    "closest_title": "Ambient_Winter.wav"
+   },
+   "file": "assets/sfx/tree-creak-03-95261.mp3",
+   "title": "tree_creak_03.wav",
+   "searched_for": "tree creak wind",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "842187": {
+   "clap": {
+    "score": 0.332,
+    "rank": 10,
+    "of": 434,
+    "closest_title": "Cloth Grab"
+   },
+   "file": "assets/sfx/footstep-leaves-2-842187.mp3",
+   "title": "Footstep Leaves 2",
+   "searched_for": "footstep leaves single",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "842188": {
+   "clap": {
+    "score": 0.114,
+    "rank": 102,
+    "of": 434,
+    "closest_title": "footsteps_wood.aif"
+   },
+   "file": "assets/sfx/footstep-leaves-842188.mp3",
+   "title": "Footstep Leaves",
+   "searched_for": "footstep leaves single",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "555458": {
+   "clap": {
+    "score": 0.541,
+    "rank": 10,
+    "of": 434,
+    "closest_title": "Mountain River 001.wav"
+   },
+   "file": "assets/sfx/waterfall-555458.mp3",
+   "title": "Waterfall",
+   "searched_for": "waterfall close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "184818": {
+   "clap": {
+    "score": 0.643,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "nature_river_birds.wav"
+   },
+   "file": "assets/sfx/nature-river-birds-184818.mp3",
+   "title": "nature_river_birds.wav",
+   "searched_for": "waterfall close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "698306": {
+   "clap": {
+    "score": 0.626,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Rapidly Flowing Water (loopable).wav"
+   },
+   "file": "assets/sfx/ambiance-waterfall-small-close-loop-02-698306.mp3",
+   "title": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo",
+   "searched_for": "waterfall close",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "238334": {
+   "clap": {
+    "score": 0.364,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Midnight train horn, with a dose of crickets. "
+   },
+   "file": "assets/sfx/afro-chords-loop-esg-ufo-with-238334.mp3",
+   "title": "Afro chords loop (ESG - UFO) with initial kick - 1 bar - 96 BPM",
+   "searched_for": "search party",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "238672": {
+   "clap": {
+    "score": 0.393,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Soft suspense"
+   },
+   "file": "assets/sfx/afro-chords-loop-esg-ufo-2-238672.mp3",
+   "title": "Afro chords loop (ESG - UFO) - 2 bar - 100 BPM",
+   "searched_for": "search party",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "238671": {
+   "clap": {
+    "score": 0.425,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Soft suspense"
+   },
+   "file": "assets/sfx/afro-chords-loop-esg-ufo-1-238671.mp3",
+   "title": "Afro chords loop (ESG - UFO) - 1 bar - 100 BPM",
+   "searched_for": "search party",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "422864": {
+   "clap": {
+    "score": 0.703,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "WindWhistleReverb.wav"
+   },
+   "file": "assets/sfx/windwhistlereverb-422864.mp3",
+   "title": "WindWhistleReverb.wav",
+   "searched_for": "whistle blow",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "137106": {
+   "clap": {
+    "score": 0.71,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Whistle 07"
+   },
+   "file": "assets/sfx/whistle-07-137106.mp3",
+   "title": "Whistle 07",
+   "searched_for": "whistle blow",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "418564": {
+   "clap": {
+    "score": 0.729,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "01_Whistle-01.wav"
+   },
+   "file": "assets/sfx/whistle-418564.mp3",
+   "title": "Whistle.WAV",
+   "searched_for": "sports whistle",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "332719": {
+   "clap": {
+    "score": 0.649,
+    "rank": 3,
+    "of": 434,
+    "closest_title": "Woodland Footsteps (Stereo)"
+   },
+   "file": "assets/sfx/hiking-332719.mp3",
+   "title": "Hiking.wav",
+   "searched_for": "footsteps boots forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "253093": {
+   "clap": {
+    "score": 0.704,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Multiple Footsteps over Wooden Bridge"
+   },
+   "file": "assets/sfx/multiple-footsteps-over-wooden-bridge-253093.mp3",
+   "title": "Multiple Footsteps over Wooden Bridge",
+   "searched_for": "footsteps boots forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "253090": {
+   "clap": {
+    "score": 0.775,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Footsteps over Wooden Bridge (WAV)"
+   },
+   "file": "assets/sfx/footsteps-over-wooden-bridge-wav-253090.mp3",
+   "title": "Footsteps over Wooden Bridge (WAV)",
+   "searched_for": "footsteps boots forest",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "59315": {
+   "clap": {
+    "score": 0.632,
+    "rank": 6,
+    "of": 434,
+    "closest_title": "Rustling Bushes"
+   },
+   "file": "assets/sfx/looking-in-bushes-59315.mp3",
+   "title": "looking_in_bushes.wav",
+   "searched_for": "bushes rustling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "178870": {
+   "clap": {
+    "score": 0.555,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Rustling Bushes"
+   },
+   "file": "assets/sfx/rustling-bushes-178870.mp3",
+   "title": "Rustling Bushes",
+   "searched_for": "bushes rustling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "109740": {
+   "clap": {
+    "score": 0.41,
+    "rank": 5,
+    "of": 434,
+    "closest_title": "Civil War Battle"
+   },
+   "file": "assets/sfx/hit-loud-with-distant-whoa-109740.mp3",
+   "title": "hit loud with distant whoa.aiff",
+   "searched_for": "distant shout",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "844113": {
+   "clap": {
+    "score": 0.5,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "G51-02-Lady Macbeth Scream.wav"
+   },
+   "file": "assets/sfx/scream-female-muffled-844113.mp3",
+   "title": "scream_female_muffled",
+   "searched_for": "distant shout",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "737957": {
+   "clap": {
+    "score": 0.374,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Yaaaaah"
+   },
+   "file": "assets/sfx/yaaaaah-737957.mp3",
+   "title": "Yaaaaah",
+   "searched_for": "distant shout",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "245604": {
+   "clap": {
+    "score": 0.513,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Yaaaaah"
+   },
+   "file": "assets/sfx/tf2-demoman-ka-boom-taunt-245604.mp3",
+   "title": "TF2 Demoman \"Ka-Boom!\" taunt",
+   "searched_for": "man calling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "348247": {
+   "clap": {
+    "score": 0.606,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "dogsled-passes-by-L-R-panning.wav"
+   },
+   "file": "assets/sfx/dogsled-passes-by-l-r-panning-348247.mp3",
+   "title": "dogsled-passes-by-L-R-panning.wav",
+   "searched_for": "man calling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "198121": {
+   "clap": {
+    "score": 0.385,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Civil War Battle"
+   },
+   "file": "assets/sfx/man-getting-shot-198121.mp3",
+   "title": "Man Getting Shot.wav",
+   "searched_for": "man calling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "557374": {
+   "clap": {
+    "score": 0.562,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Voice_Man_mmh_calling_closed-mouth.wav"
+   },
+   "file": "assets/sfx/voice-man-mmh-calling-closed-mouth-557374.mp3",
+   "title": "Voice_Man_mmh_calling_closed-mouth.wav",
+   "searched_for": "man calling",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "57204": {
+   "clap": {
+    "score": 0.655,
+    "rank": 1,
+    "of": 434,
+    "closest_title": "Men Shouting Hey.wav"
+   },
+   "file": "assets/sfx/men-shouting-hey-57204.mp3",
+   "title": "Men Shouting Hey.wav",
+   "searched_for": "hey shout male",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "527740": {
+   "clap": {
+    "score": 0.495,
+    "rank": 2,
+    "of": 434,
+    "closest_title": "Men Shouting Hey.wav"
+   },
+   "file": "assets/sfx/hey-men-shouting-together-jewish-wedding-527740.mp3",
+   "title": "Hey - Men Shouting together - Jewish Wedding",
+   "searched_for": "hey shout male",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  },
+  "345083": {
+   "clap": {
+    "score": 0.302,
+    "rank": 4,
+    "of": 434,
+    "closest_title": "Man Getting Shot.wav"
+   },
+   "file": "assets/sfx/hey-very-low-4-345083.mp3",
+   "title": "HEY VERY LOW 4.WAV",
+   "searched_for": "hey shout male",
+   "status": "unscreened",
+   "why": "Gemini has not heard it yet"
+  }
+ }
+}
