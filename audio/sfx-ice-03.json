@@ -1,0 +1,5 @@
+{"type": "sfx-search", "per": 3, "maxDur": 12, "episode": "ep06-ice", "note": "Precious 17 Dec: the slide-out does not sound like a body sliding on ice; he wants a colder wind outside.", "queries": [
+ {"q": "sliding on ice", "maxDur": 10, "per": 4}, {"q": "ice scrape", "maxDur": 10, "per": 4}, {"q": "slide snow", "maxDur": 10, "per": 3},
+ {"q": "sled ice", "maxDur": 12, "per": 3}, {"q": "skating ice", "maxDur": 12, "per": 3}, {"q": "jacket slide", "maxDur": 8, "per": 3},
+ {"q": "blizzard wind", "maxDur": 60, "per": 3}, {"q": "howling wind winter", "maxDur": 60, "per": 3}
+]}
