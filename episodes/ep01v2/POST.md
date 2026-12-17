@@ -3,6 +3,8 @@
 **Title:** Your car just went off a bridge. What do you do? #shorts
 
 **Description:**
+What to do if your car goes into water: how to escape a sinking car in under a minute.
+
 Your car just went off a bridge and you have about 60 seconds. Open the door, smash the windshield, or wait? Comment your pick before the answer.
 
 All three are traps. Seatbelt off, window down (or break the side glass with a window breaker), then out and swim, while the water is still below the window.
@@ -18,3 +20,5 @@ This is general safety information. Keep a window breaker within reach of the dr
 **YouTube settings:** Altered or synthetic content: yes (AI voice). Made for kids: no.
 
 Note: no credit line needed for v3 (sfx are Freesound CC0, music is code-made). A CC BY track (Kevin MacLeod) would need one. Keep the YouTube 'Altered or synthetic content' switch on.
+
+**Search line (added 17 Dec, rule 18):** already posted, so in YouTube Studio edit the live description and paste the first line above at the very top.

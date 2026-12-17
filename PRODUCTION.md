@@ -82,6 +82,18 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     whole episode in about 2 minutes without rendering and fails on any caption over the face; other text over the face is
     listed as a warning, and each warning is fixed or kept on purpose before the preview gate.
 
+18. **Search line first in every description (Precious, 17 Dec).** The first line of each POST.md description is the plain
+    question people type into search, written as an answer: "What to do if you fall through the ice: how to get out of
+    freezing water and survive." Then the story line, then the rest. Write it from the script's danger and its one rule.
+    Hashtags and the #shorts title stay as they are.
+19. **Upload Private, publish after Checks (Precious, 17 Dec).** Upload every video as Private. Make it Public (or schedule
+    it) only when YouTube Studio's Checks says no copyright or ad issues and HD processing has finished. A claim found
+    after a video is public is harder to fix and can cost the video its reach. POST.md says this under **Upload**.
+20. **Topic before polish (Precious, 17 Dec, from Danny Why's video).** Pick the next episode from the newest
+    `results/radar/` list (weekly topic radar), the outlier scan and `notes/topic-backlog.md`, favouring a danger people
+    are searching for this week (season, news). A topic that is rising now goes down the fast lane (`FASTLANE.md`).
+    Never copy another channel's title or thumbnail; take the danger and tell it our way.
+
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
