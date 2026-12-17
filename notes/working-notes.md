@@ -243,3 +243,10 @@
 - `watch/ep06-v1.json`: Gemini pass, no issues (praised the muffled underwater sound, the cover frame, hands and slide with no clipping). Opening look check passes the Ep01 floor by a wide margin (mean 0.66 vs 0.18).
 - Own check of a contact sheet: matches the approved stills. At about 45 s the open water catches the sky at a low angle and glints silver for a second; reads as water glare, left as is.
 - Posting pack: `episodes/ep06-ice/POST.md`. Next: Precious watches v1 and posts it himself; never call it final without his OK.
+
+## 2026-12-17 14:00 Lagos (Claude Duet): 7 picks from the two YouTube videos built
+- Precious picked 7 ideas (all but the community poll) from the two videos he sent. Study tool `tools/study_video.py` + `study.yml` (Gemini watches a URL).
+- Rules 18-20 in PRODUCTION.md. Search lines added to Ep01, Ep05, Ep06 POST.md (Ep01 and Ep05 are live: he pastes the line into YouTube Studio).
+- `scan.yml`: weekly Monday 7 AM Lagos plus `scan/*.json` pushes. Outlier scan measures views against the channel's usual video (median of last 30); full video pages are blocked on Actions. Radar needs Gemini web search; both keys were out of quota today, so 17 Dec radar was written by hand.
+- `notes/channels/sketchocalypse-top.md` (77 long videos, no Shorts) and `notes/topic-backlog.md`. Suggested next: snowstorm car (fast lane).
+- `compilations/vol1.json` + `videos/the-last-minute-compilation-vol1.mp4` (3:34, 16:9) + `compilations/vol1-POST.md`. Not watched by Gemini yet. Post only after Ep06 is live.
