@@ -7849,8 +7849,16 @@
    "file": "assets/sfx/crack-348031.mp3",
    "title": "Crack.wav",
    "searched_for": "phone button click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A sharp plastic snap or click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "815493": {
    "clap": {
@@ -7862,8 +7870,16 @@
    "file": "assets/sfx/mechanical-switch-latch-02-815493.mp3",
    "title": "Mechanical switch (latch) 02",
    "searched_for": "phone button click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A heavy mechanical clunk of a latch.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "187335": {
    "clap": {
@@ -7875,8 +7891,16 @@
    "file": "assets/sfx/flashlight-clicking-on-187335.mp3",
    "title": "Flashlight Clicking On.wav",
    "searched_for": "flashlight click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single plastic click of a button.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "502506": {
    "clap": {
@@ -7888,8 +7912,16 @@
    "file": "assets/sfx/small-flashlight-click-on-fast-502506.mp3",
    "title": "Small_Flashlight_Click_on_Fast.wav",
    "searched_for": "flashlight click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A quick, sharp plastic click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "770346": {
    "clap": {
@@ -7901,8 +7933,16 @@
    "file": "assets/sfx/flashlightclick-770346.mp3",
    "title": "flashlightClick",
    "searched_for": "flashlight click",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A short, crisp plastic click.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "113986": {
    "clap": {
@@ -7914,8 +7954,16 @@
    "file": "assets/sfx/chatton-113986.mp3",
    "title": "Chatton.mp3",
    "searched_for": "message sent sound",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A high-pitched digital notification blip.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "592772": {
    "clap": {
@@ -7927,8 +7975,16 @@
    "file": "assets/sfx/message-sound-592772.mp3",
    "title": "Message sound.wav",
    "searched_for": "message sent sound",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A soft digital pop notification sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "237363": {
    "clap": {
@@ -7940,8 +7996,16 @@
    "file": "assets/sfx/126-the-shimmering-d-polished-237363.mp3",
    "title": "126 The Shimmering D (polished).wav",
    "searched_for": "dark ambient drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A low, vibrating, dark ambient drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "452999": {
    "clap": {
@@ -7953,8 +8017,16 @@
    "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
    "title": "Postapocalyptic Drone",
    "searched_for": "dark ambient drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "An ominous, low-frequency humming drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "607205": {
    "clap": {
@@ -7966,8 +8038,16 @@
    "file": "assets/sfx/ooooo-chorus-and-reverb-607205.mp3",
    "title": "ooooo + Chorus and Reverb",
    "searched_for": "dark ambient drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A pulsing, windy, low-pitched drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "479328": {
    "clap": {
@@ -7979,8 +8059,16 @@
    "file": "assets/sfx/sci-fi-drone-2-479328.mp3",
    "title": "Sci-Fi Drone #2",
    "searched_for": "dark ambient drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A resonant, metallic humming drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "714699": {
    "clap": {
@@ -7992,8 +8080,16 @@
    "file": "assets/sfx/enchanted-cave-714699.mp3",
    "title": "Enchanted cave",
    "searched_for": "suspense drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A shimmering, magical melodic synth pad.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "400360": {
    "clap": {
@@ -8005,8 +8101,16 @@
    "file": "assets/sfx/strings-12-400360.mp3",
    "title": "strings 12",
    "searched_for": "suspense drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A rising orchestral string ensemble swell.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "253445": {
    "clap": {
@@ -8018,8 +8122,16 @@
    "file": "assets/sfx/scary-halloween-sound-253445.mp3",
    "title": "Scary Halloween sound",
    "searched_for": "suspense drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A loud, oscillating, distorted horror drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "distorted",
+    "note": "Intentionally distorted for effect"
+   }
   },
   "397091": {
    "clap": {
@@ -8031,8 +8143,16 @@
    "file": "assets/sfx/soft-tonal-wind-01-397091.mp3",
    "title": "Soft Tonal Wind_01",
    "searched_for": "cinematic tension drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A soft, airy, whistling wind drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "261210": {
    "clap": {
@@ -8044,8 +8164,16 @@
    "file": "assets/sfx/mechanical-synth-swell-261210.mp3",
    "title": "Mechanical Synth Swell.wav",
    "searched_for": "cinematic tension drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A gritty, rising industrial synth swell.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": null
+   }
   },
   "203119": {
    "clap": {
@@ -8057,8 +8185,16 @@
    "file": "assets/sfx/tensesurrealdrone-203119.mp3",
    "title": "TenseSurrealDrone.wav",
    "searched_for": "cinematic tension drone",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A high-pitched, piercing, descending electronic tone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "686237": {
    "clap": {
@@ -8070,8 +8206,16 @@
    "file": "assets/sfx/space-station-drone-686237.mp3",
    "title": "Space Station Drone",
    "searched_for": "eerie atmosphere",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A steady, low-frequency mechanical hum.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "278132": {
    "clap": {
@@ -8083,8 +8227,16 @@
    "file": "assets/sfx/metalscrape4-278132.mp3",
    "title": "MetalScrape4.wav",
    "searched_for": "eerie atmosphere",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A long, resonant metallic scraping drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "223318": {
    "clap": {
@@ -8096,8 +8248,16 @@
    "file": "assets/sfx/subsonicatmosone-223318.mp3",
    "title": "SubsonicAtmosOne.ogg",
    "searched_for": "low drone pad",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A low, rhythmic pulsing bass drone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   }
   },
   "332246": {
    "clap": {
@@ -8109,8 +8269,15 @@
    "file": "assets/sfx/drone-15-12-2015-332246.mp3",
    "title": "Drone - 15.12.2015",
    "searched_for": "low drone pad",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low, pulsating electronic hum",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "738827": {
    "clap": {
@@ -8122,8 +8289,15 @@
    "file": "assets/sfx/soft-suspense-738827.mp3",
    "title": "Soft suspense",
    "searched_for": "suspense swell",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched, ethereal synth swell",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "578543": {
    "clap": {
@@ -8135,8 +8309,15 @@
    "file": "assets/sfx/church-bell-1-578543.mp3",
    "title": "Church Bell 1",
    "searched_for": "cinematic hit dark",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, resonant tolling of a large bell",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "268959": {
    "clap": {
@@ -8148,8 +8329,15 @@
    "file": "assets/sfx/cicada-insects-8-26-13-7-268959.mp3",
    "title": "Cicada Insects 8_26_13 7_54 AM.wav",
    "searched_for": "frogs night",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched buzzing of insects and bird chirps",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "572768": {
    "clap": {
@@ -8161,8 +8349,15 @@
    "file": "assets/sfx/whip-poor-wills-at-night-572768.mp3",
    "title": "whip-poor-wills at night",
    "searched_for": "frogs night",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distinctive bird calls in a quiet night environment",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "141143": {
    "clap": {
@@ -8174,8 +8369,15 @@
    "file": "assets/sfx/ambient-winter-141143.mp3",
    "title": "Ambient_Winter.wav",
    "searched_for": "tree creak wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Soft wind blowing through trees with wood creaks",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "95263": {
    "clap": {
@@ -8187,8 +8389,15 @@
    "file": "assets/sfx/tree-creak-05-95263.mp3",
    "title": "tree_creak_05.wav",
    "searched_for": "tree creak wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic, high-pitched wood creaking sounds",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "95261": {
    "clap": {
@@ -8200,8 +8409,15 @@
    "file": "assets/sfx/tree-creak-03-95261.mp3",
    "title": "tree_creak_03.wav",
    "searched_for": "tree creak wind",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Deep, slow wood creaking with wind noise",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "842187": {
    "clap": {
@@ -8213,8 +8429,15 @@
    "file": "assets/sfx/footstep-leaves-2-842187.mp3",
    "title": "Footstep Leaves 2",
    "searched_for": "footstep leaves single",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, crunchy step on dry leaves",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "842188": {
    "clap": {
@@ -8226,8 +8449,15 @@
    "file": "assets/sfx/footstep-leaves-842188.mp3",
    "title": "Footstep Leaves",
    "searched_for": "footstep leaves single",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, crunchy step on dry leaves",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "555458": {
    "clap": {
@@ -8239,8 +8469,15 @@
    "file": "assets/sfx/waterfall-555458.mp3",
    "title": "Waterfall",
    "searched_for": "waterfall close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Constant, rushing water sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "184818": {
    "clap": {
@@ -8252,8 +8489,15 @@
    "file": "assets/sfx/nature-river-birds-184818.mp3",
    "title": "nature_river_birds.wav",
    "searched_for": "waterfall close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rushing water in the background with birds chirping",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "698306": {
    "clap": {
@@ -8265,8 +8509,15 @@
    "file": "assets/sfx/ambiance-waterfall-small-close-loop-02-698306.mp3",
    "title": "Ambiance_Waterfall_Small_Close_Loop_02_Stereo",
    "searched_for": "waterfall close",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Close-up, splashing water sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "238334": {
    "clap": {
@@ -8278,8 +8529,16 @@
    "file": "assets/sfx/afro-chords-loop-esg-ufo-with-238334.mp3",
    "title": "Afro chords loop (ESG - UFO) with initial kick - 1 bar - 96 BPM",
    "searched_for": "search party",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched synth screech with a drum kick",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "distorted",
+    "note": "Intentional distortion from the original sample"
+   }
   },
   "238672": {
    "clap": {
@@ -8291,8 +8550,16 @@
    "file": "assets/sfx/afro-chords-loop-esg-ufo-2-238672.mp3",
    "title": "Afro chords loop (ESG - UFO) - 2 bar - 100 BPM",
    "searched_for": "search party",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched synth screeching loop",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "distorted",
+    "note": "Intentional distortion from the original sample"
+   }
   },
   "238671": {
    "clap": {
@@ -8304,8 +8571,16 @@
    "file": "assets/sfx/afro-chords-loop-esg-ufo-1-238671.mp3",
    "title": "Afro chords loop (ESG - UFO) - 1 bar - 100 BPM",
    "searched_for": "search party",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched synth screeching loop",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "distorted",
+    "note": "Intentional distortion from the original sample"
+   }
   },
   "422864": {
    "clap": {
@@ -8317,8 +8592,15 @@
    "file": "assets/sfx/windwhistlereverb-422864.mp3",
    "title": "WindWhistleReverb.wav",
    "searched_for": "whistle blow",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low wind howling with a resonant whistle",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "137106": {
    "clap": {
@@ -8330,8 +8612,15 @@
    "file": "assets/sfx/whistle-07-137106.mp3",
    "title": "Whistle 07",
    "searched_for": "whistle blow",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Short human mouth whistles",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "418564": {
    "clap": {
@@ -8343,8 +8632,15 @@
    "file": "assets/sfx/whistle-418564.mp3",
    "title": "Whistle.WAV",
    "searched_for": "sports whistle",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Sharp blast from a sports whistle",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "332719": {
    "clap": {
@@ -8356,8 +8652,15 @@
    "file": "assets/sfx/hiking-332719.mp3",
    "title": "Hiking.wav",
    "searched_for": "footsteps boots forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rhythmic footsteps walking on gravel",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "253093": {
    "clap": {
@@ -8369,8 +8672,15 @@
    "file": "assets/sfx/multiple-footsteps-over-wooden-bridge-253093.mp3",
    "title": "Multiple Footsteps over Wooden Bridge",
    "searched_for": "footsteps boots forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Two people walking rhythmically on a wooden bridge.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "253090": {
    "clap": {
@@ -8382,8 +8692,15 @@
    "file": "assets/sfx/footsteps-over-wooden-bridge-wav-253090.mp3",
    "title": "Footsteps over Wooden Bridge (WAV)",
    "searched_for": "footsteps boots forest",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single person walking rhythmically on a wooden bridge.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "59315": {
    "clap": {
@@ -8395,8 +8712,15 @@
    "file": "assets/sfx/looking-in-bushes-59315.mp3",
    "title": "looking_in_bushes.wav",
    "searched_for": "bushes rustling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Rustling of dry leaves and branches.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "178870": {
    "clap": {
@@ -8408,8 +8732,15 @@
    "file": "assets/sfx/rustling-bushes-178870.mp3",
    "title": "Rustling Bushes",
    "searched_for": "bushes rustling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud, aggressive rustling of bushes or leaves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "109740": {
    "clap": {
@@ -8421,8 +8752,15 @@
    "file": "assets/sfx/hit-loud-with-distant-whoa-109740.mp3",
    "title": "hit loud with distant whoa.aiff",
    "searched_for": "distant shout",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Loud explosion followed by distant crowd cheering.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "844113": {
    "clap": {
@@ -8434,8 +8772,15 @@
    "file": "assets/sfx/scream-female-muffled-844113.mp3",
    "title": "scream_female_muffled",
    "searched_for": "distant shout",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "High-pitched, sustained female scream.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "737957": {
    "clap": {
@@ -8447,8 +8792,15 @@
    "file": "assets/sfx/yaaaaah-737957.mp3",
    "title": "Yaaaaah",
    "searched_for": "distant shout",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A woman shouting 'Yaaaaah' in a distant space.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "noisy"
+   }
   },
   "245604": {
    "clap": {
@@ -8460,8 +8812,15 @@
    "file": "assets/sfx/tf2-demoman-ka-boom-taunt-245604.mp3",
    "title": "TF2 Demoman \"Ka-Boom!\" taunt",
    "searched_for": "man calling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A man shouting 'Ka-Boom!' with a Scottish accent.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "348247": {
    "clap": {
@@ -8473,8 +8832,15 @@
    "file": "assets/sfx/dogsled-passes-by-l-r-panning-348247.mp3",
    "title": "dogsled-passes-by-L-R-panning.wav",
    "searched_for": "man calling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Multiple dogs barking while a sled slides past.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "198121": {
    "clap": {
@@ -8486,8 +8852,15 @@
    "file": "assets/sfx/man-getting-shot-198121.mp3",
    "title": "Man Getting Shot.wav",
    "searched_for": "man calling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A man letting out a short shout of pain.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "557374": {
    "clap": {
@@ -8499,8 +8872,15 @@
    "file": "assets/sfx/voice-man-mmh-calling-closed-mouth-557374.mp3",
    "title": "Voice_Man_mmh_calling_closed-mouth.wav",
    "searched_for": "man calling",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A man making several 'mm-hmm' humming sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "57204": {
    "clap": {
@@ -8512,8 +8892,15 @@
    "file": "assets/sfx/men-shouting-hey-57204.mp3",
    "title": "Men Shouting Hey.wav",
    "searched_for": "hey shout male",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A group of men shouting 'Hey!' in unison.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "527740": {
    "clap": {
@@ -8525,8 +8912,15 @@
    "file": "assets/sfx/hey-men-shouting-together-jewish-wedding-527740.mp3",
    "title": "Hey - Men Shouting together - Jewish Wedding",
    "searched_for": "hey shout male",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A group of men shouting 'Hey!' in unison.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "345083": {
    "clap": {
@@ -8538,8 +8932,15 @@
    "file": "assets/sfx/hey-very-low-4-345083.mp3",
    "title": "HEY VERY LOW 4.WAV",
    "searched_for": "hey shout male",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A man shouting 'Hey!' in a very deep voice.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean"
+   }
   },
   "316603": {
    "clap": {
@@ -8551,8 +8952,16 @@
    "file": "assets/sfx/cracking-316603.mp3",
    "title": "Cracking",
    "searched_for": "ice cracking lake",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Continuous crackling and crunching sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Simulated using styrofoam."
+   }
   },
   "591152": {
    "clap": {
@@ -8564,8 +8973,16 @@
    "file": "assets/sfx/rock-hitting-icy-lake-591152.mp3",
    "title": "rock hitting icy lake",
    "searched_for": "ice cracking lake",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A rock hitting ice, creating a high-pitched 'pew' sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Produces a characteristic high-pitched dispersion sound."
+   }
   },
   "672205": {
    "clap": {
@@ -8577,8 +8994,15 @@
    "file": "assets/sfx/footsteps-05-672205.mp3",
    "title": "Footsteps_05.wav",
    "searched_for": "treading water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single splash of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "672204": {
    "clap": {
@@ -8590,8 +9014,15 @@
    "file": "assets/sfx/footsteps-06-672204.mp3",
    "title": "Footsteps_06.wav",
    "searched_for": "treading water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single splash of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "672200": {
    "clap": {
@@ -8603,8 +9034,15 @@
    "file": "assets/sfx/footsteps-03-672200.mp3",
    "title": "Footsteps_03.wav",
    "searched_for": "treading water",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single splash of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "234783": {
    "clap": {
@@ -8616,8 +9054,15 @@
    "file": "assets/sfx/crunch-234783.mp3",
    "title": "Crunch",
    "searched_for": "footsteps snow crunch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, sharp crunching sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "414310": {
    "clap": {
@@ -8629,8 +9074,15 @@
    "file": "assets/sfx/graham-cracker-steps-414310.mp3",
    "title": "Graham Cracker Steps",
    "searched_for": "footsteps snow crunch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Crunchy, dry snaps of crackers being broken.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "384424": {
    "clap": {
@@ -8642,8 +9094,15 @@
    "file": "assets/sfx/footstep-in-the-snow-04-raw-384424.mp3",
    "title": "Footstep in the snow_04 [RAW]",
    "searched_for": "footsteps snow crunch",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, wet crunching sound of a footstep in snow.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "51176": {
    "clap": {
@@ -8655,8 +9114,15 @@
    "file": "assets/sfx/zipper-unzip-3-slow-51176.mp3",
    "title": "Zipper Unzip 3 (Slow) .wav",
    "searched_for": "zipper jacket",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A slow, metallic sliding sound of a zipper opening.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "324659": {
    "clap": {
@@ -8668,8 +9134,15 @@
    "file": "assets/sfx/zipper-zip-324659.mp3",
    "title": "Zipper Zip",
    "searched_for": "zipper jacket",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A quick, sharp sound of a zipper being pulled.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "536233": {
    "clap": {
@@ -8681,8 +9154,15 @@
    "file": "assets/sfx/zipper-regular-pull-02-536233.mp3",
    "title": "Zipper Regular Pull 02",
    "searched_for": "zipper jacket",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A standard zipper pull sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "173439": {
    "clap": {
@@ -8694,8 +9174,15 @@
    "file": "assets/sfx/sfx-underwater-173439.mp3",
    "title": "SFX_UnderWater",
    "searched_for": "underwater bubbles",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Gurgling and bubbling sounds of being underwater.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "135779": {
    "clap": {
@@ -8707,8 +9194,15 @@
    "file": "assets/sfx/wind-phonelines-135779.mp3",
    "title": "wind-phonelines.wav",
    "searched_for": "wind open field winter",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Low howling wind with a faint whistling tone.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "273979": {
    "clap": {
@@ -8720,8 +9214,15 @@
    "file": "assets/sfx/inhale-exhale-273979.mp3",
    "title": "inhale/exhale.wav",
    "searched_for": "slow exhale breath",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A deep inhale followed by a sharp, audible exhale.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "663651": {
    "clap": {
@@ -8733,8 +9234,15 @@
    "file": "assets/sfx/woman-exasperated-sigh-breathe-out-663651.mp3",
    "title": "Woman Exasperated Sigh, Breathe Out",
    "searched_for": "slow exhale breath",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A quick breath in and a long, weary sigh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "581478": {
    "clap": {
@@ -8746,8 +9254,15 @@
    "file": "assets/sfx/dogs-barking-in-distance-rural-581478.mp3",
    "title": "Dogs Barking in Distance_Rural.wav",
    "searched_for": "dog barking distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "Distant dog barks accompanied by faint bird chirps.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "813116": {
    "clap": {
@@ -8759,8 +9274,15 @@
    "file": "assets/sfx/distant-dog-bark-813116.mp3",
    "title": "Distant Dog Bark",
    "searched_for": "dog barking distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, clear dog bark at a moderate distance.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
   },
   "792440": {
    "clap": {
@@ -8772,8 +9294,595 @@
    "file": "assets/sfx/thuir-distant-dog-bark-2025-03-792440.mp3",
    "title": "Thuir Distant dog bark - 2025 03 14 00h01 - XY H2N",
    "searched_for": "dog barking distant",
-   "status": "unscreened",
-   "why": "Gemini has not heard it yet"
+   "status": "verified",
+   "why": "",
+   "gemini": {
+    "heard": "A single, clear dog bark at a moderate distance.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   }
+  },
+  "52143": {
+   "clap": {
+    "score": 0.207,
+    "rank": 87,
+    "of": 480,
+    "closest_title": "Tumbling Rocks"
+   },
+   "gemini": {
+    "heard": "Sharp, high-pitched cracking and popping sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/imp-01-52143.mp3",
+   "title": "imp_01.wav",
+   "searched_for": "frozen lake",
+   "status": "verified",
+   "why": ""
+  },
+  "52144": {
+   "clap": {
+    "score": 0.277,
+    "rank": 44,
+    "of": 480,
+    "closest_title": "Tumbling Rocks"
+   },
+   "gemini": {
+    "heard": "Sharp, high-pitched cracking and popping sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/imp-02-52144.mp3",
+   "title": "imp_02.wav",
+   "searched_for": "frozen lake",
+   "status": "verified",
+   "why": ""
+  },
+  "737896": {
+   "clap": {
+    "score": 0.375,
+    "rank": 8,
+    "of": 480,
+    "closest_title": "Big Monster Stomp"
+   },
+   "gemini": {
+    "heard": "Deep, resonant booming and cracking sounds of ice.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/ice-lake-fractures-737896.mp3",
+   "title": "Ice - Lake fractures",
+   "searched_for": "frozen lake",
+   "status": "verified",
+   "why": ""
+  },
+  "735401": {
+   "clap": {
+    "score": 0.402,
+    "rank": 14,
+    "of": 480,
+    "closest_title": "Whale Sound made out of door creaking"
+   },
+   "gemini": {
+    "heard": "A continuous, slow creaking and cracking sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/ice-fracture-roots-or-growing-plants-735401.mp3",
+   "title": "Ice - Fracture, roots or growing plants",
+   "searched_for": "frozen lake",
+   "status": "verified",
+   "why": ""
+  },
+  "342546": {
+   "clap": {
+    "score": 0.701,
+    "rank": 2,
+    "of": 480,
+    "closest_title": "Cracking"
+   },
+   "gemini": {
+    "heard": "Small, sharp snaps of ice being broken by hand.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/ice-cracking-342546.mp3",
+   "title": "Ice cracking",
+   "searched_for": "ice crack",
+   "status": "verified",
+   "why": ""
+  },
+  "452645": {
+   "clap": {
+    "score": 0.606,
+    "rank": 4,
+    "of": 480,
+    "closest_title": "Cracking"
+   },
+   "gemini": {
+    "heard": "Layered grinding and cracking sounds of ice.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/ice-grinding-cracking-freezing-designed-452645.mp3",
+   "title": "ice grinding cracking freezing designed.wav",
+   "searched_for": "ice crack",
+   "status": "verified",
+   "why": ""
+  },
+  "380493": {
+   "clap": {
+    "score": 0.605,
+    "rank": 21,
+    "of": 480,
+    "closest_title": "Hard Glass Impact"
+   },
+   "gemini": {
+    "heard": "Four distinct sounds of ice being smashed or broken.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/sfx-destruction-ice-x04-380493.mp3",
+   "title": "SFX_Destruction_Ice_x04.wav",
+   "searched_for": "ice breaking",
+   "status": "verified",
+   "why": ""
+  },
+  "422621": {
+   "clap": {
+    "score": 0.636,
+    "rank": 4,
+    "of": 480,
+    "closest_title": "Ice cracking"
+   },
+   "gemini": {
+    "heard": "Crunching and breaking sounds of ice.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/breaking-ice-422621.mp3",
+   "title": "Breaking ice",
+   "searched_for": "ice breaking",
+   "status": "verified",
+   "why": ""
+  },
+  "376191": {
+   "clap": {
+    "score": 0.369,
+    "rank": 35,
+    "of": 480,
+    "closest_title": "Footsteps_03.wav"
+   },
+   "gemini": {
+    "heard": "Crunching ice and flowing water in a stream.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/breaking-ice-376191.mp3",
+   "title": "Breaking Ice.mp3",
+   "searched_for": "ice sheet",
+   "status": "verified",
+   "why": ""
+  },
+  "347389": {
+   "clap": {
+    "score": 0.633,
+    "rank": 2,
+    "of": 480,
+    "closest_title": "Breaking ice"
+   },
+   "gemini": {
+    "heard": "Thin ice sheets cracking and splashing into water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ice-sheets-breaking-wet-splashing-st-347389.mp3",
+   "title": "ice_sheets_breaking_wet_splashing_ST.wav",
+   "searched_for": "ice sheet",
+   "status": "verified",
+   "why": ""
+  },
+  "666475": {
+   "clap": {
+    "score": 0.464,
+    "rank": 14,
+    "of": 480,
+    "closest_title": "leafpilehit.wav"
+   },
+   "gemini": {
+    "heard": "A single sharp crack of breaking ice.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ice-breaking-4-666475.mp3",
+   "title": "Ice Breaking 4",
+   "searched_for": "ice sheet",
+   "status": "verified",
+   "why": ""
+  },
+  "173930": {
+   "clap": {
+    "score": 0.491,
+    "rank": 1,
+    "of": 480,
+    "closest_title": "Water Pour"
+   },
+   "gemini": {
+    "heard": "Water being poured into a container with bubbles.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/water-pour-173930.mp3",
+   "title": "Water Pour",
+   "searched_for": "water slosh",
+   "status": "verified",
+   "why": ""
+  },
+  "382649": {
+   "clap": {
+    "score": 0.629,
+    "rank": 2,
+    "of": 480,
+    "closest_title": "Water Swish"
+   },
+   "gemini": {
+    "heard": "Rhythmic splashing of water in a bathtub.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+   "title": "Splashes In A Bathtub.wav",
+   "searched_for": "water slosh",
+   "status": "verified",
+   "why": ""
+  },
+  "583348": {
+   "clap": {
+    "score": 0.731,
+    "rank": 6,
+    "of": 480,
+    "closest_title": "Water Splash"
+   },
+   "gemini": {
+    "heard": "A heavy splash followed by the sound of ripples.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/rock-splash-583348.mp3",
+   "title": "Rock Splash",
+   "searched_for": "water slosh",
+   "status": "verified",
+   "why": ""
+  },
+  "393494": {
+   "clap": {
+    "score": 0.316,
+    "rank": 12,
+    "of": 480,
+    "closest_title": "Splash"
+   },
+   "gemini": {
+    "heard": "Thick liquid sloshing around in a bowl.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/slosh-a-393494.mp3",
+   "title": "Slosh A.wav",
+   "searched_for": "water slosh",
+   "status": "verified",
+   "why": ""
+  },
+  "434978": {
+   "clap": {
+    "score": 0.548,
+    "rank": 10,
+    "of": 480,
+    "closest_title": "Footsteps_05.wav"
+   },
+   "gemini": {
+    "heard": "A large splash followed by underwater bubbling sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/water-splash-434978.mp3",
+   "title": "Water Splash",
+   "searched_for": "swimming",
+   "status": "verified",
+   "why": ""
+  },
+  "398032": {
+   "clap": {
+    "score": 0.682,
+    "rank": 5,
+    "of": 480,
+    "closest_title": "Footsteps_03.wav"
+   },
+   "gemini": {
+    "heard": "A quick, sharp splash of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/splash-398032.mp3",
+   "title": "Splash",
+   "searched_for": "splashing water hands",
+   "status": "verified",
+   "why": ""
+  },
+  "488507": {
+   "clap": {
+    "score": 0.368,
+    "rank": 16,
+    "of": 480,
+    "closest_title": "Slosh A.wav"
+   },
+   "gemini": {
+    "heard": "Several small splashes of water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/splash-488507.mp3",
+   "title": "splash.wav",
+   "searched_for": "splashing water hands",
+   "status": "verified",
+   "why": ""
+  },
+  "615776": {
+   "clap": {
+    "score": 0.213,
+    "rank": 37,
+    "of": 480,
+    "closest_title": "Water Swish"
+   },
+   "gemini": {
+    "heard": "Rhythmic scooping and dropping of water into a tub.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/water-615776.mp3",
+   "title": "water.mp3",
+   "searched_for": "splashing water hands",
+   "status": "verified",
+   "why": ""
+  },
+  "514299": {
+   "clap": {
+    "score": 0.62,
+    "rank": 2,
+    "of": 480,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "gemini": {
+    "heard": "A heavy thud of a body hitting a rug.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/body-falling-on-rug-514299.mp3",
+   "title": "body falling on rug",
+   "searched_for": "body slide",
+   "status": "verified",
+   "why": ""
+  },
+  "735421": {
+   "clap": {
+    "score": 0.47,
+    "rank": 5,
+    "of": 480,
+    "closest_title": "BODY FALL - STAGGER - GET UP"
+   },
+   "gemini": {
+    "heard": "A sliding sound followed by a dull thud.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/bf-slide-the-wall-735421.mp3",
+   "title": "BF_slide the wall",
+   "searched_for": "body slide",
+   "status": "verified",
+   "why": ""
+  },
+  "383711": {
+   "clap": {
+    "score": 0.603,
+    "rank": 1,
+    "of": 480,
+    "closest_title": "Standup_Bass_Normal_F4.wav"
+   },
+   "gemini": {
+    "heard": "A single low-pitched plucked note on a double bass.",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/standup-bass-normal-f4-383711.mp3",
+   "title": "Standup_Bass_Normal_F4.wav",
+   "searched_for": "body slide",
+   "status": "verified",
+   "why": ""
+  },
+  "637566": {
+   "clap": {
+    "score": 0.598,
+    "rank": 5,
+    "of": 480,
+    "closest_title": "Forest at Night Ambience"
+   },
+   "gemini": {
+    "heard": "Low whistling wind blowing through trees.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/forest-light-wind-through-bare-trees-637566.mp3",
+   "title": "forest light wind through bare trees winter GREAT FOR FALLING SNOW.flac",
+   "searched_for": "winter wind",
+   "status": "verified",
+   "why": ""
+  },
+  "260633": {
+   "clap": {
+    "score": 0.636,
+    "rank": 1,
+    "of": 480,
+    "closest_title": "outdoor winter ambience birds light wind.wav"
+   },
+   "gemini": {
+    "heard": "Birds chirping with a light background wind.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/outdoor-winter-ambience-birds-light-wind-260633.mp3",
+   "title": "outdoor winter ambience birds light wind.wav",
+   "searched_for": "winter wind",
+   "status": "verified",
+   "why": ""
+  },
+  "478812": {
+   "clap": {
+    "score": 0.369,
+    "rank": 20,
+    "of": 480,
+    "closest_title": "Underwater White Noise.wav"
+   },
+   "gemini": {
+    "heard": "A deep, synthesized droning sound representing cave ambience.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ambience-4-478812.mp3",
+   "title": "ambience 4.wav",
+   "searched_for": "cold wind",
+   "status": "verified",
+   "why": ""
+  },
+  "623604": {
+   "clap": {
+    "score": 0.56,
+    "rank": 3,
+    "of": 480,
+    "closest_title": "Stormy Night"
+   },
+   "gemini": {
+    "heard": "Muffled roaring wind heard from inside a building.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/strong-winds-inside-house-01-623604.mp3",
+   "title": "Strong Winds inside house 01",
+   "searched_for": "cold wind",
+   "status": "verified",
+   "why": ""
+  },
+  "407011": {
+   "clap": {
+    "score": 0.654,
+    "rank": 1,
+    "of": 480,
+    "closest_title": "Wind_Arctic_Storm_Breeze-003.wav"
+   },
+   "gemini": {
+    "heard": "High-pitched whistling wind of an arctic storm.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/wind-arctic-storm-breeze-003-407011.mp3",
+   "title": "Wind_Arctic_Storm_Breeze-003.wav",
+   "searched_for": "cold wind",
+   "status": "verified",
+   "why": ""
+  },
+  "390533": {
+   "clap": {
+    "score": 0.313,
+    "rank": 7,
+    "of": 480,
+    "closest_title": "TF2 Demoman \"Ka-Boom!\" taunt"
+   },
+   "gemini": {
+    "heard": "A single male voice shouting the word 'Hey'.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/trap-hey-390533.mp3",
+   "title": "Trap_Hey",
+   "searched_for": "shouting hey",
+   "status": "verified",
+   "why": ""
   }
  }
 }
