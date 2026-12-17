@@ -187,3 +187,5 @@
   `studio/lib.py` now spots "PerDay" anywhere in the error.
 - Not yet tested for real: `sfx_screen.py pick` (mock-tested only; quota used up today). Next: run pick on the next
   episode's cues; a short Gemini mix check on Ep05 if quota allows.
+- 17 Dec 10:45: Precious: "You'll continue tomorrow. But ask me first." Daily schedule removed from sfx-screen.yml.
+  154 sounds still unscreened; ask him before dispatching sfx-screen (max_calls 8, after 09:00 Lagos).

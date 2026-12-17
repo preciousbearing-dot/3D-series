@@ -65,7 +65,7 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     gets the mix plus a short list of anything still uncertain, with times. Every cue names its file id in brackets,
     e.g. `"bush rustle (bushmovement-106114)"`, so nothing goes unchecked. Gemini listening uses
     gemini-3-flash-preview, whose free limit is separate from the voice model's; on 17 Dec it allowed about 20 calls a day
-    (resets 09:00 Lagos), shared by the library screen (at most 8 a day, daily at 09:30) and episode mix and video checks.
+    (resets 09:00 Lagos), shared by the library screen (at most 8 a run; runs only when Precious says go, or after a download) and episode mix and video checks.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |

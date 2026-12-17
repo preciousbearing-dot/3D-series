@@ -1,15 +1,14 @@
 name: sfx-screen
 # Library screen (PRODUCTION.md rule 15, tools/sfx_screen.py): every new sound is checked once by CLAP and Gemini
 # against its real Freesound title before any episode may use it. Results: assets/sfx/screen.json.
-# Runs by itself after every audio download job, or by hand (Actions > sfx-screen > Run workflow).
+# Runs by itself after every audio download job, or by hand (Actions > sfx-screen > Run workflow). No daily schedule:
+# Precious asked (17 Dec) to be asked before the library screen continues; best run just after 09:00 Lagos (daily reset).
 # Gemini: 20 clips per call, at most max_calls per run (default 8, leaving most of the ~20 free daily calls for episode
 # checks); a daily-quota error stops it cleanly and the next run carries on. Uses the listening model only, so the voice (TTS) allowance is untouched.
 on:
   workflow_run:
     workflows: [audio]
     types: [completed]
-  schedule:
-    - cron: '30 8 * * *'   # 09:30 Lagos, just after Gemini's daily reset (00:00 Pacific); does nothing if all are screened
   workflow_dispatch:
     inputs:
       max_calls:

@@ -18,8 +18,8 @@ Status: "verified" (they agree), "doubtful" (they disagree: kept, not used until
         Gemini hears every candidate and picks the best fit for each cue (20 clips per call).
 
 Saving quota: the free tier of gemini-3-flash-preview gave about 20 calls a day on 17 Dec, shared with the episode
-mix checks (listen.yml, watch.yml), so the screen takes at most 8 a day (sfx-screen.yml runs daily at 09:30 Lagos,
-just after the daily reset) and leaves the rest for episodes. Each file is screened once and its result saved, so it is never sent again; clips are cut to 10 s mono;
+mix checks (listen.yml, watch.yml), so the screen takes at most 8 a day (sfx-screen.yml, run when Precious says go,
+best just after the 09:00 Lagos reset) and leaves the rest for episodes. Each file is screened once and its result saved, so it is never sent again; clips are cut to 10 s mono;
 a daily Gemini cap stops the job cleanly (it carries on next run); a "PerDay" quota error stops it at once.
 Listening uses gemini-3-flash-preview, which has its own free limit, separate from the voice model (TTS).
 """
