@@ -1,0 +1,15 @@
+Algieba: matched 153/153 words; voice 64.85 s (take 60.11 s)
+L1     0.25-  3.54 The ice just broke. You're in freezing water. And you can't breathe.
+L2     3.97-  6.95 Your next move... decides if you get out.
+L3     7.37- 12.80 So what's it gonna be? Pull straight up. Take off your heavy jacket. Or swim for shore.
+L4    12.80- 14.06 Pick one. Right now.
+L5    17.66- 21.58 Pulling up? Your weight hits the broken edge. It snaps. Again.
+L6    21.98- 25.97 The jacket? It's trapping air. It's helping you float. Keep it on.
+L7    25.97- 30.60 The shore? This cold, your arms quit long before you get there.
+L8    31.18- 36.53 All three burn the one thing you're running out of. First... breathe.
+L9    37.08- 43.67 The gasp eases in about a minute. Then your arms fade fast. Ten minutes, maybe less.
+L10   43.88- 46.90 Turn back the way you came. That ice already held you.
+L11   47.24- 50.82 Arms flat on it. Kick until you're level. Slide out on your belly.
+L12   51.24- 55.15 Don't stand. Roll away from the hole. Then get warm.
+L13   55.40- 59.14 Breathe. Turn. Roll.
+L14   59.45- 63.37 Send this to the friend who always steps on the ice first.
