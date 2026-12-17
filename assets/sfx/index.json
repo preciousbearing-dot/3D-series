@@ -10459,5 +10459,362 @@
    "Voice"
   ],
   "description": "Hey, shout used in my own production."
+ },
+ {
+  "id": 274542,
+  "query": "ice scrape",
+  "file": "assets/sfx/low-ice-shimmer-fx-274542.mp3",
+  "name": "Low Ice shimmer FX.wav",
+  "duration": 5.74492,
+  "user": "B3_Sound",
+  "downloads": 898,
+  "rating": 4.461538461538462,
+  "tags": [
+   "Fx",
+   "Glass",
+   "Ice"
+  ],
+  "description": "Sound I made with knives. Used Abletons Simpler to load in a few knife scrapes then hit the reverse button them and played a note.\r\nMic used - AKG C1000"
+ },
+ {
+  "id": 380247,
+  "query": "ice scrape",
+  "file": "assets/sfx/freezer-ice-scrape-knife-10-380247.mp3",
+  "name": "Freezer Ice Scrape Knife 10.wav",
+  "duration": 1.92726,
+  "user": "Glitchedtones",
+  "downloads": 313,
+  "rating": 4.75,
+  "tags": [
+   "freezer",
+   "household",
+   "ice",
+   "kitchen",
+   "knife",
+   "scrape"
+  ],
+  "description": "Scraping freezer ice with a knife"
+ },
+ {
+  "id": 380272,
+  "query": "ice scrape",
+  "file": "assets/sfx/freezer-ice-stab-knife-05-380272.mp3",
+  "name": "Freezer Ice Stab Knife 05.wav",
+  "duration": 2.10576,
+  "user": "Glitchedtones",
+  "downloads": 300,
+  "rating": 4.75,
+  "tags": [
+   "freezer",
+   "household",
+   "ice",
+   "kitchen",
+   "knife",
+   "scrape",
+   "stab"
+  ],
+  "description": "Stabbing at freezer ice with a knife"
+ },
+ {
+  "id": 380267,
+  "query": "ice scrape",
+  "file": "assets/sfx/freezer-ice-stab-knife-04-380267.mp3",
+  "name": "Freezer Ice Stab Knife 04.wav",
+  "duration": 6.2243,
+  "user": "Glitchedtones",
+  "downloads": 291,
+  "rating": 3.8333333333333335,
+  "tags": [
+   "freezer",
+   "household",
+   "ice",
+   "kitchen",
+   "knife",
+   "scrape",
+   "stab"
+  ],
+  "description": "Stabbing at freezer ice with a knife"
+ },
+ {
+  "id": 751705,
+  "query": "slide snow",
+  "file": "assets/sfx/snow-crunching-ball-on-snow-pt-751705.mp3",
+  "name": "Snow Crunching - Ball on Snow - (Pt 3 - Slow Speed)",
+  "duration": 9.21816,
+  "user": "el_boss",
+  "downloads": 46,
+  "rating": 5,
+  "tags": [
+   "ball",
+   "cracking",
+   "fast",
+   "foley",
+   "ice",
+   "medium",
+   "polystyrene",
+   "slide",
+   "slow",
+   "snow",
+   "snowball"
+  ],
+  "description": "If used in a video game or similar project, this should be randomized with the other parts to ensure variety. \n\nAlso there are different styles of this sound based on the speed of the object rolling / sliding through the snow. \n\nLet me know if this helps in your projects!"
+ },
+ {
+  "id": 751704,
+  "query": "slide snow",
+  "file": "assets/sfx/snow-crunching-ball-on-snow-pt-751704.mp3",
+  "name": "Snow Crunching - Ball on Snow - (Pt 2 - Fast Speed)",
+  "duration": 9.21816,
+  "user": "el_boss",
+  "downloads": 26,
+  "rating": 0,
+  "tags": [
+   "ball",
+   "cracking",
+   "fast",
+   "foley",
+   "ice",
+   "medium",
+   "polystyrene",
+   "slide",
+   "slow",
+   "snow",
+   "snowball"
+  ],
+  "description": "If used in a video game or similar project, this should be randomized with the other parts to ensure variety. \n\nAlso there are different styles of this sound based on the speed of the object rolling / sliding through the snow. \n\nLet me know if this helps in your projects!"
+ },
+ {
+  "id": 379329,
+  "query": "skating ice",
+  "file": "assets/sfx/skating-379329.mp3",
+  "name": "Skating.wav",
+  "duration": 8.00267,
+  "user": "13FPanska_Marval_Lukas",
+  "downloads": 5123,
+  "rating": 4.4,
+  "tags": [
+   "Hockey",
+   "ice",
+   "skate",
+   "skating",
+   "winter"
+  ],
+  "description": "ice skating"
+ },
+ {
+  "id": 593623,
+  "query": "skating ice",
+  "file": "assets/sfx/skates-on-ice-593623.mp3",
+  "name": "Skates on Ice.wav",
+  "duration": 6.6439,
+  "user": "Rehanjo",
+  "downloads": 2364,
+  "rating": 4.823529411764706,
+  "tags": [
+   "OWI",
+   "cheer",
+   "fun",
+   "ice",
+   "ice-rink",
+   "ice-skating",
+   "skating"
+  ],
+  "description": "Skates on Ice: Here is a very specific sound effect. The metallic slash through ice when it is being skated on. There are multiple variations of this in this track due to the amount of contact the blade of the skate has to the ice and also the force being put into the movement. It is a sharp and col"
+ },
+ {
+  "id": 655958,
+  "query": "skating ice",
+  "file": "assets/sfx/ice-skating-655958.mp3",
+  "name": "Ice Skating.wav",
+  "duration": 5,
+  "user": "Santi171",
+  "downloads": 168,
+  "rating": 5,
+  "tags": [
+   "ICE-SKATING",
+   "MALL",
+   "OWI"
+  ],
+  "description": "Ice skates on ice in a mall."
+ },
+ {
+  "id": 371022,
+  "query": "jacket slide",
+  "file": "assets/sfx/sliding-against-console-371022.mp3",
+  "name": "Sliding against console.wav",
+  "duration": 2.78125,
+  "user": "theshuggie",
+  "downloads": 335,
+  "rating": 4.833333333333333,
+  "tags": [
+   "against",
+   "brushing",
+   "cloth",
+   "foley",
+   "pass",
+   "wall"
+  ],
+  "description": "The sound of someone's jacket as they slide against a wall"
+ },
+ {
+  "id": 500030,
+  "query": "jacket slide",
+  "file": "assets/sfx/wallet-zipper-500030.mp3",
+  "name": "Wallet Zipper",
+  "duration": 1.52091,
+  "user": "danlucaz",
+  "downloads": 222,
+  "rating": 3.75,
+  "tags": [
+   "backpack",
+   "bag",
+   "close",
+   "closing",
+   "clothes",
+   "fast",
+   "handbag",
+   "jacket",
+   "noise",
+   "office",
+   "open",
+   "opening"
+  ],
+  "description": "Zipping up the wallet.\n\nYou can use my sounds freely. It would be great if you credit me.\nLeave a comment and tell me for which project you used it.\n\nDaniel Lucas, danlucaz. 2019."
+ },
+ {
+  "id": 849310,
+  "query": "jacket slide",
+  "file": "assets/sfx/sweatshirt-closure-849310.mp3",
+  "name": "sweatshirt closure",
+  "duration": 4.884,
+  "user": "Penny_1527",
+  "downloads": 27,
+  "rating": 0,
+  "tags": [
+   "clothing",
+   "jacket",
+   "zipper"
+  ],
+  "description": "The sound of a sweatshirt zipper opening and closing. You can hear the zipper sliding and the fabric rubbing together."
+ },
+ {
+  "id": 117136,
+  "query": "blizzard wind",
+  "file": "assets/sfx/wind-artic-cold-117136.mp3",
+  "name": "Wind__Artic__Cold.wav",
+  "duration": 59,
+  "user": "cobratronik",
+  "downloads": 21073,
+  "rating": 4.693820224719101,
+  "tags": [
+   "arctic",
+   "blizzard",
+   "cold",
+   "snow",
+   "storm",
+   "white-noise",
+   "wind"
+  ],
+  "description": "A wind sound created with a white noise generator and a low pass filter on my console.  I played with the cutoff frequency and a few eq peaks to vary the sound.  Recorded at 44.1k 16bit in stereo."
+ },
+ {
+  "id": 331527,
+  "query": "blizzard wind",
+  "file": "assets/sfx/wind-howling-thru-window-crack-331527.mp3",
+  "name": "Wind Howling thru window crack.mp3",
+  "duration": 40.53,
+  "user": "DAVESTALKER",
+  "downloads": 2486,
+  "rating": 4.304347826086956,
+  "tags": [
+   "Blizzard",
+   "Howling",
+   "Nature",
+   "Snowstorm",
+   "Storm",
+   "Weather",
+   "Wind",
+   "Windy"
+  ],
+  "description": "Sound of wind whistling thru sliding window that doesn't seal well.  Heavy wind 30mph+ with higher gusts at 15sec in   Rec w/ Smartfone using Hi-Q mp3 Recorder "
+ },
+ {
+  "id": 262243,
+  "query": "blizzard wind",
+  "file": "assets/sfx/windstorm-262243.mp3",
+  "name": "Windstorm.wav",
+  "duration": 34,
+  "user": "Bengalboss25",
+  "downloads": 1754,
+  "rating": 4.666666666666667,
+  "tags": [
+   "Blizzard",
+   "Storm",
+   "Weather",
+   "Wind",
+   "Windy"
+  ],
+  "description": "Wind sounds created from a synthesizer on Logic Pro 9."
+ },
+ {
+  "id": 256862,
+  "query": "howling wind winter",
+  "file": "assets/sfx/howling-wind-256862.mp3",
+  "name": "Howling Wind",
+  "duration": 25.4735,
+  "user": "Kodack",
+  "downloads": 2588,
+  "rating": 4.75,
+  "tags": [
+   "blow",
+   "blowing",
+   "chill",
+   "cold",
+   "gale",
+   "gust",
+   "gusts",
+   "howl",
+   "howling",
+   "rattle",
+   "relaxing",
+   "sound"
+  ],
+  "description": "This is a sound I created to replicate what it sounds like to be inside on a very cold windy night ;)\r\n\r\nRecorded with Sony HDR-PJ260V then edited with Audacity"
+ },
+ {
+  "id": 546871,
+  "query": "howling wind winter",
+  "file": "assets/sfx/atm-int-wind-howl-cold-winter-546871.mp3",
+  "name": "ATM INT Wind Howl Cold Winter 09 (stereo).wav",
+  "duration": 58.2204,
+  "user": "Takkyi",
+  "downloads": 2050,
+  "rating": 4.5,
+  "tags": [
+   "Howl",
+   "Weather",
+   "Wind",
+   "Winter"
+  ],
+  "description": "Wind howling in house ventilation."
+ },
+ {
+  "id": 210220,
+  "query": "howling wind winter",
+  "file": "assets/sfx/rolling-wind-looping-210220.mp3",
+  "name": "Rolling Wind - looping",
+  "duration": 30,
+  "user": "ERR0",
+  "downloads": 1896,
+  "rating": 4.3478260869565215,
+  "tags": [
+   "ambience",
+   "wahwah",
+   "white-noise",
+   "wind",
+   "windy",
+   "winter"
+  ],
+  "description": "A rolling/howling wind noise that loops perfectly."
  }
 ]

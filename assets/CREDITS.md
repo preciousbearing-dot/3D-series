@@ -485,3 +485,21 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/strong-winds-inside-house-01-623604.mp3: "Strong Winds inside house 01" by khenshom, Freesound #623604, CC0
 - assets/sfx/wind-arctic-storm-breeze-003-407011.mp3: "Wind_Arctic_Storm_Breeze-003.wav" by EricsSoundschmiede, Freesound #407011, CC0
 - assets/sfx/trap-hey-390533.mp3: "Trap_Hey" by SVProducties, Freesound #390533, CC0
+- assets/sfx/low-ice-shimmer-fx-274542.mp3: "Low Ice shimmer FX.wav" by B3_Sound, Freesound #274542, CC0
+- assets/sfx/freezer-ice-scrape-knife-10-380247.mp3: "Freezer Ice Scrape Knife 10.wav" by Glitchedtones, Freesound #380247, CC0
+- assets/sfx/freezer-ice-stab-knife-05-380272.mp3: "Freezer Ice Stab Knife 05.wav" by Glitchedtones, Freesound #380272, CC0
+- assets/sfx/freezer-ice-stab-knife-04-380267.mp3: "Freezer Ice Stab Knife 04.wav" by Glitchedtones, Freesound #380267, CC0
+- assets/sfx/snow-crunching-ball-on-snow-pt-751705.mp3: "Snow Crunching - Ball on Snow - (Pt 3 - Slow Speed)" by el_boss, Freesound #751705, CC0
+- assets/sfx/snow-crunching-ball-on-snow-pt-751704.mp3: "Snow Crunching - Ball on Snow - (Pt 2 - Fast Speed)" by el_boss, Freesound #751704, CC0
+- assets/sfx/skating-379329.mp3: "Skating.wav" by 13FPanska_Marval_Lukas, Freesound #379329, CC0
+- assets/sfx/skates-on-ice-593623.mp3: "Skates on Ice.wav" by Rehanjo, Freesound #593623, CC0
+- assets/sfx/ice-skating-655958.mp3: "Ice Skating.wav" by Santi171, Freesound #655958, CC0
+- assets/sfx/sliding-against-console-371022.mp3: "Sliding against console.wav" by theshuggie, Freesound #371022, CC0
+- assets/sfx/wallet-zipper-500030.mp3: "Wallet Zipper" by danlucaz, Freesound #500030, CC0
+- assets/sfx/sweatshirt-closure-849310.mp3: "sweatshirt closure" by Penny_1527, Freesound #849310, CC0
+- assets/sfx/wind-artic-cold-117136.mp3: "Wind__Artic__Cold.wav" by cobratronik, Freesound #117136, CC0
+- assets/sfx/wind-howling-thru-window-crack-331527.mp3: "Wind Howling thru window crack.mp3" by DAVESTALKER, Freesound #331527, CC0
+- assets/sfx/windstorm-262243.mp3: "Windstorm.wav" by Bengalboss25, Freesound #262243, CC0
+- assets/sfx/howling-wind-256862.mp3: "Howling Wind" by Kodack, Freesound #256862, CC0
+- assets/sfx/atm-int-wind-howl-cold-winter-546871.mp3: "ATM INT Wind Howl Cold Winter 09 (stereo).wav" by Takkyi, Freesound #546871, CC0
+- assets/sfx/rolling-wind-looping-210220.mp3: "Rolling Wind - looping" by ERR0, Freesound #210220, CC0
