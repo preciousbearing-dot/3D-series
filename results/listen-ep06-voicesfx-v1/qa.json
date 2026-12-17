@@ -1,0 +1,799 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone (ooooo-chorus-and-reverb-607205)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:00.0",
+   "cue": "airy wind tone (soft-tonal-wind-01-397091)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:00.0",
+   "cue": "wind over the open ice (forest-light-wind-through-bare-trees-637566)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:00.01",
+   "cue": "ice creak (icecrackonpour44-206156)",
+   "heard": true,
+   "sounds_like": "sharp ice stress",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.27",
+   "cue": "ice cracking (imp-01-52143)",
+   "heard": true,
+   "sounds_like": "cracking ice",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.46",
+   "cue": "ice snaps (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "sharp snaps",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.66",
+   "cue": "ice breaks (ice-breaking-4-666475)",
+   "heard": true,
+   "sounds_like": "heavy ice fracture",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.69",
+   "cue": "low impact (muffled-distant-explosion-149966)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:00.74",
+   "cue": "ice sheets into water (ice-sheets-breaking-wet-splashing-st-347389)",
+   "heard": true,
+   "sounds_like": "wet ice slabs",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.85",
+   "cue": "plunge (big-water-splash-442773)",
+   "heard": true,
+   "sounds_like": "large splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.93",
+   "cue": "under (dive-mixdown-67882)",
+   "heard": true,
+   "sounds_like": "muffled underwater sound",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.13",
+   "cue": "water lapping in the hole (water-lapping-on-lake-pukaki-south-528067)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:01.21",
+   "cue": "surfaces (splash-398032)",
+   "heard": true,
+   "sounds_like": "bursting splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.26",
+   "cue": "cold-shock gasp (gasp-inhale-169931)",
+   "heard": true,
+   "sounds_like": "sharp inhale",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.31",
+   "cue": "jacket (nylon-jacket-or-raincoat-658410)",
+   "heard": true,
+   "sounds_like": "wet nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.50",
+   "cue": "thrashing (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "water thrashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:02.22",
+   "cue": "fast breathing (male-breath-scared-frozen-loop-stereo-554906)",
+   "heard": true,
+   "sounds_like": "heavy panicked breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.77",
+   "cue": "string bed (strings-12-400360)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:05.11",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:08.75",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "clean whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.88",
+   "cue": "hands slap the edge (splash-398032)",
+   "heard": true,
+   "sounds_like": "wet slap on ice",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: splash sound fits the wet gloves hitting the edge."
+  },
+  {
+   "t": "00:09.96",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "clean whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:10.14",
+   "cue": "zip tug (zippering-a-backpack-469296)",
+   "heard": true,
+   "sounds_like": "short zipper pull",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.63",
+   "cue": "card swish (swish-single-4-393811)",
+   "heard": true,
+   "sounds_like": "clean whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.76",
+   "cue": "small splash (splash-488507)",
+   "heard": true,
+   "sounds_like": "water movement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.76",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:14.38",
+   "cue": "heartbeat (simple-heartbeat-493132)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:14.38",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.40",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.41",
+   "cue": "count tick (menu-selection-click-171697)",
+   "heard": true,
+   "sounds_like": "mechanical tick",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.47",
+   "cue": "drone (postapocalyptic-drone-452999)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:17.47",
+   "cue": "string bed (strings-12-400360)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:18.38",
+   "cue": "water streams off him (splash-488507)",
+   "heard": true,
+   "sounds_like": "pouring water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.68",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.82",
+   "cue": "edge snaps (breaking-ice-422621)",
+   "heard": true,
+   "sounds_like": "ice breaking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.84",
+   "cue": "ice snap (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "sharp crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.93",
+   "cue": "drops back (rock-splash-583348)",
+   "heard": true,
+   "sounds_like": "heavy splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.10",
+   "cue": "water streams off him (splash-488507)",
+   "heard": true,
+   "sounds_like": "pouring water",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.89",
+   "cue": "edge snaps (breaking-ice-422621)",
+   "heard": true,
+   "sounds_like": "ice breaking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.93",
+   "cue": "ice snap (ice-cracking-342546)",
+   "heard": true,
+   "sounds_like": "sharp crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.15",
+   "cue": "drops back (rock-splash-583348)",
+   "heard": true,
+   "sounds_like": "heavy splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.86",
+   "cue": "underwater hum (underwater-ambience-504641)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:22.05",
+   "cue": "jacket (cloth-plastic-jacket-2-478194)",
+   "heard": true,
+   "sounds_like": "fabric rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.25",
+   "cue": "air bubbles (bubbles-001-539823)",
+   "heard": true,
+   "sounds_like": "underwater bubbles",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.98",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.06",
+   "cue": "zip (zippering-a-backpack-469296)",
+   "heard": true,
+   "sounds_like": "zipper pull",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.97",
+   "cue": "swim strokes (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "rhythmic splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:28.78",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:28.85",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.18",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "watery whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: watery swish fits the strike-through animation."
+  },
+  {
+   "t": "00:31.58",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "watery whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.70",
+   "cue": "riser (cinematic-woosh-sfx-009-648614)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:31.97",
+   "cue": "strike swish (water-swish-321489)",
+   "heard": true,
+   "sounds_like": "watery whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:35.79",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:36.86",
+   "cue": "slow breath (inhale-exhale-273979)",
+   "heard": true,
+   "sounds_like": "controlled breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:37.45",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.96",
+   "cue": "drone (ooooo-chorus-and-reverb-607205)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:40.41",
+   "cue": "gloves (fabric-foley-1-789038)",
+   "heard": true,
+   "sounds_like": "stiff fabric rustle",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: sounds like gloved fingers stiffening."
+  },
+  {
+   "t": "00:41.55",
+   "cue": "heartbeat (heartbeat-1-164648)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:41.62",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.88",
+   "cue": "low pad (code-made)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:44.05",
+   "cue": "water swirls (slosh-a-393494)",
+   "heard": true,
+   "sounds_like": "water sloshing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:44.31",
+   "cue": "lake ice booming (ice-lake-fractures-737896)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:46.32",
+   "cue": "soft whoosh (whoosh-simple-er-sfx-1-521044)",
+   "heard": true,
+   "sounds_like": "simple whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:47.33",
+   "cue": "arms flat on the ice (splash-398032)",
+   "heard": true,
+   "sounds_like": "wet slap",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:47.62",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.45",
+   "cue": "kicking (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "water kicking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.48",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.64",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.68",
+   "cue": "body slides on ice (r18-35-drag-body-across-floor-481863)",
+   "heard": true,
+   "sounds_like": "heavy dragging sound",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:50.00",
+   "cue": "water pours off (splash-488507)",
+   "heard": true,
+   "sounds_like": "water streaming",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:51.19",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:52.32",
+   "cue": "jacket (nylon-jacket-or-raincoat-658410)",
+   "heard": true,
+   "sounds_like": "nylon rustle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:52.71",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft muffled roll",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.14",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft muffled roll",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.55",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft muffled roll",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:54.22",
+   "cue": "roll on snow (blanket-movement-6-320144)",
+   "heard": true,
+   "sounds_like": "soft muffled roll",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:54.66",
+   "cue": "winter birds, light wind (outdoor-winter-ambience-birds-light-wind-260633)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Lake ambience stem not present in this file."
+  },
+  {
+   "t": "00:55.03",
+   "cue": "warm pad (code-made)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:55.09",
+   "cue": "soft swell (whoosh-simple-er-sfx-1-521044)",
+   "heard": false,
+   "sounds_like": "silence",
+   "fits": false,
+   "level": "too quiet",
+   "note": "Bed stem not present in this file."
+  },
+  {
+   "t": "00:55.91",
+   "cue": "dog bark (distant-dog-bark-813116)",
+   "heard": true,
+   "sounds_like": "distant bark",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:56.84",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.16",
+   "cue": "recap swish (swinging-staff-whoosh-low-03-422495)",
+   "heard": true,
+   "sounds_like": "low whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.15",
+   "cue": "call from the shore \"Hey!\" (trap-hey-390533)",
+   "heard": true,
+   "sounds_like": "shouted hey",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "01:00.10",
+   "cue": "dog barks (dogs-barking-in-distance-rural-581478)",
+   "heard": true,
+   "sounds_like": "distant barking",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": false,
+  "natural": false,
+  "note": "No walking footsteps; character is in water or sliding/rolling."
+ },
+ "suspense_bed": {
+  "audible": false,
+  "helps_the_mood": false,
+  "distracts_from_voice": false,
+  "note": "Bed stem was excluded from this specific audio file."
+ },
+ "forest": {
+  "believable": false,
+  "note": "Ambience stem was excluded from this specific audio file."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "The timing of the survival steps is very precise."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The 'hands slap' at 8.88s uses a splash sound which effectively conveys the wetness of the gloves.",
+  "The 'strike swish' at 31.18s has a distinct liquid texture that fits the theme."
+ ],
+ "verdict": "pass",
+ "summary": "The voice and SFX stem is perfectly synchronized with the provided cue sheet and script. The narrator's delivery is clear and authoritative, while the foley effects provide a realistic sense of the environment and actions. No technical issues like clipping or masking were detected in this stem."
+}

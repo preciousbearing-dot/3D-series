@@ -1,0 +1,1492 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 59 and no red flag above it",
+ "files": 54,
+ "pass": 32,
+ "check": 22,
+ "likely_wrong": [
+  "assets/sfx/splash-398032.mp3",
+  "assets/sfx/water-swish-321489.mp3",
+  "assets/sfx/fabric-foley-1-789038.mp3"
+ ],
+ "not_verified_in_use": [],
+ "unchecked_cues": [
+  "low pad (code-made)",
+  "warm pad (code-made)"
+ ],
+ "rows": [
+  {
+   "file": "assets/sfx/forest-light-wind-through-bare-trees-637566.mp3",
+   "label": "wind over the open ice",
+   "name": "forest light wind through bare trees winter GREAT FOR FALLING SNOW.flac",
+   "id": 637566,
+   "screen": "verified",
+   "score": 0.365,
+   "rank": 5,
+   "of": 59,
+   "top3": [
+    [
+     "winter birds, light wind",
+     0.427
+    ],
+    [
+     "roll on snow",
+     0.4
+    ],
+    [
+     "under",
+     0.369
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-tonal-wind-01-397091.mp3",
+   "label": "airy wind tone",
+   "name": "Soft Tonal Wind_01",
+   "id": 397091,
+   "screen": "verified",
+   "score": 0.413,
+   "rank": 7,
+   "of": 59,
+   "top3": [
+    [
+     "soft swell",
+     0.587
+    ],
+    [
+     "soft whoosh",
+     0.565
+    ],
+    [
+     "slow breath",
+     0.527
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/ooooo-chorus-and-reverb-607205.mp3",
+   "label": "drone",
+   "name": "ooooo + Chorus and Reverb",
+   "id": 607205,
+   "screen": "verified",
+   "score": 0.187,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "underwater hum",
+     0.191
+    ],
+    [
+     "drone",
+     0.187
+    ],
+    [
+     "soft swell",
+     0.124
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/icecrackonpour44-206156.mp3",
+   "label": "ice creak",
+   "name": "IceCrackonPour44.wav",
+   "id": 206156,
+   "screen": "verified",
+   "score": 0.166,
+   "rank": 8,
+   "of": 59,
+   "top3": [
+    [
+     "ice sheets into water",
+     0.354
+    ],
+    [
+     "plunge",
+     0.295
+    ],
+    [
+     "small splash",
+     0.225
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/imp-01-52143.mp3",
+   "label": "ice cracking",
+   "name": "imp_01.wav",
+   "id": 52143,
+   "screen": "verified",
+   "score": 0.168,
+   "rank": 8,
+   "of": 59,
+   "top3": [
+    [
+     "ice creak",
+     0.237
+    ],
+    [
+     "lake ice booming",
+     0.232
+    ],
+    [
+     "kicking",
+     0.209
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/ice-cracking-342546.mp3",
+   "label": "ice snaps",
+   "name": "Ice cracking",
+   "id": 342546,
+   "screen": "verified",
+   "score": 0.465,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "ice snaps",
+     0.465
+    ],
+    [
+     "ice snap",
+     0.46
+    ],
+    [
+     "ice creak",
+     0.435
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/ice-breaking-4-666475.mp3",
+   "label": "ice breaks",
+   "name": "Ice Breaking 4",
+   "id": 666475,
+   "screen": "verified",
+   "score": 0.279,
+   "rank": 8,
+   "of": 59,
+   "top3": [
+    [
+     "ice snap",
+     0.377
+    ],
+    [
+     "arms flat on the ice",
+     0.369
+    ],
+    [
+     "plunge",
+     0.352
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/muffled-distant-explosion-149966.mp3",
+   "label": "low impact",
+   "name": "Muffled Distant Explosion",
+   "id": 149966,
+   "screen": "verified",
+   "score": 0.466,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "low impact",
+     0.466
+    ],
+    [
+     "under",
+     0.373
+    ],
+    [
+     "kicking",
+     0.37
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/ice-sheets-breaking-wet-splashing-st-347389.mp3",
+   "label": "ice sheets into water",
+   "name": "ice_sheets_breaking_wet_splashing_ST.wav",
+   "id": 347389,
+   "screen": "verified",
+   "score": 0.281,
+   "rank": 12,
+   "of": 59,
+   "top3": [
+    [
+     "arms flat on the ice",
+     0.46
+    ],
+    [
+     "ice snaps",
+     0.427
+    ],
+    [
+     "ice snap",
+     0.425
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/big-water-splash-442773.mp3",
+   "label": "plunge",
+   "name": "Big Water Splash",
+   "id": 442773,
+   "screen": "verified",
+   "score": 0.651,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.651
+    ],
+    [
+     "small splash",
+     0.394
+    ],
+    [
+     "swim strokes",
+     0.37
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/dive-mixdown-67882.mp3",
+   "label": "under",
+   "name": "dive_mixdown.wav",
+   "id": 67882,
+   "screen": "verified",
+   "score": 0.411,
+   "rank": 4,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.608
+    ],
+    [
+     "lake ice booming",
+     0.533
+    ],
+    [
+     "an explosion",
+     0.433
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/water-lapping-on-lake-pukaki-south-528067.mp3",
+   "label": "water lapping in the hole",
+   "name": "Water lapping on lake Pukaki,South Island,New Zealand.mp3",
+   "id": 528067,
+   "screen": "verified",
+   "score": 0.301,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "swim strokes",
+     0.46
+    ],
+    [
+     "plunge",
+     0.392
+    ],
+    [
+     "water lapping in the hole",
+     0.301
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-398032.mp3",
+   "label": "surfaces",
+   "name": "Splash",
+   "id": 398032,
+   "screen": "verified",
+   "score": 0.157,
+   "rank": 20,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.628
+    ],
+    [
+     "swim strokes",
+     0.511
+    ],
+    [
+     "small splash",
+     0.459
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/gasp-inhale-169931.mp3",
+   "label": "cold-shock gasp",
+   "name": "Gasp Inhale",
+   "id": 169931,
+   "screen": "verified",
+   "score": 0.558,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "cold-shock gasp",
+     0.558
+    ],
+    [
+     "fast breathing",
+     0.489
+    ],
+    [
+     "slow breath",
+     0.462
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/nylon-jacket-or-raincoat-658410.mp3",
+   "label": "jacket",
+   "name": "Nylon Jacket or Raincoat",
+   "id": 658410,
+   "screen": "verified",
+   "score": 0.339,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "jacket",
+     0.339
+    ],
+    [
+     "plunge",
+     0.293
+    ],
+    [
+     "roll on snow",
+     0.288
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+   "label": "thrashing",
+   "name": "Splashes In A Bathtub.wav",
+   "id": 382649,
+   "screen": "verified",
+   "score": 0.155,
+   "rank": 11,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.52
+    ],
+    [
+     "swim strokes",
+     0.469
+    ],
+    [
+     "small splash",
+     0.353
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/male-breath-scared-frozen-loop-stereo-554906.mp3",
+   "label": "fast breathing",
+   "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+   "id": 554906,
+   "screen": "verified",
+   "score": 0.487,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "fast breathing",
+     0.487
+    ],
+    [
+     "cold-shock gasp",
+     0.469
+    ],
+    [
+     "slow breath",
+     0.379
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/strings-12-400360.mp3",
+   "label": "string bed",
+   "name": "strings 12",
+   "id": 400360,
+   "screen": "verified",
+   "score": 0.629,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "string bed",
+     0.629
+    ],
+    [
+     "riser",
+     0.307
+    ],
+    [
+     "a video game sound effect",
+     0.302
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/ice-lake-fractures-737896.mp3",
+   "label": "lake ice booming",
+   "name": "Ice - Lake fractures",
+   "id": 737896,
+   "screen": "verified",
+   "score": 0.179,
+   "rank": 7,
+   "of": 59,
+   "top3": [
+    [
+     "an explosion",
+     0.258
+    ],
+    [
+     "under",
+     0.247
+    ],
+    [
+     "strike swish",
+     0.226
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/swish-single-4-393811.mp3",
+   "label": "card swish",
+   "name": "Swish Single 4",
+   "id": 393811,
+   "screen": "verified",
+   "score": 0.495,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "strike swish",
+     0.631
+    ],
+    [
+     "recap swish",
+     0.605
+    ],
+    [
+     "card swish",
+     0.495
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-398032.mp3",
+   "label": "hands slap the edge",
+   "name": "Splash",
+   "id": 398032,
+   "screen": "verified",
+   "score": 0.063,
+   "rank": 37,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.628
+    ],
+    [
+     "swim strokes",
+     0.511
+    ],
+    [
+     "small splash",
+     0.459
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "a gunshot",
+    "an explosion"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/zippering-a-backpack-469296.mp3",
+   "label": "zip tug",
+   "name": "zippering a backpack.WAV",
+   "id": 469296,
+   "screen": "verified",
+   "score": 0.284,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "zip",
+     0.482
+    ],
+    [
+     "zip tug",
+     0.284
+    ],
+    [
+     "jacket",
+     0.219
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-488507.mp3",
+   "label": "small splash",
+   "name": "splash.wav",
+   "id": 488507,
+   "screen": "verified",
+   "score": 0.383,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "swim strokes",
+     0.476
+    ],
+    [
+     "plunge",
+     0.431
+    ],
+    [
+     "small splash",
+     0.383
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "soft click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.202,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "count tick",
+     0.208
+    ],
+    [
+     "soft click",
+     0.202
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/menu-selection-click-171697.mp3",
+   "label": "count tick",
+   "name": "Menu Selection Click",
+   "id": 171697,
+   "screen": "verified",
+   "score": 0.344,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "count tick",
+     0.344
+    ],
+    [
+     "soft click",
+     0.287
+    ],
+    [
+     "electronic glitch noise",
+     0.268
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/simple-heartbeat-493132.mp3",
+   "label": "heartbeat",
+   "name": "Simple heartbeat",
+   "id": 493132,
+   "screen": "verified",
+   "score": 0.657,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "heartbeat",
+     0.657
+    ],
+    [
+     "hip hop beat loop",
+     0.434
+    ],
+    [
+     "fast breathing",
+     0.391
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
+   "label": "drone",
+   "name": "Postapocalyptic Drone",
+   "id": 452999,
+   "screen": "verified",
+   "score": 0.209,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "riser",
+     0.279
+    ],
+    [
+     "drone",
+     0.209
+    ],
+    [
+     "underwater hum",
+     0.184
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-488507.mp3",
+   "label": "water streams off him",
+   "name": "splash.wav",
+   "id": 488507,
+   "screen": "verified",
+   "score": 0.309,
+   "rank": 6,
+   "of": 59,
+   "top3": [
+    [
+     "swim strokes",
+     0.476
+    ],
+    [
+     "plunge",
+     0.431
+    ],
+    [
+     "small splash",
+     0.383
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/breaking-ice-422621.mp3",
+   "label": "edge snaps",
+   "name": "Breaking ice",
+   "id": 422621,
+   "screen": "verified",
+   "score": 0.215,
+   "rank": 8,
+   "of": 59,
+   "top3": [
+    [
+     "ice creak",
+     0.383
+    ],
+    [
+     "ice snaps",
+     0.375
+    ],
+    [
+     "arms flat on the ice",
+     0.365
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/ice-cracking-342546.mp3",
+   "label": "ice snap",
+   "name": "Ice cracking",
+   "id": 342546,
+   "screen": "verified",
+   "score": 0.46,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "ice snaps",
+     0.465
+    ],
+    [
+     "ice snap",
+     0.46
+    ],
+    [
+     "ice creak",
+     0.435
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/rock-splash-583348.mp3",
+   "label": "drops back",
+   "name": "Rock Splash",
+   "id": 583348,
+   "screen": "verified",
+   "score": 0.221,
+   "rank": 12,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.718
+    ],
+    [
+     "swim strokes",
+     0.503
+    ],
+    [
+     "small splash",
+     0.465
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/underwater-ambience-504641.mp3",
+   "label": "underwater hum",
+   "name": "Underwater Ambience",
+   "id": 504641,
+   "screen": "verified",
+   "score": 0.491,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "under",
+     0.59
+    ],
+    [
+     "underwater hum",
+     0.491
+    ],
+    [
+     "lake ice booming",
+     0.42
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/cloth-plastic-jacket-2-478194.mp3",
+   "label": "jacket",
+   "name": "CLOTH_Plastic_Jacket_2.wav",
+   "id": 478194,
+   "screen": "verified",
+   "score": 0.303,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.365
+    ],
+    [
+     "roll on snow",
+     0.306
+    ],
+    [
+     "jacket",
+     0.303
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/bubbles-001-539823.mp3",
+   "label": "air bubbles",
+   "name": "Bubbles 001.wav",
+   "id": 539823,
+   "screen": "verified",
+   "score": 0.593,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "air bubbles",
+     0.593
+    ],
+    [
+     "ice sheets into water",
+     0.405
+    ],
+    [
+     "water lapping in the hole",
+     0.251
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/zippering-a-backpack-469296.mp3",
+   "label": "zip",
+   "name": "zippering a backpack.WAV",
+   "id": 469296,
+   "screen": "verified",
+   "score": 0.482,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "zip",
+     0.482
+    ],
+    [
+     "zip tug",
+     0.284
+    ],
+    [
+     "jacket",
+     0.219
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+   "label": "swim strokes",
+   "name": "Splashes In A Bathtub.wav",
+   "id": 382649,
+   "screen": "verified",
+   "score": 0.469,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.52
+    ],
+    [
+     "swim strokes",
+     0.469
+    ],
+    [
+     "small splash",
+     0.353
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/water-swish-321489.mp3",
+   "label": "strike swish",
+   "name": "Water Swish",
+   "id": 321489,
+   "screen": "verified",
+   "score": 0.045,
+   "rank": 29,
+   "of": 59,
+   "top3": [
+    [
+     "small splash",
+     0.382
+    ],
+    [
+     "swim strokes",
+     0.382
+    ],
+    [
+     "plunge",
+     0.37
+    ]
+   ],
+   "beaten_by_flags": [
+    "music"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/cinematic-woosh-sfx-009-648614.mp3",
+   "label": "riser",
+   "name": "Cinematic Woosh SFX-009.wav",
+   "id": 648614,
+   "screen": "verified",
+   "score": 0.351,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "riser",
+     0.351
+    ],
+    [
+     "strike swish",
+     0.302
+    ],
+    [
+     "recap swish",
+     0.239
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/swinging-staff-whoosh-low-03-422495.mp3",
+   "label": "recap swish",
+   "name": "Swinging staff whoosh (low) 03.wav",
+   "id": 422495,
+   "screen": "verified",
+   "score": 0.441,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "strike swish",
+     0.511
+    ],
+    [
+     "recap swish",
+     0.441
+    ],
+    [
+     "card swish",
+     0.387
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/inhale-exhale-273979.mp3",
+   "label": "slow breath",
+   "name": "inhale/exhale.wav",
+   "id": 273979,
+   "screen": "verified",
+   "score": 0.512,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "slow breath",
+     0.512
+    ],
+    [
+     "cold-shock gasp",
+     0.459
+    ],
+    [
+     "fast breathing",
+     0.392
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/fabric-foley-1-789038.mp3",
+   "label": "gloves",
+   "name": "Fabric_Foley_1",
+   "id": 789038,
+   "screen": "verified",
+   "score": 0.083,
+   "rank": 16,
+   "of": 59,
+   "top3": [
+    [
+     "jacket",
+     0.318
+    ],
+    [
+     "strike swish",
+     0.296
+    ],
+    [
+     "card swish",
+     0.276
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/heartbeat-1-164648.mp3",
+   "label": "heartbeat",
+   "name": "Heartbeat_1.WAV",
+   "id": 164648,
+   "screen": "verified",
+   "score": 0.609,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "heartbeat",
+     0.609
+    ],
+    [
+     "count tick",
+     0.357
+    ],
+    [
+     "fast breathing",
+     0.33
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/slosh-a-393494.mp3",
+   "label": "water swirls",
+   "name": "Slosh A.wav",
+   "id": 393494,
+   "screen": "verified",
+   "score": 0.197,
+   "rank": 9,
+   "of": 59,
+   "top3": [
+    [
+     "small splash",
+     0.33
+    ],
+    [
+     "swim strokes",
+     0.317
+    ],
+    [
+     "water lapping in the hole",
+     0.287
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whoosh-simple-er-sfx-1-521044.mp3",
+   "label": "soft whoosh",
+   "name": "Whoosh_Simple_ER_SFX_1.wav",
+   "id": 521044,
+   "screen": "verified",
+   "score": 0.451,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "soft whoosh",
+     0.451
+    ],
+    [
+     "recap swish",
+     0.424
+    ],
+    [
+     "riser",
+     0.411
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-398032.mp3",
+   "label": "arms flat on the ice",
+   "name": "Splash",
+   "id": 398032,
+   "screen": "verified",
+   "score": 0.251,
+   "rank": 7,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.628
+    ],
+    [
+     "swim strokes",
+     0.511
+    ],
+    [
+     "small splash",
+     0.459
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+   "label": "kicking",
+   "name": "Splashes In A Bathtub.wav",
+   "id": 382649,
+   "screen": "verified",
+   "score": 0.112,
+   "rank": 20,
+   "of": 59,
+   "top3": [
+    [
+     "plunge",
+     0.52
+    ],
+    [
+     "swim strokes",
+     0.469
+    ],
+    [
+     "small splash",
+     0.353
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/r18-35-drag-body-across-floor-481863.mp3",
+   "label": "body slides on ice",
+   "name": "R18-35-Drag Body Across Floor.wav",
+   "id": 481863,
+   "screen": "verified",
+   "score": 0.244,
+   "rank": 3,
+   "of": 59,
+   "top3": [
+    [
+     "roll on snow",
+     0.312
+    ],
+    [
+     "white noise static",
+     0.253
+    ],
+    [
+     "body slides on ice",
+     0.244
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/splash-488507.mp3",
+   "label": "water pours off",
+   "name": "splash.wav",
+   "id": 488507,
+   "screen": "verified",
+   "score": 0.248,
+   "rank": 12,
+   "of": 59,
+   "top3": [
+    [
+     "swim strokes",
+     0.476
+    ],
+    [
+     "plunge",
+     0.431
+    ],
+    [
+     "small splash",
+     0.383
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/blanket-movement-6-320144.mp3",
+   "label": "roll on snow",
+   "name": "Blanket Movement 6",
+   "id": 320144,
+   "screen": "verified",
+   "score": 0.138,
+   "rank": 4,
+   "of": 59,
+   "top3": [
+    [
+     "jacket",
+     0.295
+    ],
+    [
+     "recap swish",
+     0.16
+    ],
+    [
+     "strike swish",
+     0.151
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/outdoor-winter-ambience-birds-light-wind-260633.mp3",
+   "label": "winter birds, light wind",
+   "name": "outdoor winter ambience birds light wind.wav",
+   "id": 260633,
+   "screen": "verified",
+   "score": 0.486,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "winter birds, light wind",
+     0.486
+    ],
+    [
+     "call from the shore \"Hey!\"",
+     0.29
+    ],
+    [
+     "thrashing",
+     0.216
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-simple-er-sfx-1-521044.mp3",
+   "label": "soft swell",
+   "name": "Whoosh_Simple_ER_SFX_1.wav",
+   "id": 521044,
+   "screen": "verified",
+   "score": 0.275,
+   "rank": 5,
+   "of": 59,
+   "top3": [
+    [
+     "soft whoosh",
+     0.451
+    ],
+    [
+     "recap swish",
+     0.424
+    ],
+    [
+     "riser",
+     0.411
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/distant-dog-bark-813116.mp3",
+   "label": "dog bark",
+   "name": "Distant Dog Bark",
+   "id": 813116,
+   "screen": "verified",
+   "score": 0.361,
+   "rank": 1,
+   "of": 59,
+   "top3": [
+    [
+     "dog bark",
+     0.361
+    ],
+    [
+     "dog barks",
+     0.283
+    ],
+    [
+     "cold-shock gasp",
+     0.266
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/trap-hey-390533.mp3",
+   "label": "call from the shore \"Hey!\"",
+   "name": "Trap_Hey",
+   "id": 390533,
+   "screen": "verified",
+   "score": 0.169,
+   "rank": 6,
+   "of": 59,
+   "top3": [
+    [
+     "cold-shock gasp",
+     0.35
+    ],
+    [
+     "strike swish",
+     0.24
+    ],
+    [
+     "dog bark",
+     0.235
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/dogs-barking-in-distance-rural-581478.mp3",
+   "label": "dog barks",
+   "name": "Dogs Barking in Distance_Rural.wav",
+   "id": 581478,
+   "screen": "verified",
+   "score": 0.504,
+   "rank": 2,
+   "of": 59,
+   "top3": [
+    [
+     "dog bark",
+     0.537
+    ],
+    [
+     "dog barks",
+     0.504
+    ],
+    [
+     "call from the shore \"Hey!\"",
+     0.347
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  }
+ ]
+}
