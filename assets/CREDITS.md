@@ -439,3 +439,21 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/men-shouting-hey-57204.mp3: "Men Shouting Hey.wav" by Jace, Freesound #57204, CC0
 - assets/sfx/hey-men-shouting-together-jewish-wedding-527740.mp3: "Hey - Men Shouting together - Jewish Wedding" by khenshom, Freesound #527740, CC0
 - assets/sfx/hey-very-low-4-345083.mp3: "HEY VERY LOW 4.WAV" by metrostock99, Freesound #345083, CC0
+- assets/sfx/cracking-316603.mp3: "Cracking" by IJerry2595I, Freesound #316603, CC0
+- assets/sfx/rock-hitting-icy-lake-591152.mp3: "rock hitting icy lake" by ultraaxvii, Freesound #591152, CC0
+- assets/sfx/footsteps-05-672205.mp3: "Footsteps_05.wav" by RomanKolachnik, Freesound #672205, CC0
+- assets/sfx/footsteps-06-672204.mp3: "Footsteps_06.wav" by RomanKolachnik, Freesound #672204, CC0
+- assets/sfx/footsteps-03-672200.mp3: "Footsteps_03.wav" by RomanKolachnik, Freesound #672200, CC0
+- assets/sfx/crunch-234783.mp3: "Crunch" by wubitog, Freesound #234783, CC0
+- assets/sfx/graham-cracker-steps-414310.mp3: "Graham Cracker Steps" by newagesoup, Freesound #414310, CC0
+- assets/sfx/footstep-in-the-snow-04-raw-384424.mp3: "Footstep in the snow_04 [RAW]" by cabled_mess, Freesound #384424, CC0
+- assets/sfx/zipper-unzip-3-slow-51176.mp3: "Zipper Unzip 3 (Slow) .wav" by RutgerMuller, Freesound #51176, CC0
+- assets/sfx/zipper-zip-324659.mp3: "Zipper Zip" by uEffects, Freesound #324659, CC0
+- assets/sfx/zipper-regular-pull-02-536233.mp3: "Zipper Regular Pull 02" by Rudmer_Rotteveel, Freesound #536233, CC0
+- assets/sfx/sfx-underwater-173439.mp3: "SFX_UnderWater" by Perel, Freesound #173439, CC0
+- assets/sfx/wind-phonelines-135779.mp3: "wind-phonelines.wav" by echobones, Freesound #135779, CC0
+- assets/sfx/inhale-exhale-273979.mp3: "inhale/exhale.wav" by superEGsonic, Freesound #273979, CC0
+- assets/sfx/woman-exasperated-sigh-breathe-out-663651.mp3: "Woman Exasperated Sigh, Breathe Out" by monsterthing, Freesound #663651, CC0
+- assets/sfx/dogs-barking-in-distance-rural-581478.mp3: "Dogs Barking in Distance_Rural.wav" by rvandemark, Freesound #581478, CC0
+- assets/sfx/distant-dog-bark-813116.mp3: "Distant Dog Bark" by qubodup, Freesound #813116, CC0
+- assets/sfx/thuir-distant-dog-bark-2025-03-792440.mp3: "Thuir Distant dog bark - 2025 03 14 00h01 - XY H2N" by Sadiquecat, Freesound #792440, CC0
