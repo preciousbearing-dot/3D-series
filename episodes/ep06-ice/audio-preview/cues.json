@@ -1,0 +1,512 @@
+[
+ {
+  "t": 0.0,
+  "stem": "lake",
+  "sound": "wind over the open ice (forest-light-wind-through-bare-trees-637566)",
+  "cause": "snow drifting across the lake; gusts on the wide crane shots"
+ },
+ {
+  "t": 0.0,
+  "stem": "lake",
+  "sound": "airy wind tone (soft-tonal-wind-01-397091)",
+  "cause": "open, empty lake"
+ },
+ {
+  "t": 0.0,
+  "stem": "bed",
+  "sound": "drone (ooooo-chorus-and-reverb-607205)",
+  "cause": "suspense under the hook and the choice"
+ },
+ {
+  "t": 0.01,
+  "stem": "sfx",
+  "sound": "ice creak (icecrackonpour44-206156)",
+  "cause": "cracks already under him on the cover frame"
+ },
+ {
+  "t": 0.27,
+  "stem": "sfx",
+  "sound": "ice cracking (imp-01-52143)",
+  "cause": "cyan cracks race out from his boots"
+ },
+ {
+  "t": 0.46,
+  "stem": "sfx",
+  "sound": "ice snaps (ice-cracking-342546)",
+  "cause": "cracks spreading"
+ },
+ {
+  "t": 0.66,
+  "stem": "sfx",
+  "sound": "ice breaks (ice-breaking-4-666475)",
+  "cause": "the sheet gives way under him"
+ },
+ {
+  "t": 0.69,
+  "stem": "bed",
+  "sound": "low impact (muffled-distant-explosion-149966)",
+  "cause": "the ice breaks"
+ },
+ {
+  "t": 0.74,
+  "stem": "sfx",
+  "sound": "ice sheets into water (ice-sheets-breaking-wet-splashing-st-347389)",
+  "cause": "slabs tip into the hole"
+ },
+ {
+  "t": 0.85,
+  "stem": "sfx",
+  "sound": "plunge (big-water-splash-442773)",
+  "cause": "he drops through, splash"
+ },
+ {
+  "t": 0.93,
+  "stem": "sfx",
+  "sound": "under (dive-mixdown-67882)",
+  "cause": "he goes under for a moment"
+ },
+ {
+  "t": 1.13,
+  "stem": "lake",
+  "sound": "water lapping in the hole (water-lapping-on-lake-pukaki-south-528067)",
+  "cause": "water moving around him at the broken edge"
+ },
+ {
+  "t": 1.21,
+  "stem": "sfx",
+  "sound": "surfaces (splash-398032)",
+  "cause": "he bursts back up"
+ },
+ {
+  "t": 1.26,
+  "stem": "sfx",
+  "sound": "cold-shock gasp (gasp-inhale-169931)",
+  "cause": "mouth open, gasping, vapour bursts"
+ },
+ {
+  "t": 1.31,
+  "stem": "sfx",
+  "sound": "jacket (nylon-jacket-or-raincoat-658410)",
+  "cause": "his wet parka against the ice"
+ },
+ {
+  "t": 1.5,
+  "stem": "sfx",
+  "sound": "thrashing (splashes-in-a-bathtub-382649)",
+  "cause": "arms thrash at the edge"
+ },
+ {
+  "t": 2.22,
+  "stem": "sfx",
+  "sound": "fast breathing (male-breath-scared-frozen-loop-stereo-554906)",
+  "cause": "his chest heaving, breath clouds"
+ },
+ {
+  "t": 3.77,
+  "stem": "bed",
+  "sound": "string bed (strings-12-400360)",
+  "cause": "tension under the choice and the bad choices"
+ },
+ {
+  "t": 5.11,
+  "stem": "lake",
+  "sound": "lake ice booming (ice-lake-fractures-737896)",
+  "cause": "wide crane: the huge frozen lake"
+ },
+ {
+  "t": 8.75,
+  "stem": "sfx",
+  "sound": "card swish (swish-single-4-393811)",
+  "cause": "choice card for \"Pull\" pops in"
+ },
+ {
+  "t": 8.88,
+  "stem": "sfx",
+  "sound": "hands slap the edge (splash-398032)",
+  "cause": "option A: gloves slap onto the ice edge"
+ },
+ {
+  "t": 9.96,
+  "stem": "sfx",
+  "sound": "card swish (swish-single-4-393811)",
+  "cause": "choice card for \"Take\" pops in"
+ },
+ {
+  "t": 10.14,
+  "stem": "sfx",
+  "sound": "zip tug (zippering-a-backpack-469296)",
+  "cause": "option B: he tugs his jacket zip"
+ },
+ {
+  "t": 11.63,
+  "stem": "sfx",
+  "sound": "card swish (swish-single-4-393811)",
+  "cause": "choice card for \"swim\" pops in"
+ },
+ {
+  "t": 11.76,
+  "stem": "sfx",
+  "sound": "small splash (splash-488507)",
+  "cause": "option C: he turns to the far shore"
+ },
+ {
+  "t": 12.76,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "PICK ONE label"
+ },
+ {
+  "t": 14.38,
+  "stem": "sfx",
+  "sound": "count tick (menu-selection-click-171697)",
+  "cause": "countdown shows 3"
+ },
+ {
+  "t": 14.38,
+  "stem": "bed",
+  "sound": "heartbeat (simple-heartbeat-493132)",
+  "cause": "everything freezes on the choice"
+ },
+ {
+  "t": 15.4,
+  "stem": "sfx",
+  "sound": "count tick (menu-selection-click-171697)",
+  "cause": "countdown shows 2"
+ },
+ {
+  "t": 16.41,
+  "stem": "sfx",
+  "sound": "count tick (menu-selection-click-171697)",
+  "cause": "countdown shows 1"
+ },
+ {
+  "t": 17.47,
+  "stem": "bed",
+  "sound": "string bed (strings-12-400360)",
+  "cause": "tension under the choice and the bad choices"
+ },
+ {
+  "t": 17.47,
+  "stem": "bed",
+  "sound": "drone (postapocalyptic-drone-452999)",
+  "cause": "the three wrong choices play out"
+ },
+ {
+  "t": 18.38,
+  "stem": "sfx",
+  "sound": "water streams off him (splash-488507)",
+  "cause": "he heaves up out of the water"
+ },
+ {
+  "t": 18.68,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "WEIGHT ON THE BROKEN EDGE label"
+ },
+ {
+  "t": 18.82,
+  "stem": "sfx",
+  "sound": "edge snaps (breaking-ice-422621)",
+  "cause": "the ice edge breaks under his chest"
+ },
+ {
+  "t": 18.84,
+  "stem": "sfx",
+  "sound": "ice snap (ice-cracking-342546)",
+  "cause": "shards break off"
+ },
+ {
+  "t": 18.93,
+  "stem": "sfx",
+  "sound": "drops back (rock-splash-583348)",
+  "cause": "he falls back into the water"
+ },
+ {
+  "t": 20.1,
+  "stem": "sfx",
+  "sound": "water streams off him (splash-488507)",
+  "cause": "he heaves up out of the water"
+ },
+ {
+  "t": 20.89,
+  "stem": "sfx",
+  "sound": "edge snaps (breaking-ice-422621)",
+  "cause": "the ice edge breaks under his chest"
+ },
+ {
+  "t": 20.93,
+  "stem": "sfx",
+  "sound": "ice snap (ice-cracking-342546)",
+  "cause": "shards break off"
+ },
+ {
+  "t": 21.15,
+  "stem": "sfx",
+  "sound": "drops back (rock-splash-583348)",
+  "cause": "he falls back into the water"
+ },
+ {
+  "t": 21.86,
+  "stem": "lake",
+  "sound": "underwater hum (underwater-ambience-504641)",
+  "cause": "camera below the waterline"
+ },
+ {
+  "t": 22.05,
+  "stem": "sfx",
+  "sound": "jacket (cloth-plastic-jacket-2-478194)",
+  "cause": "jacket pulled half open"
+ },
+ {
+  "t": 22.25,
+  "stem": "sfx",
+  "sound": "air bubbles (bubbles-001-539823)",
+  "cause": "silver bubbles stream out of the jacket"
+ },
+ {
+  "t": 24.98,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "KEEP IT ON label"
+ },
+ {
+  "t": 25.06,
+  "stem": "sfx",
+  "sound": "zip (zippering-a-backpack-469296)",
+  "cause": "he zips the jacket back up"
+ },
+ {
+  "t": 25.97,
+  "stem": "sfx",
+  "sound": "swim strokes (splashes-in-a-bathtub-382649)",
+  "cause": "his strokes, shorter and shorter"
+ },
+ {
+  "t": 28.78,
+  "stem": "lake",
+  "sound": "lake ice booming (ice-lake-fractures-737896)",
+  "cause": "crane shows how far the shore is"
+ },
+ {
+  "t": 28.85,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "ARMS QUIT label"
+ },
+ {
+  "t": 31.18,
+  "stem": "sfx",
+  "sound": "strike swish (water-swish-321489)",
+  "cause": "red line crosses card A"
+ },
+ {
+  "t": 31.58,
+  "stem": "sfx",
+  "sound": "strike swish (water-swish-321489)",
+  "cause": "red line crosses card B"
+ },
+ {
+  "t": 31.7,
+  "stem": "bed",
+  "sound": "riser (cinematic-woosh-sfx-009-648614)",
+  "cause": "push in on his face before the reveal"
+ },
+ {
+  "t": 31.97,
+  "stem": "sfx",
+  "sound": "strike swish (water-swish-321489)",
+  "cause": "red line crosses card C"
+ },
+ {
+  "t": 35.79,
+  "stem": "sfx",
+  "sound": "recap swish (swinging-staff-whoosh-low-03-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 36.86,
+  "stem": "sfx",
+  "sound": "slow breath (inhale-exhale-273979)",
+  "cause": "he takes a long, slow breath; vapour puffs slow down"
+ },
+ {
+  "t": 37.45,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "GASP EASES label"
+ },
+ {
+  "t": 38.96,
+  "stem": "bed",
+  "sound": "drone (ooooo-chorus-and-reverb-607205)",
+  "cause": "calmer: he has a plan, still in the water"
+ },
+ {
+  "t": 40.41,
+  "stem": "sfx",
+  "sound": "gloves (fabric-foley-1-789038)",
+  "cause": "his gloved fingers curl and stiffen"
+ },
+ {
+  "t": 41.55,
+  "stem": "bed",
+  "sound": "heartbeat (heartbeat-1-164648)",
+  "cause": "~10 MIN mark on the strength bar"
+ },
+ {
+  "t": 41.62,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "~10 MIN label"
+ },
+ {
+  "t": 43.88,
+  "stem": "bed",
+  "sound": "low pad (code-made)",
+  "cause": "the answer: the ice that already held him"
+ },
+ {
+  "t": 44.05,
+  "stem": "sfx",
+  "sound": "water swirls (slosh-a-393494)",
+  "cause": "he turns in the water to face his footprints"
+ },
+ {
+  "t": 44.31,
+  "stem": "lake",
+  "sound": "lake ice booming (ice-lake-fractures-737896)",
+  "cause": "orbit across the lake to his footprints"
+ },
+ {
+  "t": 46.32,
+  "stem": "sfx",
+  "sound": "soft whoosh (whoosh-simple-er-sfx-1-521044)",
+  "cause": "dashed arrow draws along the footprints"
+ },
+ {
+  "t": 47.33,
+  "stem": "sfx",
+  "sound": "arms flat on the ice (splash-398032)",
+  "cause": "he lays both forearms flat on the edge"
+ },
+ {
+  "t": 47.62,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "ARMS FLAT step label"
+ },
+ {
+  "t": 48.45,
+  "stem": "sfx",
+  "sound": "kicking (splashes-in-a-bathtub-382649)",
+  "cause": "his legs kick up behind him"
+ },
+ {
+  "t": 48.48,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "KICK step label"
+ },
+ {
+  "t": 49.64,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "SLIDE step label"
+ },
+ {
+  "t": 49.68,
+  "stem": "sfx",
+  "sound": "body slides on ice (r18-35-drag-body-across-floor-481863)",
+  "cause": "he slides out on his belly"
+ },
+ {
+  "t": 50.0,
+  "stem": "sfx",
+  "sound": "water pours off (splash-488507)",
+  "cause": "water streams off him as he slides out"
+ },
+ {
+  "t": 51.19,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "DON'T STAND label"
+ },
+ {
+  "t": 52.32,
+  "stem": "sfx",
+  "sound": "jacket (nylon-jacket-or-raincoat-658410)",
+  "cause": "his parka as he rolls"
+ },
+ {
+  "t": 52.71,
+  "stem": "sfx",
+  "sound": "roll on snow (blanket-movement-6-320144)",
+  "cause": "he rolls over on the snow-dusted ice"
+ },
+ {
+  "t": 53.14,
+  "stem": "sfx",
+  "sound": "roll on snow (blanket-movement-6-320144)",
+  "cause": "he rolls over on the snow-dusted ice"
+ },
+ {
+  "t": 53.55,
+  "stem": "sfx",
+  "sound": "roll on snow (blanket-movement-6-320144)",
+  "cause": "he rolls over on the snow-dusted ice"
+ },
+ {
+  "t": 54.22,
+  "stem": "sfx",
+  "sound": "roll on snow (blanket-movement-6-320144)",
+  "cause": "he rolls over on the snow-dusted ice"
+ },
+ {
+  "t": 54.66,
+  "stem": "lake",
+  "sound": "winter birds, light wind (outdoor-winter-ambience-birds-light-wind-260633)",
+  "cause": "warm low sun on the shore; he is out"
+ },
+ {
+  "t": 55.03,
+  "stem": "bed",
+  "sound": "warm pad (code-made)",
+  "cause": "he is out; warm low sun, someone on the shore"
+ },
+ {
+  "t": 55.09,
+  "stem": "bed",
+  "sound": "soft swell (whoosh-simple-er-sfx-1-521044)",
+  "cause": "camera cranes up into the warm light"
+ },
+ {
+  "t": 55.91,
+  "stem": "sfx",
+  "sound": "dog bark (distant-dog-bark-813116)",
+  "cause": "the dog on the shore barks"
+ },
+ {
+  "t": 56.84,
+  "stem": "sfx",
+  "sound": "recap swish (swinging-staff-whoosh-low-03-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 58.16,
+  "stem": "sfx",
+  "sound": "recap swish (swinging-staff-whoosh-low-03-422495)",
+  "cause": "recap word lands"
+ },
+ {
+  "t": 59.15,
+  "stem": "sfx",
+  "sound": "call from the shore \"Hey!\" (trap-hey-390533)",
+  "cause": "the figure on the shore waves and calls"
+ },
+ {
+  "t": 60.1,
+  "stem": "sfx",
+  "sound": "dog barks (dogs-barking-in-distance-rural-581478)",
+  "cause": "dog running on the shore"
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "cues": "episodes/ep06-ice/audio-preview/cues.json",
+ "scene": "A hiker falls through lake ice in winter, fights the cold-water gasp, turns back to the ice that held him, kicks level, slides out on his belly and rolls away from the hole.",
+ "stems": "Full mix = narrator voice + sound effects + lake/wind ambience + music bed. The voice+SFX file has only narrator and effects.",
+ "script": "episodes/ep06-ice/words_new.json",
+ "audio": "episodes/ep06-ice/audio-preview/ep06-mix-voice-sfx.mp3",
+ "notes": "Voice and effects only, no ambience or music. Judge whether every effect matches the action at its cue time, sounds real, and never steps on the narrator."
+}

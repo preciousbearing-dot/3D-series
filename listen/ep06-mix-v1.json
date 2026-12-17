@@ -1,0 +1,8 @@
+{
+ "cues": "episodes/ep06-ice/audio-preview/cues.json",
+ "scene": "A hiker falls through lake ice in winter, fights the cold-water gasp, turns back to the ice that held him, kicks level, slides out on his belly and rolls away from the hole.",
+ "stems": "Full mix = narrator voice + sound effects + lake/wind ambience + music bed. The voice+SFX file has only narrator and effects.",
+ "script": "episodes/ep06-ice/words_new.json",
+ "audio": "episodes/ep06-ice/audio-preview/ep06-mix-full.mp3",
+ "notes": "The narrator voice (Take A) is already approved; judge the effects, ambience and bed around it. Check the ice break and plunge near 14-17 s land hard and clean, the underwater muffle feels right, the bed drops out at 'breathe' (~36 s), and the dog barks and far-off 'Hey' near the end sound distant."
+}
