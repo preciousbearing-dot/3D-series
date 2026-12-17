@@ -55,7 +55,8 @@ def ramp(n, pts):
     """gain curve over n samples from (output_time_rel, dB) points."""
     t = np.arange(n) / SR; tt, dd = zip(*pts); return 10 ** (np.interp(t, tt, dd) / 20)
 
-STEMS = {k: np.zeros((N, 2)) for k in ('sfx', 'lake', 'bed')}; CUES = []
+STEMS = {k: np.zeros((N, 2)) for k in ('sfx', 'lake', 'wind', 'bed')}; CUES = []
+WIND_DB = float(os.environ.get('WIND_DB', -6))
 def put(stem, ta, x, gain_db=0.0, pan=0.0, name=None, cause=None, out_time=False):
     t0 = ta if out_time else nt(ta); buf = STEMS[stem]
     i = secs(t0); x = x * 10 ** (gain_db / 20)
@@ -100,6 +101,29 @@ put('lake', lt(13) - .6, clip('outdoor-winter-ambience-birds-light-wind-260633',
 f0, f1 = secs(nt(FREEZE[0])), secs(nt(FREEZE[1]))
 dip = np.ones(N); dip[f0:f1] = 10 ** (-9 / 20)
 dip = np.convolve(dip, np.ones(secs(.12)) / secs(.12), 'same'); STEMS['lake'] *= dip[:, None]
+
+# ================================================================== WIND: cold wind blowing the whole time he is outside (Precious, 17 Dec)
+# A low howl that never stops, a whistling arctic layer that gusts on top, slow gust swells, louder on the wide shots.
+# Under the water it does not cut: it is low-passed hard and pulled down, then opens up again when he surfaces.
+d = END + .5
+howl = loop('wind-phonelines-135779', d, fin=1.2, fout=2.5)
+whis = loop('wind-arctic-storm-breeze-003-407011', d, skip=.5, fin=1.5, fout=2.5)
+tt = np.arange(len(howl)) / SR
+gust = 10 ** ((3.0 * np.sin(2 * np.pi * .071 * tt + .4) + 2.0 * np.sin(2 * np.pi * .127 * tt + 2.1)) / 20)     # slow gusts, +-5 dB
+gust2 = 10 ** ((4.0 * np.sin(2 * np.pi * .093 * tt + 1.3) + 2.5 * np.sin(2 * np.pi * .171 * tt)) / 20)
+shape = ramp(len(howl), [(0, 0), (nt(lt(2)), 0), (nt(lt(2)) + 1.5, 3), (nt(lt(3)), 0), (nt(lt(7)), 0), (nt(lt(7)) + 2.5, 3), (nt(lt(8)), -1),
+                         (nt(lt(10)), 0), (nt(lt(10)) + 1.5, 2), (nt(lt(11)), 0), (nt(lt(13)), 0), (nt(lt(13)) + 1.5, -4), (END, -5)])
+wL = highpass(howl, 60) * gust * shape; wR = highpass(whis, 200) * gust2 * shape
+W = np.stack([.75 * wL + .35 * 10 ** (-5 / 20) * wR, .45 * wL + .9 * 10 ** (-5 / 20) * wR], 1)
+under = np.zeros(len(howl))
+for a, b in ((nt(TB + .08), nt(TOUT)), (nt(lt(6) - .1), nt(lt(7)))):
+    under[secs(a):secs(b)] = 1
+under = np.convolve(under, np.ones(secs(.15)) / secs(.15), 'same')[:, None]
+Wm = np.stack([lowpass(W[:, 0], 300), lowpass(W[:, 1], 300)], 1) * 10 ** (-10 / 20)
+W = W * (1 - under) + Wm * under
+STEMS['wind'][:len(W)] += W[:N] * 10 ** (WIND_DB / 20)
+CUES.append(dict(t=0.0, stem='wind', sound='cold wind howl (wind-phonelines-135779) + arctic whistle (wind-arctic-storm-breeze-003-407011)',
+                 cause='cold wind blowing across the open ice the whole time he is outside; muffled while the camera is under the water'))
 
 # ================================================================== SFX: things you see happen
 # S1 hook: cracks under his boots, the sheet gives way, he drops, surfaces gasping
@@ -209,10 +233,10 @@ if vsr != SR: g = np.gcd(vsr, SR); v = resample_poly(v, SR // g, vsr // g)
 vv = np.zeros(N); vv[:min(len(v), N)] = v[:N]
 ve = np.convolve(np.abs(vv), np.ones(secs(.05)) / secs(.05), 'same')
 on = np.convolve((ve > .01).astype(float), np.ones(secs(.25)) / secs(.25), 'same').clip(0, 1)
-duck = {'sfx': 10 ** (-4 * on / 20), 'lake': 10 ** (-6 * on / 20), 'bed': 10 ** (-6 * on / 20)}
+duck = {'sfx': 10 ** (-4 * on / 20), 'lake': 10 ** (-6 * on / 20), 'wind': 10 ** (-5 * on / 20), 'bed': 10 ** (-6 * on / 20)}
 voice = np.stack([vv, vv], 1) * 10 ** (2 / 20)
 L = secs(END)
-STEM_DB = {'sfx': 0.0, 'lake': 3.0, 'bed': 6.0}                  # stem trims after listening checks
+STEM_DB = {'sfx': 0.0, 'lake': 3.0, 'wind': 0.0, 'bed': 6.0}                  # stem trims after listening checks
 stems = {k: (STEMS[k] * duck[k][:, None] * 10 ** (STEM_DB[k] / 20))[:L] for k in STEMS}
 voice = voice[:L]
 
@@ -232,9 +256,9 @@ def limit(x, ceil_db=-1.5):
 
 spk = on[:L] > .9
 def db(x): return 10 * np.log10(np.mean(x ** 2) + 1e-12)
-full = voice + stems['sfx'] + stems['lake'] + stems['bed']
-nobed = voice + stems['sfx'] + stems['lake']
-vsfx = voice + stems['sfx']                                    # preview gate (c): voice + sound effects only
+full = voice + stems['sfx'] + stems['lake'] + stems['wind'] + stems['bed']
+nobed = voice + stems['sfx'] + stems['lake'] + stems['wind']
+vsfx = voice + stems['sfx'] + stems['wind']                    # preview gate (c): voice + sound effects (cold wind counts as an effect, Precious 17 Dec)
 gain = 10 ** ((-15 - lufs(full)) / 20)
 REPORT = {}
 for nm, x in (('mix', full), ('mix_nobed', nobed), ('mix_voice_sfx', vsfx)):
@@ -243,7 +267,7 @@ for nm, x in (('mix', full), ('mix_nobed', nobed), ('mix_voice_sfx', vsfx)):
     if '--mp3' in sys.argv:
         try: sf.write(f'{OUT}/{nm}.mp3', y.astype(np.float32), SR, format='MP3')
         except Exception as e: print('mp3 write failed:', e)
-rest = stems['sfx'] + stems['lake'] + stems['bed']
+rest = stems['sfx'] + stems['lake'] + stems['wind'] + stems['bed']
 REPORT['voice_over_rest_db'] = round(db(voice[spk]) - db(rest[spk]), 1)
 for k in stems: REPORT[f'voice_over_{k}_db'] = round(db(voice[spk]) - db(stems[k][spk]), 1)
 REPORT['dur'] = round(END, 2); REPORT['cues'] = len(CUES)
