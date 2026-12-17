@@ -236,3 +236,10 @@
 - Lesson: listen notes must carry exact output times (my v2 note said 23.5 s; the real muffle starts 21.9 s, Gemini
   then flagged a false delay). Compute times with nt() before writing the note.
 - Next: Precious listens to v3 full mix; on his OK, full render on Actions.
+
+## 2026-12-17 (Claude Duet): Ep06 rendered
+- Precious approved full mix v3 (Take A) and said start the render. Added `episodes/ep06-ice/render.py` (ep05's, with ui6), pushed `render/ep06-v1.json`.
+- Render on Actions took about 10 min (16 chunks). Output `videos/the-last-minute-ep06-the-ice-just-broke-v1.mp4`: 1080x1920, 30 fps, 64.8 s, -15.0 LUFS, peak -1.6 dB.
+- `watch/ep06-v1.json`: Gemini pass, no issues (praised the muffled underwater sound, the cover frame, hands and slide with no clipping). Opening look check passes the Ep01 floor by a wide margin (mean 0.66 vs 0.18).
+- Own check of a contact sheet: matches the approved stills. At about 45 s the open water catches the sky at a low angle and glints silver for a second; reads as water glare, left as is.
+- Posting pack: `episodes/ep06-ice/POST.md`. Next: Precious watches v1 and posts it himself; never call it final without his OK.
