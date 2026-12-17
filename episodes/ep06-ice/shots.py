@@ -216,7 +216,7 @@ def s5(t):
         if t > tb - .1: it += LK.edge_chunk(tb, t, at=(0, -.92))
     if t1 + .62 < t: it += splash(t1 + .7, t, (0, -.7), n=18, k=.7, seed=5)
     if t2 + .62 < t: it += splash(t2 + .7, t, (0, -.7), n=18, k=.7, seed=6)
-    c = cam((2.3, .32, -.75), (0, .2, -.55), fov=42)
+    c = cam((2.5, .32, -.75), (0, .5, -.55), fov=44)
     rip = [(0, -.7, t1 + .7, .4), (0, -.7, t2 + .7, .4)]
     return scene(t, handheld(c, t), it, rip=rip), dict(shot='S5', info=info, P=P, c=c, heave=h)
 
@@ -346,7 +346,7 @@ def s13(t):
     P = prone_root(x, 1.75); it, info = hero(P, dict(PRONE, head=(0, lerp(-1.15, -1.45, lift)), look=(0, .4), mouth=.3), t)
     it += figure_items(t) + dog_items(SHORE_FIG + np.array([2.2, 0, -1.0]), t)
     u = ease_io(seg(t, lt(13), lt(14)))
-    c = lerpcam(cam((x + .5, .65, .4), (x - .2, .2, 9), fov=40), cam((x + .9, 2.2, -1.0), (x, 0, 9), fov=40), u)
+    c = lerpcam(cam((x + .35, .95, -.7), (x, .15, 9), fov=40), cam((x + .6, 2.6, -1.9), (x, 0, 9), fov=40), u)
     return scene(t, c, it, env=WARM), dict(shot='S13', info=info, P=P, c=c)
 
 # ------------------------------------------------------------------ S14: hold on the lake, the hole behind him
@@ -355,7 +355,7 @@ def s14(t):
     it, info = hero(P, dict(PRONE, head=(0, -1.4), eyes='open', mouth=.1), t)
     it += figure_items(t) + dog_items(SHORE_FIG + np.array([2.2, 0, -1.0]), t)
     d = .15 * (t - lt(14))
-    c = cam((x + 1.8 + d, 3.0, -2.2), (x * .6, 0, 1.4), fov=46)
+    c = cam((x + 1.8 + d, 3.0, -2.2), (x, 0, 3.0), fov=46)
     return scene(t, c, it, env=WARM), dict(shot='S14', info=info, P=P, c=c)
 
 def build(t):

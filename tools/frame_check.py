@@ -18,7 +18,10 @@ from engine3d import frame_rules as FR
 def captions(ep, step=.1):
     ep = os.path.abspath(ep); sys.path[:0] = [ep, os.path.join(ROOT, 'episodes', 'ep01v2')]
     from PIL import Image
-    import shots, ui as U
+    import shots, importlib.util, glob
+    uf = os.path.join(ep, 'ui.py')
+    if not os.path.exists(uf): uf = sorted(glob.glob(os.path.join(ep, 'ui*.py')))[0]   # ep06 on: ui6.py (ep01v2/ui.py shadows a plain 'ui')
+    spec = importlib.util.spec_from_file_location('ep_ui', uf); U = importlib.util.module_from_spec(spec); spec.loader.exec_module(U)
     from engine3d.gl import Renderer
     R = Renderer(540, 960, shadow_res=256); shots.init_textures(R)   # textures only; nothing is rendered
     U.init(540, 960); blank = Image.new('RGB', (540, 960))
