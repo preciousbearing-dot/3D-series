@@ -1,0 +1,64 @@
+name: scan
+# Topic radar + outlier scan (rule 20). Weekly on Monday 06:00 UTC (7 AM Lagos), or on push of scan/<id>.json:
+#   {"radar": true, "outliers": true, "channels": [{"url": "https://www.youtube.com/@name", "name": "name"}]}
+# Writes results/radar/<date>.md (Gemini web search), results/radar/<date>-outliers.md (yt-dlp, views vs subscribers)
+# and notes/channels/<name>-top.md for each channel. Results are leads; Precious picks the episode.
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  push:
+    branches: [main]
+    paths: ['scan/*.json']
+  workflow_dispatch:
+concurrency:
+  group: scan
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Decide what to run
+        id: what
+        run: |
+          d=$(date -u +%F); echo "date=$d" >> $GITHUB_OUTPUT
+          if [ "${{ github.event_name }}" = "push" ]; then
+            f=$(git diff --name-only HEAD~1 HEAD -- 'scan/*.json' | head -1)
+            echo "cfg=$f" >> $GITHUB_OUTPUT
+          else
+            echo "cfg=" >> $GITHUB_OUTPUT
+          fi
+      - name: Topic radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY2 }}
+        run: |
+          c="${{ steps.what.outputs.cfg }}"
+          if [ -z "$c" ] || [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('radar',False))" "$c")" = "True" ]; then
+            python3 tools/topic_radar.py --out results/radar/${{ steps.what.outputs.date }}.md 2>&1 | tail -5 || true
+          fi
+      - name: Outlier scan and channel lists
+        run: |
+          pip install -q -U yt-dlp
+          c="${{ steps.what.outputs.cfg }}"
+          if [ -z "$c" ] || [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('outliers',False))" "$c")" = "True" ]; then
+            mkdir -p results/radar
+            python3 tools/outlier_scan.py search --out results/radar/${{ steps.what.outputs.date }}-outliers.md 2>&1 | tail -5 || true
+          fi
+          if [ -n "$c" ]; then
+            mkdir -p notes/channels
+            python3 -c "import json,sys;[print(x['url']+' '+x['name']) for x in json.load(open(sys.argv[1])).get('channels',[])]" "$c" | while read u n; do
+              python3 tools/outlier_scan.py channel "$u" --out notes/channels/$n-top.md 2>&1 | tail -3 || true
+            done
+          fi
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results notes
+          git diff --cached --quiet && exit 0
+          git commit -m "Scan results"; git pull --rebase origin main; git push origin HEAD:main

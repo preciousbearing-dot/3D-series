@@ -1,0 +1,9 @@
+{"id": "vol1",
+ "out": "videos/the-last-minute-compilation-vol1.mp4",
+ "thumb": "videos/the-last-minute-compilation-vol1-thumb.jpg",
+ "headline": "CAN YOU SURVIVE ALL 3?",
+ "episodes": [
+  {"video": "videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4", "title": "Your car just went off a bridge", "short": "Car in the river"},
+  {"video": "videos/the-last-minute-ep06-the-ice-just-broke-v1.mp4", "title": "You just fell through the ice", "short": "Through the ice"},
+  {"video": "videos/the-last-minute-ep05-lost-in-the-forest-v2.mp4", "title": "You're lost in the forest at night", "short": "Lost at night"}
+ ]}

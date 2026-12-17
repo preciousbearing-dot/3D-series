@@ -31,11 +31,14 @@ def switch_to_backup():
     return True
 
 
-def gemini(model, parts, config=None, retries=3):
-    """POST one generateContent request. Retries 429/5xx with backoff. Returns the parsed JSON."""
+def gemini(model, parts, config=None, retries=3, tools=None):
+    """POST one generateContent request. Retries 429/5xx with backoff. Returns the parsed JSON.
+    tools (opt-in, 17 Dec): e.g. [{"google_search": {}}] lets Gemini search the web (topic radar)."""
     body = {"contents": [{"parts": parts}]}
     if config:
         body["generationConfig"] = config
+    if tools:
+        body["tools"] = tools
     data = json.dumps(body).encode()
     attempt = 0
     while attempt <= retries:
