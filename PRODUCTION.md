@@ -11,7 +11,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 02 | Earthquake 40 floors up | Old version (Kokoro voice, old look). Not up to benchmark | - | `episodes/ep02` | 2026-12-14 |
 | 03 | Lost in the forest at night (old) | Superseded by Ep05. Weak voice (processed Kokoro) | - | `episodes/ep03` | 2026-12-14 |
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
-| 05 | Lost in the forest at night (new) | **Approved by Precious 16 Dec ("okay for now"); he posts it tonight. Final: v2 (76.6 s, full mix, cover frame)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-16 |
+| 05 | Lost in the forest at night (new) | **Posted 16 Dec. Final: v2 (76.6 s). 4 views overnight vs Ep01's 1,201: dark opening and caption on the face, fixed for Ep06 (rules 16-17)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-17 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 
@@ -67,9 +67,25 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     gemini-3-flash-preview, whose free limit is separate from the voice model's; on 17 Dec it allowed about 20 calls a day
     (resets 09:00 Lagos), shared by the library screen (at most 8 a run; runs only when Precious says go, or after a download) and episode mix and video checks.
 
+16. **Stand out in a fast scroll (Precious, 17 Dec: "Fix it for Ep06").** The cover frame and the first 3 s must be at
+    least as bright, contrasty and colourful as Ep01 v3's opening. Measured, not judged by eye:
+    `python3 tools/frame_check.py look <cover and first-3-s stills>` against `studio/look_ref.json` (floor just under
+    Ep01's weakest opening frame: brightness 0.18, highlights 0.50, contrast 0.16, colour 42, at most 40% near-black).
+    Night or dark stories still pass it: light the hero warmly (torch, phone glow, fire, moon key), keep one strong colour
+    (red, orange, yellow) near the face, and keep big black areas out of the opening. `watch.yml` re-measures the first 3 s
+    of every render (`results/watch-<id>/look.json`). Later dark scenes are allowed; the opening is not.
+17. **Text never covers the face (Precious, 17 Dec).** Captions sit on the .70 line unless the hero's head (hair to chin) is
+    there; then `engine3d/frame_rules.py` (`face_box`, `caption_y`) moves them to the nearest clear line, also clear of
+    other text and never over the clock. Each episode's `ui.py` registers the face box (`L.reg('face', ...)`; copy
+    `draw_captions` from `episodes/ep05-forest/ui.py`). `python3 tools/frame_check.py captions episodes/<ep>` runs the
+    whole episode in about 2 minutes without rendering and fails on any caption over the face; other text over the face is
+    listed as a warning, and each warning is fixed or kept on purpose before the preview gate.
+
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
+| Ep05 views, 17 Dec | Ep05 got 4 views overnight; Ep01 has 1,201. Measured: Ep05's opening is about a third darker than Ep01's (brightness 0.14 vs 0.19-0.24, highlights 0.40 vs 0.52-0.70) and 43-57% of each opening frame is near-black (Ep01: 20-38%). Early days for views, but the opening reads as a dark blur in a fast scroll. | Rule 16: `tools/frame_check.py look` + `studio/look_ref.json` at the stills gate; `watch.yml` measures every render's first 3 s. |
+| Ep05 views, 17 Dec | "RIGHT NOW." sat across his chin. The caption line was fixed at .70, so it covered the face in 59 of 336 checked moments (opening "phone's at nine percent", the choice, the whistle). | Rule 17: `engine3d/frame_rules.py` moves captions off the face; `tools/frame_check.py captions` fails any caption over it (Ep05 now: 0 of 336). Ep05 itself is not re-rendered. |
 | R&D 17 Dec | Precious listened to flagged sounds: most matched their Freesound title; the wrong part was our file name (the search word), and CLAP alone gives many false alarms. | Rule 15 rewritten: files named from the Freesound title, every sound screened once by CLAP + Gemini (`screen.json`), his ear marks a sound cleared for good. |
 | R&D 16 Dec | A measured check of all 434 library sounds caught 15 of 16 known-wrong files (music box as "deer", hip-hop loops as "search party"). Ep05's red-line strike (0:38 to 0:39) uses a file named "Water Swish". | Rule 15: `tools/sfx_match.py` before every mix, inside `listen.yml`. |
 | Ep05 | Hands showed the back of the hand, a whistle grip looked upside down, the deer's legs tangled, a wrist seam showed. Precious had to spot them. | Self-review first (rule 14). Next engine task: `tools/contact_check.py` that flags fingers inside a prop's SDF, soles below `GROUND`, and which side of each hand faces the shot camera, run on every shot before stills. Sleeve cuff (sleeve ends in a darker cuff, wrist comes out of it) is in ep05 `hiker5.py`: promote to the shared hero. |

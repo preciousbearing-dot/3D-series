@@ -189,3 +189,8 @@
   episode's cues; a short Gemini mix check on Ep05 if quota allows.
 - 17 Dec 10:45: Precious: "You'll continue tomorrow. But ask me first." Daily schedule removed from sfx-screen.yml.
   154 sounds still unscreened; ask him before dispatching sfx-screen (max_calls 8, after 09:00 Lagos).
+
+## 2026-12-17 09:50 Lagos (Claude Duet): Ep05 slow start, fixes for Ep06
+- Ep05: 4 views overnight vs Ep01's 1,201. Precious: "Fix it for Ep06". Ep05 is not re-rendered.
+- Measured (watch.yml look step): Ep05's opening is about a third darker than Ep01 v3's and 43-57% near-black. New rule 16 + `tools/frame_check.py look` + `studio/look_ref.json`.
+- Captions were fixed at the .70 line and covered the face in 59 of 336 checked moments. New rule 17 + `engine3d/frame_rules.py` + `tools/frame_check.py captions`; ep05 `ui.py` (the template) now places captions off the face (0 fails).

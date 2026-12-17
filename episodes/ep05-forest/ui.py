@@ -3,6 +3,7 @@ Built on the Ep01 v3 overlay kit (same fonts, pills, chips, pop, safe-area log) 
 import os, numpy as np
 from PIL import Image, ImageDraw
 from engine3d.mathx import *
+from engine3d import frame_rules as FR
 import shots
 from shots import wt, lt, le
 
@@ -260,9 +261,13 @@ def chunks():
 CH = None
 def no_cap(t): return t < 1.9 or wt('Stop', 2) - .05 <= t < lt(15) - .05
 
-def draw_captions(L, t):
+def draw_captions(L, t, c=None, info=None):
+    """Captions sit on the .70 line unless the face is there (engine3d/frame_rules.py, rule from 17 Dec)."""
     global CH
     if CH is None: CH = chunks()
+    hi = (info or {}).get('info', info or {})   # the hiker rig's points live in info['info']
+    fb = FR.face_box(project, c, [hi.get('eyes'), hi.get('face'), hi.get('mouthPos')], W=Wd, H=Ht) if (c is not None and hi.get('face') is not None) else None
+    if fb is not None: L.reg('face', fb)
     if no_cap(t): return
     cur = None
     for i, c in enumerate(CH):
@@ -280,7 +285,9 @@ def draw_captions(L, t):
         on = wobj['s'] - .03 <= t
         dd.text((x - b[0], 4 - b[1]), w, font=f, fill=YEL if (on and t < wobj['e'] + .05) else WHT, stroke_width=sw, stroke_fill=INK)
         x += wd + gap
-    L.sprite(im, Wd / 2, .70 * Ht, scale * (.92 + .08 * pop(t, cur[0]['s'] - .04, .18)), name='caption')
+    others = [(b, 20.0 if n == 'battery' else 1.0) for tt, n, b in BOXES if tt == t and n not in ('face', 'caption')]   # cards, chips, facts drawn this frame; never cover the clock
+    cy = FR.caption_y(fb, im.size[0] * scale, im.size[1] * scale, Wd, Ht, avoid=others, safe=(SAFE[1], SAFE[3]))
+    L.sprite(im, Wd / 2, cy, scale * (.92 + .08 * pop(t, cur[0]['s'] - .04, .18)), name='caption')
 
 FOOT = "Text-to-911 isn't available everywhere.\nPhone has satellite SOS? Use it."
 def note(text, size=30):
@@ -338,6 +345,6 @@ def compose(img, t, sc, info):
         fact(L, t, '3 BLASTS = HELP', wt('Three') + .2, col=YEL, name='help', y=.205)
     elif sh in ('S14', 'S15'):
         recap(L, t)
-    draw_captions(L, t)
+    draw_captions(L, t, c, info)
     base = img.convert('RGBA'); base.alpha_composite(L.im)
     return base.convert('RGB')

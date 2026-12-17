@@ -1,4 +1,6 @@
 {
- "source": "pending: measured from videos/the-last-minute-ep01-car-off-a-bridge-v3.mp4, first 3 s (watch/ep01-v3-look.json)",
- "floor": {}
+ "source": "Ep01 v3 (1,201 views by 17 Dec) first 3 s, measured by watch.yml into results/watch-ep01-v3-look/look.json. Floor = just under Ep01's weakest opening frame. Ep05 v2 (4 views) fails every opening frame on brightness, highlights and near-black share.",
+ "ep01_v3_opening": {"mean": [0.188, 0.242], "mid_mean": [0.201, 0.281], "p95": [0.515, 0.695], "contrast": [0.172, 0.203], "colourful": [44.8, 75.5], "dark_share": [0.197, 0.382]},
+ "ep05_v2_opening": {"mean": [0.139, 0.151], "mid_mean": [0.148, 0.230], "p95": [0.361, 0.445], "contrast": [0.130, 0.185], "colourful": [42.3, 53.8], "dark_share": [0.433, 0.572]},
+ "floor": {"mean": 0.18, "mid_mean": 0.20, "p95": 0.50, "contrast": 0.16, "colourful": 42, "dark_share_max": 0.40}
 }

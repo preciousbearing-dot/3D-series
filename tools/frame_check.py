@@ -28,7 +28,10 @@ def captions(ep, step=.1):
         sc, info = shots.build(t)
         U.compose(blank, t, sc, info); t = round(t + step, 3); n += 1
     fails, warns = FR.check_boxes(U.BOXES)
-    print(f'{n} frames checked ({step} s apart)')
+    nf = sum(1 for b in U.BOXES if b[1] == 'face')
+    print(f'{n} frames checked ({step} s apart), face found in {nf}')
+    if not nf:
+        print("captions: FAIL (no face boxes: ui.py's draw_captions must register L.reg('face', ...), see ep05-forest/ui.py)"); return False
     for tt, nm in fails: print(f'FAIL t={tt:.2f} caption covers the face')
     seen = set()
     for tt, nm in warns:
