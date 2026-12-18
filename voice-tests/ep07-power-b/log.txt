@@ -1,0 +1,179 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep07-power-b/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep07-power-b/takes
+ok gemini Algieba: 57.71 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep07-power-b/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep07-power-b/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep07-power-b/takes/gemini-Algieba.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "A storm just snapped a power pole. The live line drops onto your car. Sparks.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "energetic and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Your hand goes to the door. Stop.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and sudden",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "So what's it gonna be? Jump out and run. Stay inside and call for help. Or push the wire off.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Jump out? The ground around the car is live.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunking",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Push the wire? The current goes straight through you.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "serious and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Stay inside. That's the one. The car is safer than the ground.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and relieved",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Electricity spreads through the ground in rings. One step can bridge two voltages.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "So stay in. Don't touch metal. Call for help, and wave people back at least ten metres.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "But if the car catches fire, you have to go.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Cross your arms. Jump clear, feet together. Don't touch the car and the ground together.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and instructional",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Then shuffle away. Feet touching. Tiny steps. And never go back.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady and final",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Stay in. Call. Shuffle.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and memorable",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "heard": "Send this to the friend who drives through every storm.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "personal and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a highly professional and authoritative performance that perfectly matched the expert persona requested. All lines were read accurately with the correct emotional beats and pacing.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep07-power-b/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep07-power-b/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "A storm just snapped a power pole. The live line drops onto your car.Sparks.Your hand goes to the door. Stop. So, what's it going to be? Jump out and run? Stay inside and call for help? Or push the wire off? Pick one, right now. Jump out? The ground around the car is live. Push the wire? The current goes straight through you. Stay inside. That's the one. The car is safer than the ground. Electricity spreads through the ground in rings. One step can bridge two voltages. So, stay in. Don't touch metal. Call for help and wave people back at least 10 meters. But if the car catches fire, you have to go. Cross your arms. Jump clear, feet together. Don't touch the car and the ground together. Then shuffle away, feet touching, tiny steps. And never go back. Stay in. Call.Shuffle.Send this to the friend who drives through every storm."
+}
+# Voice test: Episode 7: Power line on your car (Algieba, a touch more urgent) take B
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 57.7 s | 162 | 18.6 s | 95% | pass | [] | [] | The narrator delivered a highly professional and authoritative performance that perfectly matched the expert persona requested. All lines were read accurately with the correct emotional beats and pacing. |
