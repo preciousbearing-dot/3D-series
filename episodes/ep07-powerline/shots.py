@@ -142,7 +142,7 @@ def s2(t):
 def s2w(t):
     """the cards over the wide: behind the blue car that braked; its driver jumps out, people come running"""
     P = SC.car_P()
-    a = cam((-8.2, 2.4, -6.8), (2.4, -.5, 1.0), fov=50, ap=.02); b = cam((-7.4, 2.2, -6.0), (2.4, -.5, 1.2), fov=48, ap=.02)
+    a = cam((-1.6, 3.4, 9.8), (2.4, .5, -6.0), fov=50, ap=.02); b = cam((-1.3, 3.1, 8.6), (2.4, .4, -6.5), fov=48, ap=.02)  # ahead of our car, looking back: hood+line, pole, blue car and its people
     c = handheld(lerpcam(a, b, ease_io(seg(t, lt(3), lt(4)))), t, .8)
     it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide', head=(.5, -.1), look=(.8, -.3)))
     it += SC.sparks(t, W(P, (1.02, .62, .75)), n=26, seed=4, power=.8)

@@ -21,7 +21,23 @@ JSON_CFG = {"responseMimeType": "application/json", "temperature": 0}
 
 def _json(res):
     t = text_of(res).strip()
-    return json.loads(t[t.index("{"): t.rindex("}") + 1]) if "{" in t else json.loads(t)
+    t = t[t.index("{"): t.rindex("}") + 1] if "{" in t else t
+    try:
+        return json.loads(t)
+    except json.JSONDecodeError:
+        import re  # light repair: trailing commas, then let the caller retry
+        return json.loads(re.sub(r",\s*([}\]])", r"\1", t))
+
+
+def _ask(parts, tries=3):
+    """Gemini sometimes returns broken JSON on long answers (ep07): ask again instead of giving up."""
+    err = None
+    for _ in range(tries):
+        try:
+            return _json(gemini(MODEL, parts, JSON_CFG))
+        except (json.JSONDecodeError, ValueError) as e:
+            err = e; print("qa: bad JSON from Gemini, asking again:", e, file=sys.stderr)
+    raise err
 
 
 def qa_voice(spec, audio):
@@ -41,7 +57,7 @@ Be strict and literal. Only report what you actually hear. Return ONLY JSON:
 {{"lines":[{{"n":1,"heard":"exact words you hear for this line","words_match":true,"stage_direction_read_aloud":"the direction words spoken aloud, or empty","emotion_heard":"one short phrase","emotion_matches_direction":true,"accent_ok":true,"glitch":"artifact, cut-off, stutter, long dead air, or empty","note":"only if something is wrong"}}],
 "overall":{{"verdict":"pass or fail","summary":"two sentences","lines_to_retake":[numbers]}}}}
 Mark a line for retake if words are wrong or missing, a direction was read aloud, the emotion clearly contradicts its direction, the accent is wrong, or there is an audible glitch."""
-    return _json(gemini(MODEL, [{"text": prompt}, audio_part(mp3)], JSON_CFG))
+    return _ask([{"text": prompt}, audio_part(mp3)])
 
 
 def qa_video(video, notes=""):
@@ -54,7 +70,7 @@ def qa_video(video, notes=""):
 Check: frozen or dead beats, broken poses or limbs, objects passing through each other, camera jumps, clipping/overlapping text, caption timing and readability, audio clipping or sudden volume jumps, audio that does not match the picture. {notes}
 Return ONLY JSON: {{"duration_seconds":0,"issues":[{{"t":"mm:ss.s","kind":"freeze|pose|caption|audio|other","severity":"blocker|major|minor","what":"..."}}],"transcript":"what is said","strengths":["..."],"verdict":"pass or fail","summary":"two sentences"}}
 Fail only for blocker or several major issues. Say nothing about story quality."""
-    return _json(gemini(MODEL, [{"text": prompt}, audio_part(prev, "video/mp4")], JSON_CFG))
+    return _ask([{"text": prompt}, audio_part(prev, "video/mp4")])
 
 
 def qa_mix(audio, cues, notes="", scene="", stems="", script=""):
@@ -92,7 +108,7 @@ Return ONLY JSON:
 "problems":[{{"t":"mm:ss.s","severity":"blocker|major|minor","what":""}}],"anything_else":["things not on the checklist"],
 "verdict":"pass or fail","summary":"three sentences"}}
 List every non-footstep cue from the sheet in "cues". Fail for any blocker or masked narration."""
-    return _json(gemini(MODEL, [{"text": prompt}, audio_part(audio)], JSON_CFG))
+    return _ask([{"text": prompt}, audio_part(audio)])
 
 
 def transcribe(path):
