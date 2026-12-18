@@ -1,0 +1,272 @@
+[
+ {
+  "t": 0.0,
+  "stem": "place",
+  "sound": "storm wind + rain (storm-henk-windows-open-718317, windstorm-262243, forest-light-rain-523391); inside the car: rain on the roof (int-rainy-ambience-rain-heard-from-216134) with the wind muffled",
+  "cause": "storm just passed; inside shots hear it through the glass"
+ },
+ {
+  "t": 0.2,
+  "stem": "sfx",
+  "sound": "car passing on the wet road (passing-car-wet-road-462862)",
+  "cause": "S1: the silver car hisses past in the far lane"
+ },
+ {
+  "t": 0.83,
+  "stem": "sfx",
+  "sound": "pole snaps (crack-of-branch-3-164472)",
+  "cause": "S1: the pole breaks and leans"
+ },
+ {
+  "t": 0.96,
+  "stem": "sfx",
+  "sound": "thunder (thunder3-475094)",
+  "cause": "lightning flash at 0.84 s"
+ },
+ {
+  "t": 1.35,
+  "stem": "sfx",
+  "sound": "car brakes hard (braking-car-348318)",
+  "cause": "the blue car behind brakes and stops 10 m back"
+ },
+ {
+  "t": 3.12,
+  "stem": "sfx",
+  "sound": "line hits the roof (impact-on-metal-726486)",
+  "cause": "S1: the line lands on the car"
+ },
+ {
+  "t": 4.04,
+  "stem": "sfx",
+  "sound": "arc flash (flashover-discharge-280kv-367454)",
+  "cause": "sparks burst at the hood and door"
+ },
+ {
+  "t": 4.12,
+  "stem": "bed",
+  "sound": "drone (postapocalyptic-drone-452999)",
+  "cause": "the danger, the choice, the wrong answers"
+ },
+ {
+  "t": 4.42,
+  "stem": "sfx",
+  "sound": "live line crackle (electricity-249596)",
+  "cause": "sparks keep jumping where the line touches the car and the road"
+ },
+ {
+  "t": 5.91,
+  "stem": "sfx",
+  "sound": "hand on the door handle (door-handle-335748)",
+  "cause": "S2: his hand reaches the handle"
+ },
+ {
+  "t": 8.6,
+  "stem": "sfx",
+  "sound": "car door (car-door-opening-and-closing-002-242815)",
+  "cause": "S2W: the blue car driver jumps out"
+ },
+ {
+  "t": 8.76,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"jump\" appears"
+ },
+ {
+  "t": 9.6,
+  "stem": "sfx",
+  "sound": "people panicking at a distance (s41-32-medium-distance-panic-crowd-675052)",
+  "cause": "the people from the stopped cars, held back"
+ },
+ {
+  "t": 9.72,
+  "stem": "sfx",
+  "sound": "thunder (distant-thunder-3-581124)",
+  "cause": "lightning flash at 9.6 s"
+ },
+ {
+  "t": 9.73,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"stay\" appears"
+ },
+ {
+  "t": 9.9,
+  "stem": "sfx",
+  "sound": "shout \"hey!\" (men-shouting-hey-57204)",
+  "cause": "S2W: the blue car driver shouts as he runs out"
+ },
+ {
+  "t": 11.92,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"push\" appears"
+ },
+ {
+  "t": 12.0,
+  "stem": "sfx",
+  "sound": "car door, further (car-door-opening-and-closing-002-242815)",
+  "cause": "the white car ahead: doors open"
+ },
+ {
+  "t": 13.4,
+  "stem": "sfx",
+  "sound": "heartbeat (heartbeat-1-164648)",
+  "cause": "freeze on his face while the 3-2-1 counts down"
+ },
+ {
+  "t": 15.62,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 3"
+ },
+ {
+  "t": 16.62,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 2"
+ },
+ {
+  "t": 17.62,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 1"
+ },
+ {
+  "t": 20.86,
+  "stem": "sfx",
+  "sound": "ground buzz (glitch-noise-1-electrical-transmission-perturbation-369145)",
+  "cause": "choice A plays out: the ground lights up red under his feet"
+ },
+ {
+  "t": 23.39,
+  "stem": "bed",
+  "sound": "riser (cinematic-woosh-sfx-009-648614)",
+  "cause": "push in on him before the answer"
+ },
+ {
+  "t": 24.02,
+  "stem": "sfx",
+  "sound": "arc (flashover-discharge-280kv-367454)",
+  "cause": "choice C plays out: the wire arcs at his hand"
+ },
+ {
+  "t": 25.09,
+  "stem": "bed",
+  "sound": "low pad (code-made)",
+  "cause": "the answer: stay in the car"
+ },
+ {
+  "t": 25.12,
+  "stem": "sfx",
+  "sound": "thunder (thunder3-475094)",
+  "cause": "lightning flash at 25.0 s"
+ },
+ {
+  "t": 31.07,
+  "stem": "sfx",
+  "sound": "ring pulse (whoosh-stereo-light-transition-701104)",
+  "cause": "S3: a ring of voltage pulses out across the road"
+ },
+ {
+  "t": 31.94,
+  "stem": "sfx",
+  "sound": "ring pulse (whoosh-stereo-light-transition-701104)",
+  "cause": "S3: a ring of voltage pulses out across the road"
+ },
+ {
+  "t": 34.02,
+  "stem": "sfx",
+  "sound": "thunder (distant-thunder-3-581124)",
+  "cause": "lightning flash at 33.9 s"
+ },
+ {
+  "t": 36.22,
+  "stem": "sfx",
+  "sound": "phone unlocks (iphone-unlock-and-lock-544371)",
+  "cause": "inside: he picks up his phone to call for help"
+ },
+ {
+  "t": 37.44,
+  "stem": "sfx",
+  "sound": "shout \"hey!\" (hey-men-shouting-together-jewish-wedding-527740)",
+  "cause": "drone: the crowd waves the helper back"
+ },
+ {
+  "t": 39.3,
+  "stem": "sfx",
+  "sound": "shout \"hey!\" (men-shouting-hey-57204)",
+  "cause": "drone: he stops and backs off"
+ },
+ {
+  "t": 39.45,
+  "stem": "bed",
+  "sound": "tension drone (drone-15-12-2015-332246)",
+  "cause": "fire: he has to get out"
+ },
+ {
+  "t": 40.63,
+  "stem": "sfx",
+  "sound": "fire crackling (fire-crackling-676385)",
+  "cause": "flames at the hood"
+ },
+ {
+  "t": 40.97,
+  "stem": "sfx",
+  "sound": "thunder (th-loud-2689)",
+  "cause": "lightning flash at 40.85 s"
+ },
+ {
+  "t": 42.16,
+  "stem": "sfx",
+  "sound": "door opens (car-door-open-from-inside-with-629322)",
+  "cause": "he opens the door"
+ },
+ {
+  "t": 44.0,
+  "stem": "sfx",
+  "sound": "police siren getting closer (sirens-658724)",
+  "cause": "the police car arrives behind (49-54 s), light bar flashing"
+ },
+ {
+  "t": 45.04,
+  "stem": "sfx",
+  "sound": "jump landing (human-jumping-down-to-gravel-w-819656)",
+  "cause": "he lands clear, feet together"
+ },
+ {
+  "t": 48.96,
+  "stem": "sfx",
+  "sound": "shuffle on gravel (gravel-536760)",
+  "cause": "small shuffling steps, feet touching"
+ },
+ {
+  "t": 49.93,
+  "stem": "sfx",
+  "sound": "shuffle on gravel (gravel-536760)",
+  "cause": "small shuffling steps, feet touching"
+ },
+ {
+  "t": 50.97,
+  "stem": "sfx",
+  "sound": "shuffle on gravel (gravel-536760)",
+  "cause": "small shuffling steps, feet touching"
+ },
+ {
+  "t": 51.57,
+  "stem": "sfx",
+  "sound": "shuffle on gravel (gravel-536760)",
+  "cause": "small shuffling steps, feet touching"
+ },
+ {
+  "t": 53.37,
+  "stem": "bed",
+  "sound": "warm pad (code-made)",
+  "cause": "he is clear; the recap"
+ },
+ {
+  "t": 53.72,
+  "stem": "sfx",
+  "sound": "thunder (distant-thunder-3-581124)",
+  "cause": "lightning flash at 53.6 s"
+ }
+]
