@@ -94,7 +94,7 @@ def world(dress=True):
     it.append(('box', S(.12, .01, 3.0), MAT['paintY'], np.array(dash, 'f4')))
     for x in (3.45, -4.45): it.append(('box', chain(T(x, .006, 20), S(.12, .01, 260)), MAT['paint']))
     # puddles after the rain
-    for x, z, sx, sz in ((-1.8, -6, 1.6, 2.6), (2.2, -11, 1.0, 1.8), (-3.0, 7, 1.2, 1.5)):
+    for x, z, sx, sz in ((-1.8, -6, 1.6, 2.6), (2.2, -11, 1.0, 1.8)):
         it.append(('sph', chain(T(x, .0, z), S(sx, .012, sz)), MAT['puddle']))
     # standing poles and the two good wires along the verge
     for z in (-46.5, 33.5):
@@ -230,12 +230,12 @@ def S1(t=2.0):
 def S2(t=6.0):
     """inside, from the passenger side of the dash: his hand goes to the door handle. The choice."""
     P = car_P(); f = face_of(P)
-    c = cam(W(P, (-.45, 1.3, .7)), W(P, (.62, .95, -.12)), fov=55, ap=.05)
+    c = cam(W(P, (-.5, 1.06, -.12)), W(P, (.62, .9, .12)), fov=62, ap=.03)
     it = world() + car(P) + driver(P, eyes='wide', brow=.55, mouth=.3, head=(.75, -.1), look=(.9, -.2),
                                     handR=(.55, .42, .2), elbowR=(.55, -.1, -.25), handL=(-.13, .55, .5))
     it += sparks(t, W(P, (.95, .93, 1.05)), n=30, power=.7)
     L = [spark_light(W(P, (1.3, .9, 1.0)), 1.2), dict(pos=tuple(W(P, (-.2, 1.4, .5))), col=(1.0, 1.0, 1.05), radius=2.8)]
-    return scene(t, c, it, L), dict(shot='S2', face=f, cam=c)
+    return scene(t, c, it, L, post=dict(contrast=1.32)), dict(shot='S2', face=f, cam=c)
 
 def S3(t=20.0):
     """low on the road: the ground itself is live, in rings, and the car sits inside them"""
@@ -251,7 +251,7 @@ def S4(t=44.0):
     hx, hz = CONTACT[0] + 2.0, CONTACT[2] - 1.0
     c = cam((hx + 3.3, 1.05, hz - 3.6), (hx - .3, .62, hz + .3), fov=46, ap=.06)
     it = world() + car(P, door_open=1.0) + fire(W(P, (0, .95, 1.6)), t)
-    it += stander(hx, hz, np.radians(115), SHUFFLE)
+    it += stander(hx, hz, np.radians(115), SHUFFLE, y=.79)
     it += rings(CONTACT, t, k=.85) + sparks(t, CONTACT + np.array([0, .03, 0]), n=26, seed=5, power=.7)
     L = [spark_light(CONTACT), dict(pos=tuple(W(P, (0, 1.6, 1.6))), col=(5, 2.2, .6), radius=6.0)]
     return scene(t, c, it, L), dict(shot='S4', cam=c)
