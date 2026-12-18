@@ -1,0 +1,100 @@
+{
+ "ref": "Ep01 v3 (1,201 views by 17 Dec) first 3 s, measured by watch.yml into results/watch-ep01-v3-look/look.json. Floor = just under Ep01's weakest opening frame. Ep05 v2 (4 views) fails every opening frame on brightness, highlights and near-black share.",
+ "floor": {
+  "mean": 0.18,
+  "mid_mean": 0.2,
+  "p95": 0.5,
+  "contrast": 0.16,
+  "colourful": 42,
+  "dark_share_max": 0.4
+ },
+ "frames": [
+  {
+   "file": "S1.png",
+   "mean": 0.4804,
+   "mid_mean": 0.5365,
+   "p95": 0.6832,
+   "contrast": 0.1571,
+   "colourful": 50.88,
+   "dark_share": 0.0,
+   "problems": [
+    "contrast 0.1571 is under the floor 0.16"
+   ]
+  },
+  {
+   "file": "S2.png",
+   "mean": 0.3997,
+   "mid_mean": 0.4285,
+   "p95": 0.6569,
+   "contrast": 0.1759,
+   "colourful": 92.45,
+   "dark_share": 0.0172,
+   "problems": []
+  },
+  {
+   "file": "S3.png",
+   "mean": 0.6329,
+   "mid_mean": 0.6882,
+   "p95": 0.8146,
+   "contrast": 0.1853,
+   "colourful": 92.66,
+   "dark_share": 0.0,
+   "problems": []
+  },
+  {
+   "file": "S4.png",
+   "mean": 0.6414,
+   "mid_mean": 0.6787,
+   "p95": 0.8007,
+   "contrast": 0.1638,
+   "colourful": 86.61,
+   "dark_share": 0.0063,
+   "problems": []
+  },
+  {
+   "file": "S5.png",
+   "mean": 0.5387,
+   "mid_mean": 0.5623,
+   "p95": 0.7138,
+   "contrast": 0.1503,
+   "colourful": 66.22,
+   "dark_share": 0.0052,
+   "problems": [
+    "contrast 0.1503 is under the floor 0.16"
+   ]
+  },
+  {
+   "file": "T0.png",
+   "mean": 0.5913,
+   "mid_mean": 0.6395,
+   "p95": 0.854,
+   "contrast": 0.1496,
+   "colourful": 81.93,
+   "dark_share": 0.0,
+   "problems": [
+    "contrast 0.1496 is under the floor 0.16"
+   ]
+  },
+  {
+   "file": "cover.png",
+   "mean": 0.5748,
+   "mid_mean": 0.6395,
+   "p95": 0.9314,
+   "contrast": 0.1995,
+   "colourful": 84.22,
+   "dark_share": 0.0357,
+   "problems": []
+  },
+  {
+   "file": "cover_180.png",
+   "mean": 0.5748,
+   "mid_mean": 0.6377,
+   "p95": 0.916,
+   "contrast": 0.1925,
+   "colourful": 82.67,
+   "dark_share": 0.0267,
+   "problems": []
+  }
+ ],
+ "passed": false
+}
