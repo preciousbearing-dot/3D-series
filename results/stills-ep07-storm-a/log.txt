@@ -1,0 +1,25 @@
+0.2 T0
+2.6 S1
+5.8 S2
+16.0 S2
+20.5 S3
+23.0 S4
+31.6 S6
+38.6 S7D
+41.5 S8
+44.4 S9
+50.5 S10
+55.0 S11
+f_00.20.png {'mean': 0.6594, 'mid_mean': 0.6565, 'p95': 1.0, 'contrast': 0.2378, 'colourful': 97.15, 'dark_share': 0.0052} PASS
+f_02.60.png {'mean': 0.2746, 'mid_mean': 0.2446, 'p95': 0.5069, 'contrast': 0.1344, 'colourful': 45.23, 'dark_share': 0.0397} FAIL: contrast 0.1344 is under the floor 0.16
+f_05.80.png {'mean': 0.5577, 'mid_mean': 0.5923, 'p95': 0.7341, 'contrast': 0.1278, 'colourful': 104.39, 'dark_share': 0.0017} FAIL: contrast 0.1278 is under the floor 0.16
+f_16.00.png {'mean': 0.5529, 'mid_mean': 0.5692, 'p95': 0.7927, 'contrast': 0.1364, 'colourful': 110.01, 'dark_share': 0.0056} FAIL: contrast 0.1364 is under the floor 0.16
+f_20.50.png {'mean': 0.5648, 'mid_mean': 0.6768, 'p95': 0.8546, 'contrast': 0.1788, 'colourful': 76.3, 'dark_share': 0.0} PASS
+f_23.00.png {'mean': 0.6397, 'mid_mean': 0.5554, 'p95': 1.0, 'contrast': 0.2423, 'colourful': 71.54, 'dark_share': 0.0148} PASS
+f_31.60.png {'mean': 0.6014, 'mid_mean': 0.673, 'p95': 0.8568, 'contrast': 0.174, 'colourful': 66.39, 'dark_share': 0.0} PASS
+f_38.60.png {'mean': 0.3168, 'mid_mean': 0.2821, 'p95': 0.5925, 'contrast': 0.1387, 'colourful': 38.61, 'dark_share': 0.0025} FAIL: contrast 0.1387 is under the floor 0.16; colour 38.61 is under the floor 42
+f_41.50.png {'mean': 0.4493, 'mid_mean': 0.5109, 'p95': 0.719, 'contrast': 0.1782, 'colourful': 76.72, 'dark_share': 0.0116} PASS
+f_44.40.png {'mean': 0.6317, 'mid_mean': 0.651, 'p95': 0.8719, 'contrast': 0.1693, 'colourful': 75.25, 'dark_share': 0.0} PASS
+f_50.50.png {'mean': 0.6275, 'mid_mean': 0.6667, 'p95': 0.8646, 'contrast': 0.1662, 'colourful': 79.34, 'dark_share': 0.0064} PASS
+f_55.00.png {'mean': 0.4292, 'mid_mean': 0.4918, 'p95': 0.7143, 'contrast': 0.1494, 'colourful': 42.03, 'dark_share': 0.0} FAIL: contrast 0.1494 is under the floor 0.16
+look: FAIL (brighten the scene or add a warm/coloured light before rendering)
