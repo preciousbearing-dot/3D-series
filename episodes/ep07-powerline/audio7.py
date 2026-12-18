@@ -85,7 +85,7 @@ def put(stem, t0, x, gain_db=0.0, pan=0.0, name=None, cause=None):
     if name: CUES.append(dict(t=round(t0, 2), stem=stem, sound=name, cause=cause))
 
 # which shots are inside the car (PLAN.md shot list): hand to the door + choices (L2-L4), the reveal (L7), the call (L9)
-INSIDE = [(lt(2) - .1, le(4) + 3.0), (lt(7) - .1, le(7) + .3), (lt(9) - .1, le(9) + .3)]
+INSIDE = [(lt(2) - .1, lt(3)), (lt(4) - .05, lt(5)), (lt(7) - .1, le(7) + .3), (lt(9) - .1, wt('wave', 9) - .2)]   # S2W (L3) and the drone are outside
 inside = np.zeros(N)
 for a, b in INSIDE: inside[secs(a):secs(b)] = 1
 inside = np.convolve(inside, np.ones(secs(.15)) / secs(.15), 'same')
@@ -94,7 +94,7 @@ inside = np.convolve(inside, np.ones(secs(.15)) / secs(.15), 'same')
 d = END + .5
 wind = loop('storm-henk-windows-open-718317', d, fin=.3, fout=2.0)
 gust = loop('windstorm-262243', d, skip=2.0, fin=1.0, fout=2.0)
-rain = loop('forest-light-rain-523391', d, fin=.3, fout=2.0)
+rain = loop('forest-light-rain-523391', d, fin=.3, fout=2.0) * .6 + loop('heavy-rain-outside-window-587000', d, fin=.3, fout=2.0)   # heavy rain (Precious 18 Dec)
 tt = np.arange(len(wind)) / SR
 swell = 10 ** ((3.0 * np.sin(2 * np.pi * .08 * tt + .5) + 2.0 * np.sin(2 * np.pi * .19 * tt + 1.7)) / 20)
 out_ = (highpass(wind, 60) * .8 + highpass(gust, 120) * .45 * swell + rain * .5)
@@ -143,8 +143,24 @@ for w in ('shuffle', 'feet', 'tiny', 'steps'):
     try: t = wt(w, 12)
     except KeyError: continue
     put('sfx', t + .05, clip('gravel-536760', .35, skip=.2, fade_out=.15), -18, -.1, 'shuffle on gravel (gravel-536760)', 'small shuffling steps, feet touching')
-put('sfx', lt(13) - .8, clip('city-street-distant-siren-93110', END - lt(13) + .8, from_onset=False, fade_in=1.2, fade_out=1.5), -22, -.3,
-    'distant siren (city-street-distant-siren-93110)', 'help is coming; he is well clear')
+# ================================================================== STORM + PEOPLE (Precious, 18 Dec: a real storm, cars on the road, people who stop, police)
+# thunder follows each lightning flash in storm7.BOLTS by a beat
+for tb, name, g, pan in ((.84, 'thunder3-475094', -5, -.2), (9.6, 'distant-thunder-3-581124', -9, .3), (25.0, 'thunder3-475094', -11, -.3),
+                         (33.9, 'distant-thunder-3-581124', -11, .2), (40.85, 'th-loud-2689', -9, -.1), (53.6, 'distant-thunder-3-581124', -11, .3)):
+    put('sfx', tb + .12, clip(name, 4.5, fade_out=1.5), g, pan, f'thunder ({name})', f'lightning flash at {tb} s')
+put('sfx', .2, clip('passing-car-wet-road-462862', 3.6, fade_out=1.0), -10, .5, 'car passing on the wet road (passing-car-wet-road-462862)', 'S1: the silver car hisses past in the far lane')
+put('sfx', 1.35, clip('braking-car-348318', 4.0, fade_out=.8), -13, -.4, 'car brakes hard (braking-car-348318)', 'the blue car behind brakes and stops 10 m back')
+put('sfx', 8.6, clip('car-door-opening-and-closing-002-242815', 1.6, fade_out=.4), -15, -.4, 'car door (car-door-opening-and-closing-002-242815)', 'S2W: the blue car driver jumps out')
+put('sfx', 12.0, clip('car-door-opening-and-closing-002-242815', 1.6, fade_out=.4), -20, .5, 'car door, further (car-door-opening-and-closing-002-242815)', 'the white car ahead: doors open')
+crowd = loop('s41-32-medium-distance-panic-crowd-675052', 36.0, fin=1.5, fout=3.0)
+crowd *= ramp(len(crowd), [(0, -3), (5, 0), (14, -4), (26, -9), (36, -12)])
+put('sfx', 9.6, highpass(crowd, 200), -21, .1, 'people panicking at a distance (s41-32-medium-distance-panic-crowd-675052)', 'the people from the stopped cars, held back')
+put('sfx', 9.9, clip('men-shouting-hey-57204', 1.3, fade_out=.3), -17, -.3, 'shout "hey!" (men-shouting-hey-57204)', 'S2W: the blue car driver shouts as he runs out')
+put('sfx', wt('wave', 9) - .05, clip('hey-men-shouting-together-jewish-wedding-527740', .6, fade_out=.15), -15, .3, 'shout "hey!" (hey-men-shouting-together-jewish-wedding-527740)', 'drone: the crowd waves the helper back')
+put('sfx', le(9) + .02, clip('men-shouting-hey-57204', 1.0, fade_out=.3), -16, .3, 'shout "hey!" (men-shouting-hey-57204)', 'drone: he stops and backs off')
+sir = clip('sirens-658724', END - 44.0, fade_in=2.0, fade_out=1.5)
+sir *= ramp(len(sir), [(0, -18), (10.0, 0), (END - 44.0, -1)])
+put('sfx', 44.0, lowpass(sir, 3500), -12, -.4, 'police siren getting closer (sirens-658724)', 'the police car arrives behind (49-54 s), light bar flashing')
 
 # ================================================================== BED: suspense layer
 x = loop('postapocalyptic-drone-452999', le(6) + .2 - (wt('sparks', 1)), fin=.8, fout=.05)
