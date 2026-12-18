@@ -119,11 +119,11 @@ def sT0(t):
 def s1(t):
     """wide crane, pushing in: a car hisses past, lightning, the pole goes over, the line lands on the car"""
     P = SC.car_P()
-    a = cam((-9.5, 7.6, 17.5), (2.2, 1.9, 1.0), fov=46); b = cam((-7.2, 6.0, 14.6), (2.2, 1.3, 1.2), fov=44)
+    a = cam((-9.0, 7.4, 16.5), (3.4, 2.8, -1.8), fov=48); b = cam((-7.4, 6.2, 14.0), (3.2, 2.2, -1.2), fov=46)
     c = shake(lerpcam(a, b, ease_io(seg(t, THUMB_T, lt(2)))), t, smooth(seg(t, T_DROP - .05, T_DROP + .1)) * (1 - smooth(seg(t, T_DROP + .4, T_DROP + .9))))
     look = (.0, .1) if t < T_SNAP + .3 else (.55, .35)
     it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide' if t > T_SNAP else 'open', head=look, look=(.6, .6)))
-    return scene(t, c, it, lights(t, P), post=dict(expo=1.5, contrast=1.45)), info_of('S1', c)
+    return scene(t, c, it, lights(t, P), post=dict(expo=1.5, contrast=1.45, sat=1.25)), info_of('S1', c)
 
 def s2(t):
     """outside his open window: his hand goes to the door ... 'Stop.' ... the choice and the count"""
@@ -142,7 +142,7 @@ def s2(t):
 def s2w(t):
     """the cards over the wide: behind the blue car that braked; its driver jumps out, people come running"""
     P = SC.car_P()
-    a = cam((7.2, 2.3, -15.5), (1.4, 1.2, -1.0), fov=46, ap=.02); b = cam((6.4, 2.0, -13.6), (1.4, 1.1, -.5), fov=44, ap=.02)
+    a = cam((-4.8, 2.7, -20.5), (2.2, -.2, -1.5), fov=46, ap=.02); b = cam((-4.2, 2.5, -18.8), (2.2, -.2, -1.2), fov=44, ap=.02)
     c = handheld(lerpcam(a, b, ease_io(seg(t, lt(3), lt(4)))), t, .8)
     it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide', head=(.5, -.1), look=(.8, -.3)))
     it += SC.sparks(t, W(P, (1.02, .62, .75)), n=26, seed=4, power=.8)
@@ -221,7 +221,7 @@ def s7d(t):
     if k > 0:
         ring = Mat((.3, 1, .5), .5, emis=(1.2, 4, 1.8), alpha=.85 * k, shadow=False, unlit=True)
         it.append(('ring7', chain(T(ctr[0], .03, ctr[2]), S(TEN, 4.0, TEN)), ring))
-    return scene(t, c, it, lights(t, P)), info_of('S7D', c, ten=k)
+    return scene(t, c, it, lights(t, P), post=dict(contrast=1.55, sat=1.15)), info_of('S7D', c, ten=k)
 
 def s8(t):
     """if the car catches fire: front three-quarter, flames from under the hood"""
@@ -290,7 +290,7 @@ def s11(t):
     c = cam(ctr + np.array([-5.0 + .4 * u, 22.0, -26.0 + .5 * u]), ctr + np.array([-1.0, 0, -5.0]), fov=50)
     if t > lt(14): c = lerpcam(c, cam(c['eye'] + np.array([0, 5, -4]), c['target'], fov=50), ease_io(seg(t, lt(14), END)))
     it = world(t, c, P, driver_pose=None, car_k=dict(door_open=1.0), rain_k=1.5) + hero_items(min(t, le(12) + .6))
-    return scene(t, c, it, lights(t, P)), info_of('S11' if t < lt(14) else 'S12', c)
+    return scene(t, c, it, lights(t, P), post=dict(contrast=1.55, sat=1.15)), info_of('S11' if t < lt(14) else 'S12', c)
 
 def build(t):
     if t < THUMB_T: return sT0(t)

@@ -293,11 +293,11 @@ def compose(img, t, sc, info):
         fact(L, t, 'VOLTAGE SPREADS IN RINGS', wl('spreads', 8) - .05, col=YEL, t1=wl('one', 8) - .05, name='rings', y=.22)
         fact(L, t, 'ONE STEP = TWO VOLTAGES', wl('one', 8) - .05, col=RED, name='step', y=.22)
     elif sh == 'S7':
-        stay_steps(L, t)
+        stay_steps(L, t, y0=.11)          # above his face (the face box pushed row 1 off the frame)
     elif sh == 'S7D':
         stay_steps(L, t)
         if info.get('ten', 0) > .5:
-            tag_at(L, c, shots.CONTACT + np.array([shots.TEN * .72, 0, shots.TEN * .69]), '10 M', t, wt('ten') - .05, dy=-40, col=GRN, size=46, name='ten')
+            tag_at(L, c, shots.CONTACT + np.array([shots.TEN * .85, 0, -shots.TEN * .53]), '10 M', t, wt('ten') - .05, dy=-40, col=GRN, size=46, name='ten')
     elif sh == 'S8':
         header(L, t, 'ONLY IF IT CATCHES FIRE', lt(10) - .1, col=ORG)
         fact(L, t, 'THEN YOU GO', wl('go', 10) - .05, col=ORG, name='go', y=.27)
