@@ -13,7 +13,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
 | 05 | Lost in the forest at night (new) | **Posted 16 Dec. Final: v2 (76.6 s). 4 views overnight vs Ep01's 1,201: dark opening and caption on the face, fixed for Ep06 (rules 16-17)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-17 |
 | 06 | The ice just broke (fell through lake ice) | **Review with Precious**: v1 rendered 17 Dec (`videos/the-last-minute-ep06-the-ice-just-broke-v1.mp4`, 64.8 s, -15 LUFS, Gemini watch pass), posting pack in `episodes/ep06-ice/POST.md`. He posts it himself | Claude Duet | `episodes/ep06-ice/` | 2026-12-17 |
-| 07 | Power line on your car | **Preview gate (storm version)**: he said "Render it" then asked for a stormy, realistic scene (passing cars, people coming to help, doors open, drone view, police siren) 2026-12-18. Storm look, traffic, crowd, police, drone recap built; mix C (results/mix-ep07-c) passes Gemini on full and voice+SFX; stills in results/stills-ep07-storm-b/c/e. Waits on his check before the full render | Claude Duet | `episodes/ep07-powerline/` | 2026-12-18 |
+| 07 | Power line on your car | **Rendered v1** 2026-12-18 (storm version, 61.6 s), Gemini watch pass. File named as a hook (rule 21): `videos/a-power-line-just-fell-on-your-car-one-wrong-step-kills-you.mp4`; POST.md ready. Waits on Precious to upload | Claude Duet | `episodes/ep07-powerline/` | 2026-12-18 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 
