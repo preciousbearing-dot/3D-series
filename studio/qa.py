@@ -32,9 +32,11 @@ def _json(res):
 def _ask(parts, tries=3):
     """Gemini sometimes returns broken JSON on long answers (ep07): ask again instead of giving up."""
     err = None
-    for _ in range(tries):
+    for k in range(tries):
+        cfg = dict(JSON_CFG, temperature=0 if k == 0 else .4)  # temperature 0 repeats the same broken answer
+        p = parts if k == 0 else [{"text": parts[0]["text"] + "\nKeep every list short and the JSON strictly valid."}] + parts[1:]
         try:
-            return _json(gemini(MODEL, parts, JSON_CFG))
+            return _json(gemini(MODEL, p, cfg))
         except (json.JSONDecodeError, ValueError) as e:
             err = e; print("qa: bad JSON from Gemini, asking again:", e, file=sys.stderr)
     raise err
