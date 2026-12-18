@@ -1,0 +1,12 @@
+{
+ "duration_seconds": 62,
+ "issues": [],
+ "transcript": "A storm just snapped a power pole. The live line drops onto your car. Sparks. Your hand goes to the door. Stop. So what's it gonna be? Jump out and run. Stay inside and call for help. Or push the wire off. Pick one. Right now. 3. 2. 1. Jump out? The ground around the car is live. Push the wire? The current goes straight through you. Stay inside. That's the one. The car is safer than the ground. Electricity spreads through the ground in rings. One step can bridge two voltages. So stay in. Don't touch metal. Call for help, and wave people back at least ten metres. But if the car catches fire, you have to go. Cross your arms. Jump clear, feet together. Don't touch the car and the ground together. Then shuffle away. Feet touching. Tiny steps. And never go back. Stay in. Call. Shuffle. Send this to the friend who drives through every storm.",
+ "strengths": [
+  "The cover frame is high-contrast and immediately establishes the high-stakes scenario.",
+  "Excellent use of visual diagrams, such as the voltage rings and the 10m safety zone, to explain invisible hazards.",
+  "Sound design is immersive, with well-timed thunder, crackling sparks, and a building siren at the end."
+ ],
+ "verdict": "pass",
+ "summary": "The video effectively demonstrates survival procedures for a downed power line with clear animations and synchronized audio. All requested elements, including the specific jump and shuffle techniques, are correctly rendered without technical glitches."
+}
