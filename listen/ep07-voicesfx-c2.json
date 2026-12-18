@@ -1,0 +1,8 @@
+{
+ "cues": "results/mix-ep07-c/cues.json",
+ "script": "episodes/ep07-powerline/words_new.json",
+ "scene": "A heavy storm: rain, wind, thunder after each lightning flash. A car hisses past on the wet road, then the storm snaps a power pole and the live line drops onto a car with a man inside; a car behind brakes hard and stops. Sparks where the line touches the car and the road. Drivers jump out of the stopped cars and shout; a small crowd panics at a distance and is held back. He nearly opens the door, then stays inside and calls for help; one man starts toward the car and is shouted back. Later the car catches fire, he jumps clear with feet together and shuffles away in tiny steps while a police siren comes closer and the police car arrives.",
+ "audio": "results/mix-ep07-c/mix_voice_sfx.mp3",
+ "stems": "This file is ONLY the narrator voice + sound effects (thunder, cars, doors, people, siren, sparks, fire, footsteps). There is NO storm ambience (no rain bed) and NO music in this file; do not report them as present.",
+ "notes": "Voice + SFX only. Check: 1) the narrator is always clear; 2) every effect sounds real and lands on its moment (see the cue list); 3) the shouting people and the siren never cover a word; 4) nothing is too loud or too quiet. Flag anything else."
+}
