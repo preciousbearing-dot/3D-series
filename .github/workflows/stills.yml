@@ -1,0 +1,46 @@
+name: stills
+# Preview stills on Actions, for a session whose own computer has no GL tools installed.
+# Trigger: push stills/<id>.json  {"episode": "ep07-powerline", "script": "stills7.py", "args": ["T0", "S1"], "size": [540, 960]}
+# Runs: python episodes/<episode>/<script> results/stills-<id> <args...> --size W H, then frame_check look on every PNG,
+# and commits results/stills-<id>/ (PNGs + look.json). A job whose results/stills-<id>/done exists is skipped.
+on:
+  push:
+    branches: [main]
+    paths: ['stills/*.json']
+  workflow_dispatch:
+concurrency:
+  group: stills
+permissions:
+  contents: write
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Setup
+        run: |
+          sudo apt-get update -q >/dev/null && sudo apt-get install -y -q libegl1 libegl-mesa0 libgbm1 libgl1-mesa-dri >/dev/null
+          pip install -q moderngl pillow numpy scipy
+      - name: Render pending stills
+        run: |
+          for f in stills/*.json; do
+            id=$(basename "$f" .json); out=results/stills-$id; [ -f "$out/done" ] && continue
+            ep=$(python3 -c "import json;print(json.load(open('$f'))['episode'])")
+            sc=$(python3 -c "import json;print(json.load(open('$f'))['script'])")
+            args=$(python3 -c "import json;print(' '.join(json.load(open('$f')).get('args',[])))")
+            size=$(python3 -c "import json;s=json.load(open('$f')).get('size',[540,960]);print(s[0],s[1])")
+            mkdir -p "$out"
+            python episodes/$ep/$sc "$out" $args --size $size 2>&1 | tee "$out/log.txt" || echo "FAILED" >> "$out/log.txt"
+            python3 tools/frame_check.py look "$out"/*.png --json "$out/look.json" >> "$out/log.txt" 2>&1 || true
+            date -u > "$out/done"
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git commit -m "Stills" || exit 0
+          git pull --rebase origin main; git push origin HEAD:main
