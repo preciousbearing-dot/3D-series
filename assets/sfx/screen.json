@@ -7787,8 +7787,8 @@
    "file": "assets/sfx/small-bird-244987.mp3",
    "title": "small bird",
    "searched_for": "branch rustle",
-   "status": "doubtful",
-   "why": "Gemini: partly (Short, rapid rustling sounds like paper or feathers)",
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong",
    "gemini": {
     "heard": "Short, rapid rustling sounds like paper or feathers",
     "matches_title": "partly",
@@ -10245,6 +10245,466 @@
    "file": "assets/sfx/rolling-wind-looping-210220.mp3",
    "title": "Rolling Wind - looping",
    "searched_for": "howling wind winter",
+   "status": "verified",
+   "why": ""
+  },
+  "82722": {
+   "clap": {
+    "score": 0.413,
+    "rank": 24,
+    "of": 520,
+    "closest_title": "Rocks.wav"
+   },
+   "gemini": {
+    "heard": "Heavy rumbling and crunching sounds of earth being moved.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/digging-82722.mp3",
+   "title": "Digging.wav",
+   "searched_for": "thunder close",
+   "status": "verified",
+   "why": ""
+  },
+  "475094": {
+   "clap": {
+    "score": 0.364,
+    "rank": 14,
+    "of": 520,
+    "closest_title": "OverheadExplosion.wav"
+   },
+   "gemini": {
+    "heard": "A loud, sharp thunderclap followed by a long rumble.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/thunder3-475094.mp3",
+   "title": "thunder3.ogg",
+   "searched_for": "thunder close",
+   "status": "verified",
+   "why": ""
+  },
+  "2689": {
+   "clap": {
+    "score": 0.424,
+    "rank": 13,
+    "of": 520,
+    "closest_title": "Thunder 1"
+   },
+   "gemini": {
+    "heard": "Intense, loud thunderclap with a short echo.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/th-loud-2689.mp3",
+   "title": "th_loud.wav",
+   "searched_for": "thunder close",
+   "status": "verified",
+   "why": ""
+  },
+  "253953": {
+   "clap": {
+    "score": 0.705,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Thunder 1"
+   },
+   "gemini": {
+    "heard": "Several loud, sharp thunderclaps in quick succession.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/thunder-1-253953.mp3",
+   "title": "Thunder 1",
+   "searched_for": "thunder close",
+   "status": "verified",
+   "why": ""
+  },
+  "581124": {
+   "clap": {
+    "score": 0.603,
+    "rank": 3,
+    "of": 520,
+    "closest_title": "thunder3.ogg"
+   },
+   "gemini": {
+    "heard": "A low, muffled boom of thunder in the distance.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/distant-thunder-3-581124.mp3",
+   "title": "Distant Thunder 3",
+   "searched_for": "thunder rumble distant",
+   "status": "verified",
+   "why": ""
+  },
+  "486557": {
+   "clap": {
+    "score": 0.538,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "thunder.rumble.ogg"
+   },
+   "gemini": {
+    "heard": "A long, low-frequency rumble of distant thunder.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/thunder-rumble-486557.mp3",
+   "title": "thunder.rumble.ogg",
+   "searched_for": "thunder rumble distant",
+   "status": "verified",
+   "why": ""
+  },
+  "581125": {
+   "clap": {
+    "score": 0.709,
+    "rank": 5,
+    "of": 520,
+    "closest_title": "thunder3.ogg"
+   },
+   "gemini": {
+    "heard": "Distant thunder with background sounds of frogs and crickets.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/distant-thunder-4-581125.mp3",
+   "title": "Distant Thunder 4",
+   "searched_for": "thunder rumble distant",
+   "status": "verified",
+   "why": ""
+  },
+  "462862": {
+   "clap": {
+    "score": 0.572,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Passing Car (Wet road)"
+   },
+   "gemini": {
+    "heard": "A car driving past quickly on a wet road.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/passing-car-wet-road-462862.mp3",
+   "title": "Passing Car (Wet road)",
+   "searched_for": "car passing wet road",
+   "status": "verified",
+   "why": ""
+  },
+  "138251": {
+   "clap": {
+    "score": 0.576,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Car Pass_Wet Road.wav"
+   },
+   "gemini": {
+    "heard": "A car passing by on a wet, rainy road.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/car-pass-wet-road-138251.mp3",
+   "title": "Car Pass_Wet Road.wav",
+   "searched_for": "car passing wet road",
+   "status": "verified",
+   "why": ""
+  },
+  "708855": {
+   "clap": {
+    "score": 0.174,
+    "rank": 53,
+    "of": 520,
+    "closest_title": "car_idle_engineoff_windy"
+   },
+   "gemini": {
+    "heard": "A car passing by in the distance on a wet road.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Background wind and traffic noise."
+   },
+   "file": "assets/sfx/car-20-708855.mp3",
+   "title": "car_20",
+   "searched_for": "car passing wet road",
+   "status": "verified",
+   "why": ""
+  },
+  "708838": {
+   "clap": {
+    "score": 0.17,
+    "rank": 90,
+    "of": 520,
+    "closest_title": "Rolling Wind - looping"
+   },
+   "gemini": {
+    "heard": "A car passing by with significant wind noise.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "High wind noise."
+   },
+   "file": "assets/sfx/car-02-708838.mp3",
+   "title": "car_02",
+   "searched_for": "car passing wet road",
+   "status": "verified",
+   "why": ""
+  },
+  "459101": {
+   "clap": {
+    "score": 0.694,
+    "rank": 2,
+    "of": 520,
+    "closest_title": "Cartoon Crowd Panic Loop"
+   },
+   "gemini": {
+    "heard": "A large group of people screaming in high-pitched excitement.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/crowd-screaming-459101.mp3",
+   "title": "Crowd Screaming",
+   "searched_for": "crowd panic",
+   "status": "verified",
+   "why": ""
+  },
+  "675052": {
+   "clap": {
+    "score": 0.264,
+    "rank": 14,
+    "of": 520,
+    "closest_title": "Hey - Men Shouting together - Jewish Wedding"
+   },
+   "gemini": {
+    "heard": "People screaming in panic with sounds of doors or objects.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/s41-32-medium-distance-panic-crowd-675052.mp3",
+   "title": "S41-32 Medium distance panic crowd screams as it escapes danger; interior.wav",
+   "searched_for": "crowd panic",
+   "status": "verified",
+   "why": ""
+  },
+  "727773": {
+   "clap": {
+    "score": 0.293,
+    "rank": 2,
+    "of": 520,
+    "closest_title": "Crowd Screaming"
+   },
+   "gemini": {
+    "heard": "Repetitive, stylized cartoon-like voices screaming in panic.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cartoon-crowd-panic-loop-727773.mp3",
+   "title": "Cartoon Crowd Panic Loop",
+   "searched_for": "crowd panic",
+   "status": "verified",
+   "why": ""
+  },
+  "214147": {
+   "clap": {
+    "score": 0.635,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Large crowd outdoor screaming and yelling during a meeting in the street of Mexico City"
+   },
+   "gemini": {
+    "heard": "A massive crowd of people yelling and chanting outdoors.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/large-crowd-outdoor-screaming-and-yelling-214147.mp3",
+   "title": "Large crowd outdoor screaming and yelling during a meeting in the street of Mexico City",
+   "searched_for": "people shouting outdoor",
+   "status": "verified",
+   "why": ""
+  },
+  "159755": {
+   "clap": {
+    "score": 0.731,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "MISC_Police_Siren_In_Stop_Officer_001.wav"
+   },
+   "gemini": {
+    "heard": "A police siren followed by a voice shouting commands.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/misc-police-siren-in-stop-officer-159755.mp3",
+   "title": "MISC_Police_Siren_In_Stop_Officer_001.wav",
+   "searched_for": "police siren approaching",
+   "status": "verified",
+   "why": ""
+  },
+  "426021": {
+   "clap": {
+    "score": 0.709,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Car Accident with Squeal and Crash"
+   },
+   "gemini": {
+    "heard": "Tires screeching followed by a loud metallic car crash.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/car-accident-with-squeal-and-crash-426021.mp3",
+   "title": "Car Accident with Squeal and Crash",
+   "searched_for": "car braking stop",
+   "status": "verified",
+   "why": ""
+  },
+  "637161": {
+   "clap": {
+    "score": 0.554,
+    "rank": 7,
+    "of": 520,
+    "closest_title": "Skating.wav"
+   },
+   "gemini": {
+    "heard": "A vehicle skidding to a stop on a gravel surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/auto-car-or-van-stop-brake-637161.mp3",
+   "title": "auto car or van stop brake skid gravel short.flac",
+   "searched_for": "car braking stop",
+   "status": "verified",
+   "why": ""
+  },
+  "348318": {
+   "clap": {
+    "score": 0.191,
+    "rank": 11,
+    "of": 520,
+    "closest_title": "TRUCK_BACKING_UP_04_14_2020_010.wav"
+   },
+   "gemini": {
+    "heard": "A car braking and coming to a stop nearby.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/braking-car-348318.mp3",
+   "title": "Braking Car.wav",
+   "searched_for": "car braking stop",
+   "status": "verified",
+   "why": ""
+  },
+  "563297": {
+   "clap": {
+    "score": 0.613,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Turn signal in heavy rain (Interior)"
+   },
+   "gemini": {
+    "heard": "Rhythmic clicking of a turn signal with rain hitting the car.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/turn-signal-in-heavy-rain-interior-563297.mp3",
+   "title": "Turn signal in heavy rain (Interior)",
+   "searched_for": "heavy rain road",
+   "status": "verified",
+   "why": ""
+  },
+  "563298": {
+   "clap": {
+    "score": 0.639,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "Open car door in rain (Interior)"
+   },
+   "gemini": {
+    "heard": "A car door opening from inside, followed by loud rain.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/open-car-door-in-rain-interior-563298.mp3",
+   "title": "Open car door in rain (Interior)",
+   "searched_for": "heavy rain road",
+   "status": "verified",
+   "why": ""
+  },
+  "787949": {
+   "clap": {
+    "score": 0.609,
+    "rank": 1,
+    "of": 520,
+    "closest_title": "RAINClth-EXT_RAIN-Heavy Rain Hitting Umbrella Right Next To Road With Cars Driving By And Ambulance Siren Getting Closer_YMLT_NONE_10059315"
+   },
+   "gemini": {
+    "heard": "Heavy rain on an umbrella with passing cars and a siren.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/rainclth-ext-rain-heavy-rain-hitting-787949.mp3",
+   "title": "RAINClth-EXT_RAIN-Heavy Rain Hitting Umbrella Right Next To Road With Cars Driving By And Ambulance Siren Getting Closer_YMLT_NONE_10059315",
+   "searched_for": "heavy rain road",
    "status": "verified",
    "why": ""
   }
