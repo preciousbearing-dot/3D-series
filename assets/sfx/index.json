@@ -10816,5 +10816,468 @@
    "winter"
   ],
   "description": "A rolling/howling wind noise that loops perfectly."
+ },
+ {
+  "id": 82722,
+  "query": "thunder close",
+  "file": "assets/sfx/digging-82722.mp3",
+  "name": "Digging.wav",
+  "duration": 7.61442,
+  "user": "prozaciswack",
+  "downloads": 11010,
+  "rating": 4.713235294117647,
+  "tags": [
+   "deep",
+   "dig",
+   "digging",
+   "dirt",
+   "earth",
+   "earthquake",
+   "ground",
+   "landslide",
+   "low",
+   "roots",
+   "rouch",
+   "rumble"
+  ],
+  "description": "This is a combination of a bunch of sounds to create a very close feeling digging and tearing through earth sound. Thick roots being torn, low rumble, a lot of layers. Used for a video of hands moving through dirt, digging, forming, etc."
+ },
+ {
+  "id": 475094,
+  "query": "thunder close",
+  "file": "assets/sfx/thunder3-475094.mp3",
+  "name": "thunder3.ogg",
+  "duration": 3.52696,
+  "user": "Josh74000MC",
+  "downloads": 10139,
+  "rating": 4.732558139534884,
+  "tags": [
+   "storm",
+   "thunder",
+   "weather"
+  ],
+  "description": "Close thunder from a lightning strike, this was edited in audacity"
+ },
+ {
+  "id": 2689,
+  "query": "thunder close",
+  "file": "assets/sfx/th-loud-2689.mp3",
+  "name": "th_loud.wav",
+  "duration": 15.511,
+  "user": "Pingel",
+  "downloads": 7496,
+  "rating": 4.261904761904762,
+  "tags": [
+   "close",
+   "field-recording",
+   "loud",
+   "purist",
+   "thunder",
+   "wheather"
+  ],
+  "description": "A very loud thunder clap with a distance of about 400 feet."
+ },
+ {
+  "id": 253953,
+  "query": "thunder close",
+  "file": "assets/sfx/thunder-1-253953.mp3",
+  "name": "Thunder 1",
+  "duration": 19.7027,
+  "user": "Yoyodaman234",
+  "downloads": 6750,
+  "rating": 4.511627906976744,
+  "tags": [
+   "close",
+   "intense",
+   "lightning",
+   "loud",
+   "thunder"
+  ],
+  "description": "A close, loud lightning strike.\r\n\r\nRecorded with a Zoom H1."
+ },
+ {
+  "id": 581124,
+  "query": "thunder rumble distant",
+  "file": "assets/sfx/distant-thunder-3-581124.mp3",
+  "name": "Distant Thunder 3",
+  "duration": 8.24669,
+  "user": "Fission9",
+  "downloads": 2516,
+  "rating": 4.878048780487805,
+  "tags": [
+   "boom",
+   "distant",
+   "field-recording",
+   "lightning",
+   "rain",
+   "rumble",
+   "storm",
+   "thunder",
+   "thunderstorm",
+   "weather"
+  ],
+  "description": "Sudden boom of distant thunder. Short and subtle. Makes for good storm background noise or as part of a large explosion's reverberation.\n\nA bit low quality and is intended to be played at a low volume.\n\nRecorded with a H4n Pro (built-in mics) 16/10/2019\nEdited with Audacity (v2.3.2) 22/07/2021"
+ },
+ {
+  "id": 486557,
+  "query": "thunder rumble distant",
+  "file": "assets/sfx/thunder-rumble-486557.mp3",
+  "name": "thunder.rumble.ogg",
+  "duration": 20,
+  "user": "xUMR",
+  "downloads": 1120,
+  "rating": 4.555555555555555,
+  "tags": [
+   "distant",
+   "rumble",
+   "thunder"
+  ],
+  "description": "Distant thunder rumble."
+ },
+ {
+  "id": 581125,
+  "query": "thunder rumble distant",
+  "file": "assets/sfx/distant-thunder-4-581125.mp3",
+  "name": "Distant Thunder 4",
+  "duration": 20.3626,
+  "user": "Fission9",
+  "downloads": 897,
+  "rating": 4.678571428571429,
+  "tags": [
+   "boom",
+   "distant",
+   "field-recording",
+   "lightning",
+   "rain",
+   "rumble",
+   "storm",
+   "thunder",
+   "thunderstorm",
+   "weather"
+  ],
+  "description": "A distant thunderclap, with a rumble following shortly after. Louder and closer than the previous ones, making it more crackly. Frogs and crickets can be heard in the background, as well as raindrops hitting the ground.\n\nRecorded with a H4n Pro (built-in mics) 16/10/2019\nEdited with Audacity (v2.3.2"
+ },
+ {
+  "id": 462862,
+  "query": "car passing wet road",
+  "file": "assets/sfx/passing-car-wet-road-462862.mp3",
+  "name": "Passing Car (Wet road)",
+  "duration": 5.75983,
+  "user": "Breviceps",
+  "downloads": 4564,
+  "rating": 4.76595744680851,
+  "tags": [
+   "automobile",
+   "by",
+   "car",
+   "cars",
+   "drive",
+   "driving",
+   "highway",
+   "pass",
+   "passing",
+   "race",
+   "racing",
+   "rain"
+  ],
+  "description": "A passing car with appr. 100 km/h on a wet road"
+ },
+ {
+  "id": 138251,
+  "query": "car passing wet road",
+  "file": "assets/sfx/car-pass-wet-road-138251.mp3",
+  "name": "Car Pass_Wet Road.wav",
+  "duration": 11.4736,
+  "user": "Hupguy",
+  "downloads": 612,
+  "rating": 5,
+  "tags": [
+   "car",
+   "rain",
+   "road"
+  ],
+  "description": "A car drives by on a wet road"
+ },
+ {
+  "id": 708855,
+  "query": "car passing wet road",
+  "file": "assets/sfx/car-20-708855.mp3",
+  "name": "car_20",
+  "duration": 6.18667,
+  "user": "trung1309vn",
+  "downloads": 52,
+  "rating": 1,
+  "tags": [
+   "Tampere",
+   "car",
+   "rain",
+   "traffic"
+  ],
+  "description": "A car passing by from distance on Hervannan valtaväylä road. Recorded in October's morning with Redmi 9C phone. Road is wet."
+ },
+ {
+  "id": 708838,
+  "query": "car passing wet road",
+  "file": "assets/sfx/car-02-708838.mp3",
+  "name": "car_02",
+  "duration": 6.42133,
+  "user": "trung1309vn",
+  "downloads": 40,
+  "rating": 5,
+  "tags": [
+   "Tampere",
+   "car",
+   "rain",
+   "traffic",
+   "wind"
+  ],
+  "description": "A car passing by on Hervannan valtaväylä road. Recorded in October's morning with Redmi 9C phone. Road is wet. Strong wind."
+ },
+ {
+  "id": 459101,
+  "query": "crowd panic",
+  "file": "assets/sfx/crowd-screaming-459101.mp3",
+  "name": "Crowd Screaming",
+  "duration": 17.5989,
+  "user": "DigestContent",
+  "downloads": 10135,
+  "rating": 4.6976744186046515,
+  "tags": [
+   "Competition-Karma",
+   "Crowd",
+   "Object-Karma",
+   "agony",
+   "applaud",
+   "cheering",
+   "enormous",
+   "fear",
+   "group",
+   "horror",
+   "loud",
+   "panic"
+  ],
+  "description": "The scream used in Competition Karma.\n\n\nCarykh used this in his video: https://youtu.be/a0EyfdQ0QTQ (6:57)"
+ },
+ {
+  "id": 675052,
+  "query": "crowd panic",
+  "file": "assets/sfx/s41-32-medium-distance-panic-crowd-675052.mp3",
+  "name": "S41-32 Medium distance panic crowd screams as it escapes danger; interior.wav",
+  "duration": 15.3667,
+  "user": "craigsmith",
+  "downloads": 1677,
+  "rating": 4.833333333333333,
+  "tags": [
+   "35mm-Mag",
+   "CROWDS",
+   "Optical",
+   "PANIC",
+   "Vintage"
+  ],
+  "description": "Medium distance panic crowd screams as it escapes danger; interior"
+ },
+ {
+  "id": 727773,
+  "query": "crowd panic",
+  "file": "assets/sfx/cartoon-crowd-panic-loop-727773.mp3",
+  "name": "Cartoon Crowd Panic Loop",
+  "duration": 6.70488,
+  "user": "abraksil",
+  "downloads": 204,
+  "rating": 4.285714285714286,
+  "tags": [
+   "cartoon",
+   "crowd",
+   "panic"
+  ],
+  "description": "Loop of cartoon characters panicking"
+ },
+ {
+  "id": 214147,
+  "query": "people shouting outdoor",
+  "file": "assets/sfx/large-crowd-outdoor-screaming-and-yelling-214147.mp3",
+  "name": "Large crowd outdoor screaming and yelling during a meeting in the street of Mexico City",
+  "duration": 17.0842,
+  "user": "felix.blume",
+  "downloads": 7065,
+  "rating": 4.701754385964913,
+  "tags": [
+   "20130908",
+   "50221-06",
+   "City",
+   "Felix",
+   "LS",
+   "MS",
+   "Mexico",
+   "blume",
+   "crowd",
+   "demonstration",
+   "felix",
+   "manifestation"
+  ],
+  "description": "A crowd during a demonstration in the street of Mexico City. \nPeople is yelling and screaming. \n\nRecorded by a MS Setup CMC5-MK4 + CCM8, a Sound Devices 302 Mixer, and a Olympus LS5 recorder.\nRecorded in 96khz 24bit WAVE.\nSound Reference: LS_50221-06\nRecorded on September 8th of 2013 in Calle Juarez"
+ },
+ {
+  "id": 159755,
+  "query": "police siren approaching",
+  "file": "assets/sfx/misc-police-siren-in-stop-officer-159755.mp3",
+  "name": "MISC_Police_Siren_In_Stop_Officer_001.wav",
+  "duration": 19.9082,
+  "user": "conleec",
+  "downloads": 3829,
+  "rating": 4.4,
+  "tags": [
+   "PA",
+   "approach",
+   "car",
+   "cop",
+   "cruiser",
+   "officer",
+   "police",
+   "siren",
+   "wailer"
+  ],
+  "description": "A police car approaches from the distance with it's siren wailing. It stops and the police officer says: \"Freeze! Don't move!\" over the P.A.\r\n\r\nRecorded with: Fostex FR2Le, BP4025"
+ },
+ {
+  "id": 426021,
+  "query": "car braking stop",
+  "file": "assets/sfx/car-accident-with-squeal-and-crash-426021.mp3",
+  "name": "Car Accident with Squeal and Crash",
+  "duration": 3.43655,
+  "user": "HoBoTrails",
+  "downloads": 13375,
+  "rating": 4.062992125984252,
+  "tags": [
+   "accident",
+   "auto-accident",
+   "brake",
+   "braking",
+   "car",
+   "car-crash",
+   "crash",
+   "handbrake",
+   "screech",
+   "screeching-halt",
+   "skid",
+   "skidding"
+  ],
+  "description": "Tires squeal and a terrible impact is heard. What a terrible accident. Short, simple and completely bitter-sweet. Talk about coming to a complete stop?! This is what that sounds like.\n\nRecorded with the Yamaha YPG-525 keyboard using the sound effects that were provided using Audacity and a little cr"
+ },
+ {
+  "id": 637161,
+  "query": "car braking stop",
+  "file": "assets/sfx/auto-car-or-van-stop-brake-637161.mp3",
+  "name": "auto car or van stop brake skid gravel short.flac",
+  "duration": 1.12613,
+  "user": "kyles",
+  "downloads": 2789,
+  "rating": 4.617021276595745,
+  "tags": [
+   "auto",
+   "brake",
+   "car",
+   "gravel",
+   "or",
+   "short",
+   "skid",
+   "stop",
+   "van"
+  ],
+  "description": "auto car or van stop brake skid gravel short\n\nrecorded with Sony PCM-D50, Tascam DAP1 DAT with AT835 stereo mic, or Zoom H2"
+ },
+ {
+  "id": 348318,
+  "query": "car braking stop",
+  "file": "assets/sfx/braking-car-348318.mp3",
+  "name": "Braking Car.wav",
+  "duration": 5.80132,
+  "user": "BlackNeon1234",
+  "downloads": 626,
+  "rating": 4.333333333333333,
+  "tags": [
+   "automobile",
+   "breaking",
+   "car",
+   "drive",
+   "driving",
+   "engine",
+   "high",
+   "motor",
+   "vehicle"
+  ],
+  "description": "Recorded with a Zoom H4n. Car stopped next to me while recording."
+ },
+ {
+  "id": 563297,
+  "query": "heavy rain road",
+  "file": "assets/sfx/turn-signal-in-heavy-rain-interior-563297.mp3",
+  "name": "Turn signal in heavy rain (Interior)",
+  "duration": 11.5,
+  "user": "Cinetony",
+  "downloads": 443,
+  "rating": 5,
+  "tags": [
+   "Car",
+   "cars",
+   "driving",
+   "drizzle",
+   "field-recording",
+   "inside",
+   "intense",
+   "interior",
+   "mild",
+   "passat",
+   "rain",
+   "road"
+  ],
+  "description": "This is what it sounds like when you use the turn signal in the car in the rain..."
+ },
+ {
+  "id": 563298,
+  "query": "heavy rain road",
+  "file": "assets/sfx/open-car-door-in-rain-interior-563298.mp3",
+  "name": "Open car door in rain (Interior)",
+  "duration": 11,
+  "user": "Cinetony",
+  "downloads": 173,
+  "rating": 5,
+  "tags": [
+   "Car",
+   "cars",
+   "door",
+   "field-recording",
+   "heavy",
+   "inside",
+   "intense",
+   "interior",
+   "open",
+   "passat",
+   "rain",
+   "road"
+  ],
+  "description": "When I opened the car door in the rain after I parked, it sounded like this...."
+ },
+ {
+  "id": 787949,
+  "query": "heavy rain road",
+  "file": "assets/sfx/rainclth-ext-rain-heavy-rain-hitting-787949.mp3",
+  "name": "RAINClth-EXT_RAIN-Heavy Rain Hitting Umbrella Right Next To Road With Cars Driving By And Ambulance Siren Getting Closer_YMLT_NONE_10059315",
+  "duration": 22.2356,
+  "user": "YouMightLikeThis",
+  "downloads": 116,
+  "rating": 0,
+  "tags": [
+   "ambulance",
+   "cars",
+   "dripping",
+   "field-recording",
+   "rain",
+   "raindrops",
+   "siren",
+   "traffic",
+   "umbrella"
+  ],
+  "description": "Heavy rain hitting my umbrella, the microphone was just under (~30 cm) the canvas. I was walking on the left of the road with cars driving by and an ambulance siren getting closer from behind and to the right of me.\n\nThis is my recording of nature's sounds, which I believe should be accessible to al"
  }
 ]

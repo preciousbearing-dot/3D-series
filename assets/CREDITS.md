@@ -503,3 +503,25 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/howling-wind-256862.mp3: "Howling Wind" by Kodack, Freesound #256862, CC0
 - assets/sfx/atm-int-wind-howl-cold-winter-546871.mp3: "ATM INT Wind Howl Cold Winter 09 (stereo).wav" by Takkyi, Freesound #546871, CC0
 - assets/sfx/rolling-wind-looping-210220.mp3: "Rolling Wind - looping" by ERR0, Freesound #210220, CC0
+- assets/sfx/digging-82722.mp3: "Digging.wav" by prozaciswack, Freesound #82722, CC0
+- assets/sfx/thunder3-475094.mp3: "thunder3.ogg" by Josh74000MC, Freesound #475094, CC0
+- assets/sfx/th-loud-2689.mp3: "th_loud.wav" by Pingel, Freesound #2689, CC0
+- assets/sfx/thunder-1-253953.mp3: "Thunder 1" by Yoyodaman234, Freesound #253953, CC0
+- assets/sfx/distant-thunder-3-581124.mp3: "Distant Thunder 3" by Fission9, Freesound #581124, CC0
+- assets/sfx/thunder-rumble-486557.mp3: "thunder.rumble.ogg" by xUMR, Freesound #486557, CC0
+- assets/sfx/distant-thunder-4-581125.mp3: "Distant Thunder 4" by Fission9, Freesound #581125, CC0
+- assets/sfx/passing-car-wet-road-462862.mp3: "Passing Car (Wet road)" by Breviceps, Freesound #462862, CC0
+- assets/sfx/car-pass-wet-road-138251.mp3: "Car Pass_Wet Road.wav" by Hupguy, Freesound #138251, CC0
+- assets/sfx/car-20-708855.mp3: "car_20" by trung1309vn, Freesound #708855, CC0
+- assets/sfx/car-02-708838.mp3: "car_02" by trung1309vn, Freesound #708838, CC0
+- assets/sfx/crowd-screaming-459101.mp3: "Crowd Screaming" by DigestContent, Freesound #459101, CC0
+- assets/sfx/s41-32-medium-distance-panic-crowd-675052.mp3: "S41-32 Medium distance panic crowd screams as it escapes danger; interior.wav" by craigsmith, Freesound #675052, CC0
+- assets/sfx/cartoon-crowd-panic-loop-727773.mp3: "Cartoon Crowd Panic Loop" by abraksil, Freesound #727773, CC0
+- assets/sfx/large-crowd-outdoor-screaming-and-yelling-214147.mp3: "Large crowd outdoor screaming and yelling during a meeting in the street of Mexico City" by felix.blume, Freesound #214147, CC0
+- assets/sfx/misc-police-siren-in-stop-officer-159755.mp3: "MISC_Police_Siren_In_Stop_Officer_001.wav" by conleec, Freesound #159755, CC0
+- assets/sfx/car-accident-with-squeal-and-crash-426021.mp3: "Car Accident with Squeal and Crash" by HoBoTrails, Freesound #426021, CC0
+- assets/sfx/auto-car-or-van-stop-brake-637161.mp3: "auto car or van stop brake skid gravel short.flac" by kyles, Freesound #637161, CC0
+- assets/sfx/braking-car-348318.mp3: "Braking Car.wav" by BlackNeon1234, Freesound #348318, CC0
+- assets/sfx/turn-signal-in-heavy-rain-interior-563297.mp3: "Turn signal in heavy rain (Interior)" by Cinetony, Freesound #563297, CC0
+- assets/sfx/open-car-door-in-rain-interior-563298.mp3: "Open car door in rain (Interior)" by Cinetony, Freesound #563298, CC0
+- assets/sfx/rainclth-ext-rain-heavy-rain-hitting-787949.mp3: "RAINClth-EXT_RAIN-Heavy Rain Hitting Umbrella Right Next To Road With Cars Driving By And Ambulance Siren Getting Closer_YMLT_NONE_10059315" by YouMightLikeThis, Freesound #787949, CC0
