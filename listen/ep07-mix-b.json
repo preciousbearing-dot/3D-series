@@ -1,0 +1,8 @@
+{
+ "cues": "results/mix-ep07-b/cues.json",
+ "script": "episodes/ep07-powerline/words_new.json",
+ "scene": "A storm snaps a power pole and the live line drops onto a parked car with a man inside. Sparks where the line touches the car and the road. He nearly opens the door, then stays inside and calls for help; later, as the car catches fire, he jumps clear with feet together and shuffles away in tiny steps while a siren comes closer.",
+ "stems": "Full mix = narrator voice + sound effects + storm ambience (wind and rain; muffled rain on the roof for the inside moments) + music bed. The voice+SFX file has only the narrator and effects.",
+ "audio": "results/mix-ep07-b/mix.mp3",
+ "notes": "Full mix. Check: 1) the narrator is always clear and never covered; 2) the storm wind and rain sound real and outdoors, and turn muffled for the inside-the-car lines (about 4.9-18.6 s, 25-28.7 s, 34-39.3 s); 3) the live-wire crackle is present but never annoying; 4) the bed swells into 'Stay inside. That's the one.' near 25 s and turns warm near the end; 5) the snap, the wire hitting the car, the sparks, the door handle, the jump and the shuffle on gravel land on their words; 6) nothing is too loud or too quiet. Flag anything else."
+}

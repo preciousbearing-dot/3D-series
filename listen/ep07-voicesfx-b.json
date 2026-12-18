@@ -1,0 +1,8 @@
+{
+ "cues": "results/mix-ep07-b/cues.json",
+ "script": "episodes/ep07-powerline/words_new.json",
+ "scene": "A storm snaps a power pole and the live line drops onto a parked car with a man inside. Sparks where the line touches the car and the road. He nearly opens the door, then stays inside and calls for help; later, as the car catches fire, he jumps clear with feet together and shuffles away in tiny steps while a siren comes closer.",
+ "stems": "Full mix = narrator voice + sound effects + storm ambience (wind and rain; muffled rain on the roof for the inside moments) + music bed. The voice+SFX file has only the narrator and effects.",
+ "audio": "results/mix-ep07-b/mix_voice_sfx.mp3",
+ "notes": "Voice and effects only, no ambience or music. Judge whether every effect matches the action at its cue time, sounds real, and never steps on the narrator. Flag anything else."
+}
