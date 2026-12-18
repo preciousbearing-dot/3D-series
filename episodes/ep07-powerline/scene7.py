@@ -22,8 +22,8 @@ SUN_TO = norm(np.array([-.5, .7, .5]))
 ENV = dict(sunDir=tuple(-SUN_TO), sunCol=(2.9, 2.75, 2.5), skyAmb=(.5, .6, .8), groundAmb=(.42, .44, .4),
            fogCol=(.7, .76, .84), fogDens=.004, shadowRadius=14, envK=.8, skyHi=(.22, .38, .66), skyLo=(.78, .83, .9),
            skyGlow=(.25, .22, .18), glowK=.2, sunDisc=.6, horizFog=.5, clouds=.85, cloudCol=(.86, .88, .92),
-           waterY=-50.0)
-POST = dict(tone='agx', punch=1.0, expo=1.12, bloomThr=1.5, bloomK=.3, vig=.2, grain=.02, ca=.0006, contrast=1.1, sat=1.15,
+           waterY=-50.0, stars=0.0)
+POST = dict(tone='agx', punch=1.0, expo=1.12, bloomThr=1.5, bloomK=.3, vig=.26, grain=.02, ca=.0006, contrast=1.2, sat=1.15,
             gain=(1.0, 1.0, 1.0), lift=(0, 0, 0), ao=.6, aoR=.4, aoStr=1.1)
 
 MAT = dict(
@@ -35,17 +35,19 @@ MAT = dict(
     insul=Mat((.55, .6, .55), .2), wire=Mat((.02, .02, .022), .35), wireHot=Mat((.05, .03, .02), .3),
     spark=Mat((1, .8, .5), .2, emis=(30, 18, 7), shadow=False, unlit=True),
     sparkB=Mat((.7, .85, 1), .2, emis=(16, 22, 34), shadow=False, unlit=True),
-    glow=Mat((1, .7, .4), 1, emis=(4, 2.4, 1.1), alpha=.18, shadow=False, unlit=True),
+    glow=Mat((1, .7, .4), 1, emis=(4, 2.4, 1.1), alpha=.1, shadow=False, unlit=True),
     smoke=Mat((.32, .32, .33), 1.0, alpha=.35, shadow=False, wrap=.6),
     flame=Mat((1, .5, .1), .5, emis=(14, 5, .8), alpha=.85, shadow=False, unlit=True),
     flameY=Mat((1, .85, .4), .5, emis=(18, 12, 3), alpha=.8, shadow=False, unlit=True),
-    puddle=Mat((.05, .06, .07), .03, wrap=.1),
+    puddle=Mat((.045, .05, .055), .4, wrap=.1),
     sign=Mat((.9, .75, .05), .5), signDk=Mat((.05, .05, .05), .5), post=Mat((.5, .52, .55), .4),
     winGlass=Mat((.35, .45, .5), .04, alpha=.16, shadow=False),
 )
 
 def register(R):
     md.register(R); hero_rt.register(R); FO.register(R)
+    from engine3d import geo
+    R.mesh('ring7', lambda: geo.torus(1, .018, 120, 8))
 
 # ---------------------------------------------------------------- layout (world: road along z, car faces +z)
 CAR_AT = (1.6, 0.0, 0.0)
@@ -92,7 +94,7 @@ def world(dress=True):
     it.append(('box', S(.12, .01, 3.0), MAT['paintY'], np.array(dash, 'f4')))
     for x in (3.45, -4.45): it.append(('box', chain(T(x, .006, 20), S(.12, .01, 260)), MAT['paint']))
     # puddles after the rain
-    for x, z, sx, sz in ((-1.8, -6, 1.6, 2.6), (2.2, -11, 1.0, 1.8), (-3.0, 7, 1.2, 1.5), (.6, 14, 1.4, 2.0)):
+    for x, z, sx, sz in ((-1.8, -6, 1.6, 2.6), (2.2, -11, 1.0, 1.8), (-3.0, 7, 1.2, 1.5)):
         it.append(('sph', chain(T(x, .0, z), S(sx, .012, sz)), MAT['puddle']))
     # standing poles and the two good wires along the verge
     for z in (-46.5, 33.5):
@@ -142,7 +144,7 @@ def sparks(t, at, n=46, seed=3, power=1.0):
         L = rng.uniform(.04, .14)
         it += md.seg_cap(p, p + d * L, .009, MAT['spark'] if i % 5 else MAT['sparkB'])
     it.append(('sph', chain(T(*at), S(.16 * power)), MAT['spark'].but(emis=(40, 30, 18))))
-    it.append(('sph', chain(T(*at), S(.6 * power)), MAT['glow']))
+    it.append(('sph', chain(T(*at), S(.28 * power)), MAT['glow']))
     return it
 
 def spark_light(at, k=1.0):
@@ -155,9 +157,9 @@ def rings(center, t, n=7, step=1.25, k=1.0):
         r = step * (i + 1) + .35 * ((t * .8) % 1.0) * step
         u = i / max(n - 1, 1)
         col = np.array([1.0, .15 + .75 * u, .05 + .1 * u])
-        a = (.75 - .6 * u) * k
-        m = Mat(tuple(col), .5, emis=tuple(col * (4.5 - 3 * u)), alpha=a, shadow=False, unlit=True)
-        it.append(('tor', chain(T(center[0], .03, center[2]), S(r, .35, r)), m))
+        a = (.9 - .55 * u) * k
+        m = Mat(tuple(col), .5, emis=tuple(col * (6 - 3.5 * u)), alpha=a, shadow=False, unlit=True)
+        it.append(('ring7', chain(T(center[0], .02, center[2]), S(r, .5, r)), m))
     return it
 
 def fire(at, t, k=1.0):
@@ -178,8 +180,8 @@ SEAT = dict(md.SEATED)
 def driver(P, **k):
     p = dict(SEAT); p.update(k); return md.person(md.driver_root(P), p)
 
-STAND_Y = .9
-SHUFFLE = dict(footR=(.07, -.84, .06), footL=(-.07, -.84, -.04), kneeR=(.14, -.4, .7), kneeL=(-.14, -.4, .7),
+STAND_Y = .84
+SHUFFLE = dict(footR=(.07, -.8, .06), footL=(-.07, -.8, -.04), kneeR=(.14, -.4, .7), kneeL=(-.14, -.4, .7),
                handR=(.05, .36, .26), handL=(-.06, .34, .25), elbowR=(.35, .12, -.05), elbowL=(-.35, .12, -.05),
                lean=.12, head=(0, .22), look=(0, -.4), eyes='wide', brow=.5, mouth=.2)
 
@@ -206,14 +208,15 @@ def car(P, **k):
     return md.car_items(P, wind_crack=MAT['winGlass'], lights_on=.0, **k)
 
 def T0(t=.3):
-    """cover: the line on the hood, sparks by the front wheel, his face through the windscreen, pole leaning over"""
+    """cover: outside the open driver's window. His face, eyes wide, the live line hanging down the door below him,
+    sparking; the snapped pole leaning in behind. Title space above, hook chip below."""
     P = car_P(); f = face_of(P)
-    hit = W(P, (.95, .93, 1.05))
-    c = cam(f + np.array([1.55, .35, 4.6]), f + np.array([.35, .55, 1.6]), fov=50, ap=.03)
-    it = world() + car(P) + driver(P, eyes='wide', brow=.6, mouth=.75, head=(.35, .12), look=(.6, .3),
-                                    handR=(.12, .78, .42), handL=(-.16, .8, .44), elbowR=(.4, .1, .1), elbowL=(-.4, .1, .1))
-    it += sparks(t, hit, power=1.0) + sparks(t + .5, CONTACT + np.array([0, .03, 0]), n=30, seed=9, power=.8)
-    L = [spark_light(hit), spark_light(CONTACT, .8), dict(pos=tuple(f + np.array([.3, .3, .6])), col=(.9, .85, .8), radius=2.2)]
+    door = W(P, (1.02, .62, .75)); hood = W(P, (.95, .93, 1.05))
+    c = cam(f + np.array([1.45, .28, 1.25]), f + np.array([.15, -.4, .3]), fov=52, ap=.02)
+    it = world() + car(P, window_drop=1.0) + driver(P, eyes='wide', brow=.65, mouth=.8, head=(.75, -.18), look=(.9, -.5),
+                                                     handR=(.2, .7, .42), handL=(-.06, .72, .44), elbowR=(.45, .05, .05), elbowL=(-.35, .05, .1))
+    it += sparks(t, door, n=50, power=1.0) + sparks(t + .5, hood, n=30, seed=9, power=.7)
+    L = [spark_light(door, 1.2), spark_light(hood, .7), dict(pos=tuple(f + np.array([.9, .4, .7])), col=(1.4, 1.3, 1.2), radius=2.6)]
     return scene(t, c, it, L), dict(shot='T0', face=f, cam=c)
 
 def S1(t=2.0):
@@ -225,14 +228,13 @@ def S1(t=2.0):
     return scene(t, c, it, [spark_light(CONTACT), spark_light(W(P, (.95, .93, 1.05)))]), dict(shot='S1', cam=c)
 
 def S2(t=6.0):
-    """inside, passenger side cutaway: his hand goes to the door handle. The choice."""
+    """inside, from the passenger side of the dash: his hand goes to the door handle. The choice."""
     P = car_P(); f = face_of(P)
-    c = cam(W(P, (-1.75, 1.25, .45)), W(P, (.55, 1.0, -.05)), fov=52, ap=.08)
-    it = world() + car(P, cut_left=True) + driver(P, eyes='wide', brow=.55, mouth=.3, head=(-.55, .05), look=(.8, .1),
-                                                   handR=(.42, .45, .32), elbowR=(.45, -.15, -.1), palmR=(1, 0, 0),
-                                                   handL=(-.13, .55, .5))
-    it += sparks(t, W(P, (1.02, .55, .75)), n=26, power=.6)
-    L = [spark_light(W(P, (1.3, .6, .75)), 1.2), dict(pos=tuple(W(P, (-.3, 1.4, .4))), col=(.8, .8, .85), radius=2.5)]
+    c = cam(W(P, (-.45, 1.3, .7)), W(P, (.62, .95, -.12)), fov=55, ap=.05)
+    it = world() + car(P) + driver(P, eyes='wide', brow=.55, mouth=.3, head=(.75, -.1), look=(.9, -.2),
+                                    handR=(.55, .42, .2), elbowR=(.55, -.1, -.25), handL=(-.13, .55, .5))
+    it += sparks(t, W(P, (.95, .93, 1.05)), n=30, power=.7)
+    L = [spark_light(W(P, (1.3, .9, 1.0)), 1.2), dict(pos=tuple(W(P, (-.2, 1.4, .5))), col=(1.0, 1.0, 1.05), radius=2.8)]
     return scene(t, c, it, L), dict(shot='S2', face=f, cam=c)
 
 def S3(t=20.0):
@@ -264,4 +266,4 @@ def S5(t=56.0):
     it += sparks(t, CONTACT + np.array([0, .03, 0]), n=30, seed=5, power=.8) + rings(CONTACT, t, n=6, k=.5)
     return scene(t, c, it, [spark_light(CONTACT)]), dict(shot='S5', cam=c)
 
-SHOTS = dict(T0=T0, S1=S1, S2=S2, S3=S3, S4=S4, S5=S5)
+SHOTS = dict(T0=T0, S1=S1, S2=S2, S3=S3, S4=S4)
