@@ -1,0 +1,15 @@
+Algieba: matched 155/156 words; voice 60.42 s (take 55.83 s)
+L1     0.25-  4.63 A storm just snapped a power pole. The live line drops onto your car. Sparks.
+L2     4.89-  6.94 Your hand goes to the door. Stop.
+L3     7.37- 13.05 So what's it gonna be? Jump out and run. Stay inside and call for help. Or push the wire off.
+L4    13.60- 15.17 Pick one. Right now.
+L5    18.77- 21.31 Jump out? The ground around the car is live.
+L6    21.30- 24.52 Push the wire? The current goes straight through you.
+L7    25.09- 28.71 Stay inside. That's the one. The car is safer than the ground.
+L8    29.21- 33.63 Electricity spreads through the ground in rings. One step can bridge two voltages.
+L9    34.13- 39.28 So stay in. Don't touch metal. Call for help, and wave people back at least ten metres.
+L10   39.65- 42.24 But if the car catches fire, you have to go.
+L11   42.61- 47.97 Cross your arms. Jump clear, feet together. Don't touch the car and the ground together.
+L12   48.52- 52.97 Then shuffle away. Feet touching. Tiny steps. And never go back.
+L13   53.67- 55.96 Stay in. Call. Shuffle.
+L14   56.39- 58.90 Send this to the friend who drives through every storm.
