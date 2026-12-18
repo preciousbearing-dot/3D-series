@@ -103,7 +103,7 @@ roof = loop('int-rainy-ambience-rain-heard-from-216134', d, fin=.3, fout=2.0)
 k = inside[:len(out_)]
 place = out_ * (1 - k) + (in_ + roof * .6) * k
 place *= ramp(len(place), [(0, 2), (2.5, 0), (le(12), 0), (le(12) + 1.5, -5), (END, -6)])
-put('place', 0.0, place, -21, 0, 'storm wind + rain (storm-henk-windows-open-718317, windstorm-262243, forest-light-rain-523391); '
+put('place', 0.0, place, -8, 0, 'storm wind + rain (storm-henk-windows-open-718317, windstorm-262243, forest-light-rain-523391); '
     'inside the car: rain on the roof (int-rainy-ambience-rain-heard-from-216134) with the wind muffled', 'storm just passed; inside shots hear it through the glass')
 
 # ================================================================== SFX: things you see happen
@@ -169,7 +169,7 @@ on = np.convolve((ve > .01).astype(float), np.ones(secs(.25)) / secs(.25), 'same
 duck = {'sfx': 10 ** (-4 * on / 20), 'place': 10 ** (-6 * on / 20), 'bed': 10 ** (-6 * on / 20)}
 L = secs(END)
 voice = (np.stack([vv, vv], 1) * 10 ** (2 / 20))[:L]
-STEM_DB = {'sfx': 0.0, 'place': 0.0, 'bed': 6.0}
+STEM_DB = {'sfx': 3.0, 'place': 0.0, 'bed': 15.0}   # pass B: storm and bed were 31 and 28 dB under the voice, far too quiet
 stems = {k: (STEMS[k] * duck[k][:, None] * 10 ** (STEM_DB[k] / 20))[:L] for k in STEMS}
 
 def lufs(x):
