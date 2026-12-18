@@ -5,18 +5,18 @@
 **Description:**
 what to do if a power line falls on your car
 
-<Story line: the danger and the three choices.> Comment your pick before the answer.
+A storm drops a live power line on your car. Jump out, stay in, or push the wire off? Comment your pick before the answer.
 
-<The answer in two or three sentences.>
+Stay inside. The ground around the car is live in rings, and stepping out can put your feet on two different voltages. Call emergency services, keep others about 10 m back, and only leave if the car is on fire: cross your arms, jump clear with feet together, then shuffle away.
 
-Based on <official sources>.
-This is general safety information. <Any catch.>
+Based on PG&E, the Electrical Safety Authority (Ontario) and ESFI guidance.
+This is general safety information. Always follow your local utility and emergency services.
 
 #TheLastMinute #survival #whatwouldyoudo
 
 **Thumbnail:** the first frame (0.0 to 0.3 s) is the cover.
 
-**Pinned comment:** Which one did you pick? Send this to the friend who <...>.
+**Pinned comment:** Which one did you pick? Send this to the friend who drives in storms.
 
 **Upload (rule 19):** upload as Private. Make it Public only when Checks says "No issues found" and HD has finished processing.
 

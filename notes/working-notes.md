@@ -250,3 +250,9 @@
 - `scan.yml`: weekly Monday 7 AM Lagos plus `scan/*.json` pushes. Outlier scan measures views against the channel's usual video (median of last 30); full video pages are blocked on Actions. Radar needs Gemini web search; both keys were out of quota today, so 17 Dec radar was written by hand.
 - `notes/channels/sketchocalypse-top.md` (77 long videos, no Shorts) and `notes/topic-backlog.md`. Suggested next: snowstorm car (fast lane).
 - `compilations/vol1.json` + `videos/the-last-minute-compilation-vol1.mp4` (3:34, 16:9) + `compilations/vol1-POST.md`. Not watched by Gemini yet. Post only after Ep06 is live.
+
+## 2026-12-18 Ep07 proposal (power line on your car)
+- Fresh 15-topic study (none from NICHE.md 30 or topic-backlog 12); pick = power line falls on your car, runner-up sneaker wave. Shortlist: power line, sneaker wave, car on train tracks, firework/banger that doesn't go off, wildfire around the car.
+- New: .github/workflows/stills.yml renders stills on Actions from stills/<id>.json. "args" MUST be a JSON list (a string gets split into letters).
+- Ep07 scene7.py: rings device (step potential) via thin torus 'ring7'. Lessons: puddles near camera read as grey discs (removed); camera too close to glass gives a haze and fails contrast; S2 inside shot still needs a better hand-to-door pose and face angle.
+- Niche study (if starting fresh): long-form realistic "could you survive" + Shorts as trailers, because of 2027 YPP rules (8,000 h or 20M Shorts/90d). Doc made in Claude Docs.
