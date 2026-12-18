@@ -1,0 +1,886 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 35 and no red flag above it",
+ "files": 30,
+ "pass": 17,
+ "check": 13,
+ "likely_wrong": [
+  "assets/sfx/flashover-discharge-280kv-367454.mp3",
+  "assets/sfx/electricity-249596.mp3",
+  "assets/sfx/door-handle-335748.mp3",
+  "assets/sfx/s41-32-medium-distance-panic-crowd-675052.mp3",
+  "assets/sfx/glitch-noise-1-electrical-transmission-perturbation-369145.mp3",
+  "assets/sfx/whoosh-stereo-light-transition-701104.mp3"
+ ],
+ "not_verified_in_use": [],
+ "unchecked_cues": [
+  "low pad (code-made)",
+  "storm wind + rain (storm-henk-windows-open-718317, windstorm-262243, forest-light-rain-523391); inside the car: rain on the roof (int-rainy-ambience-rain-heard-from-216134) with the wind muffled",
+  "warm pad (code-made)"
+ ],
+ "rows": [
+  {
+   "file": "assets/sfx/passing-car-wet-road-462862.mp3",
+   "label": "car passing on the wet road",
+   "name": "Passing Car (Wet road)",
+   "id": 462862,
+   "screen": "verified",
+   "score": 0.316,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "car passing on the wet road",
+     0.316
+    ],
+    [
+     "riser",
+     0.19
+    ],
+    [
+     "car door, further",
+     0.15
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/crack-of-branch-3-164472.mp3",
+   "label": "pole snaps",
+   "name": "Crack of branch 3.wav",
+   "id": 164472,
+   "screen": "verified",
+   "score": 0.253,
+   "rank": 3,
+   "of": 35,
+   "top3": [
+    [
+     "jump landing",
+     0.356
+    ],
+    [
+     "live line crackle",
+     0.255
+    ],
+    [
+     "pole snaps",
+     0.253
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/thunder3-475094.mp3",
+   "label": "thunder",
+   "name": "thunder3.ogg",
+   "id": 475094,
+   "screen": "verified",
+   "score": 0.311,
+   "rank": 3,
+   "of": 35,
+   "top3": [
+    [
+     "an explosion",
+     0.465
+    ],
+    [
+     "a gunshot",
+     0.318
+    ],
+    [
+     "thunder",
+     0.311
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/braking-car-348318.mp3",
+   "label": "car brakes hard",
+   "name": "Braking Car.wav",
+   "id": 348318,
+   "screen": "verified",
+   "score": 0.37,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "car brakes hard",
+     0.37
+    ],
+    [
+     "car passing on the wet road",
+     0.228
+    ],
+    [
+     "car door",
+     0.223
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/impact-on-metal-726486.mp3",
+   "label": "line hits the roof",
+   "name": "Impact on metal",
+   "id": 726486,
+   "screen": "verified",
+   "score": 0.107,
+   "rank": 19,
+   "of": 35,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.32
+    ],
+    [
+     "a gunshot",
+     0.268
+    ],
+    [
+     "an explosion",
+     0.254
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "a gunshot",
+    "an explosion",
+    "music",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/flashover-discharge-280kv-367454.mp3",
+   "label": "arc flash",
+   "name": "Flashover discharge 280KV.wav",
+   "id": 367454,
+   "screen": "verified",
+   "score": 0.037,
+   "rank": 11,
+   "of": 35,
+   "top3": [
+    [
+     "live line crackle",
+     0.209
+    ],
+    [
+     "white noise static",
+     0.174
+    ],
+    [
+     "a video game sound effect",
+     0.152
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static",
+    "a video game sound effect",
+    "an explosion",
+    "electronic glitch noise",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
+   "label": "drone",
+   "name": "Postapocalyptic Drone",
+   "id": 452999,
+   "screen": "verified",
+   "score": 0.209,
+   "rank": 3,
+   "of": 35,
+   "top3": [
+    [
+     "tension drone",
+     0.372
+    ],
+    [
+     "riser",
+     0.279
+    ],
+    [
+     "drone",
+     0.209
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/electricity-249596.mp3",
+   "label": "live line crackle",
+   "name": "Electricity.wav",
+   "id": 249596,
+   "screen": "verified",
+   "score": 0.044,
+   "rank": 30,
+   "of": 35,
+   "top3": [
+    [
+     "tension drone",
+     0.445
+    ],
+    [
+     "riser",
+     0.429
+    ],
+    [
+     "drone",
+     0.406
+    ]
+   ],
+   "beaten_by_flags": [
+    "an explosion",
+    "a video game sound effect",
+    "silence",
+    "electronic glitch noise",
+    "music",
+    "a gunshot",
+    "white noise static"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/door-handle-335748.mp3",
+   "label": "hand on the door handle",
+   "name": "door_handle.wav",
+   "id": 335748,
+   "screen": "verified",
+   "score": -0.071,
+   "rank": 16,
+   "of": 35,
+   "top3": [
+    [
+     "count click",
+     0.151
+    ],
+    [
+     "a video game sound effect",
+     -0.004
+    ],
+    [
+     "shout \"hey!\"",
+     -0.013
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/car-door-opening-and-closing-002-242815.mp3",
+   "label": "car door",
+   "name": "car door opening and closing 002.WAV",
+   "id": 242815,
+   "screen": "verified",
+   "score": 0.555,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "car door",
+     0.555
+    ],
+    [
+     "car door, further",
+     0.535
+    ],
+    [
+     "car brakes hard",
+     0.252
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "soft click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.202,
+   "rank": 3,
+   "of": 35,
+   "top3": [
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "soft click",
+     0.202
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/s41-32-medium-distance-panic-crowd-675052.mp3",
+   "label": "people panicking at a distance",
+   "name": "S41-32 Medium distance panic crowd screams as it escapes danger; interior.wav",
+   "id": 675052,
+   "screen": "verified",
+   "score": -0.053,
+   "rank": 7,
+   "of": 35,
+   "top3": [
+    [
+     "shout \"hey!\"",
+     0.189
+    ],
+    [
+     "jump landing",
+     0.064
+    ],
+    [
+     "music",
+     0.003
+    ]
+   ],
+   "beaten_by_flags": [
+    "music",
+    "a video game sound effect",
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/distant-thunder-3-581124.mp3",
+   "label": "thunder",
+   "name": "Distant Thunder 3",
+   "id": 581124,
+   "screen": "verified",
+   "score": 0.416,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "thunder",
+     0.416
+    ],
+    [
+     "an explosion",
+     0.257
+    ],
+    [
+     "line hits the roof",
+     0.229
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/men-shouting-hey-57204.mp3",
+   "label": "shout \"hey!\"",
+   "name": "Men Shouting Hey.wav",
+   "id": 57204,
+   "screen": "verified",
+   "score": 0.524,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "shout \"hey!\"",
+     0.524
+    ],
+    [
+     "jump landing",
+     0.22
+    ],
+    [
+     "a video game sound effect",
+     0.157
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-opening-and-closing-002-242815.mp3",
+   "label": "car door, further",
+   "name": "car door opening and closing 002.WAV",
+   "id": 242815,
+   "screen": "verified",
+   "score": 0.535,
+   "rank": 2,
+   "of": 35,
+   "top3": [
+    [
+     "car door",
+     0.555
+    ],
+    [
+     "car door, further",
+     0.535
+    ],
+    [
+     "car brakes hard",
+     0.252
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/heartbeat-1-164648.mp3",
+   "label": "heartbeat",
+   "name": "Heartbeat_1.WAV",
+   "id": 164648,
+   "screen": "verified",
+   "score": 0.609,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "heartbeat",
+     0.609
+    ],
+    [
+     "hip hop beat loop",
+     0.318
+    ],
+    [
+     "ring pulse",
+     0.251
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "count click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.263,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "soft click",
+     0.202
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/glitch-noise-1-electrical-transmission-perturbation-369145.mp3",
+   "label": "ground buzz",
+   "name": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
+   "id": 369145,
+   "screen": "verified",
+   "score": 0.054,
+   "rank": 8,
+   "of": 35,
+   "top3": [
+    [
+     "electronic glitch noise",
+     0.46
+    ],
+    [
+     "live line crackle",
+     0.319
+    ],
+    [
+     "count click",
+     0.22
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise",
+    "a video game sound effect",
+    "white noise static"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/cinematic-woosh-sfx-009-648614.mp3",
+   "label": "riser",
+   "name": "Cinematic Woosh SFX-009.wav",
+   "id": 648614,
+   "screen": "verified",
+   "score": 0.351,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "riser",
+     0.351
+    ],
+    [
+     "arc flash",
+     0.253
+    ],
+    [
+     "jump landing",
+     0.195
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/flashover-discharge-280kv-367454.mp3",
+   "label": "arc",
+   "name": "Flashover discharge 280KV.wav",
+   "id": 367454,
+   "screen": "verified",
+   "score": 0.133,
+   "rank": 4,
+   "of": 35,
+   "top3": [
+    [
+     "live line crackle",
+     0.209
+    ],
+    [
+     "white noise static",
+     0.174
+    ],
+    [
+     "a video game sound effect",
+     0.152
+    ]
+   ],
+   "beaten_by_flags": [
+    "white noise static",
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/whoosh-stereo-light-transition-701104.mp3",
+   "label": "ring pulse",
+   "name": "Whoosh stereo light (transition)",
+   "id": 701104,
+   "screen": "verified",
+   "score": -0.124,
+   "rank": 30,
+   "of": 35,
+   "top3": [
+    [
+     "jump landing",
+     0.278
+    ],
+    [
+     "arc flash",
+     0.246
+    ],
+    [
+     "a video game sound effect",
+     0.127
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "an explosion",
+    "music",
+    "hip hop beat loop",
+    "a gunshot",
+    "white noise static",
+    "electronic glitch noise",
+    "silence"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/iphone-unlock-and-lock-544371.mp3",
+   "label": "phone unlocks",
+   "name": "iPhone unlock and lock",
+   "id": 544371,
+   "screen": "verified",
+   "score": 0.247,
+   "rank": 6,
+   "of": 35,
+   "top3": [
+    [
+     "pole snaps",
+     0.34
+    ],
+    [
+     "soft click",
+     0.284
+    ],
+    [
+     "fire crackling",
+     0.267
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/hey-men-shouting-together-jewish-wedding-527740.mp3",
+   "label": "shout \"hey!\"",
+   "name": "Hey - Men Shouting together - Jewish Wedding",
+   "id": 527740,
+   "screen": "verified",
+   "score": 0.383,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "shout \"hey!\"",
+     0.383
+    ],
+    [
+     "jump landing",
+     0.043
+    ],
+    [
+     "count click",
+     0.035
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/drone-15-12-2015-332246.mp3",
+   "label": "tension drone",
+   "name": "Drone - 15.12.2015",
+   "id": 332246,
+   "screen": "verified",
+   "score": 0.378,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "tension drone",
+     0.378
+    ],
+    [
+     "drone",
+     0.242
+    ],
+    [
+     "ring pulse",
+     0.226
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/fire-crackling-676385.mp3",
+   "label": "fire crackling",
+   "name": "Fire Crackling",
+   "id": 676385,
+   "screen": "verified",
+   "score": 0.493,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "fire crackling",
+     0.493
+    ],
+    [
+     "live line crackle",
+     0.354
+    ],
+    [
+     "thunder",
+     0.161
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/th-loud-2689.mp3",
+   "label": "thunder",
+   "name": "th_loud.wav",
+   "id": 2689,
+   "screen": "verified",
+   "score": 0.548,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "thunder",
+     0.548
+    ],
+    [
+     "an explosion",
+     0.449
+    ],
+    [
+     "line hits the roof",
+     0.257
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/car-door-open-from-inside-with-629322.mp3",
+   "label": "door opens",
+   "name": "car door open from inside with bell.wav",
+   "id": 629322,
+   "screen": "verified",
+   "score": 0.288,
+   "rank": 6,
+   "of": 35,
+   "top3": [
+    [
+     "car door",
+     0.495
+    ],
+    [
+     "car door, further",
+     0.454
+    ],
+    [
+     "phone unlocks",
+     0.375
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/sirens-658724.mp3",
+   "label": "police siren getting closer",
+   "name": "Sirens.wav",
+   "id": 658724,
+   "screen": "verified",
+   "score": 0.473,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "police siren getting closer",
+     0.473
+    ],
+    [
+     "shout \"hey!\"",
+     0.134
+    ],
+    [
+     "music",
+     0.132
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/human-jumping-down-to-gravel-w-819656.mp3",
+   "label": "jump landing",
+   "name": "Human jumping down to gravel w/ impact",
+   "id": 819656,
+   "screen": "verified",
+   "score": 0.422,
+   "rank": 1,
+   "of": 35,
+   "top3": [
+    [
+     "jump landing",
+     0.422
+    ],
+    [
+     "car door, further",
+     0.349
+    ],
+    [
+     "car door",
+     0.286
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/gravel-536760.mp3",
+   "label": "shuffle on gravel",
+   "name": "Gravel.ogg",
+   "id": 536760,
+   "screen": "verified",
+   "score": 0.118,
+   "rank": 10,
+   "of": 35,
+   "top3": [
+    [
+     "a video game sound effect",
+     0.264
+    ],
+    [
+     "an explosion",
+     0.227
+    ],
+    [
+     "jump landing",
+     0.207
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "an explosion",
+    "a gunshot"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  }
+ ]
+}
