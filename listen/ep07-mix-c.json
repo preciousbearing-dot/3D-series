@@ -1,0 +1,8 @@
+{
+ "cues": "results/mix-ep07-c/cues.json",
+ "script": "episodes/ep07-powerline/words_new.json",
+ "scene": "A heavy storm: rain, wind, thunder after each lightning flash. A car hisses past on the wet road, then the storm snaps a power pole and the live line drops onto a car with a man inside; a car behind brakes hard and stops. Sparks where the line touches the car and the road. Drivers jump out of the stopped cars and shout; a small crowd panics at a distance and is held back. He nearly opens the door, then stays inside and calls for help; one man starts toward the car and is shouted back. Later the car catches fire, he jumps clear with feet together and shuffles away in tiny steps while a police siren comes closer and the police car arrives.",
+ "audio": "results/mix-ep07-c/mix.mp3",
+ "stems": "Full mix = narrator voice + sound effects (incl. thunder, cars, doors, people, siren) + storm ambience (heavy rain and wind; muffled through the car for the inside moments) + music bed.",
+ "notes": "Full mix. Check: 1) the narrator is always clear and never covered, even under the thunder, the shouting and the siren; 2) it sounds like a real heavy storm outdoors, muffled for the inside-the-car moments (about 4.9-7.4 s, 13.6-18.8 s, 25-28.7 s, 34-37.3 s); 3) thunder, the passing car (0-3 s), the hard braking (1.4-5 s), car doors (8.6 and 12 s), the panicking people (from 9.6 s) and the 'hey!' shouts (about 9.9, 37.5 and 39.3 s) sound real and natural, not cartoonish; 4) the police siren grows closer from 44 s and is loud but not harsh by 54 s; 5) the snap, wire hitting the car, sparks, jump and shuffle land on their words; 6) nothing is too loud, too quiet or confusing. Flag anything else."
+}
