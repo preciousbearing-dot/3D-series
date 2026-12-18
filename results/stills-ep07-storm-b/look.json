@@ -1,0 +1,190 @@
+{
+ "ref": "Ep01 v3 (1,201 views by 17 Dec) first 3 s, measured by watch.yml into results/watch-ep01-v3-look/look.json. Floor = just under Ep01's weakest opening frame. Ep05 v2 (4 views) fails every opening frame on brightness, highlights and near-black share.",
+ "floor": {
+  "mean": 0.18,
+  "mid_mean": 0.2,
+  "p95": 0.5,
+  "contrast": 0.16,
+  "colourful": 42,
+  "dark_share_max": 0.4
+ },
+ "frames": [
+  {
+   "file": "f_00.20.png",
+   "mean": 0.6624,
+   "mid_mean": 0.6625,
+   "p95": 1.0,
+   "contrast": 0.257,
+   "colourful": 96.77,
+   "dark_share": 0.0331,
+   "problems": []
+  },
+  {
+   "file": "f_02.60.png",
+   "mean": 0.4467,
+   "mid_mean": 0.5069,
+   "p95": 0.7003,
+   "contrast": 0.1773,
+   "colourful": 39.64,
+   "dark_share": 0.0088,
+   "problems": [
+    "colour 39.64 is under the floor 42"
+   ]
+  },
+  {
+   "file": "f_05.80.png",
+   "mean": 0.6348,
+   "mid_mean": 0.6615,
+   "p95": 0.9606,
+   "contrast": 0.1664,
+   "colourful": 90.51,
+   "dark_share": 0.0088,
+   "problems": []
+  },
+  {
+   "file": "f_09.90.png",
+   "mean": 0.4955,
+   "mid_mean": 0.4709,
+   "p95": 0.7222,
+   "contrast": 0.1691,
+   "colourful": 49.12,
+   "dark_share": 0.0249,
+   "problems": []
+  },
+  {
+   "file": "f_12.50.png",
+   "mean": 0.4775,
+   "mid_mean": 0.4668,
+   "p95": 0.734,
+   "contrast": 0.1922,
+   "colourful": 47.3,
+   "dark_share": 0.0331,
+   "problems": []
+  },
+  {
+   "file": "f_16.00.png",
+   "mean": 0.5947,
+   "mid_mean": 0.5697,
+   "p95": 0.9285,
+   "contrast": 0.2145,
+   "colourful": 94.53,
+   "dark_share": 0.0147,
+   "problems": []
+  },
+  {
+   "file": "f_20.50.png",
+   "mean": 0.5944,
+   "mid_mean": 0.6729,
+   "p95": 0.9043,
+   "contrast": 0.1872,
+   "colourful": 84.63,
+   "dark_share": 0.0094,
+   "problems": []
+  },
+  {
+   "file": "f_23.00.png",
+   "mean": 0.6495,
+   "mid_mean": 0.5702,
+   "p95": 1.0,
+   "contrast": 0.2624,
+   "colourful": 74.11,
+   "dark_share": 0.049,
+   "problems": []
+  },
+  {
+   "file": "f_27.00.png",
+   "mean": 0.5793,
+   "mid_mean": 0.5814,
+   "p95": 0.8692,
+   "contrast": 0.1685,
+   "colourful": 109.03,
+   "dark_share": 0.0223,
+   "problems": []
+  },
+  {
+   "file": "f_32.30.png",
+   "mean": 0.6197,
+   "mid_mean": 0.6867,
+   "p95": 0.899,
+   "contrast": 0.2025,
+   "colourful": 74.0,
+   "dark_share": 0.0084,
+   "problems": []
+  },
+  {
+   "file": "f_35.50.png",
+   "mean": 0.5515,
+   "mid_mean": 0.5558,
+   "p95": 0.8403,
+   "contrast": 0.175,
+   "colourful": 114.13,
+   "dark_share": 0.022,
+   "problems": []
+  },
+  {
+   "file": "f_38.90.png",
+   "mean": 0.4715,
+   "mid_mean": 0.511,
+   "p95": 0.7502,
+   "contrast": 0.1599,
+   "colourful": 44.94,
+   "dark_share": 0.0122,
+   "problems": [
+    "contrast 0.1599 is under the floor 0.16"
+   ]
+  },
+  {
+   "file": "f_41.50.png",
+   "mean": 0.4561,
+   "mid_mean": 0.5261,
+   "p95": 0.7639,
+   "contrast": 0.2018,
+   "colourful": 84.15,
+   "dark_share": 0.0469,
+   "problems": []
+  },
+  {
+   "file": "f_44.40.png",
+   "mean": 0.642,
+   "mid_mean": 0.6375,
+   "p95": 0.932,
+   "contrast": 0.199,
+   "colourful": 82.1,
+   "dark_share": 0.0113,
+   "problems": []
+  },
+  {
+   "file": "f_50.50.png",
+   "mean": 0.639,
+   "mid_mean": 0.6597,
+   "p95": 0.9071,
+   "contrast": 0.1944,
+   "colourful": 85.01,
+   "dark_share": 0.0179,
+   "problems": []
+  },
+  {
+   "file": "f_55.00.png",
+   "mean": 0.5081,
+   "mid_mean": 0.5382,
+   "p95": 0.7846,
+   "contrast": 0.1564,
+   "colourful": 53.99,
+   "dark_share": 0.016,
+   "problems": [
+    "contrast 0.1564 is under the floor 0.16"
+   ]
+  },
+  {
+   "file": "f_57.50.png",
+   "mean": 0.5061,
+   "mid_mean": 0.5119,
+   "p95": 0.8218,
+   "contrast": 0.1849,
+   "colourful": 45.81,
+   "dark_share": 0.0371,
+   "problems": []
+  }
+ ],
+ "passed": false
+}
