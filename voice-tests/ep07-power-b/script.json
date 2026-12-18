@@ -1,0 +1,80 @@
+{
+ "id": "ep07-power-b",
+ "title": "Episode 7: Power line on your car (Algieba, a touch more urgent) take B",
+ "qa_context": "a 60-second second-person survival YouTube Short: a storm drops a live power line on your car, narrated by one mature male voice with energy, smoothness and firmness, like a confident expert talking you through it",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Energetic, smooth and firm: a confident expert talking the listener through danger, engaged and driving forward. Serious, immersive, intelligent, composed under pressure, naturally expressive. Fully projected voice, never hushed, never whispered. Not cheerful, not bossy or shouting, not robotic, not theatrical, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, fully voiced and projected (never hushed or whispered), smooth flowing delivery with steady energy and firmness, controlled intensity, crisp articulation, cinematic suspense; never cheerful, never bossy, never theatrical; brisk pace about 175 words per minute, pauses short; a touch more urgency and pace in the first 20 seconds, calmer and surer from the reveal on",
+ "engines": [
+  "gemini"
+ ],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algieba"
+  ]
+ },
+ "facts": [
+  "PG&E: stay in the vehicle; call 911 then the utility; keep others about 10 yards away; exit only for fire: cross arms, feet together, jump clear without touching car and ground; shuffle with feet touching; never go back.",
+  "ESA Ontario: stay inside; keep everyone 10 m back; if you must exit, elbows tucked, hands clasped, jump with feet together, shuffle with feet touching.",
+  "ESFI: the ground around a downed line can be energised; voltage drops in rings outward (step potential)."
+ ],
+ "lines": [
+  {
+   "text": "A storm just snapped a power pole. The live line drops onto your car. Sparks.",
+   "style": "immediate danger, happening to the listener this second; energetic and firm; 'Sparks.' short and sharp"
+  },
+  {
+   "text": "Your hand goes to the door. Stop.",
+   "style": "quick, then a beat; 'Stop.' firm and sudden, not shouted"
+  },
+  {
+   "text": "So what's it gonna be? Jump out and run. Stay inside and call for help. Or push the wire off.",
+   "style": "tension tightening, driving forward; three options evenly, one small beat each, slightly faster at the end"
+  },
+  {
+   "text": "Pick one. Right now.",
+   "style": "short and pressing, firm, not whispered: 'Pick one.' then a beat, 'Right now.'"
+  },
+  {
+   "text": "Jump out? The ground around the car is live.",
+   "style": "quick confident debunk; weight on 'is live'"
+  },
+  {
+   "text": "Push the wire? The current goes straight through you.",
+   "style": "serious, plain; grave weight on 'straight through you', not theatrical"
+  },
+  {
+   "text": "Stay inside. That's the one. The car is safer than the ground.",
+   "style": "the reveal: lower and sure; 'That's the one.' lands with relief and certainty"
+  },
+  {
+   "text": "Electricity spreads through the ground in rings. One step can bridge two voltages.",
+   "style": "steady authority, explaining something surprising; clear on 'in rings'; 'two voltages' crisp"
+  },
+  {
+   "text": "So stay in. Don't touch metal. Call for help, and wave people back at least ten metres.",
+   "style": "calm, practical instructions, brisk and clear, one small beat between each"
+  },
+  {
+   "text": "But if the car catches fire, you have to go.",
+   "style": "turn: tension rises again; weight on 'you have to go'"
+  },
+  {
+   "text": "Cross your arms. Jump clear, feet together. Don't touch the car and the ground together.",
+   "style": "firm step-by-step instructions, each step its own beat; warning weight on the last sentence"
+  },
+  {
+   "text": "Then shuffle away. Feet touching. Tiny steps. And never go back.",
+   "style": "steady, slower; 'And never go back.' firm and final"
+  },
+  {
+   "text": "Stay in. Call. Shuffle.",
+   "style": "recap: three firm separate beats, slower, memorable"
+  },
+  {
+   "text": "Send this to the friend who drives through every storm.",
+   "style": "memorable payoff: a little lower and personal, a hint of dry warmth, land the last words"
+  }
+ ]
+}
