@@ -1,0 +1,44 @@
+{
+ "ref": "Ep01 v3 (1,201 views by 17 Dec) first 3 s, measured by watch.yml into results/watch-ep01-v3-look/look.json. Floor = just under Ep01's weakest opening frame. Ep05 v2 (4 views) fails every opening frame on brightness, highlights and near-black share.",
+ "floor": {
+  "mean": 0.18,
+  "mid_mean": 0.2,
+  "p95": 0.5,
+  "contrast": 0.16,
+  "colourful": 42,
+  "dark_share_max": 0.4
+ },
+ "frames": [
+  {
+   "file": "S1.png",
+   "mean": 0.4616,
+   "mid_mean": 0.5375,
+   "p95": 0.6955,
+   "contrast": 0.1728,
+   "colourful": 54.18,
+   "dark_share": 0.0005,
+   "problems": []
+  },
+  {
+   "file": "S2.png",
+   "mean": 0.4078,
+   "mid_mean": 0.466,
+   "p95": 0.6973,
+   "contrast": 0.2132,
+   "colourful": 105.54,
+   "dark_share": 0.1007,
+   "problems": []
+  },
+  {
+   "file": "S4.png",
+   "mean": 0.6102,
+   "mid_mean": 0.6514,
+   "p95": 0.8322,
+   "contrast": 0.1658,
+   "colourful": 83.62,
+   "dark_share": 0.0069,
+   "problems": []
+  }
+ ],
+ "passed": true
+}

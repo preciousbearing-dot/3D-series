@@ -1,0 +1,7 @@
+S1
+S2
+S4
+S1.png {'mean': 0.4616, 'mid_mean': 0.5375, 'p95': 0.6955, 'contrast': 0.1728, 'colourful': 54.18, 'dark_share': 0.0005} PASS
+S2.png {'mean': 0.4078, 'mid_mean': 0.466, 'p95': 0.6973, 'contrast': 0.2132, 'colourful': 105.54, 'dark_share': 0.1007} PASS
+S4.png {'mean': 0.6102, 'mid_mean': 0.6514, 'p95': 0.8322, 'contrast': 0.1658, 'colourful': 83.62, 'dark_share': 0.0069} PASS
+look: PASS
