@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/runner/work/3D-series/3D-series/episodes/ep07-powerline/stills7.py", line 46, in <module>
+    sc, info = SC.SHOTS[n]()
+               ~~~~~~~~^^^
+KeyError: 'S'
+Traceback (most recent call last):
+  File "/home/runner/work/3D-series/3D-series/tools/frame_check.py", line 68, in <module>
+    sys.exit(0 if look(files, ref, out) else 1)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/3D-series/3D-series/tools/frame_check.py", line 51, in look
+    m = FR.look_metrics(Image.open(p)); probs = FR.look_verdict(m, floor)
+                        ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/stills-ep07-c/*.png'
