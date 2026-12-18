@@ -1,0 +1,7 @@
+8.2 S2W
+9.9 S2W
+12.5 S2W
+f_08.20.png {'mean': 0.4511, 'mid_mean': 0.5138, 'p95': 0.6931, 'contrast': 0.1625, 'colourful': 60.45, 'dark_share': 0.01} PASS
+f_09.90.png {'mean': 0.4406, 'mid_mean': 0.4749, 'p95': 0.7237, 'contrast': 0.1899, 'colourful': 58.33, 'dark_share': 0.0155} PASS
+f_12.50.png {'mean': 0.4341, 'mid_mean': 0.4715, 'p95': 0.7107, 'contrast': 0.1926, 'colourful': 60.17, 'dark_share': 0.0166} PASS
+look: PASS
