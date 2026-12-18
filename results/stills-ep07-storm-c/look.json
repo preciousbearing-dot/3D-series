@@ -1,0 +1,78 @@
+{
+ "ref": "Ep01 v3 (1,201 views by 17 Dec) first 3 s, measured by watch.yml into results/watch-ep01-v3-look/look.json. Floor = just under Ep01's weakest opening frame. Ep05 v2 (4 views) fails every opening frame on brightness, highlights and near-black share.",
+ "floor": {
+  "mean": 0.18,
+  "mid_mean": 0.2,
+  "p95": 0.5,
+  "contrast": 0.16,
+  "colourful": 42,
+  "dark_share_max": 0.4
+ },
+ "frames": [
+  {
+   "file": "f_02.60.png",
+   "mean": 0.4615,
+   "mid_mean": 0.5316,
+   "p95": 0.7035,
+   "contrast": 0.1733,
+   "colourful": 43.99,
+   "dark_share": 0.0088,
+   "problems": []
+  },
+  {
+   "file": "f_09.90.png",
+   "mean": 0.3629,
+   "mid_mean": 0.4263,
+   "p95": 0.665,
+   "contrast": 0.218,
+   "colourful": 32.77,
+   "dark_share": 0.0943,
+   "problems": [
+    "colour 32.77 is under the floor 42"
+   ]
+  },
+  {
+   "file": "f_12.50.png",
+   "mean": 0.3689,
+   "mid_mean": 0.4338,
+   "p95": 0.6857,
+   "contrast": 0.2174,
+   "colourful": 34.43,
+   "dark_share": 0.0813,
+   "problems": [
+    "colour 34.43 is under the floor 42"
+   ]
+  },
+  {
+   "file": "f_35.50.png",
+   "mean": 0.5523,
+   "mid_mean": 0.5557,
+   "p95": 0.84,
+   "contrast": 0.1747,
+   "colourful": 114.88,
+   "dark_share": 0.0221,
+   "problems": []
+  },
+  {
+   "file": "f_38.90.png",
+   "mean": 0.4712,
+   "mid_mean": 0.5134,
+   "p95": 0.7875,
+   "contrast": 0.1752,
+   "colourful": 52.51,
+   "dark_share": 0.0123,
+   "problems": []
+  },
+  {
+   "file": "f_55.00.png",
+   "mean": 0.513,
+   "mid_mean": 0.5438,
+   "p95": 0.8201,
+   "contrast": 0.1718,
+   "colourful": 64.62,
+   "dark_share": 0.016,
+   "problems": []
+  }
+ ],
+ "passed": false
+}
