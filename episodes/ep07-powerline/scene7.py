@@ -230,9 +230,9 @@ def S1(t=2.0):
 def S2(t=6.0):
     """inside, from the passenger side of the dash: his hand goes to the door handle. The choice."""
     P = car_P(); f = face_of(P)
-    c = cam(W(P, (-.5, 1.06, -.12)), W(P, (.62, .9, .12)), fov=62, ap=.03)
-    it = world() + car(P) + driver(P, eyes='wide', brow=.55, mouth=.3, head=(.75, -.1), look=(.9, -.2),
-                                    handR=(.55, .42, .2), elbowR=(.55, -.1, -.25), handL=(-.13, .55, .5))
+    c = cam(W(P, (.8, 1.3, .62)), W(P, (.55, 1.0, -.08)), fov=60, ap=.03)
+    it = world() + car(P) + driver(P, eyes='wide', brow=.6, mouth=.4, head=(.5, -.12), look=(.7, -.3),
+                                    handR=(.62, .42, .15), elbowR=(.55, -.1, -.25), handL=(-.13, .55, .5))
     it += sparks(t, W(P, (.95, .93, 1.05)), n=30, power=.7)
     L = [spark_light(W(P, (1.3, .9, 1.0)), 1.2), dict(pos=tuple(W(P, (-.2, 1.4, .5))), col=(1.0, 1.0, 1.05), radius=2.8)]
     return scene(t, c, it, L, post=dict(contrast=1.32)), dict(shot='S2', face=f, cam=c)
