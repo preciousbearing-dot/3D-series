@@ -22,7 +22,7 @@ Same hero as Ep01, bright opening frame, choice freeze A/B/C with 3-2-1 count, a
 New "invisible danger made visible" device: red-to-yellow rings pulsing out from the contact point. Daylight after the storm (not night) so the opening passes the brightness floor.
 
 ## 4. Script (about 140 words for 60 s with Algieba)
-A storm just snapped a power pole. The line lands on your car. Sparks. Your hand goes to the door. Stop. Pick fast: A, jump out and run. B, stay inside and call for help. C, grab the wire and push it off. Three, two, one. B. The car is safer than the ground. Electricity spreads through the earth in rings, and one step can put your feet on two different voltages. So stay in. Don't touch anything metal. Call emergency services and wave people back at least ten metres. But if the car catches fire, you have to go. Open the door. Cross your arms. Jump clear with your feet together. Don't touch the car and the ground at the same time. Then shuffle away, feet touching, tiny steps, until you're well clear. Never go back.
+**Voiced (take A, Algieba, 155/156 words matched, 60.4 s):** A storm just snapped a power pole. The live line drops onto your car. Sparks. Your hand goes to the door. Stop. So what's it gonna be? Jump out and run. Stay inside and call for help. Or push the wire off. Pick one. Right now. Jump out? The ground around the car is live. Push the wire? The current goes straight through you. Stay inside. That's the one. The car is safer than the ground. Electricity spreads through the ground in rings. One step can bridge two voltages. So stay in. Don't touch metal. Call for help, and wave people back at least ten metres. But if the car catches fire, you have to go. Cross your arms. Jump clear, feet together. Don't touch the car and the ground together. Then shuffle away. Feet touching. Tiny steps. And never go back. Stay in. Call. Shuffle. Send this to the friend who drives through every storm.
 
 ## 5. Shot list (times approximate until the voice take)
 | # | Time | Line | Shot | In scene7.py |
@@ -39,7 +39,7 @@ A storm just snapped a power pole. The line lands on your car. Sparks. Your hand
 | 9 | 54-60 | never go back | wide, he is clear, line still sparking | S1 variant |
 
 ## 6. Sound list (ids from assets/sfx/screen.json)
-367454 HV arcing (sparks, loop under shots 1-4); 164472 branch crack (pole snap); 718317 storm wind bed; 216134 interior rain (inside shots); 335748 door handle (shot 2, shot 7); 676385 / 520912 fire crackle (shots 6-8); 346695 / 504626 landing thud (jump); 93110 distant siren (tail); 164648 heartbeat (choice freeze). Bed chosen per episode: wind + light rain.
+367454 HV arcing (sparks, loop under shots 1-4); 164472 branch crack (pole snap); 718317 storm wind bed; 216134 interior rain (inside shots); 335748 door handle (shot 2, shot 7); 676385 / 520912 fire crackle (shots 6-8); 346695 / 504626 landing thud (jump); 93110 distant siren (tail); 164648 heartbeat (choice freeze). Bed chosen per episode: wind + light rain. **Built (audio7.py, mix pass B, Gemini pass on both mixes):** results/mix-ep07-b; storm 18 dB, bed 19 dB, sfx 19 dB under the voice; cue sheet results/mix-ep07-b/cues.json.
 
 ## 7. Cover frame plan (rule 16)
 T0: face from outside the open window, eyes wide, sparks on the door below. Title "POWER LINE / ON YOUR CAR" top, "LIVE WIRE" chip lower third. Checked at 180 px (cover_180.png passes look).

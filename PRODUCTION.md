@@ -13,7 +13,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 04 | House fire, smoke in the hall | v1 rejected by Precious (below Ep01). Not posted | - | `episodes/ep04` | 2026-12-15 |
 | 05 | Lost in the forest at night (new) | **Posted 16 Dec. Final: v2 (76.6 s). 4 views overnight vs Ep01's 1,201: dark opening and caption on the face, fixed for Ep06 (rules 16-17)** | Claude Duet | `episodes/ep05-forest/` | 2026-12-17 |
 | 06 | The ice just broke (fell through lake ice) | **Review with Precious**: v1 rendered 17 Dec (`videos/the-last-minute-ep06-the-ice-just-broke-v1.mp4`, 64.8 s, -15 LUFS, Gemini watch pass), posting pack in `episodes/ep06-ice/POST.md`. He posts it himself | Claude Duet | `episodes/ep06-ice/` | 2026-12-17 |
-| 07 | A power line just fell on your car (proposed) | **Proposal ready (fast lane)**: picked from a 15-topic study; BRIEF/PLAN/POST filled, cover + 4 stills rendered (results/stills-ep07-b, -d); inside shot S2 still weak. Waits on his pick before voice or render | Claude Duet | `episodes/ep07-powerline/` | 2026-12-18 |
+| 07 | Power line on your car | **Preview gate**: he picked it 2026-12-18. Voice take A (60.4 s), mix pass B (full + voice/SFX) both pass Gemini; stills incl. new inside shot S2 (results/stills-ep07-h). Waits on his check of stills + both mixes before the full render | Claude Duet | `episodes/ep07-powerline/` | 2026-12-18 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 

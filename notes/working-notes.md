@@ -256,3 +256,5 @@
 - New: .github/workflows/stills.yml renders stills on Actions from stills/<id>.json. "args" MUST be a JSON list (a string gets split into letters).
 - Ep07 scene7.py: rings device (step potential) via thin torus 'ring7'. Lessons: puddles near camera read as grey discs (removed); camera too close to glass gives a haze and fails contrast; S2 inside shot still needs a better hand-to-door pose and face angle.
 - Niche study (if starting fresh): long-form realistic "could you survive" + Shorts as trailers, because of 2027 YPP rules (8,000 h or 20M Shorts/90d). Doc made in Claude Docs.
+
+- 2026-12-18 Ep07: Precious picked power line. Lessons: (1) inside-car shots work from OUTSIDE the open window (camera inside the cabin clips the roof or shows the back of the head); (2) first mix had storm 31 dB and bed 28 dB under the voice, inaudible; aim about 18 dB under for place and bed; (3) new mix.yml workflow runs any episode's audio script on Actions; (4) Gemini on the voice+SFX file claimed it heard the bed: false, the file measured 11 dB quieter in a pause; cue sheets list bed cues, so tell it which cues are absent.
