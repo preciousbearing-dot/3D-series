@@ -1,0 +1,3 @@
+S2
+S2.png {'mean': 0.3965, 'mid_mean': 0.3844, 'p95': 0.616, 'contrast': 0.1168, 'colourful': 141.45, 'dark_share': 0.0172} FAIL: contrast 0.1168 is under the floor 0.16
+look: FAIL (brighten the scene or add a warm/coloured light before rendering)
