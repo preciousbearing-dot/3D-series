@@ -1,0 +1,40 @@
+name: mix
+# Sound preview on Actions (rule 10 gates b and c) for a session with no audio libraries installed.
+# Trigger: push mix/<id>.json  {"episode": "ep07-powerline", "script": "audio7.py"}
+# Runs: OUT=results/mix-<id> python episodes/<episode>/<script> --mp3 and commits mix*.mp3, cues.json, report.json (WAVs dropped).
+# A job whose results/mix-<id>/done exists is skipped.
+on:
+  push:
+    branches: [main]
+    paths: ['mix/*.json']
+  workflow_dispatch:
+concurrency:
+  group: mix
+permissions:
+  contents: write
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Mix pending
+        run: |
+          pip install -q numpy scipy soundfile
+          for f in mix/*.json; do
+            id=$(basename "$f" .json); out=results/mix-$id; [ -f "$out/done" ] && continue
+            ep=$(python3 -c "import json;print(json.load(open('$f'))['episode'])")
+            sc=$(python3 -c "import json;print(json.load(open('$f'))['script'])")
+            mkdir -p "$out"
+            OUT="$out" python3 episodes/$ep/$sc --mp3 2>&1 | tee "$out/log.txt" || echo FAILED >> "$out/log.txt"
+            rm -f "$out"/*.wav; date -u > "$out/done"
+          done
+      - name: Commit
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results
+          git diff --cached --quiet && exit 0
+          git commit -m "Mix results"; git pull --rebase origin main; git push origin HEAD:main
