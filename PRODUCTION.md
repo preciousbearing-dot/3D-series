@@ -94,6 +94,10 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     `results/radar/` list (weekly topic radar), the outlier scan and `notes/topic-backlog.md`, favouring a danger people
     are searching for this week (season, news). A topic that is rising now goes down the fast lane (`FASTLANE.md`).
     Never copy another channel's title or thumbnail; take the danger and tell it our way.
+21. **The file name, the title and the description are each a hook (Precious, 18 Dec).** Name the video file as a hook in
+    plain words, in the shape of the title (Ep07: a-power-line-just-fell-on-your-car-one-wrong-step-kills-you.mp4), never
+    a series code like the-last-minute-ep07-v1. The title is a hook too, and so is the story line under the search line
+    in the description (rule 18). Write the hook from the danger and the wrong move it tempts.
 
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |

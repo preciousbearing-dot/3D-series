@@ -1,23 +1,27 @@
-# ep07-powerline posting pack: upload videos/the-last-minute-ep07-powerline-v1.mp4 (full quality)
+# Ep 7 posting pack — upload videos/a-power-line-just-fell-on-your-car-one-wrong-step-kills-you.mp4 (full quality)
 
-**Title:** A power line just fell on your car. What do you do? #shorts
+**File name (rule 21):** a-power-line-just-fell-on-your-car-one-wrong-step-kills-you.mp4. Upload this file as it is, without renaming it.
+
+**Title:** A power line just fell on your car. One wrong step kills you. #shorts
 
 **Description:**
-what to do if a power line falls on your car
+What to do if a power line falls on your car: stay inside, call for help, and if the car catches fire, jump clear and shuffle away.
 
-A storm drops a live power line on your car. Jump out, stay in, or push the wire off? Comment your pick before the answer.
+A storm snaps a pole and a live wire lands on your car. Do you jump out and run, stay inside, or push the wire off? Comment A, B or C before you see the answer.
 
-Stay inside. The ground around the car is live in rings, and stepping out can put your feet on two different voltages. Call emergency services, keep others about 10 m back, and only leave if the car is on fire: cross your arms, jump clear with feet together, then shuffle away.
+The ground is the trap. Electricity spreads out from the wire in rings, so one normal step can put two different voltages across your legs. The car is safer than the road. Stay in, don't touch metal, call emergency services, and wave people back at least 10 metres. Leave only if the car catches fire: cross your arms, jump clear with your feet together, never touch the car and the ground at the same time, then shuffle away with your feet touching. Never go back.
 
-Based on PG&E, the Electrical Safety Authority (Ontario) and ESFI guidance.
-This is general safety information. Always follow your local utility and emergency services.
+Based on PG&E's advice on power lines that fall on a car, ESA Ontario's powerline safety guidance for vehicles, and the Electrical Safety Foundation International (ESFI) sheet on downed power lines.
+This is general safety information. Treat every fallen line as live, and follow what emergency services tell you.
 
-#TheLastMinute #survival #whatwouldyoudo
+#TheLastMinute #survival #powerline #storm #whatwouldyoudo
 
-**Thumbnail:** the first frame (0.0 to 0.3 s) is the cover.
+**Thumbnail:** the first frame (0.0 to 0.3 s) is the cover: "POWER LINE ON YOUR CAR", his shocked face at the wheel and the sparks. If YouTube picks another frame, choose the very first one.
 
-**Pinned comment:** Which one did you pick? Send this to the friend who drives in storms.
+**Pinned comment:** Be honest: A, B or C? Send this to the friend who drives through every storm.
 
 **Upload (rule 19):** upload as Private. Make it Public only when Checks says "No issues found" and HD has finished processing.
 
 **YouTube settings:** Altered or synthetic content: yes (AI voice). Made for kids: no.
+
+Note: no credit line is needed (all sound effects are Freesound CC0, no music). Keep the YouTube "Altered or synthetic content" switch on.
