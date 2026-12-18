@@ -82,7 +82,8 @@ def live_line():
               CONTACT + np.array([1.1, .025, -3.4]), CONTACT + np.array([2.4, .025, -3.9])]
     return list(span) + [hood_b, door] + ground
 
-def world(dress=True):
+def world(dress=True, live=None):
+    """live: None = the fallen line as drawn by live_line(), False = no live line, or a list of points (the line mid-fall)"""
     it = []
     it.append(('ground', chain(T(-.5, 0, 20), S(8.4, 1, 260)), M['asphalt']))
     it.append(('ground', chain(T(36.7, -.03, 20), S(66, 1, 260)), MAT['grass']))
@@ -117,7 +118,7 @@ def world(dress=True):
             b = (chain(T(POLE_BASE[0], 0, zz), Ry(.15)) @ np.r_[x, 8.75, 0, 1])[:3]
             it += _poly(_catenary(a, b, 1.4, 14), .022, MAT['wire'])
     # the live line
-    it += _poly(live_line(), .028, MAT['wireHot'])
+    if live is not False: it += _poly(live_line() if live is None else live, .028, MAT['wireHot'])
     if dress:
         it += trees()
         # yellow diamond warning sign up the road

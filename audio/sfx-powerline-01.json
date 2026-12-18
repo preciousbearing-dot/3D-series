@@ -1,0 +1,7 @@
+{"type": "sfx-search", "per": 3, "maxDur": 30, "episode": "ep07-powerline", "note": "Precious 18 Dec: the scene must feel like a real storm with life on the road: thunder, cars passing, people panicking and wanting to help, police siren.", "queries": [
+ {"q": "thunder close", "maxDur": 20, "per": 4}, {"q": "thunder rumble distant", "maxDur": 25, "per": 3},
+ {"q": "car passing wet road", "maxDur": 15, "per": 4}, {"q": "car pass by rain", "maxDur": 15, "per": 3},
+ {"q": "crowd panic", "maxDur": 20, "per": 3}, {"q": "people shouting outdoor", "maxDur": 20, "per": 3},
+ {"q": "crowd murmur outdoor", "maxDur": 30, "per": 3}, {"q": "police siren approaching", "maxDur": 30, "per": 3},
+ {"q": "car braking stop", "maxDur": 10, "per": 3}, {"q": "heavy rain road", "maxDur": 30, "per": 3}
+]}
