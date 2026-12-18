@@ -22,7 +22,7 @@ STORM_ENV = dict(SC.ENV)
 STORM_ENV.update(sunDir=tuple(-norm(np.array([-.3, .85, .4]))), sunCol=(1.35, 1.4, 1.5), skyAmb=(.62, .66, .74), groundAmb=(.36, .37, .38),
                  fogCol=(.48, .51, .56), fogDens=.011, shadowRadius=40, skyHi=(.2, .23, .28), skyLo=(.5, .53, .58),
                  skyGlow=(.0, .0, .0), glowK=.0, sunDisc=.0, horizFog=.85, clouds=1.0, cloudCol=(.34, .36, .4))
-STORM_POST = dict(SC.POST); STORM_POST.update(expo=1.28, contrast=1.22, sat=1.05, vig=.3, grain=.03, bloomK=.35)
+STORM_POST = dict(SC.POST); STORM_POST.update(expo=1.32, contrast=1.36, sat=1.05, vig=.3, grain=.03, bloomK=.35)
 
 # lightning: (time, strength). The first flash rides the snap; later ones fill quiet beats.
 BOLTS = [(.84, 1.0), (9.6, .6), (25.0, .8), (33.9, .5), (40.85, .9), (53.6, .7)]
@@ -60,7 +60,7 @@ def wet_world(t, live=None, dress=True):
 def sway_trees(t):
     # the trees in SC.world are static; add a few close, wind-whipped ones along the verges near the car
     it = []
-    for i, (x, z, k) in enumerate(((8.5, 9, 1), (-8.0, -11, 2), (9.5, -15, 3), (-9.0, 14, 0))):
+    for i, (x, z, k) in enumerate(((8.5, 9, 1), (-8.0, -11, 2), (9.5, -15, 3), (-8.5, 32, 0))):
         a = .06 * np.sin(t * 2.3 + i * 1.7) + .03 * np.sin(t * 5.1 + i)
         Mt = chain(T(x, -.03, z), Rz(a), Rx(.5 * a), Ry(i * 1.3), S(.9))
         it.append(('trunk%d' % k, Mt, SC.FO.M['bark'])); it.append(('leaves%d' % k, Mt, SC.FO.M['leafA'] if k % 2 else SC.FO.M['leafB']))
@@ -199,6 +199,11 @@ def bystanders(t):
     else:
         p, u = walk((5.0, -6.6), (5.8, -10.2), 38.3, 40.2); pose = POSES['stop'] if u < .05 else (POSES['run'] if u < 1 else POSES['panic'])
     ppl.append((p[0], p[1], _face_yaw((p[0], 0, p[1]), C), pose, 3))
+    # two neighbours run out from the verge on the far side
+    p, u = walk((-9.0, 4.0), (-5.6, 7.6), 10.2, 12.4)
+    ppl.append((p[0], p[1], _face_yaw((p[0], 0, p[1]), C), POSES['run'] if 0 < u < 1 else POSES['point' if (t // 2.7) % 2 else 'panic'], 2))
+    p, u = walk((-9.4, 2.6), (-6.4, 6.4), 10.6, 12.8)
+    ppl.append((p[0], p[1], _face_yaw((p[0], 0, p[1]), C), POSES['run'] if 0 < u < 1 else POSES['mouth'], 0))
     return ppl
 
 def crowd(t):

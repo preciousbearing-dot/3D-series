@@ -123,7 +123,7 @@ def s1(t):
     c = shake(lerpcam(a, b, ease_io(seg(t, THUMB_T, lt(2)))), t, smooth(seg(t, T_DROP - .05, T_DROP + .1)) * (1 - smooth(seg(t, T_DROP + .4, T_DROP + .9))))
     look = (.0, .1) if t < T_SNAP + .3 else (.55, .35)
     it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide' if t > T_SNAP else 'open', head=look, look=(.6, .6)))
-    return scene(t, c, it, lights(t, P)), info_of('S1', c)
+    return scene(t, c, it, lights(t, P), post=dict(expo=1.5, contrast=1.45)), info_of('S1', c)
 
 def s2(t):
     """outside his open window: his hand goes to the door ... 'Stop.' ... the choice and the count"""
@@ -135,15 +135,25 @@ def s2(t):
     pose = blend(WHEEL, REACH, u * (1 - .55 * back))
     pose.update(eyes='wide', brow=.6 + .2 * back, mouth=.45 if t < lt(3) else .25, head=(.25 + .35 * u, -.1), look=(.8 * u, -.3))
     it = world(t, c, P, driver_pose=pose, car_k=dict(window_drop=1.0), crowd=False, traffic=False)
-    return scene(t, c, it, lights(t, P, [dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.3, 1.25, 1.2), radius=2.6)]), post=dict(contrast=1.36)), \
-        info_of('S2', c, face=f, frozen=float(FREEZE[0] <= t < FREEZE[1]))
+    it += SC.sparks(t, W(P, (.95, .93, 1.05)), n=30, power=.7) + SC.sparks(t + .4, W(P, (1.02, .62, .75)), n=26, seed=4, power=.8)
+    return scene(t, c, it, lights(t, P, [SC.spark_light(W(P, (1.02, .62, .75)), 1.1), dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.4, 1.3, 1.2), radius=2.6)]),
+                 post=dict(contrast=1.5)), info_of('S2', c, face=f, frozen=float(FREEZE[0] <= t < FREEZE[1]))
+
+def s2w(t):
+    """the cards over the wide: behind the blue car that braked; its driver jumps out, people come running"""
+    P = SC.car_P()
+    a = cam((7.2, 2.3, -15.5), (1.4, 1.2, -1.0), fov=46, ap=.02); b = cam((6.4, 2.0, -13.6), (1.4, 1.1, -.5), fov=44, ap=.02)
+    c = handheld(lerpcam(a, b, ease_io(seg(t, lt(3), lt(4)))), t, .8)
+    it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide', head=(.5, -.1), look=(.8, -.3)))
+    it += SC.sparks(t, W(P, (1.02, .62, .75)), n=26, seed=4, power=.8)
+    return scene(t, c, it, lights(t, P, [SC.spark_light(W(P, (1.02, .62, .75)), 1.0)])), info_of('S2W', c)
 
 def s3(t):
     """A. jump out? low on the road: the ground around the car is live, rings spread from the line"""
     P = SC.car_P()
     c = cam(CONTACT + np.array([4.8, .5, -4.4]), CONTACT + np.array([-.6, .3, .9]), fov=50, ap=.04)
     c = lerpcam(c, cam(CONTACT + np.array([4.2, .45, -3.8]), CONTACT + np.array([-.6, .25, .9]), fov=48, ap=.04), ease_io(seg(t, lt(5), lt(6))))
-    it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide', head=(.5, -.1), look=(.8, -.4)), crowd=False)
+    it = world(t, c, P, driver_pose=dict(WHEEL, eyes='wide', head=(.5, -.1), look=(.8, -.4)))
     it += SC.rings(CONTACT, t, k=smooth(seg(t, wt('ground') - .2, wt('live') + .2)))
     return scene(t, c, it, lights(t, P)), info_of('S3', c)
 
@@ -167,7 +177,7 @@ def s5(t):
     u = ease_io(seg(t, lt(7), lt(7) + .8))
     pose = blend(blend(WHEEL, REACH, .45), LAP, u); pose.update(eyes='wide' if t < wt('one') else 'open', brow=.55 - .3 * u, mouth=.2, head=(.45, -.05), look=(.6, -.1))
     it = world(t, c, P, driver_pose=pose, car_k=dict(window_drop=1.0), crowd=False, traffic=False)
-    return scene(t, c, it, lights(t, P, [dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.3, 1.25, 1.2), radius=2.6)]), post=dict(contrast=1.36)), \
+    return scene(t, c, it, lights(t, P, [dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.3, 1.25, 1.2), radius=2.6)]), post=dict(contrast=1.5)), \
         info_of('S5', c, face=f)
 
 def s6(t):
@@ -196,7 +206,7 @@ def s7(t):
         Mph = chain(T(*(hp + np.array([0, .05, .0]))), Ry(np.pi + .5), Rx(-.3), S(.8))
         it += md.phone_items(Mph, None)
         it.append(('quad', Mph @ chain(T(0, 0, .0075), S(.066, .138, 1)), Mat((.4, .8, .5), .3, emis=(1.2, 2.4, 1.4), unlit=True, shadow=False)))
-    return scene(t, c, it, lights(t, P, [dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.3, 1.25, 1.2), radius=2.6)]), post=dict(contrast=1.36)), \
+    return scene(t, c, it, lights(t, P, [dict(pos=tuple(f + np.array([.9, .4, .5])), col=(1.3, 1.25, 1.2), radius=2.6)]), post=dict(contrast=1.5)), \
         info_of('S7', c, face=f)
 
 TEN = 10.0
@@ -204,8 +214,8 @@ def s7d(t):
     """drone height: the whole scene. Cars stopped, doors open, the crowd; a man starts toward the car and is waved back
     behind the 10 m line"""
     P = SC.car_P(); ctr = CONTACT
-    ang = -.9 + .12 * (t - wt('wave'))
-    c = cam(ctr + np.array([22 * np.sin(ang), 19.0, 22 * np.cos(ang) * -1]), ctr + np.array([0, 0, -1.0]), fov=48)
+    u = t - wt('wave')
+    c = cam(ctr + np.array([-6.5 + .5 * u, 23.0 - .3 * u, -24.0 + .6 * u]), ctr + np.array([-1.0, 0, -3.0]), fov=50)
     it = world(t, c, P, driver_pose=dict(PHONE, eyes='open', head=(.2, .05)), rain_k=1.5)
     k = smooth(seg(t, wt('ten') - .5, wt('ten') + .2))
     if k > 0:
@@ -218,7 +228,7 @@ def s8(t):
     P = SC.car_P()
     c = cam(W(P, (-3.2, 1.5, 6.0)), W(P, (.3, .95, 1.0)), fov=44, ap=.03)
     c = lerpcam(c, cam(W(P, (-2.6, 1.35, 5.0)), W(P, (.3, .95, 1.0)), fov=42, ap=.03), ease_io(seg(t, lt(10), lt(11))))
-    it = world(t, c, P, driver_pose=dict(LAP, eyes='wide', brow=.8, mouth=.7, head=(0, .05), look=(0, .2)), crowd=False)
+    it = world(t, c, P, driver_pose=dict(LAP, eyes='wide', brow=.8, mouth=.7, head=(0, .05), look=(0, .2)))
     return scene(t, c, it, lights(t, P)), info_of('S8', c)
 
 # jump path: from the door sill, over the line, landing clear on the road side, feet together
@@ -231,7 +241,7 @@ def hero_out(t):
     yaw = np.radians(110)
     if t < T_JUMP: return None
     if t < T_LAND:
-        u = (t - T_JUMP) / (T_LAND - T_JUMP); p = J0 + (J1 - J0) * ease_io(u); y = SC.STAND_Y - .05 + .55 * np.sin(np.pi * u) + .25 * (1 - u)
+        u = (t - T_JUMP) / (T_LAND - T_JUMP); p = J0 + (J1 - J0) * ease_io(u); y = SC.STAND_Y - .05 + .28 * np.sin(np.pi * u) + .12 * (1 - u)
         return p, y, yaw, JUMP_POSE
     if t < wt('shuffle'):
         sq = .08 * np.exp(-(t - T_LAND) * 6)
@@ -276,8 +286,8 @@ def s10(t):
 def s11(t):
     """recap, drone height again: he is out, behind the crowd's line; police arriving, lights flashing"""
     P = SC.car_P(); ctr = CONTACT
-    ang = .35 + .05 * (t - lt(13))
-    c = cam(ctr + np.array([24 * np.sin(ang), 20.0, -24 * np.cos(ang)]), ctr + np.array([1.5, 0, -2.0]), fov=50)
+    u = t - lt(13)
+    c = cam(ctr + np.array([-5.0 + .4 * u, 22.0, -26.0 + .5 * u]), ctr + np.array([-1.0, 0, -5.0]), fov=50)
     if t > lt(14): c = lerpcam(c, cam(c['eye'] + np.array([0, 5, -4]), c['target'], fov=50), ease_io(seg(t, lt(14), END)))
     it = world(t, c, P, driver_pose=None, car_k=dict(door_open=1.0), rain_k=1.5) + hero_items(min(t, le(12) + .6))
     return scene(t, c, it, lights(t, P)), info_of('S11' if t < lt(14) else 'S12', c)
@@ -285,6 +295,8 @@ def s11(t):
 def build(t):
     if t < THUMB_T: return sT0(t)
     if t < lt(2): return s1(t)
+    if t < lt(3): return s2(t)
+    if t < lt(4): return s2w(t)
     if t < lt(5): return s2(t)
     if t < lt(6): return s3(t)
     if t < lt(7): return s4(t)
