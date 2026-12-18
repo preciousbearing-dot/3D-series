@@ -1,0 +1,393 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "storm wind + rain",
+   "heard": true,
+   "sounds_like": "heavy rain and wind with interior car muffling",
+   "fits": true,
+   "level": "ok",
+   "note": "Muffling transition is clear and effective."
+  },
+  {
+   "t": "00:00.2",
+   "cue": "car passing on the wet road",
+   "heard": true,
+   "sounds_like": "wet tire hiss passing by",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.8",
+   "cue": "pole snaps",
+   "heard": true,
+   "sounds_like": "sharp wood crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.0",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "loud thunder crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.4",
+   "cue": "car brakes hard",
+   "heard": true,
+   "sounds_like": "tire screech on wet pavement",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.1",
+   "cue": "line hits the roof",
+   "heard": true,
+   "sounds_like": "metallic thud",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.0",
+   "cue": "arc flash",
+   "heard": true,
+   "sounds_like": "electrical burst",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.1",
+   "cue": "drone",
+   "heard": true,
+   "sounds_like": "low ominous synth drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.4",
+   "cue": "live line crackle",
+   "heard": true,
+   "sounds_like": "continuous electrical buzzing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.9",
+   "cue": "hand on the door handle",
+   "heard": true,
+   "sounds_like": "mechanical handle click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.6",
+   "cue": "car door",
+   "heard": true,
+   "sounds_like": "car door opening and slamming",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.8",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:09.6",
+   "cue": "people panicking at a distance",
+   "heard": true,
+   "sounds_like": "distant shouting and commotion",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:09.7",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "distant thunder rumble",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:09.7",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:09.9",
+   "cue": "shout 'hey!'",
+   "heard": true,
+   "sounds_like": "man shouting",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.9",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.0",
+   "cue": "car door, further",
+   "heard": true,
+   "sounds_like": "distant car door",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:13.4",
+   "cue": "heartbeat",
+   "heard": true,
+   "sounds_like": "thumping heartbeat",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.6",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.6",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.6",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.9",
+   "cue": "ground buzz",
+   "heard": true,
+   "sounds_like": "electrical glitch noise",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.4",
+   "cue": "riser",
+   "heard": true,
+   "sounds_like": "cinematic whoosh riser",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.0",
+   "cue": "arc",
+   "heard": true,
+   "sounds_like": "sharp electrical discharge",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.1",
+   "cue": "low pad",
+   "heard": true,
+   "sounds_like": "steady low synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.1",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "thunder crack",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.1",
+   "cue": "ring pulse",
+   "heard": true,
+   "sounds_like": "stereo whoosh transition",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:31.9",
+   "cue": "ring pulse",
+   "heard": true,
+   "sounds_like": "stereo whoosh transition",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.0",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "distant thunder",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:36.2",
+   "cue": "phone unlocks",
+   "heard": true,
+   "sounds_like": "smartphone unlock sound",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:37.4",
+   "cue": "shout 'hey!'",
+   "heard": true,
+   "sounds_like": "group shouting",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:39.3",
+   "cue": "shout 'hey!'",
+   "heard": true,
+   "sounds_like": "man shouting",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:39.5",
+   "cue": "tension drone",
+   "heard": true,
+   "sounds_like": "high-tension synth drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.6",
+   "cue": "fire crackling",
+   "heard": true,
+   "sounds_like": "burning wood/fire crackle",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:41.0",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "loud thunder",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:42.2",
+   "cue": "door opens",
+   "heard": true,
+   "sounds_like": "car door opening from inside",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:44.0",
+   "cue": "police siren getting closer",
+   "heard": true,
+   "sounds_like": "approaching emergency siren",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.4",
+   "cue": "warm pad",
+   "heard": true,
+   "sounds_like": "resolving warm synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.7",
+   "cue": "thunder",
+   "heard": true,
+   "sounds_like": "distant thunder",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "The jump landing at 45.04s and the gravel shuffles starting at 48.96s are well-synced and sound realistic."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The music beds transition well between tension and resolution."
+ },
+ "forest": {
+  "believable": true,
+  "note": "The rain and wind layers create a convincing storm environment."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "The timing of the narration allows the sound effects to breathe."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The interior car muffling for the storm ambience is very well executed."
+ ],
+ "verdict": "pass",
+ "summary": "The audio mix is excellent, with all sound effects and music beds perfectly supporting the narrator's clear delivery. The spatial transitions between the interior and exterior of the car are highly effective. All cues from the sheet are present and accurately timed."
+}
