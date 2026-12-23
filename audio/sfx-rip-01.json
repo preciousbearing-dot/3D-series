@@ -1,0 +1,8 @@
+{"type": "sfx-search", "per": 3, "maxDur": 60, "episode": "ep08-rip", "note": "Ep08 rip current at a sunny beach: surf bed, gulls, distant beach crowd, swimming and splashing, gasps at the surface, a movie-trailer hit for the MOVIE beat.", "queries": [
+ {"q": "ocean waves beach surf", "maxDur": 90, "per": 4}, {"q": "waves crashing shore", "maxDur": 60, "per": 3},
+ {"q": "beach ambience seagulls", "maxDur": 90, "per": 3}, {"q": "seagull", "maxDur": 10, "per": 3},
+ {"q": "beach people distant", "maxDur": 60, "per": 3}, {"q": "swimming strokes water", "maxDur": 15, "per": 4},
+ {"q": "splashing in water struggle", "maxDur": 15, "per": 3}, {"q": "gasping for air", "maxDur": 8, "per": 3},
+ {"q": "open sea swell water lapping", "maxDur": 60, "per": 3}, {"q": "cinematic boom hit", "maxDur": 6, "per": 3},
+ {"q": "trailer riser", "maxDur": 8, "per": 2}, {"q": "wave wash sand", "maxDur": 20, "per": 3}
+]}
