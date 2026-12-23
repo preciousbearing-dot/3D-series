@@ -1,0 +1,247 @@
+[
+ {
+  "t": 0.0,
+  "stem": "place",
+  "sound": "beach surf (ocean-waves-north-coast-of-st-635966, ocean-noise-surf-372181) + water lapping at his ears (water-lapping-on-lake-pukaki-south-528067); under water: muffled surf + underwater ambience (underwater-ambience-504641)",
+  "cause": "breaking waves behind him, the beach ahead; close shots hear the water at his face, drones hear the surf, S6 is under water",
+  "phone_loss_db": 4.5
+ },
+ {
+  "t": 0.0,
+  "stem": "bed",
+  "sound": "drone (postapocalyptic-drone-452999)",
+  "cause": "he is being pulled away",
+  "phone_loss_db": 26.3
+ },
+ {
+  "t": 0.02,
+  "stem": "sfx",
+  "sound": "water slaps his face (splash-398032)",
+  "cause": "S1: a wave chop hits him as the video opens",
+  "phone_loss_db": 0.4
+ },
+ {
+  "t": 0.05,
+  "stem": "sfx",
+  "sound": "low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)",
+  "cause": "cover title slams in",
+  "phone_loss_db": 7.2
+ },
+ {
+  "t": 1.7,
+  "stem": "place",
+  "sound": "gulls (seagull-2-166707)",
+  "cause": "gulls over the beach (S1, beach behind him)",
+  "phone_loss_db": 0.0
+ },
+ {
+  "t": 3.45,
+  "stem": "sfx",
+  "sound": "trailer hit (riser-hit-sfx-024-511876)",
+  "cause": "S2: letterbox and MOVIE tag snap in",
+  "phone_loss_db": 11.1
+ },
+ {
+  "t": 3.53,
+  "stem": "sfx",
+  "sound": "thrashing splashes (splashes-in-a-bathtub-382649)",
+  "cause": "S2: he thrashes, arms slapping the water",
+  "phone_loss_db": 0.9
+ },
+ {
+  "t": 3.53,
+  "stem": "bed",
+  "sound": "trailer pad (code-made)",
+  "cause": "MOVIE beat: big Hollywood sound, cut dead at REAL LIFE",
+  "phone_loss_db": 12.8
+ },
+ {
+  "t": 4.5,
+  "stem": "sfx",
+  "sound": "splash (big-water-splash-442773)",
+  "cause": "S2: big splash on \"thrash\"",
+  "phone_loss_db": 2.9
+ },
+ {
+  "t": 5.03,
+  "stem": "sfx",
+  "sound": "splash (watersplash-469608)",
+  "cause": "S2: big splash on \"scream\"",
+  "phone_loss_db": 2.0
+ },
+ {
+  "t": 5.87,
+  "stem": "sfx",
+  "sound": "splash (splash-488507)",
+  "cause": "S2: big splash on \"wave\"",
+  "phone_loss_db": 0.6
+ },
+ {
+  "t": 11.66,
+  "stem": "sfx",
+  "sound": "tiny gasp (gasp-inhale-169931)",
+  "cause": "S3: his mouth comes up for a quick breath, no shout",
+  "phone_loss_db": 7.0
+ },
+ {
+  "t": 11.76,
+  "stem": "bed",
+  "sound": "tension drone (drone-15-12-2015-332246)",
+  "cause": "the danger, the choice, the wrong answers",
+  "phone_loss_db": 23.6
+ },
+ {
+  "t": 12.48,
+  "stem": "sfx",
+  "sound": "small gulp of water (footsteps-03-672200)",
+  "cause": "S3: his mouth dips under the surface",
+  "phone_loss_db": 0.2
+ },
+ {
+  "t": 15.24,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"swim\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 16.52,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"dive\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 18.34,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"sideways\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 19.99,
+  "stem": "sfx",
+  "sound": "heartbeat + phone layer (heartbeat-1-164648)",
+  "cause": "freeze on his face while the 3-2-1 counts down",
+  "phone_loss_db": 9.4
+ },
+ {
+  "t": 21.84,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 3",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 22.84,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 2",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 23.84,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 1",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 24.99,
+  "stem": "sfx",
+  "sound": "his hard breathing (male-breath-scared-frozen-loop-stereo-554906)",
+  "cause": "S5: he is gasping as he swims",
+  "phone_loss_db": 0.7
+ },
+ {
+  "t": 25.04,
+  "stem": "sfx",
+  "sound": "stroke (footsteps-05-672205)",
+  "cause": "S5: each arm stroke hits the water",
+  "phone_loss_db": 0.7
+ },
+ {
+  "t": 25.56,
+  "stem": "sfx",
+  "sound": "stroke (footsteps-06-672204)",
+  "cause": "S5: each arm stroke hits the water",
+  "phone_loss_db": 0.5
+ },
+ {
+  "t": 30.38,
+  "stem": "sfx",
+  "sound": "bubbles (bubbles-001-539823)",
+  "cause": "S6: bubbles stream from him under water",
+  "phone_loss_db": 2.0
+ },
+ {
+  "t": 33.3,
+  "stem": "sfx",
+  "sound": "bubbles (bubbles-002-539822)",
+  "cause": "S6: the current carries him out",
+  "phone_loss_db": 2.2
+ },
+ {
+  "t": 34.67,
+  "stem": "sfx",
+  "sound": "whoosh (whoosh-stereo-light-transition-701104)",
+  "cause": "cut up to the top-down drone: the answer",
+  "phone_loss_db": 0.5
+ },
+ {
+  "t": 34.67,
+  "stem": "bed",
+  "sound": "warm pad (code-made)",
+  "cause": "the answer: 'Sideways'. He gets out",
+  "phone_loss_db": 22.4
+ },
+ {
+  "t": 37.95,
+  "stem": "sfx",
+  "sound": "calm stroke (footsteps-05-672205)",
+  "cause": "S8: he swims sideways, steady strokes",
+  "phone_loss_db": 0.7
+ },
+ {
+  "t": 40.77,
+  "stem": "place",
+  "sound": "gulls (seagull-single-call-263786)",
+  "cause": "a gull crosses the drone shot",
+  "phone_loss_db": 0.0
+ },
+ {
+  "t": 43.28,
+  "stem": "sfx",
+  "sound": "he rolls onto his back (splash-488507)",
+  "cause": "S9: flips over to float",
+  "phone_loss_db": 0.5
+ },
+ {
+  "t": 46.09,
+  "stem": "place",
+  "sound": "gulls (sea-gulls-166703)",
+  "cause": "gulls over the surf (S9 drone)",
+  "phone_loss_db": 0.9
+ },
+ {
+  "t": 49.69,
+  "stem": "sfx",
+  "sound": "his shout \"hey!\" (men-shouting-hey-57204)",
+  "cause": "S10: arm up, mouth open, shouting to the beach",
+  "phone_loss_db": 0.4
+ },
+ {
+  "t": 55.73,
+  "stem": "sfx",
+  "sound": "step in the shallows (footsteps-05-672205)",
+  "cause": "S12: he wades out through ankle-deep water",
+  "phone_loss_db": 0.7
+ },
+ {
+  "t": 55.83,
+  "stem": "place",
+  "sound": "gulls (seagull-single-call-263786)",
+  "cause": "gull over the shallows (S12)",
+  "phone_loss_db": 0.0
+ }
+]
