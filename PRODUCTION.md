@@ -115,6 +115,12 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     voice. Fix a flagged low sound with `phone_layer()` (audio8.py: a gently saturated copy above 500 Hz added on top).
     Ep08: the heartbeat under the 3-2-1 lost 44 dB more than the voice (gone on a phone); with the layer, 4 dB.
 
+25. **Sonniss sounds never go to Gemini (Precious, 23 Dec).** The Sonniss #GameAudioGDC 2026 pack (licence v2.0) bans using
+    its sounds with AI, and our Gemini key is the free tier, which lets Google learn from what we send. So no Sonniss file,
+    and no mix that contains one, is ever sent to Gemini (listen.yml, watch.yml, sfx_screen.py) or CLAP. The pack lives only in
+    Precious's Google Drive (private folder "Sonniss GDC 2026 sound pack"), never in this public repo, Actions artifacts or
+    releases. Precious browses and uses those sounds himself; our own Gemini-checked mixes keep to Freesound CC0.
+
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
