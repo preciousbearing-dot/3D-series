@@ -312,8 +312,8 @@ def compose(img, t, sc, info):
         x, z = shots.hero_xz(t)
         p0 = project(c, np.array([x, -.9, z])); p1 = project(c, np.array([x, -.9, z + 1.0]))
         if p0 is not None and p1 is not None:
-            d = (p1 - p0) / max(np.linalg.norm(p1 - p0), 1e-6); m = p0 + np.array([0, 140 * S])
-            arrow2d(L, m - d * 170 * S, m + d * 200 * S, smooth(seg(t, wl('out', 7) - .05, wl('out', 7) + .5)), col=RED, w=14)
+            d = (p1 - p0) / max(np.linalg.norm(p1 - p0), 1e-6); m = np.array([Wd / 2, .36 * Ht])
+            arrow2d(L, m - d * 230 * S, m + d * 230 * S, smooth(seg(t, wl('out', 7) - .05, wl('out', 7) + .5)), col=RED, w=14)
     elif sh == 'S7':
         header(L, t, 'C  ·  SWIM SIDEWAYS', lt(8) - .05, col=GRN)
         fact(L, t, 'RIPS ARE NARROW', wl('narrow', 8) - .1, col=GRN, name='narrow')

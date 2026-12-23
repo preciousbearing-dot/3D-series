@@ -199,11 +199,15 @@ def s5(t):
 
 # ------------------------------------------------------------------ S6 B: dive under? Under water: the pull is out, not down
 def s6(t):
-    x, z = hero_xz(t); P = root(t, y=-.55)
-    it, info = HE.person(P, dict(HE.tread(t * .7), eyes='wide'))
-    c = cam((x + 3.2, -1.25, z - .6), (x, -.6, z + .5), fov=55)
+    """B played out: he dives under, head-first toward the beach, and the current still carries him out to sea"""
+    x, z = hero_xz(t); u = smooth(seg(t, lt(7) - .05, lt(7) + .8))
+    z = z + 1.6 * smooth(seg(t, lt(7) + .4, lt(8)))           # carried out while under
+    y = -.55 - .95 * u
+    P = chain(T(x, y, z), Ry(np.pi), Rx(.45 * u))
+    it, info = HE.person(P, dict(HE.swim_front(t * 1.1, .6), eyes='wide', mouth=.0))
+    c = cam((x + 3.8, -1.3, z - .6), (x, -1.3, z - .3), fov=58)
     env = dict(fogCol=(.05, .32, .34), fogDens=.09)
-    return scene(t, c, it, hero_at=(x, z), env=env, water=dict(alpha=.85), flecks=True), dict(shot='S6', info=info, P=P, c=c, under=True)
+    return scene(t, c, it, hero_at=(x, z), env=env, water=dict(alpha=.85), flecks=True), dict(shot='S6', info=info, P=P, c=c, under=True, z=z)
 
 # ------------------------------------------------------------------ S7 C: sideways. "Rips are narrow." Top-down over the channel
 def s7(t):
