@@ -1,0 +1,327 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep08-rip-a/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes
+ok gemini Algieba: 54.6 s (gemini-3.8-flash-tts)
+ok gemini Charon: 52.17 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep08-rip-a/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Algieba.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "A rip current has you. And the beach is pulling away.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and gripping",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "In the movies, you'd thrash, scream, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "wry and dramatic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "Real life? Drowning is silent. No screams. No waving. Just your mouth, slipping under.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "grave and chilling",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "So what's it gonna be? Swim straight back. Dive under the pull. Or swim sideways, along the beach.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "short and pressing",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Straight back? It can outrun an Olympic swimmer. Your arms quit first.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Dive under? That's the movies again. A rip pulls you out, not down.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dry and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Sideways. That's the one. Rips are narrow.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and relieved",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Swim along the beach until the pull lets go. Then angle back in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Too tired? Flip on your back and float. Many rips swing you back toward shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady and reassuring",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "And raise one arm and shout. Now, while you still can.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Don't fight. Go sideways. Float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm separate beats",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Send this to the friend who always swims out too far.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "personal and warm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script and direction notes perfectly, maintaining a consistent and authoritative tone throughout. The transitions between the 'movie' and 'real life' segments were distinct and effective.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "A rip current has you, and the beach is pulling away. In the movies, you would thrash, scream, and wave. Real life, drowning is silent. No screams, no waving, just your mouth slipping under. So what's it going to be? Swim straight back, dive under the pole, or swim sideways along the beach? Pick one, right now. Straight back? It cannot run an Olympic swimmer. Your arms quit first. Dive under? That's the movies again. A rip pulls you out, not down. Sideways, that's the one. Rips are narrow. Swim along the beach until the pull lets go, then angle back in. Too tired? Flip on your back and float. Many rips swing you back toward shore. And raise one arm and shout now, while you still can. Don't fight. Go sideways. Float. Send this to the friend who always swims out too far."
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep08-rip-a/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Charon.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "A rip current has you. And the beach is pulling away.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and gripping",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "In the movies, you'd thrash, scream, and wave.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dramatic movie-trailer lift",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "Real life? Drowning is silent. No screams. No waving. Just your mouth, slipping under.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "grave and plain",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "So what's it gonna be? Swim straight back. Dive under the pull. Or swim sideways, along the beach.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "driving forward with tension",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "short and pressing",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Straight back? It can outrun an Olympic swimmer. Your arms quit first.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Dive under? That's the movies again. A rip pulls you out, not down.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "dry and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Sideways. That's the one. Rips are narrow.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "lower and sure",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Swim along the beach until the pull lets go. Then angle back in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "calm and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Too tired? Flip on your back and float. Many rips swing you back toward shore.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady and reassuring",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "And raise one arm and shout. Now, while you still can.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and urgent",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Don't fight. Go sideways. Float.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm separate beats",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "heard": "Send this to the friend who always swims out too far.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "lower with dry warmth",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator followed all script lines and stage directions perfectly. The performance was professional, energetic, and hit every emotional beat requested.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Charon.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep08-rip-a/takes/gemini-Charon.transcript.json
+{
+ "transcript": "A rip current has you, and the beach is pulling away. In the movies, you'd thrash, scream, and wave. Real life, drowning is silent. No screams, no waving. Just your mouth slipping under. So what's it going to be? Swim straight back, dive under the pull, or swim sideways along the beach? Pick one, right now. Straight back? It can outrun an Olympic swimmer. Your arms quit first. Dive under? That's the movies again. A rip pulls you out, not down. Sideways? That's the one. Rips are narrow. Swim along the beach until the pull lets go, then angle back in. Too tired? Flip on your back and float. Many rips swing you back toward shore. And raise one arm and shout, now, while you still can. Don't fight. Go sideways. Float. Send this to the friend who always swims out too far."
+}
+# Voice test: Episode 8: Rip current, movie vs real life (Algieba Ep07 delivery, and Charon) take A
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 54.6 s | 156 | 14.1 s | 96% | pass | [] | [] | The narrator followed all script and direction notes perfectly, maintaining a consistent and authoritative tone throughout. The transitions between the 'movie' and 'real life' segments were distinct and effective. |
+| gemini-Charon.wav | gemini-3.8-flash-tts | 52.2 s | 163 | 17.0 s | 99% | pass | [] | [] | The narrator followed all script lines and stage directions perfectly. The performance was professional, energetic, and hit every emotional beat requested. |
