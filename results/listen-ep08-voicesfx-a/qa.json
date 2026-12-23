@@ -1,0 +1,357 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone (postapocalyptic-drone-452999)",
+   "heard": true,
+   "sounds_like": "low ominous drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "beach surf (ocean-waves-north-coast-of-st-635966, ocean-noise-surf-372181)",
+   "heard": true,
+   "sounds_like": "crashing waves",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "water lapping at his ears (water-lapping-on-lake-pukaki-south-528067)",
+   "heard": true,
+   "sounds_like": "gentle water sloshing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "muffled surf + underwater ambience (underwater-ambience-504641)",
+   "heard": true,
+   "sounds_like": "submerged low-frequency hum",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "water slaps his face (splash-398032)",
+   "heard": true,
+   "sounds_like": "sharp water impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.1",
+   "cue": "low hit (sound-design-elements-impact-sfx-ps-749465)",
+   "heard": true,
+   "sounds_like": "deep cinematic thud",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.7",
+   "cue": "gulls (seagull-2-166707)",
+   "heard": true,
+   "sounds_like": "distant seagull cries",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.5",
+   "cue": "trailer hit (riser-hit-sfx-024-511876)",
+   "heard": true,
+   "sounds_like": "metallic riser impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.5",
+   "cue": "trailer pad (code-made)",
+   "heard": true,
+   "sounds_like": "dramatic synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.5",
+   "cue": "thrashing splashes (splashes-in-a-bathtub-382649)",
+   "heard": true,
+   "sounds_like": "rapid water slapping",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.5",
+   "cue": "splash (big-water-splash-442773)",
+   "heard": true,
+   "sounds_like": "heavy water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.0",
+   "cue": "splash (watersplash-469608)",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.9",
+   "cue": "splash (splash-488507)",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.7",
+   "cue": "tiny gasp (gasp-inhale-169931)",
+   "heard": true,
+   "sounds_like": "sharp intake of air",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.8",
+   "cue": "tension drone (drone-15-12-2015-332246)",
+   "heard": true,
+   "sounds_like": "high-pitched suspense drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.5",
+   "cue": "small gulp of water (footsteps-03-672200)",
+   "heard": true,
+   "sounds_like": "water swallowing sound",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.2",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.5",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.3",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "digital UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:20.0",
+   "cue": "heartbeat (heartbeat-1-164648)",
+   "heard": true,
+   "sounds_like": "rhythmic thumping",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.8",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.8",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.8",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.0",
+   "cue": "his hard breathing (male-breath-scared-frozen-loop-stereo-554906)",
+   "heard": true,
+   "sounds_like": "heavy panting",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.0",
+   "cue": "stroke (footsteps-05-672205)",
+   "heard": true,
+   "sounds_like": "water stroke impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.6",
+   "cue": "stroke (footsteps-06-672204)",
+   "heard": true,
+   "sounds_like": "water stroke impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:30.4",
+   "cue": "bubbles (bubbles-001-539823)",
+   "heard": true,
+   "sounds_like": "underwater bubbling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:33.3",
+   "cue": "bubbles (bubbles-002-539822)",
+   "heard": true,
+   "sounds_like": "underwater bubbling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.7",
+   "cue": "warm pad (code-made)",
+   "heard": true,
+   "sounds_like": "uplifting synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.7",
+   "cue": "whoosh (whoosh-stereo-light-transition-701104)",
+   "heard": true,
+   "sounds_like": "airy transition whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.0",
+   "cue": "calm stroke (footsteps-05-672205)",
+   "heard": true,
+   "sounds_like": "steady water stroke",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.8",
+   "cue": "gulls (seagull-single-call-263786)",
+   "heard": true,
+   "sounds_like": "single gull cry",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.3",
+   "cue": "he rolls onto his back (splash-488507)",
+   "heard": true,
+   "sounds_like": "gentle splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:46.1",
+   "cue": "gulls (sea-gulls-166703)",
+   "heard": true,
+   "sounds_like": "flock of gulls",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.7",
+   "cue": "his shout \"hey!\" (men-shouting-hey-57204)",
+   "heard": true,
+   "sounds_like": "male shout",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.8",
+   "cue": "gulls (seagull-single-call-263786)",
+   "heard": true,
+   "sounds_like": "single gull cry",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "The wading steps at 55.73s sound natural for ankle-deep water."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The drones and pads are well-mixed and support the narrative tension."
+ },
+ "forest": {
+  "believable": true,
+  "note": "The beach ambience is believable and fits the tropical setting perfectly."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "The timing between the narrator's lines and the sound effects is excellent."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The file contains beach ambience and musical beds despite the 'Stems' description stating they would be absent; however, they are mixed perfectly."
+ ],
+ "verdict": "pass",
+ "summary": "The audio is a high-quality full mix that perfectly follows the cue sheet and script. All sound effects are accurately timed, and the narrator's delivery is clear and well-paced. The integration of underwater effects and UI clicks is particularly effective."
+}

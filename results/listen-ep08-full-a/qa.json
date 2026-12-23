@@ -1,0 +1,312 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone",
+   "heard": true,
+   "sounds_like": "low post-apocalyptic drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "beach surf",
+   "heard": true,
+   "sounds_like": "ocean waves and lapping water",
+   "fits": true,
+   "level": "ok",
+   "note": "Muffled underwater effect applied correctly later."
+  },
+  {
+   "t": "00:00.02",
+   "cue": "water slap",
+   "heard": true,
+   "sounds_like": "sharp water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.05",
+   "cue": "low hit",
+   "heard": true,
+   "sounds_like": "cinematic impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:01.70",
+   "cue": "gulls",
+   "heard": true,
+   "sounds_like": "seagull calls",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.45",
+   "cue": "trailer hit",
+   "heard": true,
+   "sounds_like": "riser hit",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.53",
+   "cue": "trailer pad",
+   "heard": true,
+   "sounds_like": "dramatic synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.53",
+   "cue": "thrashing splashes",
+   "heard": true,
+   "sounds_like": "vigorous water thrashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.50",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "large water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.03",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.87",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.66",
+   "cue": "tiny gasp",
+   "heard": true,
+   "sounds_like": "quick inhale",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.76",
+   "cue": "tension drone",
+   "heard": true,
+   "sounds_like": "suspenseful drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:12.48",
+   "cue": "small gulp",
+   "heard": true,
+   "sounds_like": "water dipping sound",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.24",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.52",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.34",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:19.99",
+   "cue": "heartbeat",
+   "heard": true,
+   "sounds_like": "thumping heartbeat",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.99",
+   "cue": "hard breathing",
+   "heard": true,
+   "sounds_like": "heavy male breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:30.38",
+   "cue": "bubbles",
+   "heard": true,
+   "sounds_like": "underwater bubbles",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:33.30",
+   "cue": "bubbles",
+   "heard": true,
+   "sounds_like": "underwater bubbles",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.67",
+   "cue": "warm pad",
+   "heard": true,
+   "sounds_like": "uplifting synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.67",
+   "cue": "whoosh",
+   "heard": true,
+   "sounds_like": "light transition whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.77",
+   "cue": "gulls",
+   "heard": true,
+   "sounds_like": "single seagull call",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.28",
+   "cue": "roll onto back",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:46.09",
+   "cue": "gulls",
+   "heard": true,
+   "sounds_like": "seagull calls",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.69",
+   "cue": "shout \"hey!\"",
+   "heard": true,
+   "sounds_like": "man shouting hey",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:55.83",
+   "cue": "gulls",
+   "heard": true,
+   "sounds_like": "single seagull call",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "Footstep assets are used effectively for swimming strokes and wading in the shallows."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The transition from the trailer pad to the tension drone creates a strong contrast."
+ },
+ "forest": {
+  "believable": false,
+  "note": "N/A - The beach environment is believable and well-rendered."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "The timing of the countdown and the shift to the 'Sideways' solution is well-paced."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The low-pass filter on the beach ambience during the underwater shot (30s-35s) is very effective."
+ ],
+ "verdict": "pass",
+ "summary": "The audio mix perfectly aligns with the cue sheet and script, maintaining clear narration throughout. The sound design effectively distinguishes between the 'Movie' parody and the 'Real Life' survival scenario. All technical requirements, including ducking and spatial effects, are met without issues."
+}
