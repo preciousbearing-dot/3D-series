@@ -10707,6 +10707,300 @@
    "searched_for": "heavy rain road",
    "status": "verified",
    "why": ""
+  },
+  "376799": {
+   "clap": {
+    "score": 0.602,
+    "rank": 5,
+    "of": 534,
+    "closest_title": "Gentle Waves - Quiet Beach 2"
+   },
+   "gemini": {
+    "heard": "Waves crashing against rocks with splashing water.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/crashing-waves-into-rocks-1-376799.mp3",
+   "title": "Crashing Waves into Rocks 1",
+   "searched_for": "ocean waves beach surf",
+   "status": "verified",
+   "why": ""
+  },
+  "803679": {
+   "clap": {
+    "score": 0.655,
+    "rank": 3,
+    "of": 534,
+    "closest_title": "Ocean Waves North Coast of St Lucia"
+   },
+   "gemini": {
+    "heard": "Continuous roaring ocean waves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ocean-waves-crashing-on-the-coast-803679.mp3",
+   "title": "Ocean Waves Crashing on the Coast of Big Lagoon, Redwoods",
+   "searched_for": "ocean waves beach surf",
+   "status": "verified",
+   "why": ""
+  },
+  "635966": {
+   "clap": {
+    "score": 0.554,
+    "rank": 4,
+    "of": 534,
+    "closest_title": "Ocean Noise - Surf"
+   },
+   "gemini": {
+    "heard": "Ocean waves crashing on a shore.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ocean-waves-north-coast-of-st-635966.mp3",
+   "title": "Ocean Waves North Coast of St Lucia",
+   "searched_for": "ocean waves beach surf",
+   "status": "verified",
+   "why": ""
+  },
+  "768358": {
+   "clap": {
+    "score": 0.572,
+    "rank": 3,
+    "of": 534,
+    "closest_title": "Ocean Waves North Coast of St Lucia"
+   },
+   "gemini": {
+    "heard": "Waves crashing and breaking on a rocky coast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ocean-waves-crashing-in-winter-time-768358.mp3",
+   "title": "Ocean waves crashing in winter time in a small Portugal village",
+   "searched_for": "ocean waves beach surf",
+   "status": "verified",
+   "why": ""
+  },
+  "372181": {
+   "clap": {
+    "score": 0.465,
+    "rank": 13,
+    "of": 534,
+    "closest_title": "Wind__Artic__Cold.wav"
+   },
+   "gemini": {
+    "heard": "Steady white noise of ocean surf.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/ocean-noise-surf-372181.mp3",
+   "title": "Ocean Noise - Surf",
+   "searched_for": "waves crashing shore",
+   "status": "verified",
+   "why": ""
+  },
+  "376801": {
+   "clap": {
+    "score": 0.65,
+    "rank": 5,
+    "of": 534,
+    "closest_title": "Ocean Waves North Coast of St Lucia"
+   },
+   "gemini": {
+    "heard": "Waves crashing into rocks with distinct splashing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/crashing-waves-into-rocks-2-376801.mp3",
+   "title": "Crashing Waves into Rocks 2",
+   "searched_for": "waves crashing shore",
+   "status": "verified",
+   "why": ""
+  },
+  "518670": {
+   "clap": {
+    "score": 0.412,
+    "rank": 2,
+    "of": 534,
+    "closest_title": "nature_river_birds.wav"
+   },
+   "gemini": {
+    "heard": "Loud bird chirping with faint distant ocean waves.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/dawn-chorus-distant-ocean-518670.mp3",
+   "title": "Dawn chorus distant ocean.WAV",
+   "searched_for": "beach ambience seagulls",
+   "status": "verified",
+   "why": ""
+  },
+  "510088": {
+   "clap": {
+    "score": 0.478,
+    "rank": 11,
+    "of": 534,
+    "closest_title": "wind-phonelines.wav"
+   },
+   "gemini": {
+    "heard": "Wind noise, ocean waves, and a seagull call.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Heavy wind noise."
+   },
+   "file": "assets/sfx/ocean-ambience-solo-seagul-calling-hpf-510088.mp3",
+   "title": "Ocean ambience, solo seagul calling, HPF required - Seaside, WA.wav",
+   "searched_for": "beach ambience seagulls",
+   "status": "verified",
+   "why": ""
+  },
+  "435753": {
+   "clap": {
+    "score": 0.594,
+    "rank": 1,
+    "of": 534,
+    "closest_title": "Walking On a Rainy Beach"
+   },
+   "gemini": {
+    "heard": "Footsteps on sand with wind and ocean waves.",
+    "matches_title": "partly",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Rain is not audible."
+   },
+   "file": "assets/sfx/walking-on-a-rainy-beach-435753.mp3",
+   "title": "Walking On a Rainy Beach",
+   "searched_for": "beach ambience seagulls",
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong"
+  },
+  "166703": {
+   "clap": {
+    "score": 0.53,
+    "rank": 3,
+    "of": 534,
+    "closest_title": "Seagull single call"
+   },
+   "gemini": {
+    "heard": "Multiple seagulls squawking loudly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/sea-gulls-166703.mp3",
+   "title": "sea gulls.wav",
+   "searched_for": "seagull",
+   "status": "verified",
+   "why": ""
+  },
+  "263786": {
+   "clap": {
+    "score": 0.682,
+    "rank": 1,
+    "of": 534,
+    "closest_title": "Seagull single call"
+   },
+   "gemini": {
+    "heard": "A single, clear seagull call.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/seagull-single-call-263786.mp3",
+   "title": "Seagull single call",
+   "searched_for": "seagull",
+   "status": "verified",
+   "why": ""
+  },
+  "166707": {
+   "clap": {
+    "score": 0.286,
+    "rank": 31,
+    "of": 534,
+    "closest_title": "voice horn.wav"
+   },
+   "gemini": {
+    "heard": "A seagull calling repeatedly.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/seagull-2-166707.mp3",
+   "title": "seagull 2.wav",
+   "searched_for": "seagull",
+   "status": "verified",
+   "why": ""
+  },
+  "649445": {
+   "clap": {
+    "score": 0.461,
+    "rank": 6,
+    "of": 534,
+    "closest_title": "Riser Hit sfx 024.wav"
+   },
+   "gemini": {
+    "heard": "A deep, cinematic whoosh sound with a bass boom.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cinematic-woosh-sfx-015-649445.mp3",
+   "title": "Cinematic Woosh SFX-015.wav",
+   "searched_for": "cinematic boom hit",
+   "status": "verified",
+   "why": ""
+  },
+  "648729": {
+   "clap": {
+    "score": 0.519,
+    "rank": 13,
+    "of": 534,
+    "closest_title": "Big Monster Stomp"
+   },
+   "gemini": {
+    "heard": "A quick, sharp cinematic whoosh sound.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/cinematic-woosh-sfx-010-648729.mp3",
+   "title": "Cinematic Woosh SFX-010.wav",
+   "searched_for": "cinematic boom hit",
+   "status": "verified",
+   "why": ""
   }
  }
 }
