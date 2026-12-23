@@ -1,0 +1,25 @@
+{
+ "duration_seconds": 59,
+ "issues": [
+  {
+   "t": "00:30.0",
+   "kind": "pose",
+   "severity": "minor",
+   "what": "Character's legs clip through each other during the backflip animation in the 'Dive Under' sequence."
+  },
+  {
+   "t": "00:56.0",
+   "kind": "other",
+   "severity": "minor",
+   "what": "Character's hands clip slightly through the orange vest while walking out of the water."
+  }
+ ],
+ "transcript": "A rip current has you, and the beach is pulling away. In the movies you'd thrash, scream, and wave. Real life? Drowning is silent. No screams, no waving. Just your mouth, slipping under. So what's it gonna be? Swim straight back. Dive under the current. Or swim sideways, along the beach. Pick one. Right now. 3, 2, 1. Straight back? A rip can be faster than an Olympic swimmer. Your arms quit first. Dive under? That's the movies again. A rip pulls you out, not down. Sideways. That's the one. Rips are narrow. Swim along the beach until the current lets go. Then angle back in. Too tired? Flip on your back and float. Many rips swing you back toward shore. And raise one arm and shout. Now, while you still can. Don't fight. Go sideways. Float. Send this to the friend who always swims out too far.",
+ "strengths": [
+  "Excellent use of visual overlays like the A/B/C choice cards and the green escape path to clarify survival tactics.",
+  "Effective contrast between cinematic myths and real-life drowning signs to educate the viewer.",
+  "The beach distance clock provides a clear sense of progression and urgency."
+ ],
+ "verdict": "pass",
+ "summary": "The video provides a clear and engaging guide to surviving a rip current with well-timed captions and helpful visual aids. While there is minor character clipping during specific animations, the overall educational value and technical execution are strong."
+}
