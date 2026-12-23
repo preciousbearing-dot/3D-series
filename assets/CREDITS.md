@@ -525,3 +525,17 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/turn-signal-in-heavy-rain-interior-563297.mp3: "Turn signal in heavy rain (Interior)" by Cinetony, Freesound #563297, CC0
 - assets/sfx/open-car-door-in-rain-interior-563298.mp3: "Open car door in rain (Interior)" by Cinetony, Freesound #563298, CC0
 - assets/sfx/rainclth-ext-rain-heavy-rain-hitting-787949.mp3: "RAINClth-EXT_RAIN-Heavy Rain Hitting Umbrella Right Next To Road With Cars Driving By And Ambulance Siren Getting Closer_YMLT_NONE_10059315" by YouMightLikeThis, Freesound #787949, CC0
+- assets/sfx/crashing-waves-into-rocks-1-376799.mp3: "Crashing Waves into Rocks 1" by amholma, Freesound #376799, CC0
+- assets/sfx/ocean-waves-crashing-on-the-coast-803679.mp3: "Ocean Waves Crashing on the Coast of Big Lagoon, Redwoods" by CVLTIV8R, Freesound #803679, CC0
+- assets/sfx/ocean-waves-north-coast-of-st-635966.mp3: "Ocean Waves North Coast of St Lucia" by el_boss, Freesound #635966, CC0
+- assets/sfx/ocean-waves-crashing-in-winter-time-768358.mp3: "Ocean waves crashing in winter time in a small Portugal village" by khenshom, Freesound #768358, CC0
+- assets/sfx/ocean-noise-surf-372181.mp3: "Ocean Noise - Surf" by amholma, Freesound #372181, CC0
+- assets/sfx/crashing-waves-into-rocks-2-376801.mp3: "Crashing Waves into Rocks 2" by amholma, Freesound #376801, CC0
+- assets/sfx/dawn-chorus-distant-ocean-518670.mp3: "Dawn chorus distant ocean.WAV" by jackmichaelking, Freesound #518670, CC0
+- assets/sfx/ocean-ambience-solo-seagul-calling-hpf-510088.mp3: "Ocean ambience, solo seagul calling, HPF required - Seaside, WA.wav" by nvisiblesound, Freesound #510088, CC0
+- assets/sfx/walking-on-a-rainy-beach-435753.mp3: "Walking On a Rainy Beach" by Pagh_Sounds, Freesound #435753, CC0
+- assets/sfx/sea-gulls-166703.mp3: "sea gulls.wav" by Snapper4298, Freesound #166703, CC0
+- assets/sfx/seagull-single-call-263786.mp3: "Seagull single call" by steaq, Freesound #263786, CC0
+- assets/sfx/seagull-2-166707.mp3: "seagull 2.wav" by Snapper4298, Freesound #166707, CC0
+- assets/sfx/cinematic-woosh-sfx-015-649445.mp3: "Cinematic Woosh SFX-015.wav" by AudioPapkin, Freesound #649445, CC0
+- assets/sfx/cinematic-woosh-sfx-010-648729.mp3: "Cinematic Woosh SFX-010.wav" by AudioPapkin, Freesound #648729, CC0
