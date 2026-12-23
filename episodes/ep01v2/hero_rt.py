@@ -8,7 +8,7 @@ from engine3d import geo
 from models import seg_cap, frame_of, ik
 
 HM = dict(
-    skin=Mat((.27, .095, .04), .5, wrap=.45), skinDk=Mat((.2, .07, .03), .55, wrap=.4),
+    skin=Mat((.27, .095, .04), .5, wrap=.45, skin=True), skinDk=Mat((.2, .07, .03), .55, wrap=.4, skin=True),
     eyeW=Mat((.86, .84, .8), .15, wrap=.3), iris=Mat((.2, .07, .018), .12), pupil=Mat((.006, .004, .004), .08),
     hl=Mat((1, 1, 1), .2, emis=(1.6, 1.6, 1.6), shadow=False), lid=Mat((.035, .012, .006), .6),
     brow=Mat((.03, .012, .007), .85), hair=Mat((.022, .009, .006), .92), blush=Mat((.62, .18, .15), .6, wrap=.4),

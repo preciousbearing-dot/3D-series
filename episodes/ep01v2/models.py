@@ -15,7 +15,7 @@ M = dict(
     concrete=Mat((.30, .30, .31), .9, wrap=.2), asphalt=Mat((.08, .08, .085), .95), rail=Mat((.55, .56, .58), .35),
     lamp=Mat((1, .7, .35), .3, emis=(18, 9, 3.2), shadow=False), pole=Mat((.12, .12, .13), .5),
     bank=Mat((.02, .022, .022), 1.0), facade=Mat((.035, .04, .05), .3, pat=13, patP=(1.3, .3, 1.5, 3.1), pat2=(.015, .015, .02)), tree=Mat((.015, .03, .022), 1.0),
-    skin=Mat((.42, .25, .16), .55, wrap=.45), hair=Mat((.03, .025, .025), .7), hoodie=Mat((.95, .38, .06), .75, wrap=.4),
+    skin=Mat((.42, .25, .16), .55, wrap=.45, skin=True), hair=Mat((.03, .025, .025), .7), hoodie=Mat((.95, .38, .06), .75, wrap=.4),
     jeans=Mat((.16, .28, .52), .8, wrap=.3), shoe=Mat((.9, .9, .88), .6), eyeW=Mat((.95, .95, .95), .3), eyeB=Mat((.01, .01, .01), .2),
     belt=Mat((.3, .3, .33), .55), trim=Mat((.16, .14, .13), .75), carpet=Mat((.035, .035, .04), .95), metalDk=Mat((.25, .26, .28), .35),
     cabinSurf=Mat((.25, .4, .42), .02, emis=(.02, .05, .055), alpha=.35, shadow=False),
