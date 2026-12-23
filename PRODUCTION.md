@@ -100,9 +100,31 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     a series code like the-last-minute-ep07-v1. The title is a hook too, and so is the story line under the search line
     in the description (rule 18). Write the hook from the danger and the wrong move it tempts.
 
+22. **Danger and "you" inside the first 1.5 seconds (R&D lab 21 Dec, applied 23 Dec).** The first spoken words name the
+    danger and put the viewer in it. `python3 tools/hook_check.py episodes/<ep> [danger words]` reads "Hook words:" from
+    PLAN.md and the real word times (words_new.json) and fails if "you" or the danger word starts after 1.5 s. Run it right
+    after voice_build.py, before stills. Ep08: danger at 0.36 s, "you" at 1.28 s.
+23. **Hear the take as a stranger would (Ep08, 23 Dec).** A Gemini QA that is given the script can "hear" the script. Before
+    picking a take, compare the blind transcript (voice-tests/<id>/takes/*.transcript.json) and the local recogniser
+    (studio/align.py) with the script on every fact line. If either hears a word that changes the meaning (Ep08 take A:
+    "can outrun" heard as "cannot run"), reword the line and make a new take; don't hope the viewer hears it right.
+
+24. **Phone-speaker check before any mix goes to Precious (R&D lab 23 Dec).** Most viewers hear Shorts on a phone speaker,
+    which plays little below about 450 Hz. `python3 tools/phone_check.py episodes/<ep>/voice.wav <out>/cues.json` measures
+    every effect through a phone-speaker model against the narration and fails any that loses more than 10 dB beyond the
+    voice. Fix a flagged low sound with `phone_layer()` (audio8.py: a gently saturated copy above 500 Hz added on top).
+    Ep08: the heartbeat under the 3-2-1 lost 44 dB more than the voice (gone on a phone); with the layer, 4 dB.
+
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
+| Lab 23 Dec, applied same day | On a phone speaker the Ep08 heartbeat (and the opening low hit) all but vanished, while the voice stayed clear; Gemini and our level checks listen full-band, so neither caught it. | Rule 24, `tools/phone_check.py`; `audio8.phone_layer()`; each cue in cues.json now stores `phone_loss_db`. |
+| Ep08, 23 Dec | Gemini, given the full cue sheet for the voice + SFX file, "heard" the surf, drones and pads that were not in it (measured: -68 dB in the gaps) and said the file held them. | `audio8.py` writes `cues_voice_sfx.json` (sfx stem only); give that file to the gate (c) listen job. Trust the measured level over Gemini for what is absent. |
+| Ep08, 23 Dec | Take A's Algieba read "It can outrun an Olympic swimmer" so both the blind Gemini transcript and the local recogniser heard "It cannot run"; Gemini QA (given the script) passed it. | Rule 23; Ep08 uses take C ("A rip can be faster than an Olympic swimmer"). |
+| Ep08, 23 Dec | Water: a material with alpha 1 goes to the opaque pass and ignores its texture alpha (foam strips drew as solid white bars); water at alpha .93 still showed the body under it; the mirror pass reflected the hero at grazing angles. | `episodes/ep08-rip/beach8.py` keeps foam alpha under 1 and tapers instanced strip ends; `shots.scene(close=True)` sets water alpha 1.0 and reflect off for camera-at-the-water shots. |
+| Ep08, 23 Dec | Dark leaf-shaped patches under the water in drone shots were the coarse outer ground mesh poking through the detailed beach mesh, not shadows. | `beach8.outer_mesh` sits 1.5 m lower inside the painted area. Check any two-mesh terrain from above before blaming lighting. |
+| Ep08, 23 Dec | In 9:16 the horizontal view is only about 27 degrees at fov 50: side-on close shots kept losing the hero. | Frame close shots from the front or behind, offset under 1 m sideways; check the raw frame before adding the overlay. |
+| Lab 22 Dec, applied 23 Dec | Skin rim light (back light on skin only) is barely visible on a bright frame (Ep07); it shows on daylight water shots. | `engine3d/gl.py` Mat(skin=True) + env 'skinRim' (default 0, so old episodes render the same); Ep08 uses 1.2. |
 | Video study, 17 Dec | Two creator videos (Chiamaka Okoli on post-upload steps, Danny Why on topic speed) said topic interest beats polish, speed matters on a rising topic, and Shorts need a search line and a Checks wait. Our process had none of these. | Rules 18-20; `scan.yml` (weekly radar Monday 7 AM Lagos, outlier scan, channel lists); `notes/topic-backlog.md`; `FASTLANE.md` + `tools/new_episode.py --fast`; `tools/compile_long.py` for long compilations. Gemini web-search quota can run out on busy days: the radar then needs a hand pass. |
 | Ep05 views, 17 Dec | Ep05 got 4 views overnight; Ep01 has 1,201. Measured: Ep05's opening is about a third darker than Ep01's (brightness 0.14 vs 0.19-0.24, highlights 0.40 vs 0.52-0.70) and 43-57% of each opening frame is near-black (Ep01: 20-38%). Early days for views, but the opening reads as a dark blur in a fast scroll. | Rule 16: `tools/frame_check.py look` + `studio/look_ref.json` at the stills gate; `watch.yml` measures every render's first 3 s. |
 | Ep05 views, 17 Dec | "RIGHT NOW." sat across his chin. The caption line was fixed at .70, so it covered the face in 59 of 336 checked moments (opening "phone's at nine percent", the choice, the whistle). | Rule 17: `engine3d/frame_rules.py` moves captions off the face; `tools/frame_check.py captions` fails any caption over it (Ep05 now: 0 of 336). Ep05 itself is not re-rendered. |

@@ -73,6 +73,7 @@ float shadowF(){ vec3 s=lp.xyz/lp.w*.5+.5; if(s.x<0.||s.x>1.||s.y<0.||s.y>1.||s.
   for(int x=-1;x<=1;x++) for(int y=-1;y<=1;y++) sum+=texture(shadowMap, vec3(s.xy+vec2(x,y)*tx*1.5, s.z-.0015));
   return sum/9.; }
 uniform int clipOn; uniform float clipY;
+uniform int isSkin; uniform float skinRim; uniform float skinRimPow;
 void main(){ if(clipOn==1 && wp.y<clipY) discard; vec3 n=normalize(wn); if(!gl_FrontFacing) n=-n; vec3 v=normalize(camPos-wp);
   vec3 b=base*ic.rgb; float a=alpha*ic.a; vec3 e=emis;
   if(pat==12){ vec3 an=abs(n); vec2 q=(an.y>an.x&&an.y>an.z)? wp.xz : (an.x>an.z? wp.zy : wp.xy); b*=texture(tex,q*patP.x).rgb*patP.y; }
@@ -131,6 +132,10 @@ void main(){ if(clipOn==1 && wp.y<clipY) discard; vec3 n=normalize(wn); if(!gl_F
   if(dustK>0.){ float up=smoothstep(.35,.9,n.y); float dn=fbm(wp.xz*2.3)*.7+vn(wp.xz*40.)*.3; b=mix(b,dustCol,clamp(dustK*up*(.5+dn),0.,.85)); r=mix(r,1.,dustK*up*.7); }
   vec3 c = unlit==1 ? b : lights(wp,n,v,b,r,wrap,shadowF());
   c+=e;
+  if(isSkin==1 && skinRim>0. && unlit==0){ // skin-only rim: edges of face and hands catch the sky so they lift off dark hair/trees
+    float ndv=clamp(dot(n,v),0.,1.); float rimF=pow(1.-ndv,skinRimPow)*smoothstep(-.35,.25,n.y);
+    vec3 sky=skyEnv(normalize(n+vec3(0.,.35,0.))); vec3 tint=b/max(max(b.r,b.g),max(b.b,1e-3));
+    c+=sky*mix(vec3(1.),tint,.45)*rimF*skinRim; }
   if(wp.y<waterY && camUnder==0){ float k=clamp((waterY-wp.y)*.5,0.,1.); c*=mix(vec3(1),vec3(.35,.75,.8),k); }
   c=applyFog(c,wp);
   o=vec4(c,a); od=vec4(vdepth,0,0,a); }"""
@@ -311,8 +316,8 @@ void main(){ vec2 d=uv-.5; float z=texture(dep,uv).r; float c0=clamp(aper*abs(z-
 
 class Mat:
     def __init__(self, base=(.8, .8, .8), rough=.6, emis=(0, 0, 0), alpha=1.0, wrap=.25, tex=None, unlit=False, shadow=True,
-                 pat=0, patP=(1, .3, 1, 1), pat2=(0, 0, 0), atest=0.0):
-        self.atest = atest
+                 pat=0, patP=(1, .3, 1, 1), pat2=(0, 0, 0), atest=0.0, skin=False):
+        self.atest = atest; self.skin = skin
         self.base, self.rough, self.emis, self.alpha, self.wrap, self.tex, self.unlit, self.shadow = base, rough, emis, alpha, wrap, tex, unlit, shadow
         self.pat, self.patP, self.pat2 = pat, patP, pat2
     def but(self, **k):
@@ -455,7 +460,8 @@ class Renderer:
                       uwDens=env.get('uwDens', .12), time=scene['time'],
                       skyHi=tuple(env.get('skyHi', (.010, .022, .055))), skyLo=tuple(env.get('skyLo', (.07, .085, .13))),
                       skyGlow=tuple(env.get('skyGlow', (.30, .16, .07))), glowK=env.get('glowK', .55), sunGlow=env.get('sunGlow', 0.0),
-                      envK=env.get('envK', 1.0), dustK=env.get('dust', 0.0), dustCol=tuple(env.get('dustCol', (.52, .5, .47))))
+                      envK=env.get('envK', 1.0), dustK=env.get('dust', 0.0), dustCol=tuple(env.get('dustCol', (.52, .5, .47))),
+                      skinRim=float(env.get('skinRim', 0.0)), skinRimPow=float(env.get('skinRimPow', 3.0)))
         hd = env.get('hdri')
         common.update(useHdr=int(bool(hd)), hdrRot=env.get('hdriRot', 0.0), hdrK=env.get('hdriK', 1.0), hdrBg=env.get('hdriBg', 1.0), hdrGround=env.get('hdriGround', 1.0))
         if hd:
@@ -486,6 +492,7 @@ class Renderer:
                 key, M, mat = it[0], it[1], it[2]; inst = self._inst(it); insts.append(inst); vao, n = self._vao(pr, key, inst)
                 pr['M'].write(gl(M)); pr['base'].value = tuple(mat.base); pr['rough'].value = mat.rough; pr['emis'].value = tuple(mat.emis)
                 pr['alpha'].value = mat.alpha; pr['wrap'].value = mat.wrap; pr['unlit'].value = int(mat.unlit); pr['atest'].value = float(getattr(mat, 'atest', 0.0))
+                pr['isSkin'].value = int(bool(getattr(mat, 'skin', False)))
                 pat = getattr(mat, 'pat', 0); pr['pat'].value = int(pat)
                 if pat:
                     Rm = M[:3, :3] / np.linalg.norm(M[:3, :3], axis=0); Pi = np.eye(4); Pi[:3, :3] = Rm.T; Pi[:3, 3] = -Rm.T @ M[:3, 3]
@@ -521,6 +528,7 @@ class Renderer:
             pr['M'].write(gl(M)); pr['base'].value = tuple(mat.base); pr['rough'].value = mat.rough
             pr['emis'].value = tuple(mat.emis); pr['alpha'].value = mat.alpha; pr['wrap'].value = mat.wrap
             pr['unlit'].value = int(mat.unlit); pr['atest'].value = float(getattr(mat, 'atest', 0.0))
+            pr['isSkin'].value = int(bool(getattr(mat, 'skin', False)))
             pat = getattr(mat, 'pat', 0); pr['pat'].value = int(pat)
             if pat:
                 R = M[:3, :3] / np.linalg.norm(M[:3, :3], axis=0); Pi = np.eye(4); Pi[:3, :3] = R.T; Pi[:3, 3] = -R.T @ M[:3, 3]
