@@ -225,7 +225,7 @@ def skyline():
         it.append(('sph', chain(T(x, -2, z), S(w, h, w * .8)), HILL if i % 2 else HILL_DK))
     return it
 
-def surface_foam(t, cx, cz, n=26, seed=6, r=14.0):
+def surface_foam(t, cx, cz, n=26, seed=6, r=14.0, cam=None):
     """patches of lace foam drifting out with the rip around the hero (close shots: flecks read as dark dots there)"""
     rng = np.random.default_rng(seed); it = []
     for i in range(n):
@@ -233,7 +233,12 @@ def surface_foam(t, cx, cz, n=26, seed=6, r=14.0):
         vx, vz = B_flow(x0, z0)
         x = x0 + vx * (t % 30); z = z0 + vz * (t % 30)
         z = cz - r + ((z - (cz - r)) % (2 * r))
-        it.append(('plane1', chain(T(x, .16 + .02 * i / n, z), Ry(rng.uniform(0, 3.14)), S(sz, 1, sz * rng.uniform(.5, 1.5))), FOAM[0].but(alpha=rng.uniform(.35, .7))))
+        al = rng.uniform(.35, .7); rot = rng.uniform(0, 3.14); sq = rng.uniform(.5, 1.5)
+        if cam is not None:                  # a patch right under a lens at the water fills the frame: fade it out near the camera
+            d = np.hypot(x - cam[0], z - cam[2]) - sz * .8
+            al *= float(np.clip((d - 1.5) / 3.0, 0, 1))
+            if al <= .02: continue
+        it.append(('plane1', chain(T(x, .16 + .02 * i / n, z), Ry(rot), S(sz, 1, sz * sq)), FOAM[0].but(alpha=al)))
     return it
 
 def static_items(t=0.0, crowd_items=()):
@@ -259,7 +264,9 @@ def _wave_front(age):
     z = 3.0 - 6.5 * smooth(seg(a2, 0, 2.2)) + 4.0 * smooth(seg(a2, 2.2, 4.5))
     return z, (1.0 - smooth(seg(a2, 2.4, 4.8))) * .9
 
-def waves(t, x_span=(-70, 70)):
+AVOID = [None]   # (x, z, r): close shots set the camera's spot so no foam band sweeps under the lens
+def waves(t, x_span=(-70, 70), avoid=None):
+    AVOID[0] = avoid
     it = []; fm = FOAM[0]
     k0 = int(np.floor(t / WAVE_DT))
     for k in range(k0 - 2, k0 + 1):
@@ -290,6 +297,9 @@ def _strip(xa, xb, zc, depth, alpha, mat, y=.2, n=20, taper_lo=True, taper_hi=Tr
     a = np.ones(n)
     if taper_lo: a *= np.clip((xs - xa) / fade, 0, 1)
     if taper_hi: a *= np.clip((xb - xs) / fade, 0, 1)
+    if AVOID[0] is not None:
+        ax, az, r = AVOID[0]; d = np.hypot(xs - ax, np.maximum(0, np.abs(zc - az) - depth / 2))
+        a *= np.clip((d - r) / 6.0, 0, 1)
     inst = np.zeros((n, 8), 'f4'); inst[:, 0] = xs; inst[:, 1] = y; inst[:, 2] = zc; inst[:, 3] = 1.0; inst[:, 4:7] = 1.0; inst[:, 7] = a
     return ('foamU', S(L * 1.04, 1, depth), mat.but(alpha=alpha), inst)
 

@@ -74,8 +74,8 @@ def scene(t, c, items, env=None, post=None, water=None, hero_at=None, close=Fals
     elif c['eye'][1] > 8: w.update(reflect=False)
     if water: w.update(water)
     it = B.static_items(t) + beach_people(t) + list(items)
-    if waves: it += B.waves(t)
-    if close and hero_at is not None: it += B.surface_foam(t, hero_at[0], hero_at[1])
+    if waves: it += B.waves(t, avoid=(c['eye'][0], c['eye'][2], 6.0) if close else None)
+    if close and hero_at is not None: it += B.surface_foam(t, hero_at[0], hero_at[1], cam=c['eye'])
     elif flecks: it += B.rip_items(t, cam_eye=c['eye'])
     L = []
     if close:                                   # a soft bounce from the bright water and sand onto faces turned away from the sun
