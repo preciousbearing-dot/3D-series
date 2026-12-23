@@ -1,0 +1,220 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.02",
+   "cue": "water slaps his face",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.05",
+   "cue": "low hit + phone layer",
+   "heard": true,
+   "sounds_like": "impact slam",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.45",
+   "cue": "trailer hit",
+   "heard": true,
+   "sounds_like": "cinematic riser hit",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:03.53",
+   "cue": "thrashing splashes",
+   "heard": true,
+   "sounds_like": "vigorous water splashing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:04.50",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "large splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.03",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "large splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:05.87",
+   "cue": "splash",
+   "heard": true,
+   "sounds_like": "large splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:11.66",
+   "cue": "tiny gasp",
+   "heard": true,
+   "sounds_like": "quick inhale",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.24",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:16.52",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.34",
+   "cue": "soft click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:19.99",
+   "cue": "heartbeat + phone layer",
+   "heard": true,
+   "sounds_like": "thumping heartbeat with high-frequency layer",
+   "fits": true,
+   "level": "ok",
+   "note": "Clearly audible on phone speaker, not harsh."
+  },
+  {
+   "t": "00:21.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.84",
+   "cue": "count click",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.99",
+   "cue": "his hard breathing",
+   "heard": true,
+   "sounds_like": "heavy male breathing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:30.38",
+   "cue": "bubbles",
+   "heard": true,
+   "sounds_like": "underwater bubbling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:33.30",
+   "cue": "bubbles",
+   "heard": true,
+   "sounds_like": "underwater bubbling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:34.67",
+   "cue": "whoosh",
+   "heard": true,
+   "sounds_like": "light transition whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.28",
+   "cue": "he rolls onto his back",
+   "heard": true,
+   "sounds_like": "water splash",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:49.69",
+   "cue": "his shout \"hey!\"",
+   "heard": true,
+   "sounds_like": "male shout",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "Used for gulps, strokes, and wading; sounds appropriate for water interaction."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The heartbeat layer provides good tension without masking the narrator."
+ },
+ "forest": {
+  "believable": false,
+  "note": "N/A - This is a beach scene."
+ },
+ "pacing": {
+  "ok": true,
+  "note": ""
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [],
+ "verdict": "pass",
+ "summary": "The audio mix is clean and the narrator's voice is consistently clear throughout the short. All sound effects land precisely on their cues and the heartbeat layer is well-optimized for mobile speakers. The script is followed perfectly with no audible artifacts or clipping."
+}

@@ -1,0 +1,786 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 30 and no red flag above it",
+ "files": 28,
+ "pass": 24,
+ "check": 4,
+ "likely_wrong": [],
+ "not_verified_in_use": [],
+ "unchecked_cues": [
+  "trailer pad (code-made)",
+  "warm pad (code-made)"
+ ],
+ "rows": [
+  {
+   "file": "assets/sfx/underwater-ambience-504641.mp3",
+   "label": "beach surf (ocean-waves-north-coast-of-st-635966, ocean-noise-surf-372181) + water lapping at his ears (water-lapping-on-lake-pukaki-south-528067); under water: muffled surf + underwater ambience",
+   "name": "Underwater Ambience",
+   "id": 504641,
+   "screen": "verified",
+   "score": 0.464,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "beach surf (ocean-waves-north-coast-of-st-635966, ocean-noise-surf-372181) + water lapping at his ears (water-lapping-on-lake-pukaki-south-528067); under water: muffled surf + underwater ambience",
+     0.464
+    ],
+    [
+     "tension drone",
+     0.423
+    ],
+    [
+     "bubbles",
+     0.353
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
+   "label": "drone",
+   "name": "Postapocalyptic Drone",
+   "id": 452999,
+   "screen": "verified",
+   "score": 0.209,
+   "rank": 3,
+   "of": 30,
+   "top3": [
+    [
+     "tension drone",
+     0.372
+    ],
+    [
+     "calm stroke",
+     0.297
+    ],
+    [
+     "drone",
+     0.209
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-398032.mp3",
+   "label": "water slaps his face",
+   "name": "Splash",
+   "id": 398032,
+   "screen": "verified",
+   "score": 0.309,
+   "rank": 5,
+   "of": 30,
+   "top3": [
+    [
+     "splash",
+     0.56
+    ],
+    [
+     "step in the shallows",
+     0.511
+    ],
+    [
+     "thrashing splashes",
+     0.38
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/sound-design-elements-impact-sfx-ps-749465.mp3",
+   "label": "low hit + phone layer",
+   "name": "Sound Design Elements Impact SFX PS 001",
+   "id": 749465,
+   "screen": "verified",
+   "score": 0.329,
+   "rank": 3,
+   "of": 30,
+   "top3": [
+    [
+     "trailer hit",
+     0.47
+    ],
+    [
+     "calm stroke",
+     0.338
+    ],
+    [
+     "low hit + phone layer",
+     0.329
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/seagull-2-166707.mp3",
+   "label": "gulls",
+   "name": "seagull 2.wav",
+   "id": 166707,
+   "screen": "verified",
+   "score": 0.175,
+   "rank": 22,
+   "of": 30,
+   "top3": [
+    [
+     "stroke",
+     0.444
+    ],
+    [
+     "he rolls onto his back",
+     0.36
+    ],
+    [
+     "a gunshot",
+     0.358
+    ]
+   ],
+   "beaten_by_flags": [
+    "a gunshot",
+    "a video game sound effect",
+    "electronic glitch noise",
+    "an explosion",
+    "silence",
+    "music",
+    "white noise static"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/riser-hit-sfx-024-511876.mp3",
+   "label": "trailer hit",
+   "name": "Riser Hit sfx 024.wav",
+   "id": 511876,
+   "screen": "verified",
+   "score": 0.368,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "trailer hit",
+     0.368
+    ],
+    [
+     "whoosh",
+     0.189
+    ],
+    [
+     "an explosion",
+     0.159
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splashes-in-a-bathtub-382649.mp3",
+   "label": "thrashing splashes",
+   "name": "Splashes In A Bathtub.wav",
+   "id": 382649,
+   "screen": "verified",
+   "score": 0.356,
+   "rank": 3,
+   "of": 30,
+   "top3": [
+    [
+     "splash",
+     0.474
+    ],
+    [
+     "step in the shallows",
+     0.422
+    ],
+    [
+     "thrashing splashes",
+     0.356
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/big-water-splash-442773.mp3",
+   "label": "splash",
+   "name": "Big Water Splash",
+   "id": 442773,
+   "screen": "verified",
+   "score": 0.527,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "splash",
+     0.527
+    ],
+    [
+     "step in the shallows",
+     0.418
+    ],
+    [
+     "thrashing splashes",
+     0.377
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/watersplash-469608.mp3",
+   "label": "splash",
+   "name": "Watersplash",
+   "id": 469608,
+   "screen": "verified",
+   "score": 0.631,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "splash",
+     0.631
+    ],
+    [
+     "step in the shallows",
+     0.507
+    ],
+    [
+     "thrashing splashes",
+     0.446
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-488507.mp3",
+   "label": "splash",
+   "name": "splash.wav",
+   "id": 488507,
+   "screen": "verified",
+   "score": 0.419,
+   "rank": 2,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.491
+    ],
+    [
+     "splash",
+     0.419
+    ],
+    [
+     "small gulp of water",
+     0.416
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/gasp-inhale-169931.mp3",
+   "label": "tiny gasp",
+   "name": "Gasp Inhale",
+   "id": 169931,
+   "screen": "verified",
+   "score": 0.3,
+   "rank": 2,
+   "of": 30,
+   "top3": [
+    [
+     "his hard breathing",
+     0.358
+    ],
+    [
+     "tiny gasp",
+     0.3
+    ],
+    [
+     "he rolls onto his back",
+     0.133
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/drone-15-12-2015-332246.mp3",
+   "label": "tension drone",
+   "name": "Drone - 15.12.2015",
+   "id": 332246,
+   "screen": "verified",
+   "score": 0.378,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "tension drone",
+     0.378
+    ],
+    [
+     "calm stroke",
+     0.258
+    ],
+    [
+     "drone",
+     0.242
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-03-672200.mp3",
+   "label": "small gulp of water",
+   "name": "Footsteps_03.wav",
+   "id": 672200,
+   "screen": "verified",
+   "score": 0.483,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "small gulp of water",
+     0.483
+    ],
+    [
+     "bubbles",
+     0.448
+    ],
+    [
+     "step in the shallows",
+     0.331
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "soft click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.202,
+   "rank": 3,
+   "of": 30,
+   "top3": [
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "soft click",
+     0.202
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/heartbeat-1-164648.mp3",
+   "label": "heartbeat + phone layer",
+   "name": "Heartbeat_1.WAV",
+   "id": 164648,
+   "screen": "verified",
+   "score": 0.619,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "heartbeat + phone layer",
+     0.619
+    ],
+    [
+     "hip hop beat loop",
+     0.318
+    ],
+    [
+     "low hit + phone layer",
+     0.293
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "count click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.263,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ],
+    [
+     "soft click",
+     0.202
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/male-breath-scared-frozen-loop-stereo-554906.mp3",
+   "label": "his hard breathing",
+   "name": "Male_Breath_Scared_Frozen_Loop_Stereo.wav",
+   "id": 554906,
+   "screen": "verified",
+   "score": 0.326,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "his hard breathing",
+     0.326
+    ],
+    [
+     "tiny gasp",
+     0.268
+    ],
+    [
+     "whoosh",
+     0.124
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-05-672205.mp3",
+   "label": "stroke",
+   "name": "Footsteps_05.wav",
+   "id": 672205,
+   "screen": "verified",
+   "score": 0.36,
+   "rank": 4,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.511
+    ],
+    [
+     "splash",
+     0.465
+    ],
+    [
+     "small gulp of water",
+     0.406
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-06-672204.mp3",
+   "label": "stroke",
+   "name": "Footsteps_06.wav",
+   "id": 672204,
+   "screen": "verified",
+   "score": 0.342,
+   "rank": 4,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.486
+    ],
+    [
+     "splash",
+     0.438
+    ],
+    [
+     "small gulp of water",
+     0.408
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/bubbles-001-539823.mp3",
+   "label": "bubbles",
+   "name": "Bubbles 001.wav",
+   "id": 539823,
+   "screen": "verified",
+   "score": 0.569,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "bubbles",
+     0.569
+    ],
+    [
+     "small gulp of water",
+     0.308
+    ],
+    [
+     "splash",
+     0.171
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/bubbles-002-539822.mp3",
+   "label": "bubbles",
+   "name": "Bubbles 002.wav",
+   "id": 539822,
+   "screen": "verified",
+   "score": 0.585,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "bubbles",
+     0.585
+    ],
+    [
+     "small gulp of water",
+     0.31
+    ],
+    [
+     "splash",
+     0.19
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-stereo-light-transition-701104.mp3",
+   "label": "whoosh",
+   "name": "Whoosh stereo light (transition)",
+   "id": 701104,
+   "screen": "verified",
+   "score": 0.358,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "whoosh",
+     0.358
+    ],
+    [
+     "splash",
+     0.198
+    ],
+    [
+     "step in the shallows",
+     0.18
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-05-672205.mp3",
+   "label": "calm stroke",
+   "name": "Footsteps_05.wav",
+   "id": 672205,
+   "screen": "verified",
+   "score": 0.176,
+   "rank": 11,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.511
+    ],
+    [
+     "splash",
+     0.465
+    ],
+    [
+     "small gulp of water",
+     0.406
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/seagull-single-call-263786.mp3",
+   "label": "gulls",
+   "name": "Seagull single call",
+   "id": 263786,
+   "screen": "verified",
+   "score": 0.227,
+   "rank": 4,
+   "of": 30,
+   "top3": [
+    [
+     "tiny gasp",
+     0.344
+    ],
+    [
+     "his shout \"hey!\"",
+     0.302
+    ],
+    [
+     "whoosh",
+     0.262
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/splash-488507.mp3",
+   "label": "he rolls onto his back",
+   "name": "splash.wav",
+   "id": 488507,
+   "screen": "verified",
+   "score": 0.102,
+   "rank": 14,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.491
+    ],
+    [
+     "splash",
+     0.419
+    ],
+    [
+     "small gulp of water",
+     0.416
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "music"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/sea-gulls-166703.mp3",
+   "label": "gulls",
+   "name": "sea gulls.wav",
+   "id": 166703,
+   "screen": "verified",
+   "score": 0.464,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "gulls",
+     0.464
+    ],
+    [
+     "step in the shallows",
+     0.29
+    ],
+    [
+     "music",
+     0.176
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/men-shouting-hey-57204.mp3",
+   "label": "his shout \"hey!\"",
+   "name": "Men Shouting Hey.wav",
+   "id": 57204,
+   "screen": "verified",
+   "score": 0.46,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "his shout \"hey!\"",
+     0.46
+    ],
+    [
+     "stroke",
+     0.16
+    ],
+    [
+     "a video game sound effect",
+     0.157
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/footsteps-05-672205.mp3",
+   "label": "step in the shallows",
+   "name": "Footsteps_05.wav",
+   "id": 672205,
+   "screen": "verified",
+   "score": 0.511,
+   "rank": 1,
+   "of": 30,
+   "top3": [
+    [
+     "step in the shallows",
+     0.511
+    ],
+    [
+     "splash",
+     0.465
+    ],
+    [
+     "small gulp of water",
+     0.406
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  }
+ ]
+}
