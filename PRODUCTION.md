@@ -112,6 +112,7 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
+| Ep08, 23 Dec | Gemini, given the full cue sheet for the voice + SFX file, "heard" the surf, drones and pads that were not in it (measured: -68 dB in the gaps) and said the file held them. | `audio8.py` writes `cues_voice_sfx.json` (sfx stem only); give that file to the gate (c) listen job. Trust the measured level over Gemini for what is absent. |
 | Ep08, 23 Dec | Take A's Algieba read "It can outrun an Olympic swimmer" so both the blind Gemini transcript and the local recogniser heard "It cannot run"; Gemini QA (given the script) passed it. | Rule 23; Ep08 uses take C ("A rip can be faster than an Olympic swimmer"). |
 | Ep08, 23 Dec | Water: a material with alpha 1 goes to the opaque pass and ignores its texture alpha (foam strips drew as solid white bars); water at alpha .93 still showed the body under it; the mirror pass reflected the hero at grazing angles. | `episodes/ep08-rip/beach8.py` keeps foam alpha under 1 and tapers instanced strip ends; `shots.scene(close=True)` sets water alpha 1.0 and reflect off for camera-at-the-water shots. |
 | Ep08, 23 Dec | Dark leaf-shaped patches under the water in drone shots were the coarse outer ground mesh poking through the detailed beach mesh, not shadows. | `beach8.outer_mesh` sits 1.5 m lower inside the painted area. Check any two-mesh terrain from above before blaming lighting. |
