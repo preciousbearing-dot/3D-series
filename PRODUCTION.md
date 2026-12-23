@@ -109,9 +109,16 @@ Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review
     (studio/align.py) with the script on every fact line. If either hears a word that changes the meaning (Ep08 take A:
     "can outrun" heard as "cannot run"), reword the line and make a new take; don't hope the viewer hears it right.
 
+24. **Phone-speaker check before any mix goes to Precious (R&D lab 23 Dec).** Most viewers hear Shorts on a phone speaker,
+    which plays little below about 450 Hz. `python3 tools/phone_check.py episodes/<ep>/voice.wav <out>/cues.json` measures
+    every effect through a phone-speaker model against the narration and fails any that loses more than 10 dB beyond the
+    voice. Fix a flagged low sound with `phone_layer()` (audio8.py: a gently saturated copy above 500 Hz added on top).
+    Ep08: the heartbeat under the 3-2-1 lost 44 dB more than the voice (gone on a phone); with the layer, 4 dB.
+
 ## Lessons log (newest first). Each row says where the fix now lives.
 | From | Lesson | Fix / where it lives now |
 |---|---|---|
+| Lab 23 Dec, applied same day | On a phone speaker the Ep08 heartbeat (and the opening low hit) all but vanished, while the voice stayed clear; Gemini and our level checks listen full-band, so neither caught it. | Rule 24, `tools/phone_check.py`; `audio8.phone_layer()`; each cue in cues.json now stores `phone_loss_db`. |
 | Ep08, 23 Dec | Gemini, given the full cue sheet for the voice + SFX file, "heard" the surf, drones and pads that were not in it (measured: -68 dB in the gaps) and said the file held them. | `audio8.py` writes `cues_voice_sfx.json` (sfx stem only); give that file to the gate (c) listen job. Trust the measured level over Gemini for what is absent. |
 | Ep08, 23 Dec | Take A's Algieba read "It can outrun an Olympic swimmer" so both the blind Gemini transcript and the local recogniser heard "It cannot run"; Gemini QA (given the script) passed it. | Rule 23; Ep08 uses take C ("A rip can be faster than an Olympic swimmer"). |
 | Ep08, 23 Dec | Water: a material with alpha 1 goes to the opaque pass and ignores its texture alpha (foam strips drew as solid white bars); water at alpha .93 still showed the body under it; the mirror pass reflected the hero at grazing angles. | `episodes/ep08-rip/beach8.py` keeps foam alpha under 1 and tapers instanced strip ends; `shots.scene(close=True)` sets water alpha 1.0 and reflect off for camera-at-the-water shots. |

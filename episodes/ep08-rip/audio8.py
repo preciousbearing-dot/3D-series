@@ -75,6 +75,17 @@ def pad(d, freqs, cutoff=1200):
     x = sum(np.sin(2 * np.pi * f * (1 + dt) * t + p) for f in freqs for dt, p in ((-.003, 0), (0, 1.3), (.004, 2.1)))
     x = lowpass(x, cutoff); return x / (np.abs(x).max() + 1e-9)
 
+from scipy.signal import butter, sosfilt
+def phone_band(x): return sosfilt(butter(4, 9000, 'lowpass', fs=SR, output='sos'), sosfilt(butter(4, 450, 'highpass', fs=SR, output='sos'), x))
+def phone_loss(x):
+    """dB a sound loses on a phone speaker (tools/phone_check.py compares it with the voice's loss)"""
+    return 10 * np.log10((np.mean(x ** 2) + 1e-12) / (np.mean(phone_band(x) ** 2) + 1e-12))
+def phone_layer(x, drive=4.0, mix=.9):
+    """a higher copy of a low sound (lab 23 Dec): gentle saturation makes harmonics a phone can play, then only the band
+    above 500 Hz is kept and added back. The low original stays for headphones."""
+    h = np.tanh(drive * x / (np.abs(x).max() + 1e-9)); h = highpass(highpass(h, 500), 500)
+    h *= (np.sqrt(np.mean(x ** 2)) / (np.sqrt(np.mean(h ** 2)) + 1e-12)) * mix
+    return x + h
 STEMS = {k: np.zeros((N, 2)) for k in ('sfx', 'place', 'bed')}; CUES = []
 def put(stem, t0, x, gain_db=0.0, pan=0.0, name=None, cause=None):
     buf = STEMS[stem]; i = secs(t0); x = x * 10 ** (gain_db / 20)
@@ -82,7 +93,9 @@ def put(stem, t0, x, gain_db=0.0, pan=0.0, name=None, cause=None):
     if i < 0: x = x[-i:]; i = 0
     j = min(i + len(x), N)
     if j > i: buf[i:j] += x[:j - i]
-    if name: CUES.append(dict(t=round(t0, 2), stem=stem, sound=name, cause=cause))
+    if name:
+        m = x.mean(1) if x.ndim > 1 else x
+        CUES.append(dict(t=round(t0, 2), stem=stem, sound=name, cause=cause, phone_loss_db=round(phone_loss(m), 1)))
 
 # shot zones in real time (the shots are cut to the words): close = camera at the water, drone = high, under = S6
 def zone(pairs):
@@ -114,7 +127,7 @@ for t0, nm, g, pan, why in ((1.7, 'seagull-2-166707', -20, -.5, 'gulls over the 
 
 # ================================================================== SFX: things you see happen
 put('sfx', .02, clip('splash-398032', 1.0, fade_out=.3), -12, .2, 'water slaps his face (splash-398032)', 'S1: a wave chop hits him as the video opens')
-put('sfx', .05, clip('sound-design-elements-impact-sfx-ps-749465', 2.5, fade_out=1.2), -16, 0, 'low hit (sound-design-elements-impact-sfx-ps-749465)', 'cover title slams in')
+put('sfx', .05, phone_layer(clip('sound-design-elements-impact-sfx-ps-749465', 2.5, fade_out=1.2), mix=.6), -16, 0, 'low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)', 'cover title slams in')
 # MOVIE: Hollywood version, big and loud
 put('sfx', lt(2) - .08, clip('riser-hit-sfx-024-511876', 2.0, skip=1.6, fade_out=.8), -14, 0, 'trailer hit (riser-hit-sfx-024-511876)', 'S2: letterbox and MOVIE tag snap in')
 thr = clip('splashes-in-a-bathtub-382649', lt(3) - lt(2) - .1, fade_out=.15)
@@ -127,7 +140,7 @@ put('sfx', wt('mouth', 3) - .3, clip('gasp-inhale-169931', 1.2, fade_out=.4), -2
 # the choices
 for w in ('swim', 'dive', 'sideways'):
     put('sfx', wt(w, 4) - .05, clip('soft-ui-button-click-528561'), -21, 0, 'soft click (soft-ui-button-click-528561)', f'choice card "{w}" appears')
-put('sfx', wt('pick', 5) - .2, clip('heartbeat-1-164648', (lt(6) - wt('pick', 5)) + .1, fade_out=.4), -14, 0, 'heartbeat (heartbeat-1-164648)', 'freeze on his face while the 3-2-1 counts down')
+put('sfx', wt('pick', 5) - .2, phone_layer(clip('heartbeat-1-164648', (lt(6) - wt('pick', 5)) + .1, fade_out=.4), drive=8.0, mix=1.0), -11, 0, 'heartbeat + phone layer (heartbeat-1-164648)', 'freeze on his face while the 3-2-1 counts down')
 for i in range(3):
     put('sfx', le(5) + .45 + i * 1.0, clip('soft-ui-button-click-528561'), -19, 0, 'count click (soft-ui-button-click-528561)', f'countdown {3 - i}')
 # A: swims hard straight at the beach and still goes out; strokes slow down on "Your arms quit first"
