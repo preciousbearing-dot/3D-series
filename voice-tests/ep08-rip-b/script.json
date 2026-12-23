@@ -1,0 +1,78 @@
+{
+ "id": "ep08-rip-b",
+ "title": "Episode 8: Rip current, movie vs real life (Algieba, a touch more urgent) take B",
+ "qa_context": "a 55-second second-person survival YouTube Short: a rip current drags you out to sea, told as 'movie vs real life', narrated by one mature male voice with energy, smoothness and firmness, like a confident expert talking you through it",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Energetic, smooth and firm: a confident expert talking the listener through danger, engaged and driving forward. Serious, immersive, intelligent, composed under pressure, naturally expressive. Fully projected voice, never hushed, never whispered. Not cheerful, not bossy or shouting, not robotic, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, fully voiced and projected (never hushed or whispered), smooth flowing delivery with steady energy and firmness, controlled intensity, crisp articulation, cinematic suspense; never cheerful, never bossy; brisk pace about 175 words per minute, pauses short; a touch more urgency and pace in the first 20 seconds, calmer and surer from the reveal on",
+ "engines": [
+  "gemini"
+ ],
+ "gemini": {
+  "model": "gemini-3.8-flash-tts",
+  "fallback_model": "gemini-3.1-flash-tts-preview",
+  "voices": [
+   "Algieba"
+  ]
+ },
+ "facts": [
+  "NOAA Ocean Service: rip currents can move up to 8 feet per second, faster than an Olympic swimmer; don't fight it; swim parallel to shore, then back at an angle; ~100 US deaths a year.",
+  "NWS (weather.gov ripcurrent-surviving): Rip currents don't pull you under. Swim along the shoreline until you escape, then at an angle to shore. If you can't reach shore, relax, face the shore, call or wave for help.",
+  "RNLI: don't swim against it; Float to Live; swim parallel; always raise your hand and shout for help.",
+  "California Sea Grant: rips are surface currents, not undertows; floating, you are usually carried back toward shore by a weaker return flow.",
+  "Pia (US Coast Guard On Scene, 2006) via Vittone: drowning people usually can't call out or wave; mouth sinks and resurfaces; 20 to 60 seconds before going under."
+ ],
+ "lines": [
+  {
+   "text": "A rip current has you. And the beach is pulling away.",
+   "style": "immediate danger, happening to the listener this second; firm and gripping from the first word; weight on 'rip current'"
+  },
+  {
+   "text": "In the movies, you'd thrash, scream, and wave.",
+   "style": "a knowing, slightly wry movie-trailer lift, big and dramatic on 'thrash, scream, and wave', as if describing a Hollywood scene; still the same narrator"
+  },
+  {
+   "text": "Real life? Drowning is silent. No screams. No waving. Just your mouth, slipping under.",
+   "style": "sudden drop to grave and plain, slower, each short sentence its own cold beat; fully voiced, not whispered; chilling on 'slipping under'"
+  },
+  {
+   "text": "So what's it gonna be? Swim straight back. Dive under the pull. Or swim sideways, along the beach.",
+   "style": "tension tightening, driving forward; three options evenly, one small beat each, slightly faster at the end"
+  },
+  {
+   "text": "Pick one. Right now.",
+   "style": "short and pressing, firm, not whispered: 'Pick one.' then a beat, 'Right now.'"
+  },
+  {
+   "text": "Straight back? It can outrun an Olympic swimmer. Your arms quit first.",
+   "style": "quick confident debunk; weight on 'Olympic swimmer'; 'Your arms quit first.' grave and plain"
+  },
+  {
+   "text": "Dive under? That's the movies again. A rip pulls you out, not down.",
+   "style": "quick debunk with a dry edge on 'That's the movies again'; crisp contrast on 'out, not down'"
+  },
+  {
+   "text": "Sideways. That's the one. Rips are narrow.",
+   "style": "the reveal: lower and sure; 'That's the one.' lands with relief and certainty"
+  },
+  {
+   "text": "Swim along the beach until the pull lets go. Then angle back in.",
+   "style": "calm, practical instruction, brisk and clear"
+  },
+  {
+   "text": "Too tired? Flip on your back and float. Many rips swing you back toward shore.",
+   "style": "steady and reassuring authority, slower on 'Flip on your back and float'"
+  },
+  {
+   "text": "And raise one arm and shout. Now, while you still can.",
+   "style": "firm and urgent again; weight on 'while you still can'"
+  },
+  {
+   "text": "Don't fight. Go sideways. Float.",
+   "style": "recap: three firm separate beats, slower, memorable"
+  },
+  {
+   "text": "Send this to the friend who always swims out too far.",
+   "style": "memorable payoff: a little lower and personal, a hint of dry warmth, land the last words"
+  }
+ ]
+}
