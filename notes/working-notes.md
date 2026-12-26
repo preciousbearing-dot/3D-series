@@ -268,3 +268,6 @@
 - Lab reports 16-22 Dec reviewed; upgrades on branch engine-lab-upgrades (see rnd/2026-12-23.md). Main unchanged except Ep08 voice/audio files.
 - Ep08: take C (Algieba) picked; take A said "can outrun" and two recognisers heard "cannot run" (rule 23 on the branch).
 - Stills, takes and mixes for Precious in /mnt/project-files/ep08/. Next: his yes, merge the branch, run render (episodes/ep08-rip needs render.py from ep07 pattern with ui8), watch.yml, POST.md.
+
+## 26 Dec (Claude Code, StudyFolio): sounds for the StudyFolio film
+- Not an episode. On his word, audio job sfx-studyfolio-film-01 added 55 CC0 sounds (coin, mechanical keys, boat engine, foghorn, whooshes, braams, risers, pencil). Not screened by sfx-screen yet: treat them as unscreened for episodes. Nothing else was changed.
