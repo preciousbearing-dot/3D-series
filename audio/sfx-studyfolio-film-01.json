@@ -1,0 +1,9 @@
+{"type": "sfx-search", "per": 3, "maxDur": 8, "episode": "studyfolio-film", "note": "StudyFolio motion graphics film (not an episode): keys, coin, balance, boat engine, transitions, interface sounds.", "queries": [
+ {"q": "coin flip", "maxDur": 5, "per": 4}, {"q": "coin spin table", "maxDur": 8, "per": 3}, {"q": "coin drop wood", "maxDur": 4, "per": 3},
+ {"q": "mechanical keyboard single key", "maxDur": 3, "per": 4}, {"q": "keyboard key press", "maxDur": 2, "per": 4},
+ {"q": "small boat engine", "maxDur": 40, "per": 4}, {"q": "fog horn distant", "maxDur": 15, "per": 3},
+ {"q": "motion graphics transition", "maxDur": 5, "per": 4}, {"q": "whoosh transition short", "maxDur": 3, "per": 4}, {"q": "cinematic braam", "maxDur": 10, "per": 3},
+ {"q": "sub drop", "maxDur": 8, "per": 3}, {"q": "reverse cymbal", "maxDur": 8, "per": 3}, {"q": "cinematic riser", "maxDur": 10, "per": 3},
+ {"q": "pencil writing", "maxDur": 8, "per": 4}, {"q": "metal weight placed", "maxDur": 4, "per": 3}, {"q": "brass scale", "maxDur": 8, "per": 3}, {"q": "metal ting", "maxDur": 5, "per": 3},
+ {"q": "paper unfold", "maxDur": 5, "per": 3}, {"q": "ui correct chime", "maxDur": 3, "per": 3}, {"q": "ui error soft", "maxDur": 3, "per": 3}, {"q": "interface swipe", "maxDur": 2, "per": 3}
+]}
