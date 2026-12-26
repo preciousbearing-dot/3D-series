@@ -539,3 +539,58 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/seagull-2-166707.mp3: "seagull 2.wav" by Snapper4298, Freesound #166707, CC0
 - assets/sfx/cinematic-woosh-sfx-015-649445.mp3: "Cinematic Woosh SFX-015.wav" by AudioPapkin, Freesound #649445, CC0
 - assets/sfx/cinematic-woosh-sfx-010-648729.mp3: "Cinematic Woosh SFX-010.wav" by AudioPapkin, Freesound #648729, CC0
+- assets/sfx/coin-flip-shimmer-248143.mp3: "Coin Flip Shimmer" by dpren, Freesound #248143, CC0
+- assets/sfx/coin-flip-181189.mp3: "coin flip.wav" by Raventhornn, Freesound #181189, CC0
+- assets/sfx/coinflic3-334299.mp3: "CoinFlic3.mp3" by Sojan, Freesound #334299, CC0
+- assets/sfx/coinflic6-334302.mp3: "CoinFlic6.mp3" by Sojan, Freesound #334302, CC0
+- assets/sfx/money4-63523.mp3: "money4.wav" by florian_reinke, Freesound #63523, CC0
+- assets/sfx/money5-63524.mp3: "money5.wav" by florian_reinke, Freesound #63524, CC0
+- assets/sfx/money3-63522.mp3: "money3.wav" by florian_reinke, Freesound #63522, CC0
+- assets/sfx/japan-kashiwa-shrine-dropping-coins-in-364848.mp3: "Japan_Kashiwa_Shrine_Dropping_Coins_in_Donation_Box.wav" by RutgerMuller, Freesound #364848, CC0
+- assets/sfx/pouch-ofgold-coins-place-down-on-575583.mp3: "Pouch ofGold Coins Place Down on Wood.wav" by The_Frisbee_of_Peace, Freesound #575583, CC0
+- assets/sfx/gold-coins-x2-drop-on-a-575574.mp3: "Gold Coins X2 Drop on a Heep of Others.wav" by The_Frisbee_of_Peace, Freesound #575574, CC0
+- assets/sfx/mechanical-key-hard-378085.mp3: "mechanical key hard.wav" by bigmonmulgrew, Freesound #378085, CC0
+- assets/sfx/button-click-622060.mp3: "button click" by rydra_wong, Freesound #622060, CC0
+- assets/sfx/mechanical-key-medium-378084.mp3: "mechanical key medium.wav" by bigmonmulgrew, Freesound #378084, CC0
+- assets/sfx/keyboard-press-down-570754.mp3: "Keyboard - Press down" by Foxfire-, Freesound #570754, CC0
+- assets/sfx/mech-keyboard-02-348238.mp3: "MECH-KEYBOARD-02.wav" by newagesoup, Freesound #348238, CC0
+- assets/sfx/spacebarkey-421582.mp3: "spacebarKey.wav" by UberBosser, Freesound #421582, CC0
+- assets/sfx/small-boat-engine-179362.mp3: "Small Boat Engine.wav" by lolamadeus, Freesound #179362, CC0
+- assets/sfx/boat-engine-small-ferry-bassy-nyc-452924.mp3: "boat engine small ferry bassy NYC, USA.flac" by kyles, Freesound #452924, CC0
+- assets/sfx/metallic-bangs-footsteps-in-large-shed-379918.mp3: "Metallic bangs & footsteps in large shed.wav" by Alex_hears_things, Freesound #379918, CC0
+- assets/sfx/noisy-engine-interior-616774.mp3: "NOISY_ENGINE_INTERIOR.wav" by MattDale, Freesound #616774, CC0
+- assets/sfx/fog-horn-sample-wet-37915.mp3: "fog horn sample(wet).wav" by kathol, Freesound #37915, CC0
+- assets/sfx/woosh-low-02-425700.mp3: "Woosh_Low_02.wav" by moogy73, Freesound #425700, CC0
+- assets/sfx/woosh-low-04-425698.mp3: "Woosh_Low_04.wav" by moogy73, Freesound #425698, CC0
+- assets/sfx/woosh-low-03-425699.mp3: "Woosh_Low_03.wav" by moogy73, Freesound #425699, CC0
+- assets/sfx/woosh-low-05-425697.mp3: "Woosh_Low_05.wav" by moogy73, Freesound #425697, CC0
+- assets/sfx/whoosh-1-427823.mp3: "Whoosh #1" by Kinoton, Freesound #427823, CC0
+- assets/sfx/woosh-medium-short-01-425706.mp3: "Woosh_Medium_Short_01.wav" by moogy73, Freesound #425706, CC0
+- assets/sfx/wipe2-179779.mp3: "wipe2.wav" by Sclolex, Freesound #179779, CC0
+- assets/sfx/woosh-low-short-01-425704.mp3: "Woosh_Low_Short_01.wav" by moogy73, Freesound #425704, CC0
+- assets/sfx/braam-647712.mp3: "Braam" by unfa, Freesound #647712, CC0
+- assets/sfx/whoosh-hit-braam-2-428575.mp3: "WHOOSH-HIT-BRAAM 2" by vykroft, Freesound #428575, CC0
+- assets/sfx/whoosh-hit-braam-1-428576.mp3: "WHOOSH-HIT-BRAAM 1" by vykroft, Freesound #428576, CC0
+- assets/sfx/reverse-mapex-ride-240712.mp3: "Reverse Mapex Ride.mp3" by MarcusGraham325, Freesound #240712, CC0
+- assets/sfx/reverse-crash-110218.mp3: "reverse crash.wav" by genocidalguitar, Freesound #110218, CC0
+- assets/sfx/cymbal-hits-reversed-148930.mp3: "Cymbal Hits Reversed.wav" by HUMANOISEMAKER, Freesound #148930, CC0
+- assets/sfx/metallic-horror-riser-fx-545798.mp3: "Metallic Horror Riser FX.wav" by eldiariosonoro_, Freesound #545798, CC0
+- assets/sfx/riser-slam-boom-trailer-effect-770200.mp3: "Riser Slam Boom | Trailer Effect" by deep_, Freesound #770200, CC0
+- assets/sfx/jingle-riser-500656.mp3: "Jingle Riser.wav" by Reg1n0ld, Freesound #500656, CC0
+- assets/sfx/writing-with-pencil-371026.mp3: "Writing with pencil.wav" by theshuggie, Freesound #371026, CC0
+- assets/sfx/writing-long-sketch-01-335509.mp3: "writing-long-sketch-01" by newagesoup, Freesound #335509, CC0
+- assets/sfx/marker-whiteboard-squeak03-335954.mp3: "marker-whiteboard-squeak03" by newagesoup, Freesound #335954, CC0
+- assets/sfx/writing-short-2-335511.mp3: "writing-short-2.wav" by newagesoup, Freesound #335511, CC0
+- assets/sfx/car-crash-with-glass-592388.mp3: "Car Crash (with Glass)" by magnuswaker, Freesound #592388, CC0
+- assets/sfx/click-metal-ting-220179.mp3: "Click Metal Ting" by GameAudio, Freesound #220179, CC0
+- assets/sfx/topf-2-329962.mp3: "Topf 2.wav" by soundjoao, Freesound #329962, CC0
+- assets/sfx/bicycle-bell-15-383630.mp3: "bicycle-bell_15.wav" by newagesoup, Freesound #383630, CC0
+- assets/sfx/paper-drawn-with-rustle-360646.mp3: "Paper drawn with rustle" by Mafon2, Freesound #360646, CC0
+- assets/sfx/unfold-a-map-447931.mp3: "Unfold a map" by Breviceps, Freesound #447931, CC0
+- assets/sfx/d4-opening-box-371348.mp3: "D4_opening box.mp3" by Iamgiorgio, Freesound #371348, CC0
+- assets/sfx/correct-answer-ding-878603.mp3: "Correct Answer Ding" by Qvantor, Freesound #878603, CC0
+- assets/sfx/success-vibraphone-triad-878602.mp3: "Success Vibraphone Triad" by Qvantor, Freesound #878602, CC0
+- assets/sfx/success-chime-878601.mp3: "Success Chime" by Qvantor, Freesound #878601, CC0
+- assets/sfx/swoop1-30240.mp3: "swoop1.flac" by Streety, Freesound #30240, CC0
+- assets/sfx/swoop2g-30241.mp3: "swoop2g.flac" by Streety, Freesound #30241, CC0
+- assets/sfx/skewer2-30243.mp3: "skewer2.flac" by Streety, Freesound #30243, CC0
