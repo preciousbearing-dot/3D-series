@@ -11001,6 +11001,1124 @@
    "searched_for": "cinematic boom hit",
    "status": "verified",
    "why": ""
+  },
+  "248143": {
+   "clap": {
+    "score": 0.625,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "coin flip.wav"
+   },
+   "gemini": {
+    "heard": "High-pitched coin flip and ringing.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/coin-flip-shimmer-248143.mp3",
+   "title": "Coin Flip Shimmer",
+   "searched_for": "coin flip",
+   "status": "verified",
+   "why": ""
+  },
+  "181189": {
+   "clap": {
+    "score": 0.638,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "coin flip.wav"
+   },
+   "gemini": {
+    "heard": "Coin flipped into the air and caught.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/coin-flip-181189.mp3",
+   "title": "coin flip.wav",
+   "searched_for": "coin flip",
+   "status": "verified",
+   "why": ""
+  },
+  "334299": {
+   "clap": {
+    "score": 0.597,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "CoinFlic3.mp3"
+   },
+   "gemini": {
+    "heard": "Short, sharp coin flick and ring.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/coinflic3-334299.mp3",
+   "title": "CoinFlic3.mp3",
+   "searched_for": "coin flip",
+   "status": "verified",
+   "why": ""
+  },
+  "334302": {
+   "clap": {
+    "score": 0.562,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "CoinFlic3.mp3"
+   },
+   "gemini": {
+    "heard": "Short, sharp coin flick and ring.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/coinflic6-334302.mp3",
+   "title": "CoinFlic6.mp3",
+   "searched_for": "coin flip",
+   "status": "verified",
+   "why": ""
+  },
+  "63523": {
+   "clap": {
+    "score": 0.459,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "money4.wav"
+   },
+   "gemini": {
+    "heard": "Coin spinning and wobbling on a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/money4-63523.mp3",
+   "title": "money4.wav",
+   "searched_for": "coin spin table",
+   "status": "verified",
+   "why": ""
+  },
+  "63524": {
+   "clap": {
+    "score": 0.332,
+    "rank": 6,
+    "of": 589,
+    "closest_title": "coin flip.wav"
+   },
+   "gemini": {
+    "heard": "Coin spinning and wobbling on a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/money5-63524.mp3",
+   "title": "money5.wav",
+   "searched_for": "coin spin table",
+   "status": "verified",
+   "why": ""
+  },
+  "63522": {
+   "clap": {
+    "score": 0.543,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "money4.wav"
+   },
+   "gemini": {
+    "heard": "Coin spinning and wobbling on a hard surface.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/money3-63522.mp3",
+   "title": "money3.wav",
+   "searched_for": "coin spin table",
+   "status": "verified",
+   "why": ""
+  },
+  "364848": {
+   "clap": {
+    "score": 0.145,
+    "rank": 40,
+    "of": 589,
+    "closest_title": "Clatter wood_11.wav"
+   },
+   "gemini": {
+    "heard": "Coins clattering into a wooden box.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/japan-kashiwa-shrine-dropping-coins-in-364848.mp3",
+   "title": "Japan_Kashiwa_Shrine_Dropping_Coins_in_Donation_Box.wav",
+   "searched_for": "coin drop wood",
+   "status": "verified",
+   "why": ""
+  },
+  "575583": {
+   "clap": {
+    "score": 0.42,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Gold Coins X2 Drop on a Heep of Others.wav"
+   },
+   "gemini": {
+    "heard": "Heavy pouch of coins dropped on wood.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/pouch-ofgold-coins-place-down-on-575583.mp3",
+   "title": "Pouch ofGold Coins Place Down on Wood.wav",
+   "searched_for": "coin drop wood",
+   "status": "verified",
+   "why": ""
+  },
+  "575574": {
+   "clap": {
+    "score": 0.594,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Gold Coins X2 Drop on a Heep of Others.wav"
+   },
+   "gemini": {
+    "heard": "Two coins dropped onto a pile of coins.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/gold-coins-x2-drop-on-a-575574.mp3",
+   "title": "Gold Coins X2 Drop on a Heep of Others.wav",
+   "searched_for": "coin drop wood",
+   "status": "verified",
+   "why": ""
+  },
+  "378085": {
+   "clap": {
+    "score": 0.344,
+    "rank": 14,
+    "of": 589,
+    "closest_title": "iPhone text type keypress keyboard"
+   },
+   "gemini": {
+    "heard": "Single loud mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/mechanical-key-hard-378085.mp3",
+   "title": "mechanical key hard.wav",
+   "searched_for": "mechanical keyboard single key",
+   "status": "verified",
+   "why": ""
+  },
+  "622060": {
+   "clap": {
+    "score": 0.58,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "button click"
+   },
+   "gemini": {
+    "heard": "Single mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/button-click-622060.mp3",
+   "title": "button click",
+   "searched_for": "mechanical keyboard single key",
+   "status": "verified",
+   "why": ""
+  },
+  "378084": {
+   "clap": {
+    "score": 0.58,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Keyboard - Press down"
+   },
+   "gemini": {
+    "heard": "Single mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/mechanical-key-medium-378084.mp3",
+   "title": "mechanical key medium.wav",
+   "searched_for": "mechanical keyboard single key",
+   "status": "verified",
+   "why": ""
+  },
+  "570754": {
+   "clap": {
+    "score": 0.432,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "button click"
+   },
+   "gemini": {
+    "heard": "Single mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/keyboard-press-down-570754.mp3",
+   "title": "Keyboard - Press down",
+   "searched_for": "mechanical keyboard single key",
+   "status": "verified",
+   "why": ""
+  },
+  "348238": {
+   "clap": {
+    "score": 0.653,
+    "rank": 5,
+    "of": 589,
+    "closest_title": "Keyboard - Press down"
+   },
+   "gemini": {
+    "heard": "Single mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/mech-keyboard-02-348238.mp3",
+   "title": "MECH-KEYBOARD-02.wav",
+   "searched_for": "keyboard key press",
+   "status": "verified",
+   "why": ""
+  },
+  "421582": {
+   "clap": {
+    "score": 0.511,
+    "rank": 4,
+    "of": 589,
+    "closest_title": "mechanical key hard.wav"
+   },
+   "gemini": {
+    "heard": "Single mechanical keyboard key press.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/spacebarkey-421582.mp3",
+   "title": "spacebarKey.wav",
+   "searched_for": "keyboard key press",
+   "status": "verified",
+   "why": ""
+  },
+  "179362": {
+   "clap": {
+    "score": 0.314,
+    "rank": 5,
+    "of": 589,
+    "closest_title": "boat engine small ferry bassy NYC, USA.flac"
+   },
+   "gemini": {
+    "heard": "Constant motor drone with distant voices.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": true,
+    "quality": "noisy",
+    "note": "Background voices are audible."
+   },
+   "file": "assets/sfx/small-boat-engine-179362.mp3",
+   "title": "Small Boat Engine.wav",
+   "searched_for": "small boat engine",
+   "status": "verified",
+   "why": ""
+  },
+  "452924": {
+   "clap": {
+    "score": 0.57,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "boat engine small ferry bassy NYC, USA.flac"
+   },
+   "gemini": {
+    "heard": "Deep, rhythmic engine thrumming.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/boat-engine-small-ferry-bassy-nyc-452924.mp3",
+   "title": "boat engine small ferry bassy NYC, USA.flac",
+   "searched_for": "small boat engine",
+   "status": "verified",
+   "why": ""
+  },
+  "379918": {
+   "clap": {
+    "score": 0.695,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Metallic bangs & footsteps in large shed.wav"
+   },
+   "gemini": {
+    "heard": "Metallic clangs and footsteps in a resonant space.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/metallic-bangs-footsteps-in-large-shed-379918.mp3",
+   "title": "Metallic bangs & footsteps in large shed.wav",
+   "searched_for": "small boat engine",
+   "status": "verified",
+   "why": ""
+  },
+  "616774": {
+   "clap": {
+    "score": 0.613,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "NOISY_ENGINE_INTERIOR.wav"
+   },
+   "gemini": {
+    "heard": "Steady mechanical hum of a fan.",
+    "matches_title": "partly",
+    "music": false,
+    "speech": false,
+    "quality": "noisy",
+    "note": "Description reveals it is a bathroom fan."
+   },
+   "file": "assets/sfx/noisy-engine-interior-616774.mp3",
+   "title": "NOISY_ENGINE_INTERIOR.wav",
+   "searched_for": "small boat engine",
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong"
+  },
+  "37915": {
+   "clap": {
+    "score": 0.552,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "fog horn sample(wet).wav"
+   },
+   "gemini": {
+    "heard": "Deep, resonant fog horn with long reverb.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/fog-horn-sample-wet-37915.mp3",
+   "title": "fog horn sample(wet).wav",
+   "searched_for": "fog horn distant",
+   "status": "verified",
+   "why": ""
+  },
+  "425700": {
+   "clap": {
+    "score": 0.483,
+    "rank": 17,
+    "of": 589,
+    "closest_title": "Cinematic Woosh SFX-010.wav"
+   },
+   "gemini": {
+    "heard": "Low-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-low-02-425700.mp3",
+   "title": "Woosh_Low_02.wav",
+   "searched_for": "motion graphics transition",
+   "status": "verified",
+   "why": ""
+  },
+  "425698": {
+   "clap": {
+    "score": 0.557,
+    "rank": 7,
+    "of": 589,
+    "closest_title": "Whoosh.wav"
+   },
+   "gemini": {
+    "heard": "Low-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-low-04-425698.mp3",
+   "title": "Woosh_Low_04.wav",
+   "searched_for": "motion graphics transition",
+   "status": "verified",
+   "why": ""
+  },
+  "425699": {
+   "clap": {
+    "score": 0.556,
+    "rank": 10,
+    "of": 589,
+    "closest_title": "Whoosh.wav"
+   },
+   "gemini": {
+    "heard": "Low-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-low-03-425699.mp3",
+   "title": "Woosh_Low_03.wav",
+   "searched_for": "motion graphics transition",
+   "status": "verified",
+   "why": ""
+  },
+  "425697": {
+   "clap": {
+    "score": 0.471,
+    "rank": 18,
+    "of": 589,
+    "closest_title": "Whoosh.wav"
+   },
+   "gemini": {
+    "heard": "Low-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-low-05-425697.mp3",
+   "title": "Woosh_Low_05.wav",
+   "searched_for": "motion graphics transition",
+   "status": "verified",
+   "why": ""
+  },
+  "427823": {
+   "clap": {
+    "score": 0.647,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Swish Single 4"
+   },
+   "gemini": {
+    "heard": "Sharp, fast whoosh of a stick through air.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/whoosh-1-427823.mp3",
+   "title": "Whoosh #1",
+   "searched_for": "whoosh transition short",
+   "status": "verified",
+   "why": ""
+  },
+  "425706": {
+   "clap": {
+    "score": 0.534,
+    "rank": 8,
+    "of": 589,
+    "closest_title": "Whoosh stereo light (transition)"
+   },
+   "gemini": {
+    "heard": "Short, medium-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-medium-short-01-425706.mp3",
+   "title": "Woosh_Medium_Short_01.wav",
+   "searched_for": "whoosh transition short",
+   "status": "verified",
+   "why": ""
+  },
+  "179779": {
+   "clap": {
+    "score": 0.474,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Whoosh stereo light (transition)"
+   },
+   "gemini": {
+    "heard": "Quick, airy cinematic transition whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/wipe2-179779.mp3",
+   "title": "wipe2.wav",
+   "searched_for": "whoosh transition short",
+   "status": "verified",
+   "why": ""
+  },
+  "425704": {
+   "clap": {
+    "score": 0.608,
+    "rank": 7,
+    "of": 589,
+    "closest_title": "Whoosh stereo light (transition)"
+   },
+   "gemini": {
+    "heard": "Short, low-pitched white noise whoosh.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/woosh-low-short-01-425704.mp3",
+   "title": "Woosh_Low_Short_01.wav",
+   "searched_for": "whoosh transition short",
+   "status": "verified",
+   "why": ""
+  },
+  "647712": {
+   "clap": {
+    "score": 0.6,
+    "rank": 6,
+    "of": 589,
+    "closest_title": "Riser Slam Boom | Trailer Effect"
+   },
+   "gemini": {
+    "heard": "Deep, vibrating brassy cinematic horn blast.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/braam-647712.mp3",
+   "title": "Braam",
+   "searched_for": "cinematic braam",
+   "status": "verified",
+   "why": ""
+  },
+  "428575": {
+   "clap": {
+    "score": 0.67,
+    "rank": 4,
+    "of": 589,
+    "closest_title": "Riser Hit sfx 108"
+   },
+   "gemini": {
+    "heard": "Whoosh leading into a heavy, distorted impact.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/whoosh-hit-braam-2-428575.mp3",
+   "title": "WHOOSH-HIT-BRAAM 2",
+   "searched_for": "cinematic braam",
+   "status": "verified",
+   "why": ""
+  },
+  "428576": {
+   "clap": {
+    "score": 0.554,
+    "rank": 5,
+    "of": 589,
+    "closest_title": "Riser Slam Boom | Trailer Effect"
+   },
+   "gemini": {
+    "heard": "Whoosh leading into a heavy, distorted impact.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/whoosh-hit-braam-1-428576.mp3",
+   "title": "WHOOSH-HIT-BRAAM 1",
+   "searched_for": "cinematic braam",
+   "status": "verified",
+   "why": ""
+  },
+  "240712": {
+   "clap": {
+    "score": 0.579,
+    "rank": 3,
+    "of": 589,
+    "closest_title": "Cymbal Hits Reversed.wav"
+   },
+   "gemini": {
+    "heard": "Reversed cymbal swell with a sharp cutoff.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Muffled sound due to lack of high frequencies."
+   },
+   "file": "assets/sfx/reverse-mapex-ride-240712.mp3",
+   "title": "Reverse Mapex Ride.mp3",
+   "searched_for": "reverse cymbal",
+   "status": "verified",
+   "why": ""
+  },
+  "110218": {
+   "clap": {
+    "score": 0.672,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Cymbal Hits Reversed.wav"
+   },
+   "gemini": {
+    "heard": "Reversed cymbal crash building to a peak.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/reverse-crash-110218.mp3",
+   "title": "reverse crash.wav",
+   "searched_for": "reverse cymbal",
+   "status": "verified",
+   "why": ""
+  },
+  "148930": {
+   "clap": {
+    "score": 0.714,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Cymbal Hits Reversed.wav"
+   },
+   "gemini": {
+    "heard": "Series of reversed cymbal hits and swells.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/cymbal-hits-reversed-148930.mp3",
+   "title": "Cymbal Hits Reversed.wav",
+   "searched_for": "reverse cymbal",
+   "status": "verified",
+   "why": ""
+  },
+  "545798": {
+   "clap": {
+    "score": 0.424,
+    "rank": 5,
+    "of": 589,
+    "closest_title": "Cymbal Hits Reversed.wav"
+   },
+   "gemini": {
+    "heard": "High-pitched metallic rising sound with tension.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/metallic-horror-riser-fx-545798.mp3",
+   "title": "Metallic Horror Riser FX.wav",
+   "searched_for": "cinematic riser",
+   "status": "verified",
+   "why": ""
+  },
+  "770200": {
+   "clap": {
+    "score": 0.636,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Riser Slam Boom | Trailer Effect"
+   },
+   "gemini": {
+    "heard": "Rising synth sound ending in a heavy thud.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/riser-slam-boom-trailer-effect-770200.mp3",
+   "title": "Riser Slam Boom | Trailer Effect",
+   "searched_for": "cinematic riser",
+   "status": "verified",
+   "why": ""
+  },
+  "500656": {
+   "clap": {
+    "score": 0.283,
+    "rank": 23,
+    "of": 589,
+    "closest_title": "Cymbal Hits Reversed.wav"
+   },
+   "gemini": {
+    "heard": "Long, intense cinematic riser building in volume.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/jingle-riser-500656.mp3",
+   "title": "Jingle Riser.wav",
+   "searched_for": "cinematic riser",
+   "status": "verified",
+   "why": ""
+  },
+  "371026": {
+   "clap": {
+    "score": 0.592,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Writing with pencil.wav"
+   },
+   "gemini": {
+    "heard": "Scratchy sound of a pencil writing on paper.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/writing-with-pencil-371026.mp3",
+   "title": "Writing with pencil.wav",
+   "searched_for": "pencil writing",
+   "status": "verified",
+   "why": ""
+  },
+  "335509": {
+   "clap": {
+    "score": 0.679,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Writing with pencil.wav"
+   },
+   "gemini": {
+    "heard": "Rapid, rhythmic pencil sketching or writing sounds.",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean"
+   },
+   "file": "assets/sfx/writing-long-sketch-01-335509.mp3",
+   "title": "writing-long-sketch-01",
+   "searched_for": "pencil writing",
+   "status": "verified",
+   "why": ""
+  },
+  "335954": {
+   "clap": {
+    "score": 0.504,
+    "rank": 3,
+    "of": 589,
+    "closest_title": "Writing with pencil.wav"
+   },
+   "gemini": {
+    "heard": "Squeaky marker writing on a whiteboard",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/marker-whiteboard-squeak03-335954.mp3",
+   "title": "marker-whiteboard-squeak03",
+   "searched_for": "pencil writing",
+   "status": "verified",
+   "why": ""
+  },
+  "335511": {
+   "clap": {
+    "score": 0.601,
+    "rank": 3,
+    "of": 589,
+    "closest_title": "Writing with pencil.wav"
+   },
+   "gemini": {
+    "heard": "Pencil scratching on paper",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/writing-short-2-335511.mp3",
+   "title": "writing-short-2.wav",
+   "searched_for": "pencil writing",
+   "status": "verified",
+   "why": ""
+  },
+  "592388": {
+   "clap": {
+    "score": 0.725,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "Car windshield crack"
+   },
+   "gemini": {
+    "heard": "Loud metallic crashing and clanging",
+    "matches_title": "partly",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Sounds like metal panels; glass shattering is not audible"
+   },
+   "file": "assets/sfx/car-crash-with-glass-592388.mp3",
+   "title": "Car Crash (with Glass)",
+   "searched_for": "metal weight placed",
+   "status": "verified",
+   "why": "Gemini partly, CLAP strong"
+  },
+  "220179": {
+   "clap": {
+    "score": 0.554,
+    "rank": 2,
+    "of": 589,
+    "closest_title": "CoinFlic6.mp3"
+   },
+   "gemini": {
+    "heard": "Metallic click followed by a high ring",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/click-metal-ting-220179.mp3",
+   "title": "Click Metal Ting",
+   "searched_for": "metal ting",
+   "status": "verified",
+   "why": ""
+  },
+  "329962": {
+   "clap": {
+    "score": 0.22,
+    "rank": 6,
+    "of": 589,
+    "closest_title": "Standup_Bass_Normal_F4.wav"
+   },
+   "gemini": {
+    "heard": "Single metallic hit on a pot",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/topf-2-329962.mp3",
+   "title": "Topf 2.wav",
+   "searched_for": "metal ting",
+   "status": "verified",
+   "why": ""
+  },
+  "383630": {
+   "clap": {
+    "score": 0.643,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "bicycle-bell_15.wav"
+   },
+   "gemini": {
+    "heard": "Single bicycle bell ring",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/bicycle-bell-15-383630.mp3",
+   "title": "bicycle-bell_15.wav",
+   "searched_for": "metal ting",
+   "status": "verified",
+   "why": ""
+  },
+  "360646": {
+   "clap": {
+    "score": 0.556,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Paper drawn with rustle"
+   },
+   "gemini": {
+    "heard": "Paper being unfolded and rustled",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/paper-drawn-with-rustle-360646.mp3",
+   "title": "Paper drawn with rustle",
+   "searched_for": "paper unfold",
+   "status": "verified",
+   "why": ""
+  },
+  "447931": {
+   "clap": {
+    "score": 0.607,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Unfold a map"
+   },
+   "gemini": {
+    "heard": "Large paper sheet being unfolded",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/unfold-a-map-447931.mp3",
+   "title": "Unfold a map",
+   "searched_for": "paper unfold",
+   "status": "verified",
+   "why": ""
+  },
+  "371348": {
+   "clap": {
+    "score": 0.496,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "D4_opening box.mp3"
+   },
+   "gemini": {
+    "heard": "Paper being torn and crumpled",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/d4-opening-box-371348.mp3",
+   "title": "D4_opening box.mp3",
+   "searched_for": "paper unfold",
+   "status": "verified",
+   "why": ""
+  },
+  "878603": {
+   "clap": {
+    "score": 0.516,
+    "rank": 7,
+    "of": 589,
+    "closest_title": "Success Chime"
+   },
+   "gemini": {
+    "heard": "Two quick metallic bell dings",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/correct-answer-ding-878603.mp3",
+   "title": "Correct Answer Ding",
+   "searched_for": "ui correct chime",
+   "status": "verified",
+   "why": ""
+  },
+  "878602": {
+   "clap": {
+    "score": 0.647,
+    "rank": 3,
+    "of": 589,
+    "closest_title": "Success Chime"
+   },
+   "gemini": {
+    "heard": "A musical vibraphone chord",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/success-vibraphone-triad-878602.mp3",
+   "title": "Success Vibraphone Triad",
+   "searched_for": "ui correct chime",
+   "status": "verified",
+   "why": ""
+  },
+  "878601": {
+   "clap": {
+    "score": 0.649,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "Success Chime"
+   },
+   "gemini": {
+    "heard": "Two electronic chime notes",
+    "matches_title": "yes",
+    "music": true,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/success-chime-878601.mp3",
+   "title": "Success Chime",
+   "searched_for": "ui correct chime",
+   "status": "verified",
+   "why": ""
+  },
+  "30240": {
+   "clap": {
+    "score": 0.615,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "swoop1.flac"
+   },
+   "gemini": {
+    "heard": "A quick air whoosh sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/swoop1-30240.mp3",
+   "title": "swoop1.flac",
+   "searched_for": "interface swipe",
+   "status": "verified",
+   "why": ""
+  },
+  "30241": {
+   "clap": {
+    "score": 0.483,
+    "rank": 3,
+    "of": 589,
+    "closest_title": "swoop1.flac"
+   },
+   "gemini": {
+    "heard": "A short swishing sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": null
+   },
+   "file": "assets/sfx/swoop2g-30241.mp3",
+   "title": "swoop2g.flac",
+   "searched_for": "interface swipe",
+   "status": "verified",
+   "why": ""
+  },
+  "30243": {
+   "clap": {
+    "score": 0.509,
+    "rank": 1,
+    "of": 589,
+    "closest_title": "skewer2.flac"
+   },
+   "gemini": {
+    "heard": "Metallic scraping or sliding sound",
+    "matches_title": "yes",
+    "music": false,
+    "speech": false,
+    "quality": "clean",
+    "note": "Effective for a sword draw"
+   },
+   "file": "assets/sfx/skewer2-30243.mp3",
+   "title": "skewer2.flac",
+   "searched_for": "interface swipe",
+   "status": "verified",
+   "why": ""
   }
  }
 }
