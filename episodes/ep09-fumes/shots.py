@@ -166,10 +166,16 @@ def thumb(t):
 def s1(t):
     it, info = hero_lying(t); f = info['face']
     r, src = room(t); it += r
-    u = ease_io(seg(t, THUMB_T, le(1)))
-    a = cam(f + np.array([.35, .45, .55]), f + np.array([-.05, -.05, -.3]), fov=44)
-    b = cam(np.array([BEDX - .2, 1.55, 2.05]), np.array([St.DOOR_CX, .95, St.Z0]), fov=48)
-    c = handheld(lerpcam(a, b, u), t, .5)
+    t_cut = wt('And') - .1                  # hold on his sleeping face, then cut to the door where the haze comes in
+    if t < t_cut:
+        u = ease_io(seg(t, THUMB_T, t_cut))
+        c = lerpcam(cam(f + np.array([.12, .95, -.38]), f + np.array([0, -.04, -.12]), fov=44),
+                    cam(f + np.array([.1, .8, -.32]), f + np.array([0, -.04, -.12]), fov=42), u)
+    else:
+        u = ease_io(seg(t, t_cut, lt(2)))
+        c = lerpcam(cam(np.array([BEDX - .2, 1.55, 2.05]), np.array([St.DOOR_CX, .95, St.Z0]), fov=48),
+                    cam(np.array([BEDX - .1, 1.45, 1.75]), np.array([St.DOOR_CX, .9, St.Z0]), fov=44), u)
+    c = handheld(c, t, .5)
     setcam(c); parts = np.concatenate([co_haze(t, co_level(t)), exhaust(t, src)])
     return scene(t, c, it, room_lights(t), parts=parts), dict(shot='S1', info=info, c=c)
 
@@ -198,12 +204,13 @@ def s3(t):
 
 # ------------------------------------------------------------------ S4 the choice: the room from above (ceiling off), brother on his mattress, cards
 def s4(t):
-    it, info = hero_sitting(t, HE.SITUP_LOOK); r, src = room(t, ceiling=False); it += r
+    it, info = hero_sitting(t, HE.SITUP_LOOK); r, src = room(t); it += r
     u = ease_io(seg(t, lt(4), le(4)))
-    a = cam((.2, 5.4, 1.9), (-.2, 0, -.35), fov=56); b = cam((.1, 5.9, 1.4), (-.25, 0, -.6), fov=56)
-    c = lerpcam(a, b, u)
-    setcam(c); parts = co_haze(t, co_level(t), .35, parlour=False)
-    return scene(t, c, it, room_lights(t, [dict(pos=(0, 3.2, 0), col=(.4, .32, .22), radius=5.0)]), parts=parts), dict(shot='S4', info=info, c=c, top=True)
+    f = info['face']
+    a = cam((1.25, 2.05, -1.15), f + np.array([.35, -.3, -.35]), fov=50); b = cam((1.1, 1.95, -.85), f + np.array([.3, -.32, -.3]), fov=48)   # high corner by the door: him, his brother, the haze
+    c = handheld(lerpcam(a, b, u), t, .4)
+    setcam(c); parts = co_haze(t, co_level(t), .6)
+    return scene(t, c, it, room_lights(t), parts=parts), dict(shot='S4', info=info, c=c)
 
 def s4f(t):
     """'Pick one. Right now.' and the 3-2-1: back on his face"""
@@ -221,7 +228,7 @@ def s5(t):
     it, info = HE.person(P, HE.WINDOW); f = info['face']
     wo = smooth(seg(t, lt(6) + .1, lt(6) + 1.1))
     r, src = room(t, window_open=wo); it += r
-    c = cam(np.array([.35, 1.75, -.45]), np.array([-1.55, 1.3, .95]), fov=46)
+    c = cam(np.array([.4, 1.5, -.8]), np.array([-1.5, 1.3, 1.1]), fov=50)
     L = room_lights(t, [dict(pos=(-2.6, 1.6, .5), col=(.25, .32, .6), radius=3.5)])
     setcam(c); parts = co_haze(t, co_level(t), .3)
     return scene(t, handheld(c, t, .5), it, L, parts=parts), dict(shot='S5', info=info, c=c)

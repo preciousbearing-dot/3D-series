@@ -299,7 +299,6 @@ def compose(img, t, sc, info):
     elif sh == 'S4':
         if t < wl('open', 4) - .1:
             L.sprite(CD.brain_card('BRAIN TRAP', 'Your brain says:\n"I\'m just tired. Sleep more."', S, 820), Wd / 2, .3 * Ht, pop(t, lt(4) - .05), name='brain')
-        ring(L, c, face, t, lt(4) + .1)
     elif sh == 'S5':
         header(L, t, 'A  ·  OPEN THE WINDOW', lt(6) - .05, col=RED, y=.2)
         fact(L, t, 'NOT ENOUGH TO CLEAR IT', wl('enough', 6) - .1, col=RED, name='notenough', y=.68)

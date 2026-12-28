@@ -35,7 +35,7 @@ def person(P, pose, kid=False, screen=None):
 
 # ------------------------------------------------------------------ poses (P-local, pelvis root, +z forward)
 LIE = dict(freeFeet=True, lean=0.0, footR=(.12, -.86, .05), footL=(-.12, -.86, .05), kneeR=(.13, -.43, .12), kneeL=(-.13, -.43, .12),
-           handR=(.28, -.05, .1), handL=(-.28, -.05, .1), elbowR=(.5, .2, -.1), elbowL=(-.5, .2, -.1), palmR=(0, 0, 1), palmL=(0, 0, 1),
+           handR=(.3, -.24, -.02), handL=(-.3, -.24, -.02), elbowR=(.45, 0, -.15), elbowL=(-.45, 0, -.15), palmR=(0, 0, -1), palmL=(0, 0, -1),
            curlR=.45, curlL=.45, head=(0, .05), look=(0, 0), eyes='shut', brow=.2, mouth=.05)
 # sat up in bed, legs straight out under the duvet; one hand on the forehead
 SITUP = dict(freeFeet=True, lean=-.12, footR=(.12, -.08, .86), footL=(-.12, -.08, .84), kneeR=(.13, -.02, .45), kneeL=(-.13, -.02, .45),
