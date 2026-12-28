@@ -271,3 +271,16 @@
 
 ## 26 Dec (Claude Code, StudyFolio): sounds for the StudyFolio film
 - Not an episode. On his word, audio job sfx-studyfolio-film-01 added 55 CC0 sounds (coin, mechanical keys, boat engine, foghorn, whooshes, braams, risers, pencil). Not screened by sfx-screen yet: treat them as unscreened for episodes. Nothing else was changed.
+
+## 28 Dec (Claude Duet): Ep09 generator fumes, stills v1
+- Precious asked what to post today. Pick: generator fumes / carbon monoxide (US Winter Storm Arabella outages over Christmas,
+  harmattan nights in Nigeria, Rivers family of six Jan 2026). Runner-up: a firework that doesn't go off (NYE).
+- New: episodes/ep09-fumes (set9.py re-dresses Ep04's bedroom + parlour with a generator + a yard; hero9.py red tee, brother at
+  0.84 scale; shots.py; ui9.py with 2:07 AM clock + CO meter + "shown in red" note; frames9.py). Stills render in about 2 s a
+  frame at 1080x1920 in the sandbox (after apt install libegl1 libegl-mesa0).
+- Lessons: (1) alpha particles are HDR colour before the tone map: CO haze at .6 colour/.045 alpha was invisible, at 1.15/.075 it
+  reads; (2) haze near the camera paints the face: _near_fade() drops particles within 1.6 m of the eye; (3) a camera within
+  0.3 m of a curtain or wall shows flat colour, check each new indoor camera in a raw still; (4) hiker5 body: zip and pocket
+  flaps read as a jacket, hero9 filters them out for a T-shirt.
+- No voice take yet (no Gemini key in this sandbox; voice-test.yml on Actions on his OK to the script). Next: his check of the
+  script and stills > take > voice_build > re-render stills on real times > three mixes > listen.yml > his yes > render.

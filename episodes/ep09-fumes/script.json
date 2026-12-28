@@ -1,0 +1,28 @@
+{
+ "id": "ep09-fumes-a",
+ "title": "Episode 9: Generator fumes in your room (Algieba) take A",
+ "qa_context": "a 60-second second-person survival YouTube Short: at night a generator running in the next room fills your bedroom with carbon monoxide, which has no smell; narrated by one mature male voice with energy, smoothness and firmness, like a confident expert talking you through it",
+ "persona": "Mature, naturally authoritative male narrator with a rich, slightly low voice. Energetic, smooth and firm: a confident expert talking the listener through danger, engaged and driving forward. Serious, immersive, intelligent, composed under pressure, naturally expressive. Fully projected voice, never hushed, never whispered. Not cheerful, not bossy or shouting, not robotic, not a horror trailer, not an AI assistant.",
+ "style_base": "mature authoritative male narrator, rich and low, fully voiced and projected (never hushed or whispered), smooth flowing delivery with steady energy and firmness, controlled intensity, crisp articulation, cinematic suspense; never cheerful, never bossy; brisk pace about 175 words per minute, pauses short",
+ "engines": ["gemini"],
+ "gemini": {"model": "gemini-3.8-flash-tts", "fallback_model": "gemini-3.1-flash-tts-preview", "voices": ["Algieba"]},
+ "facts": [
+  "CDC (cdc.gov/carbon-monoxide/about): CO is an odorless, colorless gas that kills without warning; most common symptoms headache, dizziness, weakness, upset stomach, confusion, flu-like; people who are sleeping or drunk can die before they have symptoms; never use a generator inside your home or garage, even if doors and windows are open; run generators at least 20 feet from windows, doors and vents.",
+  "CPSC release 26-237 (30 Jan 2026): nearly 100 US consumers die each year from CO from portable generators; CO from generators can kill in minutes; operate portable generators outside only, at least 20 feet from the house; opening doors or windows will not provide enough ventilation to prevent lethal levels of CO; never ignore a CO alarm: get outside immediately, then call 911.",
+  "NHS (nhs.uk carbon-monoxide-poisoning): symptoms headache, dizziness, feeling sick, weakness, tiredness and confusion; if you think you have CO poisoning, stop using the appliance if you can, go outside, get medical advice; do not go back in until advised.",
+  "Rivers State, Nigeria (Daily Trust / AllAfrica, 13 Jan 2026): six members of one family found dead in Ogale, Eleme; police said a generator was left running inside the parlour while the family slept."
+ ],
+ "lines": [
+  {"text": "Generator fumes are filling your room. And you can't smell a thing.", "style": "immediate danger happening to the listener right now; firm and gripping from the first word; weight on 'Generator fumes' and on 'can't smell a thing'"},
+  {"text": "Power's out, so the generator's running in the next room.", "style": "plain, matter-of-fact set-up, a quick beat; the ordinary night that hides the danger"},
+  {"text": "Two A.M. You wake up. Pounding headache. Dizzy. Sick.", "style": "short heavy beats, each word its own cold step; 'Two A.M.' crisp; grave on 'Dizzy. Sick.'"},
+  {"text": "Your brain says it's just the flu. So: open the window and sleep it off. Take a painkiller and lie down. Or wake everyone and get out.", "style": "tension tightening, driving forward; a dry edge on 'it's just the flu'; three options evenly, one small beat each, slightly faster at the end"},
+  {"text": "Pick one. Right now.", "style": "short and pressing, firm, not whispered: 'Pick one.' then a beat, 'Right now.'"},
+  {"text": "Open window? Not enough to clear a running generator's fumes.", "style": "quick confident debunk; crisp on 'Not enough'"},
+  {"text": "Painkiller and bed? That's how whole families die asleep. Carbon monoxide has no smell, no colour. Asleep, you may never feel it.", "style": "sudden drop to grave and plain, slower; 'That's how whole families die asleep' heavy and quiet but fully voiced; clear and crisp on 'no smell, no colour'"},
+  {"text": "Get out. That's the one. Wake everyone, get into fresh air, then call for help. Don't go back in.", "style": "the reveal: lower and sure, then brisk practical instruction; firm on 'Don't go back in'"},
+  {"text": "Generators go outside, at least twenty feet from the house. Never indoors. Never in a garage.", "style": "steady authority, clear rule; two firm separate beats on 'Never indoors. Never in a garage.'"},
+  {"text": "Wake up. Get out. Breathe.", "style": "recap: three firm separate beats, slower, memorable"},
+  {"text": "Send this to someone who runs a generator at night.", "style": "memorable payoff: a little lower and personal, land the last words"}
+ ]
+}

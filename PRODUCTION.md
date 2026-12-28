@@ -15,6 +15,7 @@ always say what is happening. If it is not in the repo, the other side does not 
 | 06 | The ice just broke (fell through lake ice) | **Review with Precious**: v1 rendered 17 Dec (`videos/the-last-minute-ep06-the-ice-just-broke-v1.mp4`, 64.8 s, -15 LUFS, Gemini watch pass), posting pack in `episodes/ep06-ice/POST.md`. He posts it himself | Claude Duet | `episodes/ep06-ice/` | 2026-12-17 |
 | 07 | Power line on your car | **Rendered v1** 2026-12-18 (storm version, 61.6 s), Gemini watch pass. File named as a hook (rule 21): `videos/a-power-line-just-fell-on-your-car-one-wrong-step-kills-you.mp4`; POST.md ready. Waits on Precious to upload | Claude Duet | `episodes/ep07-powerline/` | 2026-12-18 |
 | 08 | A rip current has you (movie vs real life) | **Rendered v2** 2026-12-23 (59.5 s, -15 LUFS), Gemini watch pass (v1; v2 only fixes a foam patch over the REAL LIFE shot). File named as a hook: `videos/a-rip-current-has-you-swimming-back-to-the-beach-is-the-trap.mp4`; posting pack `episodes/ep08-rip/POST.md`. Engine upgrades merged into main. | Claude Duet | `episodes/ep08-rip/` | 2026-12-23 |
+| 09 | Generator fumes are filling your room (carbon monoxide) | **Stills** v1 28 Dec (15 frames, cover passes rule 16, captions PASS). Script in `episodes/ep09-fumes/script.json`; waiting on Precious's check of script + stills before the voice take | Claude Duet | `episodes/ep09-fumes/` | 2026-12-28 |
 
 Status words: Brief ready > Planning > Voice takes > Stills > Rendering > Review with Precious > Posted.
 
