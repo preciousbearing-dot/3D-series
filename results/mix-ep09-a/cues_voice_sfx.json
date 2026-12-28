@@ -1,0 +1,156 @@
+[
+ {
+  "t": 0.05,
+  "stem": "sfx",
+  "sound": "low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)",
+  "cause": "cover title slams in",
+  "phone_loss_db": 7.2
+ },
+ {
+  "t": 7.94,
+  "stem": "sfx",
+  "sound": "bed sheets (rustling-bed-sheets-644490)",
+  "cause": "S3: he sits up in bed",
+  "phone_loss_db": 2.3
+ },
+ {
+  "t": 8.24,
+  "stem": "sfx",
+  "sound": "bed creak (wood-creak-single-v1-502505)",
+  "cause": "S3: the bed takes his weight as he sits up",
+  "phone_loss_db": 1.2
+ },
+ {
+  "t": 13.88,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"open\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 15.72,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"take\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 18.2,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"wake\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 19.6,
+  "stem": "sfx",
+  "sound": "heartbeat + phone layer (heartbeat-1-164648)",
+  "cause": "freeze on his face while the 3-2-1 counts down",
+  "phone_loss_db": 9.3
+ },
+ {
+  "t": 22.18,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 3",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 23.18,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 2",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 24.18,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 1",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 25.43,
+  "stem": "sfx",
+  "sound": "window latch and swing (window-click-and-slide-open-and-669069)",
+  "cause": "S5: he unlatches and opens the window",
+  "phone_loss_db": 2.5
+ },
+ {
+  "t": 29.53,
+  "stem": "sfx",
+  "sound": "bed sheets (rustling-bed-sheets-644490)",
+  "cause": "S6: he lies back down",
+  "phone_loss_db": 2.1
+ },
+ {
+  "t": 29.88,
+  "stem": "sfx",
+  "sound": "bed creak (wood-creak-single-v3-502511)",
+  "cause": "S6: the bed creaks under him",
+  "phone_loss_db": 1.1
+ },
+ {
+  "t": 38.45,
+  "stem": "sfx",
+  "sound": "whoosh (whoosh-stereo-light-transition-701104)",
+  "cause": "the answer: GET OUT",
+  "phone_loss_db": 0.5
+ },
+ {
+  "t": 40.12,
+  "stem": "sfx",
+  "sound": "hands on his shoulder (thump-cloth-389999)",
+  "cause": "S7: he shakes his brother awake",
+  "phone_loss_db": 3.6
+ },
+ {
+  "t": 40.52,
+  "stem": "sfx",
+  "sound": "sheets (rustling-bed-sheets-644490)",
+  "cause": "S7: the brother stirs on his mattress",
+  "phone_loss_db": 7.7
+ },
+ {
+  "t": 42.5,
+  "stem": "sfx",
+  "sound": "front door opens (opening-the-front-door-440919)",
+  "cause": "cut to the yard: they come out of the front door",
+  "phone_loss_db": 4.1
+ },
+ {
+  "t": 43.15,
+  "stem": "sfx",
+  "sound": "phone keypad (dialing-numbers-432313)",
+  "cause": "S8: he calls for help",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 44.4,
+  "stem": "sfx",
+  "sound": "ringing tone (ring-back-tone-475550)",
+  "cause": "S8: the call rings out from his phone",
+  "phone_loss_db": 2.7
+ },
+ {
+  "t": 51.98,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"wake\" lands",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 53.02,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"get\" lands",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 53.98,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"breathe\" lands",
+  "phone_loss_db": 0.1
+ }
+]

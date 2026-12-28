@@ -122,7 +122,7 @@ eng_clear = eng                                                     # same space
 eng_wall = lowpass(eng, 320) * 1.6                                  # through the bedroom wall and the door gap
 eng_house = lowpass(eng, 220) * 1.4                                 # from the yard, through the house front
 n = len(eng); g = lambda z: z[:n]
-genv = eng_clear * (g(PARLOUR) * 1.0 + g(YARD_GEN) * .9) + eng_wall * g(BEDROOM) * .55 * (1 - .4 * g(FADE_B)) \
+genv = eng_clear * (g(PARLOUR) * 2.6 + g(YARD_GEN) * 2.3) + eng_wall * g(BEDROOM) * .55 * (1 - .4 * g(FADE_B)) \
        + eng_house * g(OUTSIDE) * (1 - g(YARD_GEN)) * .35
 put('place', 0.0, genv, -8, .15, 'generator engine (small-boat-engine-179362): full range in S2 and S9, low-passed through the wall in the bedroom, '
     'through the house front from the yard', 'the generator running in the next room; later the generator outside where it belongs (S9)')
@@ -209,6 +209,9 @@ for nm, x in (('mix', full), ('mix_nobed', nobed), ('mix_voice_sfx', vsfx)):
 rest = stems['sfx'] + stems['place'] + stems['bed']
 REPORT['voice_over_rest_db'] = round(db(voice[spk]) - db(rest[spk]), 1)
 for k in stems: REPORT[f'voice_over_{k}_db'] = round(db(voice[spk]) - db(stems[k][spk]), 1)
+for zn, z in (('bedroom', BEDROOM), ('parlour_S2', PARLOUR), ('yard_S9', YARD_GEN), ('yard_house_wall', OUTSIDE * (1 - YARD_GEN))):
+    m = (z[:L] > .9) & spk
+    if m.any(): REPORT[f'voice_over_generator_{zn}_db'] = round(db(voice[m]) - db(stems['place'][m]), 1)
 REPORT['dur'] = round(END, 2); REPORT['cues'] = len(CUES)
 print(json.dumps(REPORT, indent=1))
 json.dump(REPORT, open(f'{OUT}/report.json', 'w'), indent=1)
