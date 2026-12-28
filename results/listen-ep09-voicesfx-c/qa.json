@@ -1,0 +1,240 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.1",
+   "cue": "low hit + phone layer",
+   "heard": true,
+   "sounds_like": "heavy cinematic impact with a digital shimmer",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.3",
+   "cue": "bed sheets",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.6",
+   "cue": "bed creak",
+   "heard": true,
+   "sounds_like": "single wooden floor/frame creak",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.1",
+   "cue": "soft click (choice 1)",
+   "heard": true,
+   "sounds_like": "digital UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:17.1",
+   "cue": "soft click (choice 2)",
+   "heard": true,
+   "sounds_like": "digital UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:19.4",
+   "cue": "soft click (choice 3)",
+   "heard": true,
+   "sounds_like": "digital UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:21.3",
+   "cue": "heartbeat + phone layer",
+   "heard": true,
+   "sounds_like": "low rhythmic thumping with digital texture",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.4",
+   "cue": "count click 3",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.4",
+   "cue": "count click 2",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.4",
+   "cue": "count click 1",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:26.7",
+   "cue": "window latch and swing",
+   "heard": true,
+   "sounds_like": "mechanical latch click and sliding motion",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified as window-click-and-slide-open-and-669069"
+  },
+  {
+   "t": "00:30.6",
+   "cue": "bed sheets",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:30.9",
+   "cue": "bed creak",
+   "heard": true,
+   "sounds_like": "wood creak",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.0",
+   "cue": "whoosh",
+   "heard": true,
+   "sounds_like": "stereo air transition",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:42.3",
+   "cue": "hands on his shoulder",
+   "heard": true,
+   "sounds_like": "muffled cloth thump",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified as thump-cloth-389999"
+  },
+  {
+   "t": "00:42.7",
+   "cue": "sheets",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:46.5",
+   "cue": "engine switch",
+   "heard": true,
+   "sounds_like": "heavy mechanical toggle click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:46.9",
+   "cue": "front door opens",
+   "heard": true,
+   "sounds_like": "door latch and heavy swing",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.0",
+   "cue": "his shout 'hey!'",
+   "heard": true,
+   "sounds_like": "male vocal shout",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:48.9",
+   "cue": "phone keypad",
+   "heard": true,
+   "sounds_like": "DTMF dialing tones",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:58.1",
+   "cue": "click (recap 1)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.1",
+   "cue": "click (recap 2)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:59.9",
+   "cue": "click (recap 3)",
+   "heard": true,
+   "sounds_like": "UI click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": true,
+  "natural": true,
+  "note": "Verified as footsteps-wood-119871; sounds like bare feet on a hard surface."
+ },
+ "suspense_bed": {
+  "audible": false,
+  "helps_the_mood": false,
+  "distracts_from_voice": false,
+  "note": "No music bed present as requested."
+ },
+ "forest": {
+  "believable": false,
+  "note": "No crickets or outdoor ambience present as requested."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "The countdown and choice card pauses are well-timed for a vertical short."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The file correctly contains only voice and specific SFX, with silence where the generator and room tone would be."
+ ],
+ "verdict": "pass",
+ "summary": "The audio track perfectly aligns with the provided cue sheet and script. The narrator is clear and the sound effects are appropriately chosen and leveled. All requested exclusions (generator, crickets, room tone) were respected."
+}
