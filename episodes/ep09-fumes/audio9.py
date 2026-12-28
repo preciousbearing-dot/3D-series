@@ -107,9 +107,11 @@ def zone(pairs, soft=.12):
     z = np.zeros(N)
     for a, b in pairs: z[secs(max(0, a)):secs(min(b, END + 1))] = 1
     return np.convolve(z, np.ones(secs(soft)) / secs(soft), 'same')
-T_CALL = wt('call', 8) - .25
-PARLOUR = zone([(lt(2) - .05, lt(3) - .05)])                       # S2: same room as the generator
-YARD_GEN = zone([(lt(9) - .05, lt(10) - .05)])                      # S9: the generator outside, where it belongs
+T_CALL = lt(9) - .05                                                # cut to the yard (S8)
+T_IF = wt('if', 8) - .1                                             # S7b: on the way out, past the generator
+T_OFF = wt('switch', 8) + .25                                       # he switches it off
+PARLOUR = zone([(lt(2) - .05, lt(3) - .05), (T_IF, T_CALL)])       # S2 and S7b: same room as the generator
+YARD_GEN = zone([(lt(10) - .05, lt(11) - .05)])                     # S9: the generator outside, where it belongs
 OUTSIDE = zone([(T_CALL, END + 1)])                                 # S8-S11: in the yard
 BEDROOM = np.clip(1 - PARLOUR - OUTSIDE, 0, 1)                      # every other shot: inside the bedroom
 FADE_B = zone([(wt('asleep', 7) - .2, lt(8) - .05)], soft=.6)       # B: the picture fades as he drifts off
@@ -122,8 +124,11 @@ eng_clear = eng                                                     # same space
 eng_wall = lowpass(eng, 320) * 1.6                                  # through the bedroom wall and the door gap
 eng_house = lowpass(eng, 220) * 1.4                                 # from the yard, through the house front
 n = len(eng); g = lambda z: z[:n]
+RUN = np.ones(N); i_off = secs(T_OFF); RUN[i_off:i_off + secs(.45)] = np.linspace(1, 0, secs(.45)) ** 2; RUN[i_off + secs(.45):] = 0
+RUN = np.maximum(RUN, YARD_GEN)                                     # off in the house from the switch; S9 shows the rule, running outside
 genv = eng_clear * (g(PARLOUR) * 2.6 + g(YARD_GEN) * 2.3) + eng_wall * g(BEDROOM) * .55 * (1 - .4 * g(FADE_B)) \
        + eng_house * g(OUTSIDE) * (1 - g(YARD_GEN)) * .35
+genv = genv * g(RUN)
 put('place', 0.0, genv, -8, .15, 'generator engine (small-boat-engine-179362): full range in S2 and S9, low-passed through the wall in the bedroom, '
     'through the house front from the yard', 'the generator running in the next room; later the generator outside where it belongs (S9)')
 room = loop('room-tone-house-night-656629', d, fin=.5, fout=.5)
@@ -132,12 +137,13 @@ fan = loop('room-tone-with-computer-noise-192529', d, fin=.5, fout=.5)
 put('place', 0.0, highpass(fan, 200) * g(BEDROOM) * (1 - .6 * g(FADE_B)), -24, -.3, 'pedestal fan whirr (room-tone-with-computer-noise-192529)', 'the fan by the wardrobe, powered by the generator')
 cr = loop('night-crickets-734642', d, fin=.4, fout=1.5)
 put('place', 0.0, cr * g(OUTSIDE) + lowpass(cr, 900) * g(BEDROOM) * .25, -16, 0, 'night crickets (night-crickets-734642)', 'outside: the yard at night; faint through the bedroom window')
-put('place', wt('fresh', 8) + .3 if wt('fresh', 8) + .3 > T_CALL else T_CALL + .6, clip('distant-dog-bark-813116', 2.0, fade_out=.6), -24, -.5, 'distant dog (distant-dog-bark-813116)', 'a dog barks somewhere down the street (yard)')
+put('place', T_CALL + 1.4, clip('distant-dog-bark-813116', 2.0, fade_out=.6), -24, -.5, 'distant dog (distant-dog-bark-813116)', 'a dog barks somewhere down the street (yard)')
 
 # ================================================================== SFX: things you see happen
 put('sfx', .05, phone_layer(clip('sound-design-elements-impact-sfx-ps-749465', 2.5, fade_out=1.2), mix=.6), -16, 0, 'low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)', 'cover title slams in')
 put('sfx', wt('wake', 3) - .1, clip('rustling-bed-sheets-644490', 1.6, fade_out=.5), -16, .1, 'bed sheets (rustling-bed-sheets-644490)', 'S3: he sits up in bed')
 put('sfx', wt('wake', 3) + .2, clip('wood-creak-single-v1-502505', 1.0, fade_out=.3), -20, .1, 'bed creak (wood-creak-single-v1-502505)', 'S3: the bed takes his weight as he sits up')
+put('sfx', T_OFF - .02, clip('mechanical-switch-latch-02-815493', .6, fade_out=.2), -12, .1, 'engine switch (mechanical-switch-latch-02-815493)', 'S7b: he flips the generator switch off; the engine dies')
 for w in ('open', 'take', 'wake'):
     put('sfx', wt(w, 4) - .05, clip('soft-ui-button-click-528561'), -21, 0, 'soft click (soft-ui-button-click-528561)', f'choice card "{w}" appears')
 put('sfx', wt('pick', 5) - .2, phone_layer(clip('heartbeat-1-164648', (lt(6) - wt('pick', 5)) + .1, fade_out=.4), drive=8.0, mix=1.0), -11, 0, 'heartbeat + phone layer (heartbeat-1-164648)', 'freeze on his face while the 3-2-1 counts down')
@@ -153,11 +159,11 @@ put('sfx', lt(8) - .1, clip('whoosh-stereo-light-transition-701104', 1.4, fade_o
 put('sfx', wt('wake', 8) - .05, clip('thump-cloth-389999', .8, fade_out=.2), -15, -.2, 'hands on his shoulder (thump-cloth-389999)', 'S7: he shakes his brother awake')
 put('sfx', wt('wake', 8) + .35, clip('rustling-bed-sheets-644490', 1.2, skip=2.0, fade_out=.4), -18, -.2, 'sheets (rustling-bed-sheets-644490)', 'S7: the brother stirs on his mattress')
 for k in range(4):
-    put('sfx', T_CALL - 1.45 + k * .26, clip('footsteps-wood-119871', .35, skip=.3 * k, fade_out=.1), -19 + k, (-.2, .2)[k % 2], 'bare feet hurrying to the front door (footsteps-wood-119871)' if k == 0 else None, 'they hurry out through the parlour (end of S7, before the cut outside)')
-put('sfx', T_CALL - .35, clip('opening-the-front-door-440919', 1.6, fade_out=.4), -14, 0, 'front door opens (opening-the-front-door-440919)', 'cut to the yard: they come out of the front door')
-put('sfx', wt('call', 8) + .05, clip('dialing-numbers-432313', 1.2, fade_out=.3), -21, .25, 'phone keypad (dialing-numbers-432313)', 'S8: he calls for help')
-put('sfx', wt('call', 8) + 1.3, clip('ring-back-tone-475550', 1.8, fade_out=.6), -26, .25, 'ringing tone (ring-back-tone-475550)', 'S8: the call rings out from his phone')
-for w, ln in (('wake', 10), ('get', 10), ('breathe', 10)):
+    put('sfx', T_IF - .9 + k * .26, clip('footsteps-wood-119871', .35, skip=.3 * k, fade_out=.1), -19 + k, (-.2, .2)[k % 2], 'bare feet hurrying to the front door (footsteps-wood-119871)' if k == 0 else None, 'they hurry out through the parlour (end of S7, before the cut outside)')
+put('sfx', T_CALL - .45, clip('opening-the-front-door-440919', 1.6, fade_out=.4), -14, 0, 'front door opens (opening-the-front-door-440919)', 'cut to the yard: they come out of the front door')
+put('sfx', we('shout', 9) - .05, clip('men-shouting-hey-57204', 1.1, fade_out=.3), -16, -.3, 'his shout "hey!" (men-shouting-hey-57204)', 'S8: hand at his mouth, he shouts for the neighbours')
+put('sfx', wt('call', 9) + .05, clip('dialing-numbers-432313', 1.2, fade_out=.3), -21, .25, 'phone keypad (dialing-numbers-432313)', 'S8: or he calls for help')
+for w, ln in (('wake', 11), ('get', 11), ('breathe', 11)):
     put('sfx', wt(w, ln) - .03, clip('soft-ui-button-click-528561'), -20, 0, 'click (soft-ui-button-click-528561)', f'recap word "{w}" lands')
 
 # ================================================================== BED
@@ -167,7 +173,7 @@ d = lt(8) - .1 - (lt(3) - .2); x = loop('drone-15-12-2015-332246', d, fin=1.2, f
 x *= ramp(len(x), [(0, -6), (lt(4) - lt(3), 0), (lt(7) - lt(3), 2), (wt('asleep', 7) - lt(3), -2), (d, -6)])
 put('bed', lt(3) - .2, lowpass(x, 1000), -28, 0, 'tension drone (drone-15-12-2015-332246)', 'the symptoms, the choice, the wrong answers; it thins as he drifts off in B')
 d = END - (lt(8) - .1); x = pad(d, (110, 164.8, 220, 277.2), 1400)
-x *= ramp(len(x), [(0, -40), (1.2, -4), (lt(10) - lt(8), 0), (d - 2.0, 0), (d, -40)])
+x *= ramp(len(x), [(0, -40), (1.2, -4), (lt(11) - lt(8), 0), (d - 2.0, 0), (d, -40)])
 put('bed', lt(8) - .1, x, -27, 0, 'warm pad (code-made)', "the answer: 'Get out'. They reach the fresh air")
 
 # ================================================================== voice, duck, mix

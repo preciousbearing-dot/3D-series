@@ -106,6 +106,7 @@ def generator(t, running=1.0):
     """open-frame portable petrol generator (red tank, yellow panel, black tube frame, silver muffler)"""
     P = chain(T(*GEN), Ry(GEN_YAW)); it = []
     jig = .004 * running * np.sin(t * 95) ; P = P @ T(jig, abs(jig) * .5, 0)        # it shakes while it runs
+    it.append(('rbox', P @ chain(T(.285, .3, -.08), Rz(.5 if running > .5 else -.5), S(.012, .045, .02)), M['genRed'] if running > .5 else M['genBlack']))   # engine switch
     L, Wd, Hh = .62, .46, .5
     for sx in (-1, 1):                                   # tube cage: four posts, top and bottom rails both ways
         for sz in (-1, 1):

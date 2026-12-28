@@ -156,7 +156,7 @@ def chunks():
     if cur: out.append(cur)
     return out
 CH = None
-def no_cap(t): return t < 1.0 or lt(10) - .05 <= t < lt(11) - .05
+def no_cap(t): return t < 1.0 or lt(11) - .05 <= t < lt(12) - .05
 
 def draw_captions(L, t, c=None):
     global CH
@@ -193,7 +193,7 @@ def cover(L, t, info):
 
 def clock(L, t, info):
     sh = info['shot']
-    if sh in ('T0', 'S2', 'S9', 'S10', 'S11') or t < 1.0: return
+    if sh in ('T0', 'S2', 'S7b', 'S9', 'S10', 'S11') or t < 1.0: return
     if sh == 'S8':
         sp = pill('FRESH AIR', 34, fg=WHT, bg=(8, 10, 16, 200), pad=(20, 9), border=GRN + (220,))
         L.sprite(sp, SAFE[2] * Wd - sp.size[0] / 2, .085 * Ht + sp.size[1] / 2, 1.0, name='clock'); return
@@ -251,7 +251,7 @@ def draw_cards(L, t, info):
                  alpha=1 - smooth(seg(fu, .8, 1.0)) * (n == 1), name='count')
 
 def recap(L, t):
-    words = [('WAKE UP.', wl('wake', 10)), ('GET OUT.', wl('get', 10)), ('BREATHE.', wl('breathe', 10))]
+    words = [('WAKE UP.', wl('wake', 11)), ('GET OUT.', wl('get', 11)), ('BREATHE.', wl('breathe', 11))]
     for i, (w, t0) in enumerate(words):
         if t < t0: continue
         L.sprite(outlined(w, 124, fill=GRN if i == 1 else WHT, sw=10), Wd / 2, .2 * Ht + i * 150 * S, pop(t, t0, .22), name=f'recap{i}')
@@ -295,10 +295,10 @@ def compose(img, t, sc, info):
     elif sh == 'S2':
         fact(L, t, 'GENERATOR IN THE NEXT ROOM', wl("generator's", 2) - .1, col=YEL, name='nextroom', y=.2)
     elif sh == 'S3':
-        fact(L, t, 'HEADACHE · DIZZY · SICK', wl('pounding', 3) - .05, col=RED, name='symptoms', y=.24)
+        fact(L, t, 'HEADACHE · DIZZY · WEAK', wl('pounding', 3) - .05, col=RED, name='symptoms', y=.24)
     elif sh == 'S4':
         if t < wl('open', 4) - .1:
-            L.sprite(CD.brain_card('BRAIN TRAP', 'Your brain says:\n"It\'s just the flu."', S, 820), Wd / 2, .3 * Ht, pop(t, lt(4) - .05), name='brain')
+            L.sprite(CD.brain_card('BRAIN TRAP', 'Your brain says:\n"I\'m just tired. Sleep more."', S, 820), Wd / 2, .3 * Ht, pop(t, lt(4) - .05), name='brain')
         ring(L, c, face, t, lt(4) + .1)
     elif sh == 'S5':
         header(L, t, 'A  ·  OPEN THE WINDOW', lt(6) - .05, col=RED, y=.2)
@@ -309,16 +309,20 @@ def compose(img, t, sc, info):
     elif sh == 'S7':
         header(L, t, 'C  ·  GET OUT', lt(8) - .05, col=GRN)
         fact(L, t, 'WAKE EVERYONE', wl('wake', 8) - .1, col=GRN, name='wakeall')
+    elif sh == 'S7b':
+        header(L, t, 'ON YOUR WAY OUT?', wl('if', 8) - .05, col=GRN, y=.13)
+        fact(L, t, 'SWITCH IT OFF', wl('switch', 8) - .1, col=GRN, name='switchoff', y=.68)
     elif sh == 'S8':
-        fact(L, t, 'THEN CALL FOR HELP', wl('call', 8) - .1, col=GRN, name='callhelp', y=.2)
-        fact(L, t, "DON'T GO BACK IN", wl("don't", 8) - .1, col=YEL, name='dontgoback', y=.27)
+        fact(L, t, 'SHOUT FOR NEIGHBOURS', wl('shout', 9) - .1, col=GRN, name='neighbours', y=.2)
+        fact(L, t, 'OR CALL FOR HELP', wl('call', 9) - .1, col=GRN, name='callhelp', y=.27)
+        fact(L, t, "DON'T GO BACK IN", wl("don't", 9) - .1, col=YEL, name='dontgoback', y=.34)
     elif sh == 'S9':
-        distance(L, c, t, wl('twenty', 9) - .1)
-        fact(L, t, 'NEVER INDOORS. NEVER IN A GARAGE.', wl('never', 9) - .1, col=RED, name='never', y=.2)
+        distance(L, c, t, wl('twenty', 10) - .1)
+        fact(L, t, 'NEVER INDOORS. NEVER IN A GARAGE.', wl('never', 10) - .1, col=RED, name='never', y=.2)
     elif sh == 'S10':
         recap(L, t)
     elif sh == 'S11':
-        L.sprite(note(FOOT_END), Wd / 2, .14 * Ht, 1.0, alpha=seg(t, lt(11), lt(11) + .3), name='foot')
+        L.sprite(note(FOOT_END), Wd / 2, .14 * Ht, 1.0, alpha=seg(t, lt(12), lt(12) + .3), name='foot')
     draw_cards(L, t, info)
     draw_captions(L, t, c)
     base = img.convert('RGBA'); base.alpha_composite(L.im)

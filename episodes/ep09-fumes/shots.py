@@ -35,6 +35,7 @@ def wt(word, n=1):
 def lt(i): return WORDS['lines'][i - 1]['s']
 def le(i): return WORDS['lines'][i - 1]['e']
 FREEZE = (le(5) + .15, lt(6) - .25)
+T_OFF = wt('switch') + .25           # he flips the generator's switch on his way out
 THUMB_T = 0.3
 
 def W(M, p): return (M @ np.r_[p, 1.0])[:3]
@@ -126,10 +127,11 @@ def scene(t, c, items, lights, env=None, post=None, parts=None):
 def bulb_k(t):
     """the bulb runs off the generator; in B (lying back down) the picture itself fades as he does"""
     return 1.0
+def gen_on(t): return 0.0 if t >= T_OFF else 1.0
 def room(t, door=.8, duvet_back=0.0, window_open=0.0, ceiling=True, kid=True, kid_pose=None, kid_on=True):
     it = St.bedroom(t, door=door, duvet_back=duvet_back, window_open=window_open)
     if not ceiling: it = [x for x in it if not (x[0] == 'box' and x[1][1, 3] > St.H - .01)]
-    it += St.parlour(); g, src = St.generator(t); it += g
+    it += St.parlour(); g, src = St.generator(t, running=gen_on(t)); it += g
     if kid and kid_on:
         P = chain(T(-1.45, .27, -.45), Ry(np.pi), Rx(-np.pi / 2))
         k_it, _ = HE.person(P, kid_pose or HE.LIE, kid=True); it += k_it
@@ -245,6 +247,26 @@ def s7(t):
     setcam(c); parts = co_haze(t, co_level(t), .45)
     return scene(t, handheld(c, t, 1.0), it, room_lights(t), parts=parts), dict(shot='S7', info=info, c=c)
 
+# ------------------------------------------------------------------ S7b on the way out: past the generator, he switches it off
+def s7b(t):
+    gp = St.GEN; yaw = St.GEN_YAW
+    dvec = np.array([np.cos(yaw), 0, -np.sin(yaw)])
+    P = chain(T(gp[0] + .5 * dvec[0], .86, gp[2] + .5 * dvec[2]), Ry(-1.07))
+    sw = (chain(T(*gp), Ry(yaw)) @ np.array([.29, .3, -.08, 1.0]))[:3]
+    reach = smooth(seg(t, wt('switch') - .5, wt('switch') + .1))
+    Pin = np.linalg.inv(P)
+    hl = (Pin @ np.r_[sw + np.array([.04, .02, 0]), 1])[:3]
+    pose = dict(HE.STAND, lean=.55 * reach, handR=tuple(lerp(np.array([.27, -.03, .06]), hl, reach)), elbowR=(.5, .15, -.2), palmR=(0, 0, 1), curlR=.35,
+                head=(0, .25 * reach), look=(0, -.3 * reach), eyes='open', brow=.8, mouth=.3)
+    it, info = HE.person(P, pose); f = info['face']
+    Pk = chain(T(2.75, .86 * .84, -2.75), Ry(-1.9)); k_it, _ = HE.person(Pk, dict(HE.STAND, eyes='open', brow=.7), kid=True); it += k_it
+    r, src = room(t, door=1.3, kid_on=False); it += r
+    g = St.GEN + np.array([0, .3, 0])
+    c = cam(gp - dvec * 1.7 + np.array([.3, 1.55, .45]), (g * .4 + f * .6) + np.array([0, .12, 0]), fov=52)
+    L = room_lights(t, [dict(pos=tuple(g + np.array([.8, 1.1, -.9])), col=(.9, .8, .7), radius=3.2)])
+    setcam(c); parts = np.concatenate([co_haze(t, co_level(t), .5), exhaust(t, src, 1.0 * gen_on(t))])
+    return scene(t, handheld(c, t, .8), it, L, parts=parts), dict(shot='S7b', info=info, c=c, gen=True)
+
 # ------------------------------------------------------------------ S8 outside in the yard: fresh air, then the call
 def yard_scene(t, c, it, extra=()):
     o = St.YARD
@@ -253,7 +275,9 @@ def yard_scene(t, c, it, extra=()):
 def s8(t):
     o = St.YARD
     P = chain(T(o[0] + .4, .86, o[2] + 3.0), Ry(.25))
-    pose = HE.BREATHE
+    shout = smooth(seg(t, wt('shout') - .3, wt('shout'))) * (1 - smooth(seg(t, wt('call') - .4, wt('call'))))
+    pose = dict(HE.BREATHE, handR=tuple(lerp(np.array([.27, -.03, .06]), np.array([.1, .72, .24]), shout)), elbowR=(.5, .2, -.2), palmR=(-1, 0, 0), curlR=.4,
+                head=(-.5 * shout, -.1 * shout), mouth=.45 + .5 * shout)
     scr = Mat((.6, .8, 1.0), .2, emis=(2.2, 2.6, 3.0), shadow=False)
     it, info = HE.person(P, pose, screen=scr if pose is HE.PHONE else None); f = info['face']
     Pk = chain(T(o[0] - .55, .86, o[2] + 2.7), Ry(.5))
@@ -270,7 +294,7 @@ def s9(t):
     it += St.yard(t)
     G = chain(T(*(St.GEN_YARD - St.GEN)))
     g, src = St.generator(t); it += [(k, G @ m, mt) for k, m, mt in g]
-    u = ease_io(seg(t, lt(9), le(9)))
+    u = ease_io(seg(t, lt(10), le(10)))
     a = cam(o + np.array([4.6, 5.0, 12.5]), o + np.array([3.4, .4, 3.2]), fov=56)
     b = cam(o + np.array([4.4, 6.2, 13.5]), o + np.array([3.4, .3, 3.3]), fov=58)
     c = lerpcam(a, b, u)
@@ -289,7 +313,7 @@ def s10(t):
 
 def s11(t):
     sc, inf = s10(t)
-    u = ease_io(seg(t, lt(11), END_ANIM))
+    u = ease_io(seg(t, lt(12), END_ANIM))
     o = St.YARD
     sc['cam'] = lerpcam(cam(o + np.array([.6, 1.2, 9.5]), o + np.array([0, 1.4, 2.0]), fov=50), cam(o + np.array([.4, 2.5, 13.0]), o + np.array([0, 1.6, 1.0]), fov=50), u)
     inf['shot'] = 'S11'
@@ -299,9 +323,9 @@ def s11(t):
 def shot_table():
     return [('T0', 0.0, THUMB_T, thumb), ('S1', THUMB_T, lt(2) - .05, s1), ('S2', lt(2) - .05, lt(3) - .05, s2),
             ('S3', lt(3) - .05, lt(4) - .05, s3), ('S4', lt(4) - .05, lt(5) - .1, s4), ('S4F', lt(5) - .1, lt(6) - .05, s4f),
-            ('S5', lt(6) - .05, lt(7) - .05, s5), ('S6', lt(7) - .05, lt(8) - .05, s6), ('S7', lt(8) - .05, wt('call') - .25, s7),
-            ('S8', wt('call') - .25, lt(9) - .05, s8), ('S9', lt(9) - .05, lt(10) - .05, s9), ('S10', lt(10) - .05, lt(11) - .05, s10),
-            ('S11', lt(11) - .05, END_ANIM + 5, s11)]
+            ('S5', lt(6) - .05, lt(7) - .05, s5), ('S6', lt(7) - .05, lt(8) - .05, s6), ('S7', lt(8) - .05, wt('If') - .1, s7),
+            ('S7b', wt('If') - .1, lt(9) - .05, s7b), ('S8', lt(9) - .05, lt(10) - .05, s8), ('S9', lt(10) - .05, lt(11) - .05, s9),
+            ('S10', lt(11) - .05, lt(12) - .05, s10), ('S11', lt(12) - .05, END_ANIM + 5, s11)]
 
 def build(t):
     for name, a, b, fn in shot_table():
