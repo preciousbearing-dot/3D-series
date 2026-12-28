@@ -1,4 +1,4 @@
-"""Ep09 generator fumes narration: Algieba take B (voice-tests/ep09-fumes-b; take A had 'your' at 1.76 s, rule 22) -> episodes/ep09-fumes/voice.wav + words_new.json (real word times). Copied from ep08.
+"""Ep09 generator fumes narration: Algieba take C (voice-tests/ep09-fumes-c; Precious's escape steps, 28 Dec; take A had 'your' at 1.76 s, rule 22) -> episodes/ep09-fumes/voice.wav + words_new.json (real word times). Copied from ep08.
 
   python3 episodes/ep06-ice/voice_build.py [VOICE]   (default Algieba)
 
@@ -15,7 +15,7 @@ import align
 from lib import norm_words, spoken_text
 
 VOICE = sys.argv[1] if len(sys.argv) > 1 else 'Algieba'
-TEST = next(d for d in ('ep09-fumes-b', 'ep09-fumes-a')
+TEST = next(d for d in ('ep09-fumes-c', 'ep09-fumes-b', 'ep09-fumes-a')
             if os.path.exists(os.path.join(ROOT, f'voice-tests/{d}/takes/gemini-{VOICE}.wav')))
 SPEC = json.load(open(os.path.join(ROOT, f'voice-tests/{TEST}/script.json')))
 SRC = os.path.join(ROOT, f'voice-tests/{TEST}/takes/gemini-{VOICE}.wav')
@@ -24,7 +24,7 @@ LEAD, TAIL = 0.25, 1.4
 COUNTDOWN = 3.4       # silence after "Pick one. Right now." (3-2-1 on screen)
 GAP_LINE = 4          # "Pick one. Right now."
 MAXGAP = 0.55         # longest pause kept inside the narration
-KEEP_LONG = {7: 0.7, 9: 0.75, 10: 0.6}  # pause kept BEFORE (0-based line): the reveal ("Get out."), the recap, the send line
+KEEP_LONG = {7: 0.7, 10: 0.75, 11: 0.6}  # pause kept BEFORE (0-based line): the reveal ("Get out."), the recap, the send line
 
 a, sr = sf.read(SRC)
 if a.ndim > 1: a = a.mean(1)
