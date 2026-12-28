@@ -44,7 +44,7 @@ three-word recap; share line; Algieba narrator; captions off the face (rule 17, 
 - Opening passes rule 16 by a wide margin (cover: mean .46, colour 102; first 3 s: mean .49, colour 79).
 
 ## 4. Script (episodes/ep09-fumes/script.json, 144 words, Algieba, about 60-63 s with the 3.4 s count)
-1. Generator fumes are filling your room. And you can't smell a thing.
+1. You're breathing generator fumes. And you can't smell a thing. (take B; take A's "Generator fumes are filling your room" put "your" at 1.76 s, rule 22)
 2. Power's out, so the generator's running in the next room.
 3. Two A.M. You wake up. Pounding headache. Dizzy. Sick.
 4. Your brain says it's just the flu. So: open the window and sleep it off. Take a painkiller and lie down. Or wake everyone and get out.
@@ -73,7 +73,8 @@ three-word recap; share line; Algieba narrator; captions off the face (rule 17, 
 | S10 | L10 | Recap: WAKE UP. / GET OUT. / BREATHE. |
 | S11 | L11 | Pull-out on the two of them; footnote |
 
-## 6. Sound (to build after the take; rule 12, bed chosen for this story)
+## 6. Sound (audio9.py, mixes b; rule 12, bed chosen for this story)
+Precious, 28 Dec: the generator is loud when the camera is outside or with it, and reduced inside because the walls block it.
 Place: the generator's engine through the wall (muffled, louder in S2 and when the door is in shot), the pedestal fan, night
 insects outside the window, cooler and wider outside (crickets, a dog far off). Bed: low drone that thickens with the CO meter,
 cut thin in S6 as the picture fades; warm pad from "Get out". Cues: door creak, his groan on waking, cards clicks, heartbeat under

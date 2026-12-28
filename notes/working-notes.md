@@ -284,3 +284,15 @@
   flaps read as a jacket, hero9 filters them out for a T-shirt.
 - No voice take yet (no Gemini key in this sandbox; voice-test.yml on Actions on his OK to the script). Next: his check of the
   script and stills > take > voice_build > re-render stills on real times > three mixes > listen.yml > his yes > render.
+
+## 28 Dec evening (Claude Duet): Ep09 voice + mixes for the preview gate
+- Precious said "Record the voice". Take A (voice-tests/ep09-fumes-a) failed rule 22 ("your" at 1.76 s); line 1 rewritten to
+  "You're breathing generator fumes. And you can't smell a thing." Take B (ep09-fumes-b): 54.5 s raw, Gemini pass, 142/142 words
+  matched, built to 58.8 s (voice-build-ep09-fumes-b). hook_check PASS (you 0.25 s, generator 1.0 s).
+- Precious (28 Dec, his words, summarised): generator loud when the camera is outside/with it, reduced inside because the room
+  blocks the sound; mix everything carefully. audio9.py does this by shot zone (see lessons log).
+- Mixes in results/mix-ep09-b (b = a + bare footsteps to the front door, which Gemini said were missing). Gemini listen: full
+  pass ("filtering correctly simulates walls"), voice+SFX pass. CLAP doubted the window latch and cloth thump; Gemini heard both
+  right. No verified CC0 generator recording in the library: the engine is small-boat-engine-179362 at idle.
+- Stills v2 (real times) in /mnt/project-files/ep09-fumes/stills; mixes in /mnt/project-files/ep09-fumes/mixes.
+- Next: his ear on the full mix and voice+SFX; on his yes, render.py (copy ep08 with ui9) on Actions, watch.yml, POST.md.
