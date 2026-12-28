@@ -152,6 +152,8 @@ put('sfx', lt(7) + .4, clip('wood-creak-single-v3-502511', 1.0, fade_out=.3), -2
 put('sfx', lt(8) - .1, clip('whoosh-stereo-light-transition-701104', 1.4, fade_out=.5), -15, 0, 'whoosh (whoosh-stereo-light-transition-701104)', 'the answer: GET OUT')
 put('sfx', wt('wake', 8) - .05, clip('thump-cloth-389999', .8, fade_out=.2), -15, -.2, 'hands on his shoulder (thump-cloth-389999)', 'S7: he shakes his brother awake')
 put('sfx', wt('wake', 8) + .35, clip('rustling-bed-sheets-644490', 1.2, skip=2.0, fade_out=.4), -18, -.2, 'sheets (rustling-bed-sheets-644490)', 'S7: the brother stirs on his mattress')
+for k in range(4):
+    put('sfx', T_CALL - 1.45 + k * .26, clip('footsteps-wood-119871', .35, skip=.3 * k, fade_out=.1), -19 + k, (-.2, .2)[k % 2], 'bare feet hurrying to the front door (footsteps-wood-119871)' if k == 0 else None, 'they hurry out through the parlour (end of S7, before the cut outside)')
 put('sfx', T_CALL - .35, clip('opening-the-front-door-440919', 1.6, fade_out=.4), -14, 0, 'front door opens (opening-the-front-door-440919)', 'cut to the yard: they come out of the front door')
 put('sfx', wt('call', 8) + .05, clip('dialing-numbers-432313', 1.2, fade_out=.3), -21, .25, 'phone keypad (dialing-numbers-432313)', 'S8: he calls for help')
 put('sfx', wt('call', 8) + 1.3, clip('ring-back-tone-475550', 1.8, fade_out=.6), -26, .25, 'ringing tone (ring-back-tone-475550)', 'S8: the call rings out from his phone')
