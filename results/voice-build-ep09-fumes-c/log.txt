@@ -1,0 +1,13 @@
+Algieba: matched 158/159 words; voice 64.78 s (take 60.20 s)
+L1     0.25-  3.88 You're breathing generator fumes. And you can't smell a thing.
+L2     4.33-  6.81 Power's out, so the generator's running in the next room.
+L3     7.36- 12.54 Two A.M. You wake up. Pounding headache. Dizzy. So weak.
+L4    12.74- 20.98 Your brain says you're just tired. So: open the window and sleep it off. Take a painkiller and lie down. Or wake everyone and get out.
+L5    21.53- 22.99 Pick one. Right now.
+L6    26.59- 29.98 Open window? Not enough to clear a running generator's fumes.
+L7    30.51- 39.67 Painkiller and bed? That's how whole families die asleep. Carbon monoxide has no smell, no colour. Asleep, you may never feel it.
+L8    40.06- 47.02 Get out. That's the one. Wake everyone and get into fresh air. If the generator is on your way out, switch it off.
+L9    47.42- 50.62 Then shout for your neighbours, or call for help. Don't go back in.
+L10   51.06- 57.59 Generators go outside, at least twenty feet from the house. Never indoors. Never in a garage.
+L11   58.10- 60.62 Wake up. Get out. Breathe.
+L12   61.02- 63.32 Send this to someone who runs a generator at night.
