@@ -296,3 +296,13 @@
   right. No verified CC0 generator recording in the library: the engine is small-boat-engine-179362 at idle.
 - Stills v2 (real times) in /mnt/project-files/ep09-fumes/stills; mixes in /mnt/project-files/ep09-fumes/mixes.
 - Next: his ear on the full mix and voice+SFX; on his yes, render.py (copy ep08 with ui9) on Actions, watch.yml, POST.md.
+
+## 28 Dec night (Claude Duet): Ep09 take C after Precious's own story
+- He survived generator CO poisoning (five in a room, woke weak at 3 AM thinking it was overwork; neighbours switched the
+  generator off first) and asked for switching off and neighbours before a call. Take C (voice-tests/ep09-fumes-c): brain trap
+  "you're just tired", line 8 "If the generator is on your way out, switch it off.", new line 9 "Then shout for your neighbours,
+  or call for help. Don't go back in." 64.8 s, hook PASS, 158/159 words matched.
+- New shot S7b (parlour, he switches it off; exhaust stops), S8 shout pose; audio9 stops the engine at the switch (click +
+  0.45 s die-out) and keeps it running only in the S9 'where it belongs' shot. Mix c: Gemini full pass ("engine stop sounds
+  natural", "muffled vs clear perfectly executed"), voice+SFX pass. Stills v3 (16) in /mnt/project-files/ep09-fumes/stills.
+- Next: his ear on mix c; on yes, render.py (ep08 pattern, ui9) on Actions, watch.yml, POST.md.
