@@ -306,3 +306,12 @@
   0.45 s die-out) and keeps it running only in the S9 'where it belongs' shot. Mix c: Gemini full pass ("engine stop sounds
   natural", "muffled vs clear perfectly executed"), voice+SFX pass. Stills v3 (16) in /mnt/project-files/ep09-fumes/stills.
 - Next: his ear on mix c; on yes, render.py (ep08 pattern, ui9) on Actions, watch.yml, POST.md.
+
+## 28 Dec late (Claude Duet): Ep09 rendered
+- Precious said "Render it with the full mix", asked that the visuals sell it too. Fixed before the render: S1 opening (top-down
+  face, hard cut to the door), S4 framed on the face, S5 window reframed, every-1-s sheet checked.
+- render/ep09-v1 on Actions: videos/youre-breathing-generator-fumes-and-cant-smell-them.mp4, 1080x1920, 30 fps, 64.8 s,
+  -15.1 LUFS, 20.5 MB. watch.yml (watch/ep09-v1): Gemini pass, no issues; opening look pass on all 6 frames.
+- Posting pack: episodes/ep09-fumes/POST.md (title, description with search line first, sources, pinned comment, Private first).
+- Known limits: engine sound is a boat-engine stand-in; motion feel and the final ear are Precious's.
+- Next: he uploads Private, checks, then Public. Then Ep10 topic.
