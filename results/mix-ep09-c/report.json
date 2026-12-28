@@ -1,0 +1,24 @@
+{
+ "mix": {
+  "lufs": -15.1,
+  "peak_db": -1.5
+ },
+ "mix_nobed": {
+  "lufs": -14.8,
+  "peak_db": -1.5
+ },
+ "mix_voice_sfx": {
+  "lufs": -14.7,
+  "peak_db": -1.5
+ },
+ "voice_over_rest_db": 13.6,
+ "voice_over_sfx_db": 27.3,
+ "voice_over_place_db": 15.3,
+ "voice_over_bed_db": 19.3,
+ "voice_over_generator_bedroom_db": 20.1,
+ "voice_over_generator_parlour_S2_db": 10.3,
+ "voice_over_generator_yard_S9_db": 11.2,
+ "voice_over_generator_yard_house_wall_db": 24.3,
+ "dur": 65.98,
+ "cues": 32
+}

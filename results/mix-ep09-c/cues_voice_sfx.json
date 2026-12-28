@@ -1,0 +1,170 @@
+[
+ {
+  "t": 0.05,
+  "stem": "sfx",
+  "sound": "low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)",
+  "cause": "cover title slams in",
+  "phone_loss_db": 7.2
+ },
+ {
+  "t": 8.25,
+  "stem": "sfx",
+  "sound": "bed sheets (rustling-bed-sheets-644490)",
+  "cause": "S3: he sits up in bed",
+  "phone_loss_db": 2.3
+ },
+ {
+  "t": 8.55,
+  "stem": "sfx",
+  "sound": "bed creak (wood-creak-single-v1-502505)",
+  "cause": "S3: the bed takes his weight as he sits up",
+  "phone_loss_db": 1.2
+ },
+ {
+  "t": 15.09,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"open\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 17.09,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"take\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 19.4,
+  "stem": "sfx",
+  "sound": "soft click (soft-ui-button-click-528561)",
+  "cause": "choice card \"wake\" appears",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 21.33,
+  "stem": "sfx",
+  "sound": "heartbeat + phone layer (heartbeat-1-164648)",
+  "cause": "freeze on his face while the 3-2-1 counts down",
+  "phone_loss_db": 9.4
+ },
+ {
+  "t": 23.44,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 3",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 24.44,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 2",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 25.44,
+  "stem": "sfx",
+  "sound": "count click (soft-ui-button-click-528561)",
+  "cause": "countdown 1",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 26.69,
+  "stem": "sfx",
+  "sound": "window latch and swing (window-click-and-slide-open-and-669069)",
+  "cause": "S5: he unlatches and opens the window",
+  "phone_loss_db": 2.5
+ },
+ {
+  "t": 30.56,
+  "stem": "sfx",
+  "sound": "bed sheets (rustling-bed-sheets-644490)",
+  "cause": "S6: he lies back down",
+  "phone_loss_db": 2.1
+ },
+ {
+  "t": 30.91,
+  "stem": "sfx",
+  "sound": "bed creak (wood-creak-single-v3-502511)",
+  "cause": "S6: the bed creaks under him",
+  "phone_loss_db": 1.1
+ },
+ {
+  "t": 39.96,
+  "stem": "sfx",
+  "sound": "whoosh (whoosh-stereo-light-transition-701104)",
+  "cause": "the answer: GET OUT",
+  "phone_loss_db": 0.5
+ },
+ {
+  "t": 42.29,
+  "stem": "sfx",
+  "sound": "hands on his shoulder (thump-cloth-389999)",
+  "cause": "S7: he shakes his brother awake",
+  "phone_loss_db": 3.6
+ },
+ {
+  "t": 42.69,
+  "stem": "sfx",
+  "sound": "sheets (rustling-bed-sheets-644490)",
+  "cause": "S7: the brother stirs on his mattress",
+  "phone_loss_db": 7.7
+ },
+ {
+  "t": 43.42,
+  "stem": "sfx",
+  "sound": "bare feet hurrying to the front door (footsteps-wood-119871)",
+  "cause": "they hurry out through the parlour (end of S7, before the cut outside)",
+  "phone_loss_db": 3.3
+ },
+ {
+  "t": 46.53,
+  "stem": "sfx",
+  "sound": "engine switch (mechanical-switch-latch-02-815493)",
+  "cause": "S7b: he flips the generator switch off; the engine dies",
+  "phone_loss_db": 0.4
+ },
+ {
+  "t": 46.92,
+  "stem": "sfx",
+  "sound": "front door opens (opening-the-front-door-440919)",
+  "cause": "cut to the yard: they come out of the front door",
+  "phone_loss_db": 4.1
+ },
+ {
+  "t": 47.96,
+  "stem": "sfx",
+  "sound": "his shout \"hey!\" (men-shouting-hey-57204)",
+  "cause": "S8: hand at his mouth, he shouts for the neighbours",
+  "phone_loss_db": 0.4
+ },
+ {
+  "t": 48.9,
+  "stem": "sfx",
+  "sound": "phone keypad (dialing-numbers-432313)",
+  "cause": "S8: or he calls for help",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 58.07,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"wake\" lands",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 59.07,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"get\" lands",
+  "phone_loss_db": 0.1
+ },
+ {
+  "t": 59.95,
+  "stem": "sfx",
+  "sound": "click (soft-ui-button-click-528561)",
+  "cause": "recap word \"breathe\" lands",
+  "phone_loss_db": 0.1
+ }
+]

@@ -126,7 +126,7 @@ eng_house = lowpass(eng, 220) * 1.4                                 # from the y
 n = len(eng); g = lambda z: z[:n]
 RUN = np.ones(N); i_off = secs(T_OFF); RUN[i_off:i_off + secs(.45)] = np.linspace(1, 0, secs(.45)) ** 2; RUN[i_off + secs(.45):] = 0
 RUN = np.maximum(RUN, YARD_GEN)                                     # off in the house from the switch; S9 shows the rule, running outside
-genv = eng_clear * (g(PARLOUR) * 2.6 + g(YARD_GEN) * 2.3) + eng_wall * g(BEDROOM) * .55 * (1 - .4 * g(FADE_B)) \
+genv = eng_clear * (g(PARLOUR) * 2.0 + g(YARD_GEN) * 2.3) + eng_wall * g(BEDROOM) * .55 * (1 - .4 * g(FADE_B)) \
        + eng_house * g(OUTSIDE) * (1 - g(YARD_GEN)) * .35
 genv = genv * g(RUN)
 put('place', 0.0, genv, -8, .15, 'generator engine (small-boat-engine-179362): full range in S2 and S9, low-passed through the wall in the bedroom, '
