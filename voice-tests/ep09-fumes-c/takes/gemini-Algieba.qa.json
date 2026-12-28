@@ -1,0 +1,141 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're breathing generator fumes. And you can't smell a thing.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and gripping",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Power's out, so the generator's running in the next room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "Two A.M. You wake up. Pounding headache. Dizzy. So weak.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "heavy and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Your brain says you're just tired. So: open the window and sleep it off. Take a painkiller and lie down. Or wake everyone and get out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "pressing and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Open window? Not enough to clear a running generator's fumes.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident debunk",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Painkiller and bed? That's how whole families die asleep. Carbon monoxide has no smell, no colour. Asleep, you may never feel it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "grave and quiet",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Get out. That's the one. Wake everyone and get into fresh air. If the generator is on your way out, switch it off.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Then shout for your neighbours, or call for help. Don't go back in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and firm",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Generators go outside, at least twenty feet from the house. Never indoors. Never in a garage.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Wake up. Get out. Breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and slow",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "heard": "Send this to someone who runs a generator at night.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "lower and personal",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator delivered a flawless performance that perfectly matched the script and emotional directions. The audio is clean with no glitches or artifacts.",
+  "lines_to_retake": []
+ }
+}
