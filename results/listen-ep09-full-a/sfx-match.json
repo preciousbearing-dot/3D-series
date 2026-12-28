@@ -1,0 +1,595 @@
+{
+ "model": "laion/clap-htsat-unfused",
+ "rule": "PASS = own label in top 5 of 28 and no red flag above it",
+ "files": 21,
+ "pass": 18,
+ "check": 3,
+ "likely_wrong": [
+  "assets/sfx/window-click-and-slide-open-and-669069.mp3",
+  "assets/sfx/thump-cloth-389999.mp3"
+ ],
+ "not_verified_in_use": [],
+ "unchecked_cues": [
+  "generator engine (small-boat-engine-179362): full range in S2 and S9, low-passed through the wall in the bedroom, through the house front from the yard",
+  "warm pad (code-made)"
+ ],
+ "rows": [
+  {
+   "file": "assets/sfx/room-tone-house-night-656629.mp3",
+   "label": "night room tone",
+   "name": "Room tone, house, night.",
+   "id": 656629,
+   "screen": "verified",
+   "score": 0.439,
+   "rank": 3,
+   "of": 28,
+   "top3": [
+    [
+     "bed sheets",
+     0.522
+    ],
+    [
+     "hands on his shoulder",
+     0.444
+    ],
+    [
+     "night room tone",
+     0.439
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/room-tone-with-computer-noise-192529.mp3",
+   "label": "pedestal fan whirr",
+   "name": "Room tone with computer noise",
+   "id": 192529,
+   "screen": "verified",
+   "score": 0.448,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "pedestal fan whirr",
+     0.448
+    ],
+    [
+     "night room tone",
+     0.324
+    ],
+    [
+     "white noise static",
+     0.292
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/night-crickets-734642.mp3",
+   "label": "night crickets",
+   "name": "Night crickets",
+   "id": 734642,
+   "screen": "verified",
+   "score": 0.481,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "night crickets",
+     0.481
+    ],
+    [
+     "night room tone",
+     0.307
+    ],
+    [
+     "silence",
+     0.23
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/postapocalyptic-drone-452999.mp3",
+   "label": "drone",
+   "name": "Postapocalyptic Drone",
+   "id": 452999,
+   "screen": "verified",
+   "score": 0.209,
+   "rank": 2,
+   "of": 28,
+   "top3": [
+    [
+     "tension drone",
+     0.372
+    ],
+    [
+     "drone",
+     0.209
+    ],
+    [
+     "low hit + phone layer",
+     0.185
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/sound-design-elements-impact-sfx-ps-749465.mp3",
+   "label": "low hit + phone layer",
+   "name": "Sound Design Elements Impact SFX PS 001",
+   "id": 749465,
+   "screen": "verified",
+   "score": 0.329,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "low hit + phone layer",
+     0.329
+    ],
+    [
+     "a video game sound effect",
+     0.221
+    ],
+    [
+     "whoosh",
+     0.218
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/drone-15-12-2015-332246.mp3",
+   "label": "tension drone",
+   "name": "Drone - 15.12.2015",
+   "id": 332246,
+   "screen": "verified",
+   "score": 0.378,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "tension drone",
+     0.378
+    ],
+    [
+     "drone",
+     0.242
+    ],
+    [
+     "ringing tone",
+     0.158
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/rustling-bed-sheets-644490.mp3",
+   "label": "bed sheets",
+   "name": "Rustling bed sheets",
+   "id": 644490,
+   "screen": "verified",
+   "score": 0.455,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "bed sheets",
+     0.455
+    ],
+    [
+     "sheets",
+     0.24
+    ],
+    [
+     "bed creak",
+     0.139
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/wood-creak-single-v1-502505.mp3",
+   "label": "bed creak",
+   "name": "Wood Creak Single V1",
+   "id": 502505,
+   "screen": "verified",
+   "score": 0.456,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "bed creak",
+     0.456
+    ],
+    [
+     "window latch and swing",
+     0.131
+    ],
+    [
+     "bed sheets",
+     0.109
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "soft click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.202,
+   "rank": 4,
+   "of": 28,
+   "top3": [
+    [
+     "click",
+     0.307
+    ],
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ]
+   ],
+   "beaten_by_flags": [
+    "electronic glitch noise"
+   ],
+   "verdict": "CHECK",
+   "tier": "CHECK"
+  },
+  {
+   "file": "assets/sfx/heartbeat-1-164648.mp3",
+   "label": "heartbeat + phone layer",
+   "name": "Heartbeat_1.WAV",
+   "id": 164648,
+   "screen": "verified",
+   "score": 0.619,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "heartbeat + phone layer",
+     0.619
+    ],
+    [
+     "hip hop beat loop",
+     0.318
+    ],
+    [
+     "low hit + phone layer",
+     0.293
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "count click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.263,
+   "rank": 2,
+   "of": 28,
+   "top3": [
+    [
+     "click",
+     0.307
+    ],
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/window-click-and-slide-open-and-669069.mp3",
+   "label": "window latch and swing",
+   "name": "window click and slide open and close.wav",
+   "id": 669069,
+   "screen": "verified",
+   "score": 0.088,
+   "rank": 8,
+   "of": 28,
+   "top3": [
+    [
+     "bed sheets",
+     0.257
+    ],
+    [
+     "hands on his shoulder",
+     0.235
+    ],
+    [
+     "click",
+     0.22
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/wood-creak-single-v3-502511.mp3",
+   "label": "bed creak",
+   "name": "Wood Creak Single V3",
+   "id": 502511,
+   "screen": "verified",
+   "score": 0.468,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "bed creak",
+     0.468
+    ],
+    [
+     "bed sheets",
+     0.15
+    ],
+    [
+     "window latch and swing",
+     0.132
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/whoosh-stereo-light-transition-701104.mp3",
+   "label": "whoosh",
+   "name": "Whoosh stereo light (transition)",
+   "id": 701104,
+   "screen": "verified",
+   "score": 0.358,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "whoosh",
+     0.358
+    ],
+    [
+     "sheets",
+     0.278
+    ],
+    [
+     "bed sheets",
+     0.242
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/thump-cloth-389999.mp3",
+   "label": "hands on his shoulder",
+   "name": "thump- cloth",
+   "id": 389999,
+   "screen": "verified",
+   "score": -0.065,
+   "rank": 24,
+   "of": 28,
+   "top3": [
+    [
+     "window latch and swing",
+     0.327
+    ],
+    [
+     "whoosh",
+     0.272
+    ],
+    [
+     "a video game sound effect",
+     0.268
+    ]
+   ],
+   "beaten_by_flags": [
+    "a video game sound effect",
+    "a gunshot",
+    "an explosion",
+    "electronic glitch noise",
+    "music",
+    "hip hop beat loop",
+    "silence"
+   ],
+   "verdict": "CHECK",
+   "tier": "LIKELY_WRONG"
+  },
+  {
+   "file": "assets/sfx/rustling-bed-sheets-644490.mp3",
+   "label": "sheets",
+   "name": "Rustling bed sheets",
+   "id": 644490,
+   "screen": "verified",
+   "score": 0.24,
+   "rank": 2,
+   "of": 28,
+   "top3": [
+    [
+     "bed sheets",
+     0.455
+    ],
+    [
+     "sheets",
+     0.24
+    ],
+    [
+     "bed creak",
+     0.139
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/opening-the-front-door-440919.mp3",
+   "label": "front door opens",
+   "name": "Opening The Front Door",
+   "id": 440919,
+   "screen": "verified",
+   "score": 0.331,
+   "rank": 2,
+   "of": 28,
+   "top3": [
+    [
+     "window latch and swing",
+     0.503
+    ],
+    [
+     "front door opens",
+     0.331
+    ],
+    [
+     "bed creak",
+     0.168
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/dialing-numbers-432313.mp3",
+   "label": "phone keypad",
+   "name": "dialing numbers.wav",
+   "id": 432313,
+   "screen": "verified",
+   "score": 0.402,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "phone keypad",
+     0.402
+    ],
+    [
+     "ringing tone",
+     0.291
+    ],
+    [
+     "electronic glitch noise",
+     0.235
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/distant-dog-bark-813116.mp3",
+   "label": "distant dog",
+   "name": "Distant Dog Bark",
+   "id": 813116,
+   "screen": "verified",
+   "score": 0.241,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "distant dog",
+     0.241
+    ],
+    [
+     "count click",
+     0.164
+    ],
+    [
+     "night room tone",
+     0.135
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/ring-back-tone-475550.mp3",
+   "label": "ringing tone",
+   "name": "Ring Back Tone",
+   "id": 475550,
+   "screen": "verified",
+   "score": 0.534,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "ringing tone",
+     0.534
+    ],
+    [
+     "a video game sound effect",
+     0.396
+    ],
+    [
+     "phone keypad",
+     0.379
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  },
+  {
+   "file": "assets/sfx/soft-ui-button-click-528561.mp3",
+   "label": "click",
+   "name": "Soft UI Button Click",
+   "id": 528561,
+   "screen": "verified",
+   "score": 0.307,
+   "rank": 1,
+   "of": 28,
+   "top3": [
+    [
+     "click",
+     0.307
+    ],
+    [
+     "count click",
+     0.263
+    ],
+    [
+     "electronic glitch noise",
+     0.238
+    ]
+   ],
+   "beaten_by_flags": [],
+   "verdict": "PASS",
+   "tier": "PASS"
+  }
+ ]
+}

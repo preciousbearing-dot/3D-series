@@ -1,0 +1,304 @@
+{
+ "voice_clear_everywhere": true,
+ "voice_masked_at": [],
+ "cues": [
+  {
+   "t": "00:00.0",
+   "cue": "drone (postapocalyptic-drone-452999)",
+   "heard": true,
+   "sounds_like": "low atmospheric drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "generator engine (small-boat-engine-179362)",
+   "heard": true,
+   "sounds_like": "small petrol engine",
+   "fits": true,
+   "level": "ok",
+   "note": "Filtering correctly simulates walls; transitions from muffled to clear are natural."
+  },
+  {
+   "t": "00:00.0",
+   "cue": "night crickets (night-crickets-734642)",
+   "heard": true,
+   "sounds_like": "outdoor night insects",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "night room tone (room-tone-house-night-656629)",
+   "heard": true,
+   "sounds_like": "quiet interior air",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.0",
+   "cue": "pedestal fan whirr (room-tone-with-computer-noise-192529)",
+   "heard": true,
+   "sounds_like": "steady mechanical fan",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:00.1",
+   "cue": "low hit + phone layer (sound-design-elements-impact-sfx-ps-749465)",
+   "heard": true,
+   "sounds_like": "heavy cinematic impact",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:06.8",
+   "cue": "tension drone (drone-15-12-2015-332246)",
+   "heard": true,
+   "sounds_like": "rising suspense drone",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:07.9",
+   "cue": "bed sheets (rustling-bed-sheets-644490)",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:08.2",
+   "cue": "bed creak (wood-creak-single-v1-502505)",
+   "heard": true,
+   "sounds_like": "wooden frame creak",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:13.9",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:15.7",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:18.2",
+   "cue": "soft click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:19.6",
+   "cue": "heartbeat + phone layer (heartbeat-1-164648)",
+   "heard": true,
+   "sounds_like": "rhythmic heartbeat",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:22.2",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:23.2",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:24.2",
+   "cue": "count click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:25.4",
+   "cue": "window latch and swing (window-click-and-slide-open-and-669069)",
+   "heard": true,
+   "sounds_like": "latch click and frame movement",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: fits the action perfectly."
+  },
+  {
+   "t": "00:29.5",
+   "cue": "bed sheets (rustling-bed-sheets-644490)",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:29.9",
+   "cue": "bed creak (wood-creak-single-v3-502511)",
+   "heard": true,
+   "sounds_like": "wooden frame creak",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.5",
+   "cue": "warm pad (code-made)",
+   "heard": true,
+   "sounds_like": "uplifting synth pad",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:38.5",
+   "cue": "whoosh (whoosh-stereo-light-transition-701104)",
+   "heard": true,
+   "sounds_like": "airy transition whoosh",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:40.1",
+   "cue": "hands on his shoulder (thump-cloth-389999)",
+   "heard": true,
+   "sounds_like": "dull fabric thump",
+   "fits": true,
+   "level": "ok",
+   "note": "Verified: sounds like a hand hitting a clothed shoulder."
+  },
+  {
+   "t": "00:40.5",
+   "cue": "sheets (rustling-bed-sheets-644490)",
+   "heard": true,
+   "sounds_like": "fabric rustling",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:42.5",
+   "cue": "front door opens (opening-the-front-door-440919)",
+   "heard": true,
+   "sounds_like": "heavy door opening",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.2",
+   "cue": "phone keypad (dialing-numbers-432313)",
+   "heard": true,
+   "sounds_like": "digital phone tones",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:43.5",
+   "cue": "distant dog (distant-dog-bark-813116)",
+   "heard": true,
+   "sounds_like": "muffled dog bark",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:44.4",
+   "cue": "ringing tone (ring-back-tone-475550)",
+   "heard": true,
+   "sounds_like": "phone ringing signal",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:52.0",
+   "cue": "click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:53.0",
+   "cue": "click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  },
+  {
+   "t": "00:54.0",
+   "cue": "click (soft-ui-button-click-528561)",
+   "heard": true,
+   "sounds_like": "UI button click",
+   "fits": true,
+   "level": "ok",
+   "note": ""
+  }
+ ],
+ "footsteps": {
+  "heard": false,
+  "natural": false,
+  "note": "Footsteps are missing during the transition to the yard, though not explicitly listed in the cue sheet."
+ },
+ "suspense_bed": {
+  "audible": true,
+  "helps_the_mood": true,
+  "distracts_from_voice": false,
+  "note": "The tension drone and warm pad provide excellent emotional contrast."
+ },
+ "forest": {
+  "believable": true,
+  "note": "The yard ambience is well-realized with crickets and the distant dog."
+ },
+ "pacing": {
+  "ok": true,
+  "note": "Pauses for the choice cards and countdown are well-timed."
+ },
+ "words_match_script": true,
+ "word_errors": [],
+ "problems": [],
+ "anything_else": [
+  "The generator engine filtering is excellent, providing a clear sense of space between the bedroom and the parlour/yard.",
+  "No audible seams detected in the engine or fan loops."
+ ],
+ "verdict": "pass",
+ "summary": "The mix is technically sound with precise cue timing and clear narration. The spatial audio for the generator is particularly effective at conveying the danger of indoor fumes. All sound effects fit their visual descriptions and the script is followed exactly."
+}
