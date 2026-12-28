@@ -1,0 +1,146 @@
+$ /home/runner/work/3D-series/3D-series/studio/tts.py gemini voice-tests/ep09-fumes-b/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep09-fumes-b/takes
+ok gemini Algieba: 54.5 s (gemini-3.8-flash-tts)
+$ /home/runner/work/3D-series/3D-series/studio/qa.py voice voice-tests/ep09-fumes-b/script.json /home/runner/work/3D-series/3D-series/voice-tests/ep09-fumes-b/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep09-fumes-b/takes/gemini-Algieba.qa.json
+{
+ "lines": [
+  {
+   "n": 1,
+   "heard": "You're breathing generator fumes. And you can't smell a thing.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "urgent and gripping",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "heard": "Power's out, so the generator's running in the next room.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "matter-of-fact",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "heard": "Two A.M. You wake up. Pounding headache. Dizzy. Sick.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "heavy and grave",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "heard": "Your brain says it's just the flu. So: open the window and sleep it off. Take a painkiller and lie down. Or wake everyone and get out.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "tense and driving",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "heard": "Pick one. Right now.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and pressing",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "heard": "Open window? Not enough to clear a running generator's fumes.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "confident and crisp",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "heard": "Painkiller and bed? That's how whole families die asleep. Carbon monoxide has no smell, no colour. Asleep, you may never feel it.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "grave and heavy",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "heard": "Get out. That's the one. Wake everyone, get into fresh air, then call for help. Don't go back in.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "sure and practical",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "heard": "Generators go outside, at least twenty feet from the house. Never indoors. Never in a garage.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "steady authority",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "heard": "Wake up. Get out. Breathe.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "firm and rhythmic",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "heard": "Send this to someone who runs a generator at night.",
+   "words_match": true,
+   "stage_direction_read_aloud": "",
+   "emotion_heard": "personal and landing",
+   "emotion_matches_direction": true,
+   "accent_ok": true,
+   "glitch": "",
+   "note": ""
+  }
+ ],
+ "overall": {
+  "verdict": "pass",
+  "summary": "The narrator provided a flawless performance that perfectly captured the expert tone and emotional shifts requested. All words were spoken exactly as written with no technical issues.",
+  "lines_to_retake": []
+ }
+}
+$ /home/runner/work/3D-series/3D-series/studio/qa.py transcribe /home/runner/work/3D-series/3D-series/voice-tests/ep09-fumes-b/takes/gemini-Algieba.wav --out /home/runner/work/3D-series/3D-series/voice-tests/ep09-fumes-b/takes/gemini-Algieba.transcript.json
+{
+ "transcript": "You're breathing generator fumes, and you can't smell a thing. Power's out, so the generator's running in the next room. 2:00 a.m., you wake up. Pounding headache. Dizzy. Sick. Your brain says it's just the flu, so open the window and sleep it off, take a painkiller and lie down, or wake everyone and get out. Pick one, right now. Open window? Not enough to clear a running generator's fumes. Painkiller in bed? That's how whole families die asleep. Carbon monoxide has no smell, no color. Asleep, you may never feel it. Get out. That's the one. Wake everyone, get them to fresh air, then call for help. Don't go back in. Generators go outside, at least 20 feet from the house. Never indoors. Never in a garage. Wake up. Get out. Breathe. Send this to someone who runs a generator at night."
+}
+# Voice test: Episode 9: Generator fumes in your room (Algieba) take B: "you" first (rule 22: take A said "your" at 1.76 s)
+
+Gemini QA listened to each take (a second opinion: Claude cannot hear). Precious makes the call by ear.
+
+Length, words per minute and silence are measured locally. Word match compares a blind transcript (Gemini was not given the script) with the script.
+
+| Take | Model | Length | Words/min | Silence | Word match | QA verdict | Lines to retake | Emotion off on lines | QA summary |
+|---|---|---|---|---|---|---|---|---|---|
+| gemini-Algieba.wav | gemini-3.8-flash-tts | 54.5 s | 156 | 15.3 s | 96% | pass | [] | [] | The narrator provided a flawless performance that perfectly captured the expert tone and emotional shifts requested. All words were spoken exactly as written with no technical issues. |
