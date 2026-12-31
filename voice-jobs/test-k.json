@@ -26,7 +26,7 @@
     "Kelvin",
     "c1",
     "By mistake.",
-    "deep polished rich-man voice, slowly tasting the two words, thinking fast behind them",
+    "Strong natural Lagos Nigerian accent. A Lagos hustler pretending to be a big oga on the phone: low chest voice, slow, repeating the words to buy time",
     0.3,
     "[deep, polished, slowly tasting the words]"
    ],
@@ -42,7 +42,7 @@
     "Kelvin",
     "c3",
     "My brother. This morning, I knelt down and asked God for fifty thousand. <short pause> How much did you send?",
-    "deep, gentle and patient, like a pastor explaining something simple to a child, completely sincere",
+    "Strong natural Lagos Nigerian accent. Low, gentle and patient, like a Lagos pastor counselling a church member, completely sincere",
     0.7,
     "[deep, gentle, like a pastor explaining, completely sincere]"
    ],
@@ -58,7 +58,7 @@
     "Kelvin",
     "c5",
     "You see?",
-    "very soft and satisfied, the case is closed",
+    "Strong natural Lagos Nigerian accent. Very soft, satisfied, the matter is settled",
     0.35,
     "[very soft, case closed]"
    ],
@@ -74,7 +74,7 @@
     "Kelvin",
     "c7",
     "So YOU are now God.",
-    "quiet, honestly shocked at the pride of this man, not sarcastic at all",
+    "Strong natural Lagos Nigerian accent. Quiet, honestly shocked at this man, almost worried for him",
     0.9,
     "[quiet, honestly shocked at his pride, not sarcastic]"
    ],
@@ -90,7 +90,7 @@
     "Kelvin",
     "c9",
     "Call them! Call the ARMY! Even if you call the PRESIDENT, I will not refund!",
-    "the polish slips off, now a loud happy Lagos street boy enjoying himself, building and building, proud",
+    "Strong natural Lagos Nigerian accent. Forgets to pretend. Loud, fast, happy street boy from Mushin shouting on the phone, laughing at the man, louder each time",
     0.15,
     "[the polish slips, loud Lagos street boy, building, proud]"
    ],
@@ -98,7 +98,7 @@
     "Kelvin",
     "c10",
     "Blocked.",
-    "suddenly sweet, tidy and tiny, like closing a drawer",
+    "Strong natural Lagos Nigerian accent. Suddenly sweet and light, smiling, very small",
     0.9,
     "[suddenly sweet and tidy]"
    ]
@@ -124,7 +124,7 @@
     "Kelvin",
     "r3",
     "What did he tell you, sir?",
-    "tiny and very high, almost no breath, terrified, squeezing the words out",
+    "Strong natural Lagos Nigerian accent. Tiny, very high, squeaking, almost no breath, terrified",
     1.0,
     "[tiny, very high voice, almost no breath, terrified]"
    ],
@@ -140,7 +140,7 @@
     "Kelvin",
     "r5",
     "Ah. That's a wicked boy, sir.",
-    "tiny high voice, over-agreeing, trying to sound shocked, dying inside",
+    "Strong natural Lagos Nigerian accent. Tiny high voice, agreeing too much, shaking his head, terrified",
     0.8,
     "[tiny high voice, over-agreeing, dying inside]"
    ],
@@ -156,7 +156,7 @@
     "Kelvin",
     "r7",
     "It's the weather, sir.",
-    "even higher and smaller, too quick, throat closing",
+    "Strong natural Lagos Nigerian accent. Even higher, too fast, throat closing",
     0.4,
     "[even higher, too quick, throat closing]"
    ],
@@ -172,7 +172,7 @@
     "Kelvin",
     "r9",
     "Peter, sir.",
-    "high and small, a long gulp first, the first name he could find",
+    "Strong natural Lagos Nigerian accent. High and tiny, gulps first, the first name he could find",
     1.5,
     "[high and small, after a gulp]"
    ]
@@ -182,7 +182,7 @@
     "Kelvin",
     "n1",
     "Kelvin Holdings, good morning.",
-    "very deep, slow, borrowed rich-man accent",
+    "Strong natural Lagos Nigerian accent. Pretending to be a big Lagos oga: very low chest voice, slow and proud",
     0.8,
     "[very deep rich-man voice]"
    ],
@@ -190,7 +190,7 @@
     "Kelvin",
     "n2",
     "Baba Landlord! Daddy! Enter, sir, enter!",
-    "sugar in his voice, quick, smiling, bowing",
+    "Strong natural Lagos Nigerian accent. Sweet, fast, smiling and bowing to an elder, words tumbling out",
     0.8,
     "[sugary, quick, smiling]"
    ],
@@ -214,7 +214,7 @@
     "Kelvin",
     "n5",
     "I saw Samuel Bello, sir.",
-    "small and honest, like a schoolboy",
+    "Strong natural Lagos Nigerian accent. Small and honest, like a Lagos schoolboy in front of the principal",
     0.8,
     "[small, honest, like a schoolboy]"
    ],
@@ -232,7 +232,7 @@
     "Kelvin",
     "x7",
     "So YOU are now God.",
-    "",
+    "Strong natural Lagos Nigerian accent. Quiet, honestly shocked at this man, almost worried for him",
     0.9,
     "[quiet, honestly shocked at his pride]"
    ],
@@ -240,7 +240,7 @@
     "Landlord",
     "x8",
     "Ah! I will call my bank! I will CALL police!",
-    "",
+    "Furious and desperate old man, voice cracking",
     0.25,
     "[an old man panicking, voice cracking, shouting, out of breath]"
    ],
@@ -248,7 +248,7 @@
     "Kelvin",
     "x9",
     "Call them! Call the ARMY! Even if you call the PRESIDENT... I will NOT refund!",
-    "",
+    "Strong natural Lagos Nigerian accent. Forgets to pretend. Loud, fast, happy street boy from Mushin shouting on the phone, laughing at the man, louder each time",
     0.15,
     "[the fake accent drops off completely; now a loud, happy Lagos street boy shouting and laughing, enjoying himself, faster and louder with each one]"
    ],
@@ -256,7 +256,7 @@
     "Kelvin",
     "x10",
     "Blocked.",
-    "",
+    "Strong natural Lagos Nigerian accent. Suddenly sweet and light, smiling, very small",
     0.9,
     "[suddenly sweet and light, smiling, sing-song, like saying goodnight to a baby]"
    ],
@@ -264,7 +264,7 @@
     "Kelvin",
     "y2",
     "Baba Landlord! Daddy! Enter, sir, enter!",
-    "",
+    "Strong natural Lagos Nigerian accent. Sweet, fast, smiling and bowing to an elder, words tumbling out",
     0.8,
     "[sugary, bowing, very fast, big smile, every word tumbling out]"
    ],
@@ -272,7 +272,7 @@
     "Kelvin",
     "y5",
     "I saw Samuel Bello, sir.",
-    "",
+    "Strong natural Lagos Nigerian accent. Small and honest, like a Lagos schoolboy in front of the principal",
     0.8,
     "[very small and honest, like a schoolboy caught in class]"
    ]
@@ -295,15 +295,28 @@
     "room",
     "patch"
    ]
-  },
-  "C": {
-   "how": "scene38",
-   "model": "gemini-3.8-flash-tts",
-   "voices": {
-    "Kelvin": "Achird",
-    "Landlord": "Charon"
-   }
   }
  },
- "retakes": []
+ "retakes": [
+  {
+   "take": "A",
+   "who": "Kelvin",
+   "ids": [
+    "c1",
+    "c10",
+    "c3",
+    "c5",
+    "c7",
+    "c9",
+    "n1",
+    "n2",
+    "n5",
+    "r3",
+    "r5",
+    "r7",
+    "r9"
+   ],
+   "tag": "r1"
+  }
+ ]
 }

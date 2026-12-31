@@ -45,7 +45,7 @@ def gemini(model, parts, config=None, retries=3, tools=None):
         req = urllib.request.Request(API.format(m=model), data=data,
                                      headers={"Content-Type": "application/json", "x-goog-api-key": api_key()})
         try:
-            with urllib.request.urlopen(req, timeout=200) as r:
+            with urllib.request.urlopen(req, timeout=120) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             full = e.read().decode(); msg = full[:300]

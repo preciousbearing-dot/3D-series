@@ -121,7 +121,7 @@ def one_take(n, t):
             p = f"{OUT}/raw/{n}-{r['who']}-{r['tag']}.wav"
             if r['take'] == n and need(p):
                 ls = step(f"{n} {r['who']} {r['tag']}", role, r['who'], t['model'], r['ids'], p)
-                if ls: step(f"{n} {r['who']} {r['tag']} cut", cut, p, ls, d); [os.remove(f) for s in ('call', 'room') if os.path.exists(f := f'{OUT}/{n}-{s}.wav')]
+                if ls: step(f"{n} {r['who']} {r['tag']} cut", cut, p, ls, d); REP['heard'].pop(f'{n}-call.wav', 0); REP['heard'].pop(f'{n}-room.wav', 0); [os.remove(f) for s in ('call', 'room', 'names') if os.path.exists(f := f'{OUT}/{n}-{s}.wav')]
         for s in ('call', 'room', 'names'):
             if need(f'{OUT}/{n}-{s}.wav') and all(os.path.exists(f'{d}/{l[1]}.wav') for l in JOB['scenes'][s]): step(f'{n} {s} joined', assemble, s, d, f'{OUT}/{n}-{s}.wav')
     else:
