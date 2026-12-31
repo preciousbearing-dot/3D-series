@@ -1,9 +1,9 @@
 name: ear-k
-# Two Gemini listeners check a finished mix. It waits for results/voice-full/mix.mp3 on this branch. Uses only GEMINI_API_KEY.
+# Gemini listens to the sounds and the mix in results/check. Uses only GEMINI_API_KEY.
 on:
   push:
     branches: [voice-test-k]
-    paths: ['voice-jobs/ear*.txt']
+    paths: ['results/check/mix.mp3']
 permissions:
   contents: write
 jobs:
@@ -13,13 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: voice-test-k }
-      - name: Wait for the mix
-        run: for i in $(seq 1 60); do git pull -q origin voice-test-k; [ -f results/voice-full/mix.mp3 ] && break; sleep 10; done; ls -la results/voice-full/mix.mp3
       - name: Listen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: timeout 420 python3 studio/ear.py results/voice-full/mix.mp3 voice-jobs/ear.txt results/voice-full/ear.json
+        run: timeout 900 python3 studio/ear2.py results/check results/check/ear.json
       - name: Send back
         run: |
           git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
-          git add results/voice-full/ear.json && git commit -qm "Listening notes" && git pull -q --rebase origin voice-test-k && git push -q origin HEAD:voice-test-k
+          git add results/check/ear.json && git commit -qm "Listening notes" && git pull -q --rebase origin voice-test-k && git push -q origin HEAD:voice-test-k
