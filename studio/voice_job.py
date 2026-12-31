@@ -5,21 +5,28 @@ Takes: "roles"   = designed voices, one request per man with a style for every l
        "scene38" = Gemini 3.8, both ready-made voices in one request, so they answer each other
        "scene31" = Gemini 3.1, the same, directed with notes and [tags]
 Then a Gemini listener hears each finished scene. report.json holds what worked, what failed and what was heard."""
-import base64, io, json, os, re, subprocess, sys, traceback
+import base64, concurrent.futures as cf, io, json, os, re, subprocess, sys, traceback
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import align, voice38
+import threading, time, align, voice38
 from lib import audio_part, gemini, text_of, to_mp3
 JOB = json.load(open(sys.argv[1])); OUT = JOB['out']; os.makedirs(OUT + '/raw', exist_ok=True)
 RP = OUT + '/report.json'; REP = json.load(open(RP)) if os.path.exists(RP) else {'voices': {}, 'done': {}, 'failed': {}, 'cuts': {}, 'heard': {}}
-SR = 24000; save = lambda: json.dump(REP, open(RP, 'w'), indent=1, ensure_ascii=False)
+SR = 24000; LOCK = threading.Lock()
+
+
+def save():
+    with LOCK: json.dump(json.loads(json.dumps(dict(REP))), open(RP, 'w'), indent=1, ensure_ascii=False)
+
+
 plain = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]*>', '', t)).strip()
 
 
 def step(name, fn, *a):
     """One request: a failure is written down and the rest goes on."""
-    try: r = fn(*a); REP['done'][name] = True; REP['failed'].pop(name, None); print('ok  ', name, flush=True); return r
-    except (Exception, SystemExit) as e: REP['failed'][name] = str(e)[:400]; print('FAIL', name, flush=True)
+    t0 = time.time()
+    try: r = fn(*a); REP['done'][name] = True; REP['failed'].pop(name, None); print('ok  ', name, round(time.time() - t0), 's', flush=True); return r
+    except (Exception, SystemExit) as e: REP['failed'][name] = str(e)[:400]; print('FAIL', name, round(time.time() - t0), 's', flush=True)
     finally: save()
 
 
@@ -101,6 +108,30 @@ Report only what you really hear. JSON only:
     os.remove(mp3)
 
 
+def one_take(n, t):
+    need = lambda p: not os.path.exists(p)
+    if t['how'] == 'roles':
+        d = f'{OUT}/raw/{n}'
+        for who in JOB['design']:
+            p = f'{OUT}/raw/{n}-{who}.wav'
+            if need(p) and who in REP['voices']:
+                ls = step(f'{n} {who}', role, who, t['model'], None, p)
+                if ls: step(f'{n} {who} cut', cut, p, ls, d)
+        for r in JOB['retakes']:                       # {"take": "A", "who": "Kelvin", "ids": [...], "tag": "r1"}
+            p = f"{OUT}/raw/{n}-{r['who']}-{r['tag']}.wav"
+            if r['take'] == n and need(p):
+                ls = step(f"{n} {r['who']} {r['tag']}", role, r['who'], t['model'], r['ids'], p)
+                if ls: step(f"{n} {r['who']} {r['tag']} cut", cut, p, ls, d); [os.remove(f) for s in ('call', 'room') if os.path.exists(f := f'{OUT}/{n}-{s}.wav')]
+        for s in ('call', 'room', 'names'):
+            if need(f'{OUT}/{n}-{s}.wav') and all(os.path.exists(f'{d}/{l[1]}.wav') for l in JOB['scenes'][s]): step(f'{n} {s} joined', assemble, s, d, f'{OUT}/{n}-{s}.wav')
+    else:
+        for s in t.get('scenes', ('call', 'room')):
+            if need(f'{OUT}/{n}-{s}.wav'): step(f'{n} {s}', {'scene38': scene38, 'scene31': scene31}[t['how']], s, t, f'{OUT}/{n}-{s}.wav')
+    for s in t.get('scenes', ('call', 'room')):
+        p = f'{OUT}/{n}-{s}.wav'
+        if not need(p) and os.path.basename(p) not in REP['heard'] and not os.environ.get('DEAF'): step(f'{n} {s} listened', listen, p, s)
+
+
 def main():
     if not os.environ.get('GEMINI_API_KEY'): REP['failed']['key'] = 'The secret GEMINI_API_KEY is empty or missing in this repository.'; save(); sys.exit('no key')
     REP['failed'].pop('key', None)
@@ -110,27 +141,7 @@ def main():
             if who not in REP['voices']:
                 v = step(f'design {who}', voice38.design, who, brief, OUT + '/raw', 'en-NG', sex)
                 if v: REP['voices'][who] = v; save()
-    for n, t in JOB['takes'].items():
-        if t['how'] == 'roles':
-            d = f'{OUT}/raw/{n}'
-            for who in JOB['design']:
-                p = f'{OUT}/raw/{n}-{who}.wav'
-                if need(p) and who in REP['voices']:
-                    ls = step(f'{n} {who}', role, who, t['model'], None, p)
-                    if ls: step(f'{n} {who} cut', cut, p, ls, d)
-            for r in JOB['retakes']:                       # {"take": "A", "who": "Kelvin", "ids": [...], "tag": "r1"}
-                p = f"{OUT}/raw/{n}-{r['who']}-{r['tag']}.wav"
-                if r['take'] == n and need(p):
-                    ls = step(f"{n} {r['who']} {r['tag']}", role, r['who'], t['model'], r['ids'], p)
-                    if ls: step(f"{n} {r['who']} {r['tag']} cut", cut, p, ls, d); [os.remove(f) for s in ('call', 'room') if os.path.exists(f := f'{OUT}/{n}-{s}.wav')]
-            for s in ('call', 'room', 'names'):
-                if need(f'{OUT}/{n}-{s}.wav') and all(os.path.exists(f'{d}/{l[1]}.wav') for l in JOB['scenes'][s]): step(f'{n} {s} joined', assemble, s, d, f'{OUT}/{n}-{s}.wav')
-        else:
-            for s in ('call', 'room'):
-                if need(f'{OUT}/{n}-{s}.wav'): step(f'{n} {s}', {'scene38': scene38, 'scene31': scene31}[t['how']], s, t, f'{OUT}/{n}-{s}.wav')
-        for s in ('call', 'room'):
-            p = f'{OUT}/{n}-{s}.wav'
-            if not need(p) and os.path.basename(p) not in REP['heard'] and not os.environ.get('DEAF'): step(f'{n} {s} listened', listen, p, s)
+    with cf.ThreadPoolExecutor(3) as ex: list(ex.map(lambda nt: one_take(*nt), JOB['takes'].items()))   # takes side by side
     print(json.dumps({'failed': REP['failed'], 'cuts': REP['cuts']}, indent=1))
 
 

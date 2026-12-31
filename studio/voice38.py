@@ -13,10 +13,10 @@ API = 'https://generativelanguage.googleapis.com/v1beta/'; MODEL = os.environ.ge
 
 
 def post(path, body):
-    for wait in (4, 12, None):
+    for wait in (4, None):
         try:
             req = urllib.request.Request(API + path, json.dumps(body).encode(), {'content-type': 'application/json', 'x-goog-api-key': os.environ['GEMINI_API_KEY']})
-            return json.load(urllib.request.urlopen(req, timeout=240))
+            return json.load(urllib.request.urlopen(req, timeout=150))
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:300]
             if wait is None or e.code not in (429, 500, 503): raise SystemExit(f'{path}: HTTP {e.code} {msg}')

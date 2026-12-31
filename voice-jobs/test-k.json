@@ -7,7 +7,8 @@
  },
  "context": {
   "call": "SCENE: a phone call in the morning. The Landlord does not know who he is talking to. Kelvin uses his fake rich voice until he loses control.",
-  "room": "SCENE: hours later in Kelvin's room. The Landlord sits and complains about his morning. Kelvin has just understood that the stranger he insulted is his own landlord. After the Landlord's first line the fan dies and there is a long silence. The last six lines are separate short moments from the same film, in order."
+  "room": "SCENE: hours later in Kelvin's room. The Landlord sits and complains about his morning. Kelvin has just understood that the stranger he insulted is his own landlord. After the Landlord's first line the fan dies and there is a long silence. The last six lines are separate short moments from the same film, in order.",
+  "patch": "SCENE: the angriest moment of the phone call, then, separately, Kelvin opening his door to the Landlord, then Kelvin caught. The word Baba is said BAH-bah, with a clear B. Bello is said BEL-lo."
  },
  "design": {
   "Kelvin": [
@@ -225,6 +226,56 @@
     0.6,
     "[quiet, waiting]"
    ]
+  ],
+  "patch": [
+   [
+    "Kelvin",
+    "x7",
+    "So YOU are now God.",
+    "",
+    0.9,
+    "[quiet, honestly shocked at his pride]"
+   ],
+   [
+    "Landlord",
+    "x8",
+    "Ah! I will call my bank! I will CALL police!",
+    "",
+    0.25,
+    "[an old man panicking, voice cracking, shouting, out of breath]"
+   ],
+   [
+    "Kelvin",
+    "x9",
+    "Call them! Call the ARMY! Even if you call the PRESIDENT... I will NOT refund!",
+    "",
+    0.15,
+    "[the fake accent drops off completely; now a loud, happy Lagos street boy shouting and laughing, enjoying himself, faster and louder with each one]"
+   ],
+   [
+    "Kelvin",
+    "x10",
+    "Blocked.",
+    "",
+    0.9,
+    "[suddenly sweet and light, smiling, sing-song, like saying goodnight to a baby]"
+   ],
+   [
+    "Kelvin",
+    "y2",
+    "Baba Landlord! Daddy! Enter, sir, enter!",
+    "",
+    0.8,
+    "[sugary, bowing, very fast, big smile, every word tumbling out]"
+   ],
+   [
+    "Kelvin",
+    "y5",
+    "I saw Samuel Bello, sir.",
+    "",
+    0.8,
+    "[very small and honest, like a schoolboy caught in class]"
+   ]
   ]
  },
  "takes": {
@@ -238,7 +289,12 @@
    "voices": {
     "Kelvin": "Zubenelgenubi",
     "Landlord": "Algenib"
-   }
+   },
+   "scenes": [
+    "call",
+    "room",
+    "patch"
+   ]
   },
   "C": {
    "how": "scene38",
