@@ -206,7 +206,7 @@
     "Kelvin",
     "k7",
     "What happened, sir?",
-    "Strong natural Lagos Nigerian accent. Still smiling, light and polite, not really interested",
+    "Strong natural Lagos Nigerian accent. Relaxed and cheerful host, only being polite, still smiling. Every word clear and complete.",
     0.4,
     "[light, polite, smiling]"
    ]
@@ -232,8 +232,8 @@
     "Kelvin",
     "r3",
     "What did he tell you, sir?",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous and breathy, a man trying to disappear, forcing himself to sound polite",
-    1.0,
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous, forcing himself to sound polite, not whispering. Every word clear and complete.",
+    0.8,
     "[tiny, very high voice, almost no breath, terrified]"
    ],
    [
@@ -241,15 +241,15 @@
     "r4",
     "Even if I call... the president.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quoting the insult, still cannot believe it, indignant",
-    0.8,
+    0.5,
     "[slowly, still not believing it]"
    ],
    [
     "Kelvin",
     "r5",
     "Ah. That's a wicked boy, sir.",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous, agreeing quickly, breath short, hoping the subject changes",
-    0.8,
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous, agreeing too quickly, shaking his head, not whispering. Every word clear and complete.",
+    0.6,
     "[tiny high voice, over-agreeing, dying inside]"
    ],
    [
@@ -257,14 +257,14 @@
     "r6",
     "Your voice has changed.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Just noticing, curious, plain",
-    1.3,
+    0.75,
     "[quiet, just noticing, very calm]"
    ],
    [
     "Kelvin",
     "r7",
     "It's the weather, sir.",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: too quick, swallowing, a poor excuse, embarrassed",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: a poor quick excuse, embarrassed, clearing his throat before it, not whispering. Every word clear and complete.",
     0.4,
     "[even higher, too quick, throat closing]"
    ],
@@ -273,14 +273,14 @@
     "r8",
     "What is your name?",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Direct simple question, calm",
-    1.2,
+    0.6,
     "[soft, patient, dangerous calm]"
    ],
    [
     "Kelvin",
     "r9",
     "Peter, sir.",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: a small swallow, then a quick quiet lie, clearly spoken: Peter, sir",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: swallows, then a quick quiet lie, saying the name Peter clearly. Every word clear and complete.",
     1.5,
     "[high and small, after a gulp]"
    ]
@@ -291,7 +291,7 @@
     "t1",
     "Okay, Peter. My rent. Transfer it.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Calm and businesslike, getting on with it",
-    0.9,
+    0.7,
     "[calm, patient]"
    ],
    [
@@ -323,7 +323,7 @@
     "t5",
     "Four bars.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Flat and quick, simply reading it off the phone",
-    1.7,
+    1.0,
     "[flat, reading off the phone]"
    ],
    [
@@ -347,7 +347,7 @@
     "t8",
     "Fifty thousand. From... Kelvin Moses.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Reading a phone aloud, clear, one name after the other: Kelvin Moses",
-    1.6,
+    1.2,
     "[reading slowly, one piece at a time]"
    ],
    [
@@ -362,8 +362,8 @@
     "Kelvin",
     "t10",
     "Sir.",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: one quiet breath, guilty",
-    0.7,
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: one guilty word, clearly said.",
+    0.6,
     "[tiny, high]"
    ],
    [
@@ -371,7 +371,7 @@
     "t11",
     "Who is Kelvin Moses?",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quiet and calm, really asking",
-    1.0,
+    0.7,
     "[very quiet, really asking]"
    ]
   ],
@@ -388,7 +388,7 @@
     "Kelvin",
     "f2",
     "I saw Samuel Bello, sir.",
-    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: low and honest, ashamed, like a man in front of his father",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: honest and ashamed, saying the full name slowly and clearly: Samuel, then Bello. Every word clear and complete.",
     0.7,
     "[small, honest, like a schoolboy]"
    ],
@@ -397,7 +397,7 @@
     "f3",
     "And who is Samuel Bello?",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quiet, the obvious next question",
-    0.6,
+    0.45,
     "[quiet, waiting]"
    ],
    [
@@ -421,7 +421,7 @@
     "f6",
     "Yes. Thank you for the refund.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Warm, truly smiling, friendly",
-    1.1,
+    0.8,
     "[warm, truly smiling]"
    ],
    [
@@ -436,7 +436,7 @@
     "Kelvin",
     "f8",
     "Baba, please! Is there anybody I can call to beg you?",
-    "Strong natural Lagos Nigerian accent. On his knees, voice breaking, wailing and begging for real",
+    "Strong natural Lagos Nigerian accent. On his knees, loud, begging for his life, voice breaking. Every word clear and complete.",
     1.0,
     "[on his knees, wailing, begging]"
    ],
@@ -445,7 +445,7 @@
     "f9",
     "Call the president.",
     "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Kind and simple, a grandfather giving helpful advice",
-    1.6,
+    1.2,
     "[gentle, helpful grandfather advice]"
    ]
   ],
@@ -475,7 +475,23 @@
    "scenes": []
   }
  },
- "retakes": [],
+ "retakes": [
+  {
+   "take": "A",
+   "who": "Kelvin",
+   "ids": [
+    "k7",
+    "r3",
+    "r5",
+    "r7",
+    "r9",
+    "t10",
+    "f2",
+    "f8"
+   ],
+   "tag": "r1"
+  }
+ ],
  "only": {
   "Kelvin": [
    "p1",
