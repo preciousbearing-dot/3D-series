@@ -1,0 +1,44 @@
+[
+ [
+  "gemini-3.5-flash",
+  "m1.wav",
+  {
+   "heard": "Kelvin Moses, good morning"
+  }
+ ],
+ [
+  "gemini-3-flash-preview",
+  "m1.wav",
+  {
+   "heard": "Kelvin Moses, good morning."
+  }
+ ],
+ [
+  "gemini-3.5-flash",
+  "m2.wav",
+  {
+   "heard": "Kelvin Moses. Good morning"
+  }
+ ],
+ [
+  "gemini-3-flash-preview",
+  "m2.wav",
+  {
+   "heard": "Kelvin Moses. Good morning."
+  }
+ ],
+ [
+  "gemini-3.5-flash",
+  "m3.wav",
+  {
+   "heard": "Kelvin Moses. Good morning."
+  }
+ ],
+ [
+  "gemini-3-flash-preview",
+  "m3.wav",
+  {
+   "heard": "Kelvin Moses. Good morning."
+  }
+ ]
+]

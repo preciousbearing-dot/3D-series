@@ -2,8 +2,17 @@
  "voices": {
   "Kelvin": "voice_zhgl8xgfr7f6"
  },
- "done": {},
+ "done": {
+  "A Kelvin": true,
+  "A Kelvin cut": true
+ },
  "failed": {},
- "cuts": {},
+ "cuts": {
+  "results/voice-name/raw/A-Kelvin.wav": {
+   "m1": "4/4",
+   "m2": "4/4",
+   "m3": "4/4"
+  }
+ },
  "heard": {}
 }
