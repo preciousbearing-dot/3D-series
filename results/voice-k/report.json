@@ -22,7 +22,11 @@
   "C call": true,
   "C room": true,
   "C call listened": true,
-  "C room listened": true
+  "C room listened": true,
+  "A Kelvin r1": true,
+  "A Kelvin r1 cut": true,
+  "B patch": true,
+  "B patch listened": true
  },
  "failed": {},
  "cuts": {
@@ -54,215 +58,24 @@
    "n3": "6/6",
    "n4": "4/4",
    "n6": "5/5"
+  },
+  "results/voice-k/raw/A-Kelvin-r1.wav": {
+   "c1": "2/2",
+   "c3": "18/18",
+   "c5": "2/2",
+   "c7": "5/5",
+   "c9": "12/15",
+   "c10": "1/1",
+   "r3": "6/6",
+   "r5": "2/6",
+   "r7": "4/4",
+   "r9": "0/2",
+   "n1": "3/4",
+   "n2": "2/6",
+   "n5": "3/5"
   }
  },
  "heard": {
-  "A-call.wav": {
-   "model": "gemini-3.8-flash",
-   "lines": [
-    {
-     "id": "c1",
-     "heard": "By mistake.",
-     "lived_or_read": "read",
-     "feeling_heard": "theatrical villain",
-     "pause_before": "right",
-     "weak_because": "Sounds like a BBC radio drama narrator, completely foreign and unnatural for a Nigerian caller."
-    },
-    {
-     "id": "c2",
-     "heard": "It's, uh, for my plumber. I missed one number.",
-     "lived_or_read": "lived",
-     "feeling_heard": "embarrassed and hesitant",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "c3",
-     "heard": "My brother. This morning, I knelt down and asked God for fifty thousand. How much did you send?",
-     "lived_or_read": "half",
-     "feeling_heard": "stately sermon",
-     "pause_before": "right",
-     "weak_because": "Far too slow and Shakespearean; lacks genuine Nigerian pastor cadence."
-    },
-    {
-     "id": "c4",
-     "heard": "Fifty thousand.",
-     "lived_or_read": "lived",
-     "feeling_heard": "puzzled admission",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "c5",
-     "heard": "You see?",
-     "lived_or_read": "read",
-     "feeling_heard": "rushed query",
-     "pause_before": "too short",
-     "weak_because": "Delivered by the Landlord actor instead of Kelvin."
-    },
-    {
-     "id": "c6",
-     "heard": "God did not send it! I send it!",
-     "lived_or_read": "lived",
-     "feeling_heard": "outraged shouting",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "c7",
-     "heard": "So you are now God.",
-     "lived_or_read": "half",
-     "feeling_heard": "smug dramatic drop",
-     "pause_because": "right",
-     "weak_because": "Comes across as an audition piece rather than an honest spontaneous reaction."
-    },
-    {
-     "id": "c8",
-     "heard": "I will call my bank! I will call police!",
-     "lived_or_read": "lived",
-     "feeling_heard": "frantic threats",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "c9",
-     "heard": "Call them! Call the army! Even if you call the president, I will not refund!",
-     "lived_or_read": "read",
-     "feeling_heard": "stiff operatic villain",
-     "pause_before": "right",
-     "weak_because": "Failed the direction completely; no Lagos street boy energy, no pidgin flavor, just stiff declamation."
-    },
-    {
-     "id": "c10",
-     "heard": "Blocked.",
-     "lived_or_read": "read",
-     "feeling_heard": "flat and heavy",
-     "pause_before": "right",
-     "weak_because": "Remains in his heavy theatrical bass rather than turning sweet or tiny."
-    }
-   ],
-   "names": [],
-   "accent": {
-    "Kelvin": "Posh Mid-Atlantic/British audiobook narrator, 1/10 natural",
-    "Landlord": "Authentic urban Nigerian/Lagos, 8/10 natural"
-   },
-   "ages": {
-    "Kelvin": 40,
-    "Landlord": 55
-   },
-   "do_they_answer_each_other": "3/10. Landlord is giving an organic, grounded Nigerian performance, while Kelvin is reciting lines in an entirely detached, pseudo-classical dramatic voice.",
-   "kelvin_three_voices": "Only the deep voice is present; neither sweet nor tiny voice was achieved.",
-   "direction_read_aloud": "",
-   "glitches": "Landlord erroneously delivers Kelvin's line 'You see?' at c5.",
-   "weakest_three": [
-    "c5",
-    "c9",
-    "c1"
-   ],
-   "acting_score": 4
-  },
-  "A-room.wav": {
-   "model": "gemini-3.8-flash",
-   "lines": [
-    {
-     "id": "r1",
-     "heard": "Mmh. This morning, I sent fifty thousand naira to the wrong person.",
-     "lived_or_read": "lived",
-     "feeling_heard": "tired, heavy, weary complaint",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "r2",
-     "heard": "I begged the boy. Mmh. You know what he told me?",
-     "lived_or_read": "lived",
-     "feeling_heard": "pained, quiet disbelief",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "r3",
-     "heard": "What did he tell you, sir?",
-     "lived_or_read": "read",
-     "feeling_heard": "mildly tense, polite",
-     "pause_before": "right",
-     "weak_because": "actor sounds entirely British, not Nigerian; lacks choking terror"
-    },
-    {
-     "id": "r4",
-     "heard": "Even if I call... the president.",
-     "lived_or_read": "lived",
-     "feeling_heard": "slow disbelief, insulted dignity",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "r5",
-     "heard": "Ah, that's a wicked boy, sir.",
-     "lived_or_read": "read",
-     "feeling_heard": "theatrical agreement",
-     "pause_before": "right",
-     "weak_because": "British RP cadence; sounds like stage drama rather than internal panic"
-    },
-    {
-     "id": "r6",
-     "heard": "Your voice has changed.",
-     "lived_or_read": "lived",
-     "feeling_heard": "calm, watchful observation",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "r7",
-     "heard": "It's the weather, sir.",
-     "lived_or_read": "half",
-     "feeling_heard": "nervous excuse",
-     "pause_before": "right",
-     "weak_because": "accent is British; not high or breathless enough"
-    },
-    {
-     "id": "r8",
-     "heard": "What is your name?",
-     "lived_or_read": "lived",
-     "feeling_heard": "menacing, soft trap",
-     "pause_before": "right",
-     "weak_because": ""
-    },
-    {
-     "id": "r9",
-     "heard": "Peter, sir.",
-     "lived_or_read": "half",
-     "feeling_heard": "guarded lie",
-     "pause_before": "right",
-     "weak_because": "missing the desperate gulp before the lie"
-    }
-   ],
-   "names": [
-    {
-     "word": "naira",
-     "sounded_like": "nai-ra",
-     "natural_in_Nigeria": true
-    }
-   ],
-   "accent": {
-    "Kelvin": "London / British drama school, 1/10 natural Nigerian",
-    "Landlord": "Older Lagos/Yoruba Nigerian, 8/10 natural"
-   },
-   "ages": {
-    "Kelvin": 24,
-    "Landlord": 58
-   },
-   "do_they_answer_each_other": "5/10 - Landlord gives a grounded, lived-in performance, but Kelvin responds in an unconvincing British accent that completely breaks the world of the scene.",
-   "kelvin_three_voices": "Lines n1-n6 were not performed; only the nervous/tiny voice was attempted, though compromised by his UK accent.",
-   "direction_read_aloud": "",
-   "glitches": "Lines n1 to n6 cut off or omitted from the recording.",
-   "weakest_three": [
-    "r3",
-    "r5",
-    "r7"
-   ],
-   "acting_score": 4
-  },
   "B-call.wav": {
    "model": "gemini-3.8-flash",
    "lines": [
@@ -820,6 +633,310 @@
     "r5"
    ],
    "acting_score": 3
+  },
+  "A-call.wav": {
+   "model": "gemini-3.8-flash",
+   "lines": [
+    {
+     "id": "c1",
+     "heard": "By mistake.",
+     "lived_or_read": "lived",
+     "feeling_heard": "calm, dismissive oga tone",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c2",
+     "heard": "It's... for my plumber. I missed one number.",
+     "lived_or_read": "lived",
+     "feeling_heard": "panting, distressed, embarrassed",
+     "pause_before": "right",
+     "weak_because": "pauses between words are slightly over-labored"
+    },
+    {
+     "id": "c3",
+     "heard": "My brother. This morning, I knelt down and asked God for fifty thousand. How much did you send?",
+     "lived_or_read": "lived",
+     "feeling_heard": "pastoral, gentle, manipulative",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c4",
+     "heard": "Fifty thousand.",
+     "lived_or_read": "lived",
+     "feeling_heard": "subdued, walking into the trap",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c5",
+     "heard": "You see?",
+     "lived_or_read": "lived",
+     "feeling_heard": "smug, soft satisfaction",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c6",
+     "heard": "God did not send it! I sent it!",
+     "lived_or_read": "lived",
+     "feeling_heard": "enraged, cracking elder voice",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c7",
+     "heard": "So you are now God.",
+     "lived_or_read": "lived",
+     "feeling_heard": "quiet mock piety, feigned concern",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c8",
+     "heard": "I will call my bank! I will call police!",
+     "lived_or_read": "lived",
+     "feeling_heard": "frantic, desperate threats",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c9",
+     "heard": "Call them! Call the army! Even if you call the president, I will not refund!",
+     "lived_or_read": "lived",
+     "feeling_heard": "unhinged Lagos street boy mockery and laughter",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "c10",
+     "heard": "Blocked.",
+     "lived_or_read": "lived",
+     "feeling_heard": "chuckle, dismissive and cold",
+     "pause_before": "right",
+     "weak_because": ""
+    }
+   ],
+   "names": [],
+   "accent": {
+    "Kelvin": "Lagos mainland, 9/10 natural",
+    "Landlord": "Lagos older Yoruba man, 9/10 natural"
+   },
+   "ages": {
+    "Kelvin": 28,
+    "Landlord": 58
+   },
+   "do_they_answer_each_other": "9/10, dynamic pacing feels like a real heated phone conversation with genuine comedic timing",
+   "kelvin_three_voices": "Deep pastoral calm (c1-c5), raucous street boy yelling (c9), and tiny dry sign-off (c10) are clearly distinguishable.",
+   "direction_read_aloud": "",
+   "glitches": "",
+   "weakest_three": [
+    "c2",
+    "c4",
+    "c7"
+   ],
+   "acting_score": 8
+  },
+  "B-patch.wav": {
+   "model": "gemini-3.8-flash",
+   "lines": [
+    {
+     "id": "x7",
+     "heard": "So you are now God.",
+     "lived_or_read": "lived",
+     "feeling_heard": "quiet shock and disbelief",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "x8",
+     "heard": "Ah! I will call my bank! I will call police!",
+     "lived_or_read": "lived",
+     "feeling_heard": "breathless, wheezing desperation and rage",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "x9",
+     "heard": "Call them! Call the army! Even if you call the president, I will not refund!",
+     "lived_or_read": "lived",
+     "feeling_heard": "loud, gleeful defiance and mockery",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "x10",
+     "heard": "Blocked.",
+     "lived_or_read": "lived",
+     "feeling_heard": "smug, light, dismissive satisfaction",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "y2",
+     "heard": "Baba Landlord! Daddy! Enter, sir, enter!",
+     "lived_or_read": "lived",
+     "feeling_heard": "fawning, frantic sycophancy",
+     "pause_before": "too long",
+     "weak_because": "slightly over-giggled take on the buttering up"
+    },
+    {
+     "id": "y5",
+     "heard": "I saw Samuel Bello, sir.",
+     "lived_or_read": "lived",
+     "feeling_heard": "timid, small schoolboy confession",
+     "pause_before": "right",
+     "weak_because": ""
+    }
+   ],
+   "names": [
+    {
+     "word": "Kelvin",
+     "sounded_like": "Kel-vin",
+     "natural_in_Nigeria": true
+    },
+    {
+     "word": "Moses",
+     "sounded_like": "Mo-zis",
+     "natural_in_Nigeria": true
+    },
+    {
+     "word": "Baba",
+     "sounded_like": "BAH-bah",
+     "natural_in_Nigeria": true
+    },
+    {
+     "word": "Samuel",
+     "sounded_like": "Sam-well",
+     "natural_in_Nigeria": true
+    },
+    {
+     "word": "Bello",
+     "sounded_like": "BEL-lo",
+     "natural_in_Nigeria": true
+    }
+   ],
+   "accent": {
+    "Kelvin": "Lagos, Nigeria, 9/10 natural",
+    "Landlord": "Lagos, Nigeria, 9/10 natural"
+   },
+   "ages": {
+    "Kelvin": 27,
+    "Landlord": 65
+   },
+   "do_they_answer_each_other": "9/10, the pacing and emotional escalation in the phone confrontation feel immediate, organic, and genuinely reactive",
+   "kelvin_three_voices": "can clearly distinguish all three: deep street-bravado in x9, sweet fawning charm in y2/x10, and tiny humbled schoolboy in y5",
+   "direction_read_aloud": "",
+   "glitches": "",
+   "weakest_three": [
+    "y2",
+    "x7",
+    "x10"
+   ],
+   "acting_score": 8
+  },
+  "A-room.wav": {
+   "model": "gemini-3.8-flash",
+   "lines": [
+    {
+     "id": "r1",
+     "heard": "Mm. This morning, I sent fifty thousand naira to the wrong person.",
+     "lived_or_read": "lived",
+     "feeling_heard": "tired, heavy, weary sigh",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r2",
+     "heard": "I begged the boy. Mm. You know what he told me?",
+     "lived_or_read": "lived",
+     "feeling_heard": "quietly wounded, sharing disbelief",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r3",
+     "heard": "What did he tell you, sah?",
+     "lived_or_read": "lived",
+     "feeling_heard": "terrified, tiny squeak",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r4",
+     "heard": "Even if I call the president.",
+     "lived_or_read": "lived",
+     "feeling_heard": "slow, heavy disbelief",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r5",
+     "heard": "Ah, that's a wicked boy, sah.",
+     "lived_or_read": "lived",
+     "feeling_heard": "panicky overcompensation, strained",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r6",
+     "heard": "Your voice has changed.",
+     "lived_or_read": "lived",
+     "feeling_heard": "calm, curious, dangerous",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r7",
+     "heard": "It's the weather, sah.",
+     "lived_or_read": "lived",
+     "feeling_heard": "hasty excuse, throat closed up",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r8",
+     "heard": "What is your name?",
+     "lived_or_read": "lived",
+     "feeling_heard": "deadpan, chillingly calm",
+     "pause_before": "right",
+     "weak_because": ""
+    },
+    {
+     "id": "r9",
+     "heard": "Peter, sah.",
+     "lived_or_read": "lived",
+     "feeling_heard": "shaky lie, cornered",
+     "pause_before": "right",
+     "weak_because": ""
+    }
+   ],
+   "names": [
+    {
+     "word": "naira",
+     "sounded_like": "naira",
+     "natural_in_Nigeria": true
+    }
+   ],
+   "accent": {
+    "Kelvin": "Lagos Nigerian in a high-pitched panic, 8/10 natural",
+    "Landlord": "Mature Lagos Nigerian elder, 9/10 natural"
+   },
+   "ages": {
+    "Kelvin": 24,
+    "Landlord": 58
+   },
+   "do_they_answer_each_other": "9/10, dynamic pacing with great contrast between landlord's calm weight and Kelvin's escalating terror",
+   "kelvin_three_voices": "tiny voice heard throughout; deep and sweet were not performed in this take",
+   "direction_read_aloud": "",
+   "glitches": "",
+   "weakest_three": [
+    "r7",
+    "r3",
+    "r5"
+   ],
+   "acting_score": 8
   }
  }
 }
