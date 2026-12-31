@@ -1,10 +1,10 @@
 name: voice-k
-# Two-voice audition with Gemini. Push voice-jobs/full-k.json to this branch; takes and report.json come back to the same branch.
+# Two-voice audition with Gemini. Push voice-jobs/name.json to this branch; takes and report.json come back to the same branch.
 # Uses only the repository secret GEMINI_API_KEY. The log shows step names, never the key.
 on:
   push:
     branches: [voice-test-k]
-    paths: ['voice-jobs/*.json']
+    paths: ['voice-jobs/name.json']
 permissions:
   contents: write
 jobs:
@@ -25,11 +25,11 @@ jobs:
       - name: Record and listen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: STUDIO_TOOLS="$HOME/tools" timeout 840 python3 studio/voice_job.py voice-jobs/full-k.json || true
+        run: STUDIO_TOOLS="$HOME/tools" timeout 840 python3 studio/voice_job.py voice-jobs/name.json; timeout 300 python3 studio/blind.py results/voice-name/blind.json results/voice-name/raw/A/m*.wav || true
       - name: Send back
         if: always()
         run: |
           git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
-          git add results/voice-full
+          git add results/voice-name
           git diff --cached --quiet && exit 0
           git commit -qm "Voice test results"; git pull -q --rebase origin voice-test-k; git push -q origin HEAD:voice-test-k

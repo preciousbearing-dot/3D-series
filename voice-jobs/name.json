@@ -1,0 +1,63 @@
+{
+ "out": "results/voice-name",
+ "notes": "Two-hander from an animated short film set in a rented room in Lagos. Both men are Nigerian, speaking natural everyday Nigerian English with real Lagos rhythm and melody, no pidgin, never American or British, never announcers, never cartoon voices. Nobody in this story knows it is a comedy: play every line for real, underplayed, like two real people caught on a hidden recorder. Each man LISTENS and answers what the other just said; his line starts because of the line before it. Silences are part of the acting: leave them. Close microphone, dry room, no music.",
+ "context": {
+  "call": "SCENE: a phone call in the morning. The Landlord does not know who he is talking to. Kelvin uses his fake rich voice until he loses control.",
+  "room": "SCENE: hours later in Kelvin's room. The Landlord sits and complains about his morning. Kelvin has just understood that the stranger he insulted is his own landlord. After the Landlord's first line the fan dies and there is a long silence. The last six lines are separate short moments from the same film, in order.",
+  "patch": "SCENE: the angriest moment of the phone call, then, separately, Kelvin opening his door to the Landlord, then Kelvin caught. The word Baba is said BAH-bah, with a clear B. Bello is said BEL-lo."
+ },
+ "personas": {
+  "Kelvin": "Kelvin Moses, 27, broke tenant from Mushin, Lagos. Light, quick, boyish voice, breathes short and fast. He truly believes God sent the money. He has three voices: on the phone a fake deep, slow, rich-man voice; at the door a sweet sugary voice; once he is caught, a tiny, very high, breathless voice.",
+  "Landlord": "Baba Landlord, 72, Yoruba man from Ibadan. Deep, dry, worn old voice, audible breath, few words. On the phone he is polite and out of breath, then explodes. In the room he never raises his voice: the quieter he gets, the more dangerous he is."
+ },
+ "design": {
+  "Kelvin": [
+   "A 27-year-old Nigerian man from Mushin, Lagos, with a natural Lagos accent. Light, quick, boyish tenor with a little breath and grain in it, very expressive, sounds like a real young man talking to a friend, never like a presenter.",
+   "male"
+  ]
+ },
+ "scenes": {
+  "call": [
+   [
+    "Kelvin",
+    "m1",
+    "Kelvin Moses, good morning.",
+    "Strong natural Lagos Nigerian accent. Pretending to be a big Lagos oga answering the phone: very low chest voice, proud. Says his own name clearly, KEL-vin MO-ses, then good morning.",
+    0.3,
+    ""
+   ],
+   [
+    "Kelvin",
+    "m2",
+    "Kelvin... Moses. Good morning.",
+    "Strong natural Lagos Nigerian accent. Pretending to be a big Lagos businessman on the phone: low, deep, confident, each name pronounced fully and clearly",
+    0.3,
+    ""
+   ],
+   [
+    "Kelvin",
+    "m3",
+    "Kelvin Moses, good morning.",
+    "Strong natural Lagos Nigerian accent. A young man making his voice deep and important on the phone, brisk, very clear pronunciation of Kelvin Moses",
+    0.3,
+    ""
+   ]
+  ]
+ },
+ "takes": {
+  "A": {
+   "how": "roles",
+   "model": "gemini-3.8-flash-tts",
+   "scenes": []
+  }
+ },
+ "only": {
+  "Kelvin": [
+   "m1",
+   "m2",
+   "m3"
+  ],
+  "Landlord": []
+ },
+ "retakes": []
+}
