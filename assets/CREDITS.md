@@ -686,3 +686,31 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/heartbeat-551437.mp3: "heartbeat.mp3" by ZHRØ, Freesound #551437, CC0
 - assets/sfx/cartoon-gulp-450624.mp3: "Cartoon - Gulp!" by Breviceps, Freesound #450624, CC0
 - assets/sfx/gulp-2-151233.mp3: "Gulp (2)" by OwlStorm, Freesound #151233, CC0
+- assets/sfx/coin-c-06-350869.mp3: "Coin_C_06" by cabled_mess, Freesound #350869, CC0
+- assets/sfx/sfx-dtmf-01-125099.mp3: "SFX DTMF 01.wav" by Oddworld, Freesound #125099, CC0
+- assets/sfx/engine-power-up-1-609328.mp3: "Engine Power Up_1.wav" by NinjaSharkStudios, Freesound #609328, CC0
+- assets/sfx/c4-448549.mp3: "C4.ogg" by TEDAgame, Freesound #448549, CC0
+- assets/sfx/chargeup-659007.mp3: "ChargeUp.wav" by BigDino1995, Freesound #659007, CC0
+- assets/sfx/metallic-ambiance-201603.mp3: "Metallic Ambiance" by apard7, Freesound #201603, CC0
+- assets/sfx/drone-a-female-is-actually-a-413489.mp3: "Drone - A_female_is_actually_a_high_energy_sci_fi_generator" by Euphrosyyn, Freesound #413489, CC0
+- assets/sfx/8-bit-nes-like-glitchy-static-410525.mp3: "8-bit/NES-like Glitchy Static" by TheSurfboardingGiraffe, Freesound #410525, CC0
+- assets/sfx/engine-train-idle-417553.mp3: "Engine Train Idle" by Wakerone, Freesound #417553, CC0
+- assets/sfx/generator-startup-run-shutdown-169940.mp3: "Generator StartUp, Run, Shutdown.wav" by JeffWojo, Freesound #169940, CC0
+- assets/sfx/diesel-power-generator-189896.mp3: "Diesel Power Generator.flac" by qubodup, Freesound #189896, CC0
+- assets/sfx/large-diesel-emergency-generator-is-running-606933.mp3: "large diesel emergency generator is running" by Garuda1982, Freesound #606933, CC0
+- assets/sfx/quad-bike-atv-engine-379915.mp3: "Quad Bike_ATV Engine.wav" by Alex_hears_things, Freesound #379915, CC0
+- assets/sfx/engine-idle-222804.mp3: "engine-idle.wav" by gthall, Freesound #222804, CC0
+- assets/sfx/pull-start-idleup-222808.mp3: "pull-start-idleup.wav" by gthall, Freesound #222808, CC0
+- assets/sfx/engine-sound-53607.mp3: "Engine sound.WAV" by Monkay, Freesound #53607, CC0
+- assets/sfx/drumsticks-pro-mark-l-a-special-319905.mp3: "Drumsticks [Pro Mark L.A. Special 2BN (hickory)] №4..wav" by Theriavirra, Freesound #319905, CC0
+- assets/sfx/snare-processed-steady-slow-march-beat-809828.mp3: "snare Processed - steady slow march beat - 14 by 6.5 inch Brass Ludwig.wav" by CVLTIV8R, Freesound #809828, CC0
+- assets/sfx/jazzsnare-attack-1-803775.mp3: "jazzsnare attack 1" by Logicogonist, Freesound #803775, CC0
+- assets/sfx/sprinkle-611675.mp3: "SPRINKLE.wav" by genel, Freesound #611675, CC0
+- assets/sfx/stickbreaking-542342.mp3: "StickBreaking.wav" by JamesCato101, Freesound #542342, CC0
+- assets/sfx/stick-hitting-off-metal-sign-760891.mp3: "Stick hitting off Metal Sign" by TheEpicFaceManBFY, Freesound #760891, CC0
+- assets/sfx/metal-on-glass-795078.mp3: "metal on glass" by TheCurtainedAccompanist, Freesound #795078, CC0
+- assets/sfx/man-gets-hit-by-a-branch-855144.mp3: "man gets hit by a branch" by omegadogey, Freesound #855144, CC0
+- assets/sfx/wall-bump-1-457741.mp3: "Wall Bump 1.wav" by Osiruswaltz, Freesound #457741, CC0
+- assets/sfx/wooden-rods-single-strike-275679.mp3: "wooden rods single strike.ogg" by adharca, Freesound #275679, CC0
+- assets/sfx/singleknock-wood-742356.mp3: "SingleKnock_Wood" by NoisyRedFox, Freesound #742356, CC0
+- assets/sfx/knock-1-144943.mp3: "Knock_1.wav" by deleted_user_2104797, Freesound #144943, CC0
