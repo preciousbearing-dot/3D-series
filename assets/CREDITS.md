@@ -594,3 +594,31 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/swoop1-30240.mp3: "swoop1.flac" by Streety, Freesound #30240, CC0
 - assets/sfx/swoop2g-30241.mp3: "swoop2g.flac" by Streety, Freesound #30241, CC0
 - assets/sfx/skewer2-30243.mp3: "skewer2.flac" by Streety, Freesound #30243, CC0
+- assets/sfx/click-beep-long-252247.mp3: "click beep long.wav" by Reitanna, Freesound #252247, CC0
+- assets/sfx/extractor-fan-turn-on-630555.mp3: "Extractor fan turn on.wav" by greatsoundstube, Freesound #630555, CC0
+- assets/sfx/fan-off-330264.mp3: "Fan off.wav" by deleted_user_2104797, Freesound #330264, CC0
+- assets/sfx/fan-start-and-stop-667277.mp3: "Fan Start and Stop" by alegemaate, Freesound #667277, CC0
+- assets/sfx/wooden-rod-drop-774269.mp3: "wooden_rod_drop" by loganzsound, Freesound #774269, CC0
+- assets/sfx/wooden-stick-put-down-735435.mp3: "Wooden_Stick_Put Down" by maatre, Freesound #735435, CC0
+- assets/sfx/chime-notification-380482.mp3: "Chime Notification" by Jofae, Freesound #380482, CC0
+- assets/sfx/signal-ring-1-399315.mp3: "Signal-Ring 1" by Vendarro, Freesound #399315, CC0
+- assets/sfx/good-phone-notification-sound-782969.mp3: "Good Phone Notification Sound" by qubodup, Freesound #782969, CC0
+- assets/sfx/phone-536748.mp3: "Phone.ogg" by egomassive, Freesound #536748, CC0
+- assets/sfx/phone-chime-666296.mp3: "Phone chime.wav" by ChristopherJngs, Freesound #666296, CC0
+- assets/sfx/handheld-bell-648960.mp3: "Handheld Bell" by IENBA, Freesound #648960, CC0
+- assets/sfx/message-sent-swoosh-879792.mp3: "Message Sent Swoosh" by Qvantor, Freesound #879792, CC0
+- assets/sfx/message-pop-879790.mp3: "Message Pop" by Qvantor, Freesound #879790, CC0
+- assets/sfx/digital-notification-blips-879788.mp3: "Digital Notification Blips" by Qvantor, Freesound #879788, CC0
+- assets/sfx/slurpping-straw-344593.mp3: "Slurpping_Straw.wav" by kmyers1316, Freesound #344593, CC0
+- assets/sfx/slurp-shake-423349.mp3: "slurp-shake" by azydo, Freesound #423349, CC0
+- assets/sfx/drink-slurps-small-629505.mp3: "drink;slurps;small.wav" by Abir19, Freesound #629505, CC0
+- assets/sfx/drink-sip-and-swallow-320139.mp3: "Drink Sip and Swallow" by OwlStorm, Freesound #320139, CC0
+- assets/sfx/heavy-swallow-368711.mp3: "heavy_swallow.wav" by Mikes-MultiMedia, Freesound #368711, CC0
+- assets/sfx/drink-drinking-liquid-445970.mp3: "Drink / Drinking liquid" by Breviceps, Freesound #445970, CC0
+- assets/sfx/gulp-hard-swallow-531755.mp3: "Gulp - Hard Swallow" by magnuswaker, Freesound #531755, CC0
+- assets/sfx/ice-in-glass-341579.mp3: "ice_in_glass.aiff" by athenspublic, Freesound #341579, CC0
+- assets/sfx/ice-sounds-9-437321.mp3: "ice sounds 9.wav" by creeeeak, Freesound #437321, CC0
+- assets/sfx/ice-sounds-7-437323.mp3: "ice sounds 7.wav" by creeeeak, Freesound #437323, CC0
+- assets/sfx/generated-helicopter-202962.mp3: "Generated Helicopter" by bloke09, Freesound #202962, CC0
+- assets/sfx/distant-bells-thrumming-magic-788604.mp3: "Distant Bells Thrumming Magic" by el_boss, Freesound #788604, CC0
+- assets/sfx/retro-video-game-sfx-explode-4-404753.mp3: "Retro video game sfx - Explode 4" by OwlStorm, Freesound #404753, CC0
