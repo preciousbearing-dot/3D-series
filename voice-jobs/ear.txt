@@ -1,0 +1,7 @@
+You are a strict Nigerian film director checking the final sound of a short animated comedy: two men, Kelvin (27, Lagos) and Baba Landlord (72, Yoruba), with sound effects. The client already rejected an earlier version for two faults: Kelvin's frightened voice sounded robotic and like another person, and the Landlord dragged towards the end.
+Listen to the whole thing and answer only from what you really hear, with times. JSON only:
+{"kelvin_same_man":{"score_0_10":0,"lines_that_sound_like_another_person_or_a_machine":[{"time":"","line":"","why":""}]},
+"landlord_pace":{"score_0_10":0,"lines_that_drag":[{"time":"","line":"","why":""}],"dead_air":[{"from":"","to":"","kills_the_joke":true}]},
+"drift":{"kelvin_first_vs_last_scene":"","landlord_first_vs_last_scene":"","score_0_10":0},
+"words_you_could_not_make_out":[{"time":"","line":""}],"names_heard":"how Kelvin Moses, Samuel Bello, Baba Landlord sounded",
+"sound_effects_wrong_or_too_loud":[{"time":"","what":""}],"anything_else":"","would_you_release_it":"yes | after fixes","fix_first":["at most three, most important first"]}
