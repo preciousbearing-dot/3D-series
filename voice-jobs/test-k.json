@@ -1,0 +1,253 @@
+{
+ "out": "results/voice-k",
+ "notes": "Two-hander from an animated short film set in a rented room in Lagos. Both men are Nigerian, speaking natural everyday Nigerian English with real Lagos rhythm and melody, no pidgin, never American or British, never announcers, never cartoon voices. Nobody in this story knows it is a comedy: play every line for real, underplayed, like two real people caught on a hidden recorder. Each man LISTENS and answers what the other just said; his line starts because of the line before it. Silences are part of the acting: leave them. Close microphone, dry room, no music.",
+ "personas": {
+  "Kelvin": "Kelvin Moses, 27, broke tenant from Mushin, Lagos. Light, quick, boyish voice, breathes short and fast. He truly believes God sent the money. He has three voices: on the phone a fake deep, slow, rich-man voice; at the door a sweet sugary voice; once he is caught, a tiny, very high, breathless voice.",
+  "Landlord": "Baba Landlord, 72, Yoruba man from Ibadan. Deep, dry, worn old voice, audible breath, few words. On the phone he is polite and out of breath, then explodes. In the room he never raises his voice: the quieter he gets, the more dangerous he is."
+ },
+ "context": {
+  "call": "SCENE: a phone call in the morning. The Landlord does not know who he is talking to. Kelvin uses his fake rich voice until he loses control.",
+  "room": "SCENE: hours later in Kelvin's room. The Landlord sits and complains about his morning. Kelvin has just understood that the stranger he insulted is his own landlord. After the Landlord's first line the fan dies and there is a long silence. The last six lines are separate short moments from the same film, in order."
+ },
+ "design": {
+  "Kelvin": [
+   "A 27-year-old Nigerian man from Mushin, Lagos, with a natural Lagos accent. Light, quick, boyish tenor with a little breath and grain in it, very expressive, sounds like a real young man talking to a friend, never like a presenter.",
+   "male"
+  ],
+  "Landlord": [
+   "A 72-year-old Yoruba man from Ibadan, Nigeria, with a natural old Yoruba English accent. Deep, dry, worn voice with age and breath in it, slow and calm, sounds like a real grandfather at home, never like a narrator.",
+   "male"
+  ]
+ },
+ "scenes": {
+  "call": [
+   [
+    "Kelvin",
+    "c1",
+    "By mistake.",
+    "deep polished rich-man voice, slowly tasting the two words, thinking fast behind them",
+    0.3,
+    "[deep, polished, slowly tasting the words]"
+   ],
+   [
+    "Landlord",
+    "c2",
+    "It's for my plumber. I missed one number.",
+    "polite, a little out of breath, embarrassed, hopeful this will be easy",
+    0.35,
+    "[polite, out of breath, embarrassed]"
+   ],
+   [
+    "Kelvin",
+    "c3",
+    "My brother. This morning, I knelt down and asked God for fifty thousand. <short pause> How much did you send?",
+    "deep, gentle and patient, like a pastor explaining something simple to a child, completely sincere",
+    0.7,
+    "[deep, gentle, like a pastor explaining, completely sincere]"
+   ],
+   [
+    "Landlord",
+    "c4",
+    "Fifty thousand.",
+    "confused, answering before he understands where this is going",
+    0.6,
+    "[confused, slow]"
+   ],
+   [
+    "Kelvin",
+    "c5",
+    "You see?",
+    "very soft and satisfied, the case is closed",
+    0.35,
+    "[very soft, case closed]"
+   ],
+   [
+    "Landlord",
+    "c6",
+    "God did not send it! I sent it!",
+    "exploding, an old man shouting in disbelief, voice cracking",
+    0.5,
+    "[exploding in disbelief, voice cracking]"
+   ],
+   [
+    "Kelvin",
+    "c7",
+    "So YOU are now God.",
+    "quiet, honestly shocked at the pride of this man, not sarcastic at all",
+    0.9,
+    "[quiet, honestly shocked at his pride, not sarcastic]"
+   ],
+   [
+    "Landlord",
+    "c8",
+    "I will call my bank! I will call police!",
+    "furious and desperate, breathless, one threat on top of the other",
+    0.25,
+    "[furious, breathless]"
+   ],
+   [
+    "Kelvin",
+    "c9",
+    "Call them! Call the ARMY! Even if you call the PRESIDENT, I will not refund!",
+    "the polish slips off, now a loud happy Lagos street boy enjoying himself, building and building, proud",
+    0.15,
+    "[the polish slips, loud Lagos street boy, building, proud]"
+   ],
+   [
+    "Kelvin",
+    "c10",
+    "Blocked.",
+    "suddenly sweet, tidy and tiny, like closing a drawer",
+    0.9,
+    "[suddenly sweet and tidy]"
+   ]
+  ],
+  "room": [
+   [
+    "Landlord",
+    "r1",
+    "This morning, I sent fifty thousand to the wrong person.",
+    "tired old man complaining after a long day, plain and heavy, sighing, no drama",
+    0.3,
+    "[tired, sighing, plain complaint]"
+   ],
+   [
+    "Landlord",
+    "r2",
+    "I begged the boy. <short pause> You know what he told me?",
+    "still hurt, quiet, sharing it with a friend",
+    2.0,
+    "[after a long silence, still hurt, quiet]"
+   ],
+   [
+    "Kelvin",
+    "r3",
+    "What did he tell you, sir?",
+    "tiny and very high, almost no breath, terrified, squeezing the words out",
+    1.0,
+    "[tiny, very high voice, almost no breath, terrified]"
+   ],
+   [
+    "Landlord",
+    "r4",
+    "Even if I call... the president.",
+    "slow, repeating the insult word by word, still not believing it",
+    0.8,
+    "[slowly, still not believing it]"
+   ],
+   [
+    "Kelvin",
+    "r5",
+    "Ah. That's a wicked boy, sir.",
+    "tiny high voice, over-agreeing, trying to sound shocked, dying inside",
+    0.8,
+    "[tiny high voice, over-agreeing, dying inside]"
+   ],
+   [
+    "Landlord",
+    "r6",
+    "Your voice has changed.",
+    "quiet and curious, just noticing, very calm",
+    1.3,
+    "[quiet, just noticing, very calm]"
+   ],
+   [
+    "Kelvin",
+    "r7",
+    "It's the weather, sir.",
+    "even higher and smaller, too quick, throat closing",
+    0.4,
+    "[even higher, too quick, throat closing]"
+   ],
+   [
+    "Landlord",
+    "r8",
+    "What is your name?",
+    "soft and patient, the calm is dangerous",
+    1.2,
+    "[soft, patient, dangerous calm]"
+   ],
+   [
+    "Kelvin",
+    "r9",
+    "Peter, sir.",
+    "high and small, a long gulp first, the first name he could find",
+    1.5,
+    "[high and small, after a gulp]"
+   ]
+  ],
+  "names": [
+   [
+    "Kelvin",
+    "n1",
+    "Kelvin Holdings, good morning.",
+    "very deep, slow, borrowed rich-man accent",
+    0.8,
+    "[very deep rich-man voice]"
+   ],
+   [
+    "Kelvin",
+    "n2",
+    "Baba Landlord! Daddy! Enter, sir, enter!",
+    "sugar in his voice, quick, smiling, bowing",
+    0.8,
+    "[sugary, quick, smiling]"
+   ],
+   [
+    "Landlord",
+    "n3",
+    "Fifty thousand naira. From... Kelvin... Moses.",
+    "old man reading a phone held far away, one piece at a time",
+    0.8,
+    "[reading slowly, one piece at a time]"
+   ],
+   [
+    "Landlord",
+    "n4",
+    "Who is Kelvin Moses?",
+    "very quiet, very calm",
+    0.8,
+    "[very quiet]"
+   ],
+   [
+    "Kelvin",
+    "n5",
+    "I saw Samuel Bello, sir.",
+    "small and honest, like a schoolboy",
+    0.8,
+    "[small, honest, like a schoolboy]"
+   ],
+   [
+    "Landlord",
+    "n6",
+    "And who is Samuel Bello?",
+    "quiet, waiting",
+    0.6,
+    "[quiet, waiting]"
+   ]
+  ]
+ },
+ "takes": {
+  "A": {
+   "how": "roles",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "B": {
+   "how": "scene31",
+   "model": "gemini-3.1-flash-tts-preview",
+   "voices": {
+    "Kelvin": "Zubenelgenubi",
+    "Landlord": "Algenib"
+   }
+  },
+  "C": {
+   "how": "scene38",
+   "model": "gemini-3.8-flash-tts",
+   "voices": {
+    "Kelvin": "Achird",
+    "Landlord": "Charon"
+   }
+  }
+ },
+ "retakes": []
+}

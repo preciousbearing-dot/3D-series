@@ -40,6 +40,26 @@ def word_starts(wav):
     return [(w, s) for w, s in hyp if w]
 
 
+def word_starts_long(wav, chunk=8.0):
+    """word_starts for long takes: the recogniser returns nothing past about 15 s, so feed it pieces cut at pauses."""
+    a, sr = sf.read(wav, dtype="float32")
+    if a.ndim > 1:
+        a = a.mean(axis=1)
+    h = sr // 50
+    e = np.sqrt((a[: len(a) // h * h].reshape(-1, h) ** 2).mean(axis=1))
+    e = np.convolve(e, np.ones(9) / 9, "same")
+    out, t = [], 0
+    with tempfile.TemporaryDirectory() as d:
+        while t < len(e):
+            hi = min(len(e), t + int(chunk * 50))
+            cut = hi if hi == len(e) else t + 100 + int(np.argmin(e[t + 100: hi]))
+            p = os.path.join(d, "c.wav")
+            sf.write(p, np.concatenate([np.zeros(sr // 5), a[t * h: cut * h], np.zeros(sr // 5)]), sr)
+            out += [(w, max(0, s - .2) + t / 50) for w, s in word_starts(p)]
+            t = cut
+    return out
+
+
 def match_lines(script_lines, heard, total_dur):
     """For each script line return (first_start, last_start, matched_words, total_words).
 
@@ -109,7 +129,7 @@ def cut_points(scene_wav, script_lines):
     if a.ndim > 1:
         a = a.mean(axis=1)
     dur = len(a) / sr
-    m = match_lines(script_lines, word_starts(scene_wav), dur)
+    m = match_lines(script_lines, word_starts_long(scene_wav) if dur > 10 else word_starts(scene_wav), dur)
     cuts, notes = [], []
     for i in range(len(script_lines) - 1):
         last_i, first_n = m[i][1], m[i + 1][0]

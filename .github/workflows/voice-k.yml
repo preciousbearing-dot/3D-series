@@ -1,0 +1,34 @@
+name: voice-k
+# Two-voice audition with Gemini. Push voice-jobs/test-k.json to this branch; takes and report.json come back to the same branch.
+# Uses only the repository secret GEMINI_API_KEY. The log shows step names, never the key.
+on:
+  push:
+    branches: [voice-test-k]
+    paths: ['voice-jobs/*.json']
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tools
+        run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q numpy soundfile sherpa-onnx
+          mkdir -p "$HOME/tools" && cd "$HOME/tools"
+          curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-en-2023-06-26.tar.bz2 | tar xj
+      - name: Record and listen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: STUDIO_TOOLS="$HOME/tools" python3 studio/voice_job.py voice-jobs/test-k.json || true
+      - name: Send back
+        run: |
+          git config user.name "studio-worker"; git config user.email "studio-worker@users.noreply.github.com"
+          git add results/voice-k
+          git diff --cached --quiet && exit 0
+          git commit -qm "Voice test results"; git pull -q --rebase origin voice-test-k; git push -q origin HEAD:voice-test-k
