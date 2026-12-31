@@ -1,0 +1,528 @@
+{
+ "out": "results/voice-full",
+ "notes": "Two-hander from an animated short film set in a rented room in Lagos. Both men are Nigerian, speaking natural everyday Nigerian English with real Lagos rhythm and melody, no pidgin, never American or British, never announcers, never cartoon voices. Nobody in this story knows it is a comedy: play every line for real, underplayed, like two real people caught on a hidden recorder. Each man LISTENS and answers what the other just said; his line starts because of the line before it. Silences are part of the acting: leave them. Close microphone, dry room, no music.",
+ "personas": {
+  "Kelvin": "Kelvin Moses, 27, broke tenant from Mushin, Lagos. Light, quick, boyish voice, breathes short and fast. He truly believes God sent the money. He has three voices: on the phone a fake deep, slow, rich-man voice; at the door a sweet sugary voice; once he is caught, a tiny, very high, breathless voice.",
+  "Landlord": "Baba Landlord, 72, Yoruba man from Ibadan. Deep, dry, worn old voice, audible breath, few words. On the phone he is polite and out of breath, then explodes. In the room he never raises his voice: the quieter he gets, the more dangerous he is."
+ },
+ "context": {
+  "call": "SCENE: a phone call in the morning. The Landlord does not know who he is talking to. Kelvin uses his fake rich voice until he loses control.",
+  "room": "SCENE: hours later in Kelvin's room. The Landlord sits and complains about his morning. Kelvin has just understood that the stranger he insulted is his own landlord. After the Landlord's first line the fan dies and there is a long silence. The last six lines are separate short moments from the same film, in order.",
+  "patch": "SCENE: the angriest moment of the phone call, then, separately, Kelvin opening his door to the Landlord, then Kelvin caught. The word Baba is said BAH-bah, with a clear B. Bello is said BEL-lo."
+ },
+ "design": {
+  "Kelvin": [
+   "A 27-year-old Nigerian man from Mushin, Lagos, with a natural Lagos accent. Light, quick, boyish tenor with a little breath and grain in it, very expressive, sounds like a real young man talking to a friend, never like a presenter.",
+   "male"
+  ],
+  "Landlord": [
+   "A 72-year-old Yoruba man from Ibadan, Nigeria, with a natural old Yoruba English accent. Deep, dry, worn voice with age and breath in it, slow and calm, sounds like a real grandfather at home, never like a narrator.",
+   "male"
+  ]
+ },
+ "scenes": {
+  "prayer": [
+   [
+    "Kelvin",
+    "p1",
+    "God. Just fifty thousand. I'm not saying one million. I know you're busy.",
+    "Strong natural Lagos Nigerian accent. Whispering fast with eyes shut, bargaining with God like a customer in a market, completely sincere",
+    0.6,
+    "[whispering fast, bargaining, sincere]"
+   ],
+   [
+    "Kelvin",
+    "p2",
+    "Credit alert. <short pause> Fifty thousand naira.",
+    "Strong natural Lagos Nigerian accent. Reading a phone screen, flat and slow, no joy yet, not believing it",
+    3.4,
+    "[reading flatly, not believing it]"
+   ],
+   [
+    "Kelvin",
+    "p3",
+    "That was fast.",
+    "Strong natural Lagos Nigerian accent. Very quiet, a little scared, as if someone is really watching him",
+    2.0,
+    "[very quiet, a little scared]"
+   ],
+   [
+    "Kelvin",
+    "p4",
+    "So if I had said one million...",
+    "Strong natural Lagos Nigerian accent. To the ceiling, real regret arriving slowly, trailing off",
+    1.6,
+    "[slow real regret, trailing off]"
+   ]
+  ],
+  "call": [
+   [
+    "Kelvin",
+    "c0a",
+    "Kelvin Holdings, good morning.",
+    "Strong natural Lagos Nigerian accent. Pretending to be a big Lagos oga: very low chest voice, slow and proud, putting on a big businessman",
+    2.6,
+    "[very deep rich-man voice]"
+   ],
+   [
+    "Landlord",
+    "c0b",
+    "Good morning, my brother. Please, I just sent fifty thousand to your account by mistake.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Polite, a little out of breath, embarrassed, hopeful",
+    0.5,
+    "[polite old man, out of breath, embarrassed]"
+   ],
+   [
+    "Kelvin",
+    "c1",
+    "By mistake.",
+    "Strong natural Lagos Nigerian accent. A Lagos hustler pretending to be a big oga on the phone: low chest voice, slow, repeating the words to buy time",
+    0.3,
+    "[deep, polished, slowly tasting the words]"
+   ],
+   [
+    "Landlord",
+    "c2",
+    "It's for my plumber. I missed one number.",
+    "polite, a little out of breath, embarrassed, hopeful this will be easy",
+    0.35,
+    "[polite, out of breath, embarrassed]"
+   ],
+   [
+    "Kelvin",
+    "c3",
+    "My brother. This morning, I knelt down and asked God for fifty thousand. <short pause> How much did you send?",
+    "Strong natural Lagos Nigerian accent. Low, gentle and patient, like a Lagos pastor counselling a church member, completely sincere",
+    0.7,
+    "[deep, gentle, like a pastor explaining, completely sincere]"
+   ],
+   [
+    "Landlord",
+    "c4",
+    "Fifty thousand.",
+    "confused, answering before he understands where this is going",
+    0.6,
+    "[confused, slow]"
+   ],
+   [
+    "Kelvin",
+    "c5",
+    "You see?",
+    "Strong natural Lagos Nigerian accent. Very soft, satisfied, the matter is settled",
+    0.35,
+    "[very soft, case closed]"
+   ],
+   [
+    "Landlord",
+    "c6",
+    "God did not send it! I sent it!",
+    "exploding, an old man shouting in disbelief, voice cracking",
+    0.5,
+    "[exploding in disbelief, voice cracking]"
+   ],
+   [
+    "Kelvin",
+    "c7",
+    "So YOU are now God.",
+    "Strong natural Lagos Nigerian accent. Quiet, honestly shocked at this man, almost worried for him",
+    0.9,
+    "[quiet, honestly shocked at his pride, not sarcastic]"
+   ],
+   [
+    "Landlord",
+    "c8",
+    "I will call my bank! I will call police!",
+    "furious and desperate, breathless, one threat on top of the other",
+    0.25,
+    "[furious, breathless]"
+   ],
+   [
+    "Kelvin",
+    "c9",
+    "Call them! Call the ARMY! Even if you call the PRESIDENT, I will not refund!",
+    "Strong natural Lagos Nigerian accent. Forgets to pretend. Loud, fast, happy street boy from Mushin shouting on the phone, laughing at the man, louder each time",
+    0.15,
+    "[the polish slips, loud Lagos street boy, building, proud]"
+   ],
+   [
+    "Kelvin",
+    "c10",
+    "Blocked.",
+    "Strong natural Lagos Nigerian accent. Suddenly sweet and light, smiling, very small",
+    0.9,
+    "[suddenly sweet and tidy]"
+   ]
+  ],
+  "knock": [
+   [
+    "Kelvin",
+    "k1",
+    "Who is that?",
+    "Strong natural Lagos Nigerian accent. Big man voice, lazy, annoyed at being disturbed, not getting up",
+    1.0,
+    "[lazy big-man voice, annoyed]"
+   ],
+   [
+    "Landlord",
+    "k2",
+    "The owner of the house.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. From outside a door, calm and plain, matter of fact",
+    0.6,
+    "[perfectly calm, unhurried]"
+   ],
+   [
+    "Kelvin",
+    "k3",
+    "Baba Landlord! Daddy! Enter, sir, enter!",
+    "Strong natural Lagos Nigerian accent. Sweet, fast, smiling and bowing to an elder, words tumbling out",
+    0.5,
+    "[sugary, quick, smiling]"
+   ],
+   [
+    "Landlord",
+    "k4",
+    "The caretaker travelled. I came for my rent myself.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Dry, plain, a little tired, getting straight to the point",
+    0.5,
+    "[dry, tired]"
+   ],
+   [
+    "Kelvin",
+    "k5",
+    "<laughs> Rent? Is it not fifty thousand? Sit down, sir. Money is not our problem in this house.",
+    "Strong natural Lagos Nigerian accent. A rich generous laugh first, then waving the rent away like it is nothing, very pleased with himself",
+    0.35,
+    "[rich generous laugh, waving it away, pleased with himself]"
+   ],
+   [
+    "Landlord",
+    "k6",
+    "<sighs> At least one person has sense today.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. One short sigh as he sits, then talks normally, almost touched",
+    1.8,
+    "[sighing from the stomach, almost touched]"
+   ],
+   [
+    "Kelvin",
+    "k7",
+    "What happened, sir?",
+    "Strong natural Lagos Nigerian accent. Still smiling, light and polite, not really interested",
+    0.4,
+    "[light, polite, smiling]"
+   ]
+  ],
+  "room": [
+   [
+    "Landlord",
+    "r1",
+    "This morning, I sent fifty thousand to the wrong person.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Simply complaining to someone about his morning, annoyed, flowing in one breath",
+    0.3,
+    "[tired, sighing, plain complaint]"
+   ],
+   [
+    "Landlord",
+    "r2",
+    "I begged the boy. <short pause> You know what he told me?",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Still hurt and annoyed, telling a story to a friend, brisk",
+    2.0,
+    "[after a long silence, still hurt, quiet]"
+   ],
+   [
+    "Kelvin",
+    "r3",
+    "What did he tell you, sir?",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous and breathy, a man trying to disappear, forcing himself to sound polite",
+    1.0,
+    "[tiny, very high voice, almost no breath, terrified]"
+   ],
+   [
+    "Landlord",
+    "r4",
+    "Even if I call... the president.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quoting the insult, still cannot believe it, indignant",
+    0.8,
+    "[slowly, still not believing it]"
+   ],
+   [
+    "Kelvin",
+    "r5",
+    "Ah. That's a wicked boy, sir.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: nervous, agreeing quickly, breath short, hoping the subject changes",
+    0.8,
+    "[tiny high voice, over-agreeing, dying inside]"
+   ],
+   [
+    "Landlord",
+    "r6",
+    "Your voice has changed.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Just noticing, curious, plain",
+    1.3,
+    "[quiet, just noticing, very calm]"
+   ],
+   [
+    "Kelvin",
+    "r7",
+    "It's the weather, sir.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: too quick, swallowing, a poor excuse, embarrassed",
+    0.4,
+    "[even higher, too quick, throat closing]"
+   ],
+   [
+    "Landlord",
+    "r8",
+    "What is your name?",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Direct simple question, calm",
+    1.2,
+    "[soft, patient, dangerous calm]"
+   ],
+   [
+    "Kelvin",
+    "r9",
+    "Peter, sir.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: a small swallow, then a quick quiet lie, clearly spoken: Peter, sir",
+    1.5,
+    "[high and small, after a gulp]"
+   ]
+  ],
+  "transfer": [
+   [
+    "Landlord",
+    "t1",
+    "Okay, Peter. My rent. Transfer it.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Calm and businesslike, getting on with it",
+    0.9,
+    "[calm, patient]"
+   ],
+   [
+    "Kelvin",
+    "t2",
+    "Cash! Let me go and find cash for you, sir!",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: much too quick and helpful, already on his feet, nervous",
+    0.15,
+    "[much too quick, high, already running]"
+   ],
+   [
+    "Landlord",
+    "t3",
+    "You said money is not our problem.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quiet, giving him back his own words at once",
+    1.2,
+    "[quiet, giving him back his own words]"
+   ],
+   [
+    "Kelvin",
+    "t4",
+    "It's network, sir. Network is the problem.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: grabbing at the excuse, quick, hopeful",
+    0.6,
+    "[grabbing an excuse, small, hopeful]"
+   ],
+   [
+    "Landlord",
+    "t5",
+    "Four bars.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Flat and quick, simply reading it off the phone",
+    1.7,
+    "[flat, reading off the phone]"
+   ],
+   [
+    "Kelvin",
+    "t6",
+    "God. Please. <short pause> Let it fail.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: desperate real whisper, praying",
+    2.6,
+    "[desperate shaking whisper]"
+   ],
+   [
+    "Kelvin",
+    "t7",
+    "Why are you always this fast?",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: low, betrayed, close to tears, looking up at God",
+    2.6,
+    "[to the ceiling, betrayed, close to tears]"
+   ],
+   [
+    "Landlord",
+    "t8",
+    "Fifty thousand. From... Kelvin Moses.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Reading a phone aloud, clear, one name after the other: Kelvin Moses",
+    1.6,
+    "[reading slowly, one piece at a time]"
+   ],
+   [
+    "Landlord",
+    "t9",
+    "Peter.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Very soft and gentle, almost tender",
+    3.2,
+    "[the softest word, almost tender]"
+   ],
+   [
+    "Kelvin",
+    "t10",
+    "Sir.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: one quiet breath, guilty",
+    0.7,
+    "[tiny, high]"
+   ],
+   [
+    "Landlord",
+    "t11",
+    "Who is Kelvin Moses?",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quiet and calm, really asking",
+    1.0,
+    "[very quiet, really asking]"
+   ]
+  ],
+  "refund": [
+   [
+    "Landlord",
+    "f1",
+    "When you saw my money, you didn't see my name?",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Puzzled and hurt, a real question, talking normally",
+    3.2,
+    "[low, puzzled, hurt]"
+   ],
+   [
+    "Kelvin",
+    "f2",
+    "I saw Samuel Bello, sir.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: low and honest, ashamed, like a man in front of his father",
+    0.7,
+    "[small, honest, like a schoolboy]"
+   ],
+   [
+    "Landlord",
+    "f3",
+    "And who is Samuel Bello?",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Quiet, the obvious next question",
+    0.6,
+    "[quiet, waiting]"
+   ],
+   [
+    "Kelvin",
+    "f4",
+    "Sir, I only know you as Baba Landlord.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: low, completely honest, not an excuse",
+    0.8,
+    "[small, completely honest]"
+   ],
+   [
+    "Kelvin",
+    "f5",
+    "But the money has come back, sir. <short pause> So we're okay.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: hope coming back carefully, a small smile",
+    1.7,
+    "[hope climbing back carefully]"
+   ],
+   [
+    "Landlord",
+    "f6",
+    "Yes. Thank you for the refund.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Warm, truly smiling, friendly",
+    1.1,
+    "[warm, truly smiling]"
+   ],
+   [
+    "Landlord",
+    "f7",
+    "Now. <short pause> My rent.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Exactly the same warm friendly voice, still smiling",
+    1.9,
+    "[the same warm voice]"
+   ],
+   [
+    "Kelvin",
+    "f8",
+    "Baba, please! Is there anybody I can call to beg you?",
+    "Strong natural Lagos Nigerian accent. On his knees, voice breaking, wailing and begging for real",
+    1.0,
+    "[on his knees, wailing, begging]"
+   ],
+   [
+    "Landlord",
+    "f9",
+    "Call the president.",
+    "Old Yoruba man, natural normal talking speed, answers straight away, never drawling. Kind and simple, a grandfather giving helpful advice",
+    1.6,
+    "[gentle, helpful grandfather advice]"
+   ]
+  ],
+  "end": [
+   [
+    "Kelvin",
+    "e1",
+    "God. <short pause> It's me again.",
+    "Strong natural Lagos Nigerian accent. The same grown man, same chest voice as always, only quieter: tired ashamed whisper",
+    1.5,
+    "[whispering, ashamed]"
+   ],
+   [
+    "Kelvin",
+    "e2",
+    "Debit alert. Fifty naira. <short pause> Transfer charge.",
+    "Strong natural Lagos Nigerian accent. Reading it off the phone, all hope draining out, flat and dead at the end",
+    3.0,
+    "[reading, hope draining out, flat]"
+   ]
+  ]
+ },
+ "takes": {
+  "A": {
+   "how": "roles",
+   "model": "gemini-3.8-flash-tts",
+   "scenes": []
+  }
+ },
+ "retakes": [],
+ "only": {
+  "Kelvin": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "k1",
+   "k3",
+   "k5",
+   "k7",
+   "r3",
+   "r5",
+   "r7",
+   "r9",
+   "t2",
+   "t4",
+   "t6",
+   "t7",
+   "t10",
+   "f2",
+   "f4",
+   "f5",
+   "f8",
+   "e1",
+   "e2"
+  ],
+  "Landlord": [
+   "c0b",
+   "k2",
+   "k4",
+   "k6",
+   "r1",
+   "r2",
+   "r4",
+   "r6",
+   "r8",
+   "t1",
+   "t3",
+   "t5",
+   "t8",
+   "t9",
+   "t11",
+   "f1",
+   "f3",
+   "f6",
+   "f7",
+   "f9"
+  ]
+ }
+}

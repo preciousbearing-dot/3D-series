@@ -112,17 +112,18 @@ def one_take(n, t):
     need = lambda p: not os.path.exists(p)
     if t['how'] == 'roles':
         d = f'{OUT}/raw/{n}'
-        for who in JOB['design']:
+        def whole(who):
             p = f'{OUT}/raw/{n}-{who}.wav'
             if need(p) and who in REP['voices']:
-                ls = step(f'{n} {who}', role, who, t['model'], None, p)
+                ls = step(f'{n} {who}', role, who, t['model'], JOB.get('only', {}).get(who), p)
                 if ls: step(f'{n} {who} cut', cut, p, ls, d)
+        with cf.ThreadPoolExecutor(2) as ex: list(ex.map(whole, JOB['design']))
         for r in JOB['retakes']:                       # {"take": "A", "who": "Kelvin", "ids": [...], "tag": "r1"}
             p = f"{OUT}/raw/{n}-{r['who']}-{r['tag']}.wav"
             if r['take'] == n and need(p):
                 ls = step(f"{n} {r['who']} {r['tag']}", role, r['who'], t['model'], r['ids'], p)
                 if ls: step(f"{n} {r['who']} {r['tag']} cut", cut, p, ls, d); REP['heard'].pop(f'{n}-call.wav', 0); REP['heard'].pop(f'{n}-room.wav', 0); [os.remove(f) for s in ('call', 'room', 'names') if os.path.exists(f := f'{OUT}/{n}-{s}.wav')]
-        for s in ('call', 'room', 'names'):
+        for s in t.get('scenes', ('call', 'room', 'names')):
             if need(f'{OUT}/{n}-{s}.wav') and all(os.path.exists(f'{d}/{l[1]}.wav') for l in JOB['scenes'][s]): step(f'{n} {s} joined', assemble, s, d, f'{OUT}/{n}-{s}.wav')
     else:
         for s in t.get('scenes', ('call', 'room')):
