@@ -5,454 +5,63 @@
   "sounds": [
    {
     "n": 0,
-    "sounds_like": "wooden clapper click",
-    "clean": 8
+    "sounds_like": "cork pop",
+    "clean": 9
    },
    {
     "n": 1,
-    "sounds_like": "stapler or heavy wood latch click",
+    "sounds_like": "cartoon boing spring",
     "clean": 8
    },
    {
     "n": 2,
-    "sounds_like": "wooden block knock",
-    "clean": 8
+    "sounds_like": "silence",
+    "clean": 0
    },
    {
     "n": 3,
-    "sounds_like": "synth choir chord",
-    "clean": 9
+    "sounds_like": "cartoon siren",
+    "clean": 8
    },
    {
     "n": 4,
-    "sounds_like": "drum set kick and snare hit",
+    "sounds_like": "party horn buzzer",
     "clean": 8
    },
    {
     "n": 5,
-    "sounds_like": "video game bell chime",
+    "sounds_like": "aerosol spray can",
     "clean": 9
    },
    {
     "n": 6,
-    "sounds_like": "hardcover book closing snap",
-    "clean": 8
+    "sounds_like": "heartbeat",
+    "clean": 9
    },
    {
     "n": 7,
-    "sounds_like": "cartoon pop sound",
+    "sounds_like": "explosion impact rumble",
     "clean": 8
    },
    {
     "n": 8,
-    "sounds_like": "heavy kick drum thud",
-    "clean": 8
+    "sounds_like": "game bubble pop",
+    "clean": 9
    },
    {
     "n": 9,
-    "sounds_like": "cartoon squish pop effect",
-    "clean": 8
+    "sounds_like": "wooden door slam thud",
+    "clean": 9
    },
    {
     "n": 10,
-    "sounds_like": "metallic service bell ding",
-    "clean": 9
+    "sounds_like": "silence",
+    "clean": 0
    },
    {
     "n": 11,
-    "sounds_like": "funny cartoon vocal bounce",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "1.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "metallic switch click",
+    "sounds_like": "level up success chime",
     "clean": 9
-   },
-   {
-    "n": 1,
-    "sounds_like": "shaking coins in hand",
-    "clean": 8
-   },
-   {
-    "n": 2,
-    "sounds_like": "deep bass whoosh effect",
-    "clean": 8
-   },
-   {
-    "n": 3,
-    "sounds_like": "aerosol spray hiss",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "cartoon ghost ooh sound",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "maraca shaker sound",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "soft thud or dull tap",
-    "clean": 7
-   },
-   {
-    "n": 7,
-    "sounds_like": "cabinet door click",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "wooden block snap",
-    "clean": 9
-   },
-   {
-    "n": 9,
-    "sounds_like": "video game synth chord chime",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "heavy impact thud",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "2.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "high metallic chime",
-    "clean": 9
-   },
-   {
-    "n": 1,
-    "sounds_like": "bright glockenspiel ping",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "soft synth bell ding",
-    "clean": 9
-   },
-   {
-    "n": 3,
-    "sounds_like": "low synth brass horn",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "hollow wood pop",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "dull plastic pop",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "magical synth chime arpeggio",
-    "clean": 9
-   },
-   {
-    "n": 7,
-    "sounds_like": "soft plastic click",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "whip crack",
-    "clean": 8
-   },
-   {
-    "n": 9,
-    "sounds_like": "accordion swell chord",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "sharp whip snap",
-    "clean": 8
-   },
-   {
-    "n": 11,
-    "sounds_like": "bubble pop sound",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "3.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "soft wooden click",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "service bell chime",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "coins clinking",
-    "clean": 8
-   },
-   {
-    "n": 3,
-    "sounds_like": "shaker rattle",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "cymbal crash",
-    "clean": 7
-   },
-   {
-    "n": 5,
-    "sounds_like": "heavy wooden thud",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "muffled thud sound",
-    "clean": 8
-   },
-   {
-    "n": 7,
-    "sounds_like": "bright game chime",
-    "clean": 9
-   },
-   {
-    "n": 8,
-    "sounds_like": "whistle tone",
-    "clean": 8
-   },
-   {
-    "n": 9,
-    "sounds_like": "bass kick drum",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "plastic switch click",
-    "clean": 8
-   },
-   {
-    "n": 11,
-    "sounds_like": "paper rustle sound",
-    "clean": 7
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "4.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "low synth tone slide",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "cartoon whistle horn tone",
-    "clean": 8
-   },
-   {
-    "n": 2,
-    "sounds_like": "foghorn or train whistle",
-    "clean": 8
-   },
-   {
-    "n": 3,
-    "sounds_like": "person sneezing",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "digital telephone ring",
-    "clean": 9
-   },
-   {
-    "n": 5,
-    "sounds_like": "bottle cork pop",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "cartoon sliding whistle sound",
-    "clean": 8
-   },
-   {
-    "n": 7,
-    "sounds_like": "cartoon fart sound effect",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "8-bit video game sound effect",
-    "clean": 9
-   },
-   {
-    "n": 9,
-    "sounds_like": "wooden block impact or slap",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "single hand clap",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "rooster crowing",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "5.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "soft flute melody",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "knocking on a wooden door",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "heavy thud or door slam",
-    "clean": 8
-   },
-   {
-    "n": 3,
-    "sounds_like": "hollow wooden tap",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "punch thud sound",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "wood block impact",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "scraping sliding sound",
-    "clean": 7
-   },
-   {
-    "n": 7,
-    "sounds_like": "whoosh swish sound",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "gargling water",
-    "clean": 8
-   },
-   {
-    "n": 9,
-    "sounds_like": "video game chime",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "digital bell notification",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "slide whistle tone",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "6.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "deep sub-bass cinematic rumble",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "high synth pluck tone",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "funny cartoon squawk or synth spring",
-    "clean": 8
-   },
-   {
-    "n": 3,
-    "sounds_like": "heavy bass punch thud",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "fast paper swish or deck of cards shuffle",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "soft airy synth wind sweep",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "high metallic bell ping",
-    "clean": 9
-   },
-   {
-    "n": 7,
-    "sounds_like": "wooden block click sound",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "bright triangle chime",
-    "clean": 9
-   },
-   {
-    "n": 9,
-    "sounds_like": "low sub-bass drone sweep",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "deep bass boom",
-    "clean": 8
-   },
-   {
-    "n": 11,
-    "sounds_like": "fading low rumble decay",
-    "clean": 7
    }
   ]
  },
@@ -462,708 +71,141 @@
   "sounds": [
    {
     "n": 0,
-    "sounds_like": "stapler click",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "wood block hit",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "heavy thud",
-    "clean": 7
-   },
-   {
-    "n": 3,
-    "sounds_like": "angelic choir chord",
-    "clean": 10
-   },
-   {
-    "n": 4,
-    "sounds_like": "snare drum hit",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "video game level-up chime",
-    "clean": 10
-   },
-   {
-    "n": 6,
-    "sounds_like": "heavy footstep",
-    "clean": 7
-   },
-   {
-    "n": 7,
-    "sounds_like": "cartoon spring boing",
-    "clean": 9
-   },
-   {
-    "n": 8,
-    "sounds_like": "distant explosion",
-    "clean": 6
-   },
-   {
-    "n": 9,
-    "sounds_like": "wet squelch",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "service bell ding",
-    "clean": 10
-   },
-   {
-    "n": 11,
-    "sounds_like": "orchestral suspense hit",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "1.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "Quick air whoosh",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "Metallic sword draw",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "Deep cinematic thud",
-    "clean": 9
-   },
-   {
-    "n": 3,
-    "sounds_like": "Pressurized gas hiss",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "Crowd shouting 'Oh!'",
-    "clean": 7
-   },
-   {
-    "n": 5,
-    "sounds_like": "Sharp whip crack or slice",
-    "clean": 9
-   },
-   {
-    "n": 6,
-    "sounds_like": "Small metal clink",
-    "clean": 9
-   },
-   {
-    "n": 7,
-    "sounds_like": "Cartoonish punch impact",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "Creaky wooden door",
-    "clean": 9
-   },
-   {
-    "n": 9,
-    "sounds_like": "Heavy door slam",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "Magical sparkle chime",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "Heavy object falling thud",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "2.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "high-pitched bell ding",
-    "clean": 9
-   },
-   {
-    "n": 1,
-    "sounds_like": "mid-range bell ding",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "low-range resonant chime",
-    "clean": 9
-   },
-   {
-    "n": 3,
-    "sounds_like": "cartoon spring boing",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "muffled percussive thud",
-    "clean": 7
-   },
-   {
-    "n": 5,
-    "sounds_like": "quick air whoosh",
-    "clean": 8
-   },
-   {
-    "n": 6,
-    "sounds_like": "magical sparkle effect",
-    "clean": 9
-   },
-   {
-    "n": 7,
-    "sounds_like": "sharp mechanical click",
-    "clean": 9
-   },
-   {
-    "n": 8,
-    "sounds_like": "fast paper-like swipe",
-    "clean": 8
-   },
-   {
-    "n": 9,
-    "sounds_like": "shimmering harp glissando",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "clean bubble pop",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "soft water-like plop",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "3.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "deep bass drum hit",
-    "clean": 8
-   },
-   {
-    "n": 1,
-    "sounds_like": "magical shimmering chime",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "metallic clink",
-    "clean": 7
-   },
-   {
-    "n": 3,
-    "sounds_like": "shaking spray paint can",
-    "clean": 7
-   },
-   {
-    "n": 4,
-    "sounds_like": "loud cymbal crash",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "heavy footstep thud",
-    "clean": 6
-   },
-   {
-    "n": 6,
-    "sounds_like": "short plastic click",
-    "clean": 7
-   },
-   {
-    "n": 7,
-    "sounds_like": "electronic power-up chime",
-    "clean": 9
-   },
-   {
-    "n": 8,
-    "sounds_like": "cartoon slide whistle",
-    "clean": 8
-   },
-   {
-    "n": 9,
-    "sounds_like": "deep muffled explosion",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "jingling coins",
-    "clean": 7
-   },
-   {
-    "n": 11,
-    "sounds_like": "fast air whoosh",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "4.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "High-pitched bell ding",
+    "sounds_like": "High-pitched bell chime",
     "clean": 9
    },
    {
     "n": 1,
     "sounds_like": "Cartoon spring boing",
-    "clean": 9
-   },
-   {
-    "n": 2,
-    "sounds_like": "Electronic buzzer honk",
-    "clean": 6
-   },
-   {
-    "n": 3,
-    "sounds_like": "Fast air whoosh",
-    "clean": 9
-   },
-   {
-    "n": 4,
-    "sounds_like": "Digital telephone ring",
-    "clean": 8
-   },
-   {
-    "n": 5,
-    "sounds_like": "Single bubble pop",
-    "clean": 9
-   },
-   {
-    "n": 6,
-    "sounds_like": "Cartoon zip or slide",
-    "clean": 9
-   },
-   {
-    "n": 7,
-    "sounds_like": "Quick record scratch",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "Three-note digital chime",
-    "clean": 9
-   },
-   {
-    "n": 9,
-    "sounds_like": "Heavy object thud",
-    "clean": 8
-   },
-   {
-    "n": 10,
-    "sounds_like": "Single hand clap",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "Rooster crowing",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "5.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "slide whistle up and down",
-    "clean": 9
-   },
-   {
-    "n": 1,
-    "sounds_like": "knocking on a wooden door",
     "clean": 8
    },
    {
     "n": 2,
-    "sounds_like": "cartoon spring boing",
+    "sounds_like": "Water bubble pop",
     "clean": 9
    },
    {
     "n": 3,
-    "sounds_like": "heavy punch impact",
+    "sounds_like": "Descending slide whistle",
     "clean": 8
    },
    {
     "n": 4,
-    "sounds_like": "metallic clink",
-    "clean": 8
+    "sounds_like": "Harsh game show buzzer",
+    "clean": 7
    },
    {
     "n": 5,
-    "sounds_like": "wooden thud",
+    "sounds_like": "Shimmering cymbal crash",
     "clean": 8
    },
    {
     "n": 6,
-    "sounds_like": "crunching wood",
-    "clean": 8
+    "sounds_like": "Rhythmic heartbeat thumps",
+    "clean": 9
    },
    {
     "n": 7,
-    "sounds_like": "air whoosh",
-    "clean": 9
-   },
-   {
-    "n": 8,
-    "sounds_like": "pouring liquid",
+    "sounds_like": "Short steam hiss",
     "clean": 8
    },
    {
+    "n": 8,
+    "sounds_like": "Deep bass drum thud",
+    "clean": 7
+   },
+   {
     "n": 9,
-    "sounds_like": "digital notification chime",
-    "clean": 9
-   },
-   {
-    "n": 10,
-    "sounds_like": "magical sparkle",
-    "clean": 9
-   },
-   {
-    "n": 11,
-    "sounds_like": "slide whistle up",
-    "clean": 9
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "6.mp3",
-  "sounds": [
-   {
-    "n": 0,
-    "sounds_like": "Deep cinematic bass thud",
-    "clean": 9
-   },
-   {
-    "n": 1,
     "sounds_like": "Sharp finger snap",
-    "clean": 8
-   },
-   {
-    "n": 2,
-    "sounds_like": "Cartoon spring boing",
     "clean": 9
-   },
-   {
-    "n": 3,
-    "sounds_like": "Heavy metallic door slam",
-    "clean": 8
-   },
-   {
-    "n": 4,
-    "sounds_like": "Fast air whoosh",
-    "clean": 9
-   },
-   {
-    "n": 5,
-    "sounds_like": "High-pitched service bell ding",
-    "clean": 9
-   },
-   {
-    "n": 6,
-    "sounds_like": "Short bubble pop",
-    "clean": 8
-   },
-   {
-    "n": 7,
-    "sounds_like": "Dry wood branch snapping",
-    "clean": 8
-   },
-   {
-    "n": 8,
-    "sounds_like": "Electric spark buzz",
-    "clean": 7
-   },
-   {
-    "n": 9,
-    "sounds_like": "Small water splash",
-    "clean": 8
    },
    {
     "n": 10,
-    "sounds_like": "Cartoon slide whistle",
-    "clean": 9
+    "sounds_like": "Wooden block knock",
+    "clean": 8
    },
    {
     "n": 11,
-    "sounds_like": "Metallic keys rattling",
-    "clean": 8
-   }
-  ]
- },
- {
-  "model": "gemini-3.5-flash",
-  "file": "walks.mp3",
-  "clips": [
-   {
-    "n": 0,
-    "hear": "Slow, heavy footsteps accompanied by a cane tapping on a hard floor",
-    "walk_with_stick": 9,
-    "barefoot_run": 0
-   },
-   {
-    "n": 1,
-    "hear": "Slow footsteps with loud, sharp hand claps or clacks",
-    "walk_with_stick": 5,
-    "barefoot_run": 0
-   },
-   {
-    "n": 2,
-    "hear": "Slow footsteps alternating with a stick tapping on the floor",
-    "walk_with_stick": 9,
-    "barefoot_run": 0
-   },
-   {
-    "n": 3,
-    "hear": "Slow walking steps with sharp clicking stick taps",
-    "walk_with_stick": 8,
-    "barefoot_run": 0
-   },
-   {
-    "n": 4,
-    "hear": "Slow, soft footsteps walking across a floor",
-    "walk_with_stick": 5,
-    "barefoot_run": 1
-   },
-   {
-    "n": 5,
-    "hear": "Rapid, soft thumping footsteps of someone running barefoot indoors",
-    "walk_with_stick": 0,
-    "barefoot_run": 9
-   },
-   {
-    "n": 6,
-    "hear": "Rattling or shaking sound of small wooden or plastic objects",
-    "walk_with_stick": 0,
-    "barefoot_run": 0
-   },
-   {
-    "n": 7,
-    "hear": "Fast patter of light footsteps running barefoot on an indoor surface",
-    "walk_with_stick": 0,
-    "barefoot_run": 9
-   },
-   {
-    "n": 8,
-    "hear": "Rapid knocking or tapping sound on a wooden surface",
-    "walk_with_stick": 1,
-    "barefoot_run": 0
-   },
-   {
-    "n": 9,
-    "hear": "Rhythmic stepping paired with hand clapping or tapping sounds",
-    "walk_with_stick": 4,
-    "barefoot_run": 0
-   }
-  ]
- },
- {
-  "model": "gemini-3-flash-preview",
-  "file": "walks.mp3",
-  "clips": [
-   {
-    "n": 0,
-    "hear": "Slow, rhythmic thuds of footsteps on a hard surface.",
-    "walk_with_stick": 3,
-    "barefoot_run": 1
-   },
-   {
-    "n": 1,
-    "hear": "Slow, rhythmic thuds of footsteps on a hard surface.",
-    "walk_with_stick": 3,
-    "barefoot_run": 1
-   },
-   {
-    "n": 2,
-    "hear": "Slow, rhythmic thuds of footsteps on a hard surface.",
-    "walk_with_stick": 3,
-    "barefoot_run": 1
-   },
-   {
-    "n": 3,
-    "hear": "Slow, rhythmic thuds of footsteps on a hard surface.",
-    "walk_with_stick": 3,
-    "barefoot_run": 1
-   },
-   {
-    "n": 4,
-    "hear": "Slow, rhythmic thuds of footsteps on a hard surface.",
-    "walk_with_stick": 3,
-    "barefoot_run": 1
-   },
-   {
-    "n": 5,
-    "hear": "Rapid, rhythmic thuds of someone running on a hard floor.",
-    "walk_with_stick": 1,
-    "barefoot_run": 9
-   },
-   {
-    "n": 6,
-    "hear": "Very fast, frantic thuds of someone sprinting on a hard floor.",
-    "walk_with_stick": 0,
-    "barefoot_run": 10
-   },
-   {
-    "n": 7,
-    "hear": "Rapid, rhythmic thuds of someone running on a hard floor.",
-    "walk_with_stick": 1,
-    "barefoot_run": 9
-   },
-   {
-    "n": 8,
-    "hear": "Rapid, rhythmic thuds of someone running on a hard floor.",
-    "walk_with_stick": 1,
-    "barefoot_run": 9
-   },
-   {
-    "n": 9,
-    "hear": "Rapid, rhythmic thuds of someone running on a hard floor.",
-    "walk_with_stick": 1,
-    "barefoot_run": 9
+    "sounds_like": "Magical harp glissando",
+    "clean": 9
    }
   ]
  },
  {
   "model": "gemini-3.8-flash",
   "file": "mix.mp3",
-  "funny_0_10": 8,
-  "sound_design_0_10": 6,
-  "flat_stretches": [
-   {
-    "from": "0:54",
-    "to": "1:00",
-    "why": "Awkward silence with dry footsteps and knocking after the high-energy phone call.",
-    "what_would_help": "A sneaky, light comedic background marimba or pizzicato music cue starting right after the phone disconnects."
-   },
-   {
-    "from": "1:58",
-    "to": "2:06",
-    "why": "Tense transfer suspense has mostly dead air with just phone taps and a quiet whisper.",
-    "what_would_help": "A ticking clock, an escalating comedic drum roll, or an exaggerated cartoon heartbeat sound effect."
-   }
-  ],
-  "sounds_that_do_not_fit": [
-   {
-    "time": "1:17",
-    "what": "Couch sitting squeak / spring sound",
-    "why": "Sounds like an old metallic mattress spring rather than a typical living room parlor chair or sofa."
-   },
-   {
-    "time": "2:31",
-    "what": "Dry wooden tap / slap sound effect",
-    "why": "Unclear what physical action it represents in the room; feels randomly placed between dialogue."
-   }
-  ],
-  "words_hard_to_hear": [
-   {
-    "time": "0:30",
-    "line": "It's for my plumber."
-   },
-   {
-    "time": "1:41",
-    "line": "Heh-heh, it's the weather sir."
-   }
-  ],
-  "music": "There is virtually no persistent background music, relying almost solely on isolated stingers. Adding a light, playful Afrobeats or comedy cartoon background groove at low volume under conversational scenes would glue the sketches together and maintain comedic momentum.",
-  "footsteps": "The footsteps at 0:56 and 2:49 sound stiff, dry, and stock-like; they feel layered on top of the mix rather than grounded in the room acoustic or matching the character's footwear (like bathroom slippers/slides).",
-  "best_moments": [
-   "0:48-0:53 Tenant arrogantly telling the caller to call the president, followed immediately by the block sound and 'Blocked.'",
-   "1:34-1:36 Landlord quoting 'even if I call the president' back to the tenant who just said it.",
-   "2:46 Landlord delivering the payback punchline 'Call the president' with the classic meme crowd reaction.",
-   "2:57 The final gut-punch debit alert for the 50 Naira transfer charge while already broke."
-  ],
-  "too_much_or_too_busy": [
-   {
-    "time": "1:26",
-    "what": "Stacked comedy shock sting and whistle right after landlord mentions 50,000.",
-    "why": "The sound effect triggers slightly early and covers the dramatic beat before the tenant can react vocally."
-   }
-  ],
-  "first_things_to_change": [
-   "Add a subtle, bouncy comedy backing track (Afro-comedy marimba/percussion) to bridge dialogue transitions.",
-   "Flesh out room ambience (room tone, gentle fan whir, or distant Nigerian street/compound sounds) to prevent dead room acoustics.",
-   "Replace stock hard-soled footsteps with realistic casual slide/flip-flop shuffles typical of home compound settings.",
-   "Add a suspenseful riser or heartbeat build-up during the money transfer loading period from 1:59 to 2:06.",
-   "Boost dialogue volume slightly at 0:30 on the caller's side for better clarity."
-  ]
+  "failed": "Gemini error 503 on gemini-3.8-flash: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\""
  },
  {
   "model": "gemini-3.5-flash",
   "file": "mix.mp3",
   "funny_0_10": 8,
-  "sound_design_0_10": 8,
+  "sound_design_0_10": 7,
   "flat_stretches": [
    {
-    "from": "01:05",
-    "to": "01:18",
-    "why": "The dialogue slows down during the small talk without much comedic sound punch to keep the cartoon energy up",
-    "what_would_help": "Add subtle cartoon funny reaction pops or background musical stingers behind the lines"
+    "from": "0:45",
+    "to": "0:58",
+    "why": "Dialogue heavy block action with less sound pacing",
+    "what_would_help": "Add subtle suspenseful comedy cue during the phone block sequence"
    }
   ],
-  "sounds_that_do_not_fit": [
-   {
-    "time": "02:00",
-    "what": "Water bubble dropping sound",
-    "why": "Felt a bit random while waiting for a banking app transaction processing screen"
-   }
-  ],
+  "sounds_that_do_not_fit": [],
   "words_hard_to_hear": [
    {
-    "time": "00:29",
+    "time": "0:30",
     "line": "It's for my plumber, I missed one number"
    }
   ],
-  "music": "The light comedic background score fits the Nigerian cartoon style well, kept at a good volume that never overrides the dialogue.",
-  "footsteps": "They sound distinctly cartoonish with rhythmic squeaks and thuds around 00:57 and 01:03 when the landlord enters the room.",
+  "music": "Fits each scene well with comical dramatic stings, kept at a balanced level under the vocal track.",
+  "footsteps": "Sound like cartoon heavy wooden footsteps around 0:59 and 1:05 when the landlord enters.",
   "best_moments": [
-   "00:48 'Even if you call the president, I will not refund!' rant",
-   "01:34 Landlord revealing the story Peter just bragged about",
-   "02:46 Landlord using Peter's own 'Call the president!' line back at him",
-   "02:57 The final 50 Naira bank debit charge alert sound punchline"
+   "0:07 Heavenly sound cue for credit alert",
+   "1:34 Dramatic bass thump when tenant realizes he talked to the landlord",
+   "2:57 Angel choir sting for a 50 Naira debit alert"
   ],
   "too_much_or_too_busy": [
    {
-    "time": "00:15",
-    "why": "A few squeaks and slide whistle sounds trigger simultaneously, overlapping with the voice line"
+    "time": "1:26",
+    "why": "Multiple rapid static and stutter sound effects stack over the vocal line"
    }
   ],
   "first_things_to_change": [
-   "Clean up the heavy pitch modulation on the phone voice at 00:29 for clearer speech clarity.",
-   "Add more playful background music accents during the middle dialogue at 01:10.",
-   "Space out overlapping sound effects around 00:15.",
-   "Replace the bubble sound at 02:00 with a ticking clock or digital loading sound effect."
+   "Increase cartoon accent SFX during the phone argument sequence",
+   "Make landlord's footsteps slightly punchier and heavier",
+   "Clear up the dialogue clarity slightly around 0:30"
   ]
  },
  {
   "model": "gemini-3-flash-preview",
   "file": "mix.mp3",
-  "failed": "Gemini error 429 on gemini-3-flash-preview: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this er"
+  "funny_0_10": 8,
+  "sound_design_0_10": 9,
+  "flat_stretches": [],
+  "sounds_that_do_not_fit": [],
+  "words_hard_to_hear": [
+   {
+    "time": "0:24",
+    "line": "Please I just sent 50,000 Naira to your account by mistake"
+   }
+  ],
+  "music": "The music fits each scene perfectly, using dramatic stings for the landlord's entrance and upbeat, mischievous tones for the tenant's initial luck.",
+  "footsteps": "They sound like exaggerated cartoon walking, particularly loud and heavy when the landlord enters at 0:58 to emphasize his authority.",
+  "best_moments": [
+   "0:49 Tenant tells the caller to call the president",
+   "2:55 Landlord throws the 'call the president' line back at the tenant",
+   "3:01 The final 50 Naira debit alert for the transfer charge"
+  ],
+  "too_much_or_too_busy": [
+   {
+    "time": "0:45",
+    "why": "The argument between the tenant and the caller has overlapping sound effects that slightly drown out the dialogue."
+   }
+  ],
+  "first_things_to_change": [
+   "Slightly reduce the volume of the 'Oh No' meme sound effect",
+   "Make the phone filter on the caller's voice a bit clearer",
+   "Add a subtle outdoor ambience like birds or distant traffic to ground the scene",
+   "Ensure the 'Credit Alert' sound is distinct from the 'Debit Alert' sound"
+  ]
  }
 ]
