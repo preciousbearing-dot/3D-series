@@ -1,0 +1,116 @@
+{
+ "gemini-3.8-flash": {
+  "failed": "Gemini error 503 on gemini-3.8-flash: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+ },
+ "gemini-3.5-flash": {
+  "kelvin_same_man": {
+   "score_0_10": 4,
+   "lines_that_sound_like_another_person_or_a_machine": [
+    {
+     "time": "01:33",
+     "line": "What did he tell you sir?",
+     "why": "Voice suddenly shifts to an unnaturally high, pitch-shifted robotic tone that sounds like a different actor."
+    },
+    {
+     "time": "01:38",
+     "line": "Ah, that's a wicked boy sir.",
+     "why": "The squeaky voice effect sounds artificial rather than natural frightened acting."
+    },
+    {
+     "time": "01:45",
+     "line": "Peter sir.",
+     "why": "Extremely altered pitch makes Kelvin sound like a different person entirely."
+    }
+   ]
+  },
+  "landlord_pace": {
+   "score_0_10": 6,
+   "lines_that_drag": [
+    {
+     "time": "02:37",
+     "line": "Yes. Thank you for the refund. Now, my rent.",
+     "why": "The delivery slows down excessively, causing the scene's comedic rhythm to drag."
+    }
+   ],
+   "dead_air": [
+    {
+     "from": "01:27",
+     "to": "01:30",
+     "kills_the_joke": false
+    }
+   ]
+  },
+  "drift": {
+   "kelvin_first_vs_last_scene": "In the phone scene Kelvin sounds like a grounded 27-year-old Lagosian, but from 01:33 onward he sounds like a pitch-shifted cartoon character.",
+   "landlord_first_vs_last_scene": "Landlord's phone voice matches his in-person tone well, though his speech tempo slows down noticeably near the end.",
+   "score_0_10": 5
+  },
+  "words_you_could_not_make_out": [],
+  "names_heard": "Kelvin Moses is read on the bank alert; Samuel Bello is the name Landlord claims he saw on his transaction record; Baba Landlord maintains a consistent older Yoruba voice tone.",
+  "sound_effects_wrong_or_too_loud": [
+   {
+    "time": "01:28",
+    "what": "The dramatic tension sting sound effect is slightly too loud over the dialogue."
+   }
+  ],
+  "anything_else": "The comedic premise and voice acting foundation are solid, but the unnatural pitch modification on Kelvin breaks character continuity.",
+  "would_you_release_it": "after fixes",
+  "fix_first": [
+   "Re-record Kelvin's frightened lines (01:33 onwards) naturally without robotic pitch-shifting.",
+   "Tighten the Landlord's dialogue pacing in the final rent demand (02:37-02:49)."
+  ]
+ },
+ "gemini-3-flash-preview": {
+  "kelvin_same_man": {
+   "score_0_10": 4,
+   "lines_that_sound_like_another_person_or_a_machine": [
+    {
+     "time": "00:22",
+     "line": "Good morning my brother...",
+     "why": "The pitch jumps significantly higher and loses the bass resonance heard in the first 15 seconds."
+    },
+    {
+     "time": "00:30",
+     "line": "I am a plumber... I missed one number.",
+     "why": "Sounds like a different, younger actor or a pitch-shifted recording; it lacks the Lagos texture of the intro."
+    },
+    {
+     "time": "00:41",
+     "line": "God did not send it, I sent it!",
+     "why": "The frantic tone is fine, but the vocal quality is too thin compared to the Kelvin we hear at 02:23."
+    }
+   ]
+  },
+  "landlord_pace": {
+   "score_0_10": 9,
+   "lines_that_drag": [],
+   "dead_air": [
+    {
+     "from": "02:16",
+     "to": "02:21",
+     "kills_the_joke": false
+    }
+   ]
+  },
+  "drift": {
+   "kelvin_first_vs_last_scene": "Consistent in the very first and very last scenes, but the middle phone call is a total departure.",
+   "landlord_first_vs_last_scene": "Very consistent; the character maintains his weight and timing throughout.",
+   "score_0_10": 6
+  },
+  "words_you_could_not_make_out": [],
+  "names_heard": "Kelvin Moses (read by Landlord), Samuel Bello (mentioned by Kelvin), Baba Landlord (addressed by Kelvin)",
+  "sound_effects_wrong_or_too_loud": [
+   {
+    "time": "00:55",
+    "what": "The drinking/slurping sound is slightly too loud and long for the transition."
+   }
+  ],
+  "anything_else": "The Landlord's performance is actually the strongest part of the edit; he does not drag. The issue is entirely Kelvin's vocal consistency during the 'frightened' sequence.",
+  "would_you_release_it": "after fixes",
+  "fix_first": [
+   "Re-record or EQ Kelvin's phone call (00:22-00:52) to match his natural vocal weight.",
+   "Ensure Kelvin's 'frightened' voice still sounds like the same 27-year-old man from the intro.",
+   "Slightly reduce the volume of the drinking sound effect at 00:55."
+  ]
+ }
+}
