@@ -1,0 +1,6 @@
+{"type": "sfx-search", "per": 3, "maxDur": 8, "note": "Small-room sounds for an indoor scene (not an episode of this series). CC0 only.", "queries": [
+ {"q": "standing fan running", "maxDur": 40, "per": 4}, {"q": "fan turning off", "maxDur": 20, "per": 4}, {"q": "electric fan stop", "maxDur": 20, "per": 3},
+ {"q": "walking stick tap", "maxDur": 6, "per": 4}, {"q": "cane tapping floor", "maxDur": 10, "per": 4}, {"q": "wooden stick hit floor", "maxDur": 4, "per": 4},
+ {"q": "phone notification chime", "maxDur": 3, "per": 5}, {"q": "message alert ding", "maxDur": 3, "per": 4}, {"q": "phone vibrate mattress", "maxDur": 4, "per": 3},
+ {"q": "drinking straw slurp", "maxDur": 5, "per": 3}, {"q": "gulp drink", "maxDur": 3, "per": 4}, {"q": "ice glass clink", "maxDur": 4, "per": 3},
+ {"q": "wooden chair creak sit", "maxDur": 5, "per": 4}, {"q": "knees on floor thud", "maxDur": 3, "per": 3}, {"q": "generator distant", "maxDur": 40, "per": 3}]}
