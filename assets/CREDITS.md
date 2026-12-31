@@ -622,3 +622,67 @@ Music is CC BY 4.0: the credit must go in every video description. Sound effects
 - assets/sfx/generated-helicopter-202962.mp3: "Generated Helicopter" by bloke09, Freesound #202962, CC0
 - assets/sfx/distant-bells-thrumming-magic-788604.mp3: "Distant Bells Thrumming Magic" by el_boss, Freesound #788604, CC0
 - assets/sfx/retro-video-game-sfx-explode-4-404753.mp3: "Retro video game sfx - Explode 4" by OwlStorm, Freesound #404753, CC0
+- assets/sfx/steps-slippers-on-wood-compilation-471082.mp3: "Steps: Slippers on Wood (Compilation)" by Sheyvan, Freesound #471082, CC0
+- assets/sfx/plastic-packaging-of-packaging-paper-squeaking-140702.mp3: "Plastic Packaging of Packaging Paper Squeaking.wav" by afleetingspeck, Freesound #140702, CC0
+- assets/sfx/footsteps-1-419490.mp3: "Footsteps_1.wav" by BarnarnarBunny, Freesound #419490, CC0
+- assets/sfx/walking-up-stairs-235804.mp3: "walking up stairs.mp3" by Leafs67, Freesound #235804, CC0
+- assets/sfx/06-man-walking-flip-flops-419169.mp3: "06-Man walking flip flops.wav" by 14GPanskaHonc_Petr, Freesound #419169, CC0
+- assets/sfx/footsteps-walking-flip-flops-sandals-dirt-637558.mp3: "footsteps walking flip flops sandals dirt.flac" by kyles, Freesound #637558, CC0
+- assets/sfx/flip-flops-on-wooden-floor-268872.mp3: "Flip flops on wooden floor.wav" by BianCakes92, Freesound #268872, CC0
+- assets/sfx/flipflop-452865.mp3: "FlipFlop.WAV" by jrsevers3, Freesound #452865, CC0
+- assets/sfx/footsteps-sandals-on-concrete-119912.mp3: "Footsteps Sandals on Concrete.aif" by ftpalad, Freesound #119912, CC0
+- assets/sfx/sandal-walk-and-trip-352360.mp3: "Sandal Walk And Trip" by dspeight, Freesound #352360, CC0
+- assets/sfx/footsteps-sandals-going-up-concrete-steps-119911.mp3: "Footsteps Sandals Going Up Concrete Steps.aif" by ftpalad, Freesound #119911, CC0
+- assets/sfx/hiking-boot-footsteps-on-stone-521590.mp3: "Hiking Boot Footsteps on Stone" by Fission9, Freesound #521590, CC0
+- assets/sfx/concretefootsteps-554380.mp3: "ConcreteFootsteps.wav" by JamGrif, Freesound #554380, CC0
+- assets/sfx/fps-footsteps-loop-816019.mp3: "FPS Footsteps Loop" by qubodup, Freesound #816019, CC0
+- assets/sfx/footsteps-on-concrete-154774.mp3: "Footsteps on Concrete.wav" by jpkweli, Freesound #154774, CC0
+- assets/sfx/dry-footsteps-loop-816017.mp3: "Dry Footsteps Loop" by qubodup, Freesound #816017, CC0
+- assets/sfx/footsteps-boots-tile-mono-530588.mp3: "Footsteps_Boots_Tile_Mono.wav" by Nox_Sound, Freesound #530588, CC0
+- assets/sfx/01-17-footsteps-tile-female-heels-218292.mp3: "01-17 Footsteps, Tile, Female Heels, Running V1.wav" by SpliceSound, Freesound #218292, CC0
+- assets/sfx/footsteps-barefoot-on-wet-tile-338106.mp3: "Footsteps, barefoot on wet tile.wav" by SpliceSound, Freesound #338106, CC0
+- assets/sfx/barefoot-steps-on-tile-444619.mp3: "Barefoot steps on tile" by vintage2005, Freesound #444619, CC0
+- assets/sfx/generic-footsteps-702399.mp3: "Generic Footsteps" by IENBA, Freesound #702399, CC0
+- assets/sfx/footsteps-solid-wood-female-socks-jumping-148796.mp3: "Footsteps, Solid Wood, Female Socks, Jumping.wav" by SpliceSound, Freesound #148796, CC0
+- assets/sfx/human-steps-barefoot-wood-403600.mp3: "Human_Steps_Barefoot_Wood.wav" by LamaMakesMusic, Freesound #403600, CC0
+- assets/sfx/blind-person-with-white-cane-393435.mp3: "blind person with White Cane" by STERREDEVRESSE, Freesound #393435, CC0
+- assets/sfx/dia-003-connavar-3-390747.mp3: "DIA_003_connavar_3.wav" by d00121058, Freesound #390747, CC0
+- assets/sfx/walking-on-stone-trail-with-white-715321.mp3: "walking on stone trail with white cane" by dpmart1970, Freesound #715321, CC0
+- assets/sfx/cane-hitting-obstacle-826051.mp3: "cane hitting obstacle" by Sueperlative, Freesound #826051, CC0
+- assets/sfx/gym-lights-powering-up-262509.mp3: "Gym Lights Powering Up" by OBXJohn, Freesound #262509, CC0
+- assets/sfx/timer-click-track-352804.mp3: "Timer / Click Track" by Jofae, Freesound #352804, CC0
+- assets/sfx/electric-sci-fi-generator-587843.mp3: "Electric Sci-Fi Generator" by Philip_Berger, Freesound #587843, CC0
+- assets/sfx/rooster-crow-1-435508.mp3: "Rooster Crow 1" by BenjaminNelan, Freesound #435508, CC0
+- assets/sfx/rooster-crow-3-435506.mp3: "Rooster Crow 3" by BenjaminNelan, Freesound #435506, CC0
+- assets/sfx/rooster-crowing-510906.mp3: "Rooster_crowing.wav" by Lydmakeren, Freesound #510906, CC0
+- assets/sfx/bird-robin-isolated-434024.mp3: "Bird, Robin Isolated" by JohnsonBrandEditing, Freesound #434024, CC0
+- assets/sfx/bird-song-795995.mp3: "bird song" by F1tz, Freesound #795995, CC0
+- assets/sfx/ahhhh-392172.mp3: "AHHHH" by random_intruder, Freesound #392172, CC0
+- assets/sfx/choir-of-voices-single-chord-274121.mp3: "Choir of Voices - Single Chord" by bone666138, Freesound #274121, CC0
+- assets/sfx/angel-reveal-608892.mp3: "Angel Reveal.wav" by MarknKris1996, Freesound #608892, CC0
+- assets/sfx/choir-hum-loop-for-game-loot-825228.mp3: "Choir Hum Loop for Game Loot" by armandem, Freesound #825228, CC0
+- assets/sfx/flashback-sound-541546.mp3: "Flashback Sound.wav" by sidequesting, Freesound #541546, CC0
+- assets/sfx/harp-glissando-490831.mp3: "harp glissando" by PhonosUPF, Freesound #490831, CC0
+- assets/sfx/level-up-magic-harp-878598.mp3: "Level Up Magic Harp" by Qvantor, Freesound #878598, CC0
+- assets/sfx/tuba-277294.mp3: "Tuba.wav" by heirloomsound, Freesound #277294, CC0
+- assets/sfx/dramatic-horn-396027.mp3: "Dramatic Horn" by George_Dragon, Freesound #396027, CC0
+- assets/sfx/brass-sting-2-578591.mp3: "Brass Sting 2" by nomiqbomi, Freesound #578591, CC0
+- assets/sfx/wah-wah-sad-trombone-175409.mp3: "wah wah sad trombone.wav" by kirbydx, Freesound #175409, CC0
+- assets/sfx/horn-fail-wahwah-3-362204.mp3: "horn_fail_wahwah_3.wav" by TaranP, Freesound #362204, CC0
+- assets/sfx/horn-fail-wahwah-2-362205.mp3: "horn_fail_wahwah_2.wav" by TaranP, Freesound #362205, CC0
+- assets/sfx/necksnap-build-134025.mp3: "Necksnap_build.wav" by danielrutterfilms, Freesound #134025, CC0
+- assets/sfx/punch-434147.mp3: "Punch" by NeoSpica, Freesound #434147, CC0
+- assets/sfx/cartoon-blinking-348845.mp3: "cartoon blinking" by zevcuk, Freesound #348845, CC0
+- assets/sfx/nha-m-ma-t-532276.mp3: "Nhắm Mắt" by SieuAmThanh, Freesound #532276, CC0
+- assets/sfx/squish-5-578806.mp3: "Squish 5" by nomiqbomi, Freesound #578806, CC0
+- assets/sfx/impact-roll-535607.mp3: "IMPACT ROLL" by XHALE303, Freesound #535607, CC0
+- assets/sfx/hihat-closed6-45060.mp3: "hihat_closed6.wav" by Matias.Reccius, Freesound #45060, CC0
+- assets/sfx/strever-s-drums-p105-140bpm-144485.mp3: "Strever's Drums P105 140bpm.wav" by Strever953, Freesound #144485, CC0
+- assets/sfx/timpani-1-808430.mp3: "timpani 1" by Logicogonist, Freesound #808430, CC0
+- assets/sfx/hi-tom-whacks-and-talking10-inch-809405.mp3: "hi tom-whacks and talking10 inch by 8 inch Sonor Force 3007 Maple Rack.wav" by CVLTIV8R, Freesound #809405, CC0
+- assets/sfx/unicode-olidu-701994.mp3: "Unicode olidu" by minminioly, Freesound #701994, CC0
+- assets/sfx/snare-jazzroll-1-long-803776.mp3: "snare jazzroll 1 long" by Logicogonist, Freesound #803776, CC0
+- assets/sfx/heartbeat-97-bpm-688735.mp3: "Heartbeat 97 BPM" by Cloud-10, Freesound #688735, CC0
+- assets/sfx/heartbeat-551437.mp3: "heartbeat.mp3" by ZHRØ, Freesound #551437, CC0
+- assets/sfx/cartoon-gulp-450624.mp3: "Cartoon - Gulp!" by Breviceps, Freesound #450624, CC0
+- assets/sfx/gulp-2-151233.mp3: "Gulp (2)" by OwlStorm, Freesound #151233, CC0
